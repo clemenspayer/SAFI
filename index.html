@@ -354,6 +354,8 @@ table thead th{position:sticky;top:0;background:var(--sf);z-index:1;font-size:.7
 
 :focus-visible{outline:3px solid color-mix(in srgb,var(--pri) 70%,#5eead4);outline-offset:2px;border-radius:6px}.btn:focus-visible,.nav:focus-visible{outline-offset:3px}
 @keyframes shim{to{background-position:-200% 0}}.skel{border-radius:16px;background:linear-gradient(90deg,var(--sf2) 25%,var(--sf) 50%,var(--sf2) 75%);background-size:200% 100%;animation:shim 1.2s linear infinite}
+@media(max-width:860px){.actbar{left:10px;right:10px;bottom:calc(84px + env(safe-area-inset-bottom));border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 20px rgba(10,20,40,.12);gap:10px}.actbar .btn{flex:0 1 auto;min-width:120px;justify-content:center}
+ .bnav{justify-content:space-between}.bnav .nav{flex:1 1 0;position:relative}.bnav .bplus{margin-left:6px;margin-right:6px}.hero-a.hide-m{display:none}.hero{text-align:center}.hero-l button{text-align:left}.hero-r{justify-content:center}main{padding-bottom:170px}}
 /* Animationen */
 @keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes ovin{from{opacity:0}to{opacity:1}}@keyframes modin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}@keyframes sheetin{from{transform:translateY(100%)}to{transform:none}}
@@ -383,7 +385,7 @@ details>summary{transition:color .15s}details[open]>*:not(summary){animation:vin
 main{padding:16px 16px calc(170px + env(safe-area-inset-bottom))}
 .fab{right:16px;bottom:calc(78px + env(safe-area-inset-bottom))}
 :root.lh .fab{left:16px;right:auto}
-.actbar{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));margin:0;padding:10px 92px 10px 12px;background:color-mix(in srgb,var(--sf) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);z-index:34;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto}
+.actbar{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));margin:0;padding:10px 12px;background:color-mix(in srgb,var(--sf) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);z-index:34;justify-content:center;flex-wrap:nowrap;overflow-x:auto}
 :root.lh .actbar{padding:10px 12px 10px 92px}
 .actbar .btn{flex:1 0 auto}
 .ov{place-items:end center;padding:0}
@@ -893,8 +895,8 @@ function shell(){
   const nb=(k,l,i,b)=>`<button class="nav" data-act="go" data-v="${k}" ${cur===k?'aria-current="page"':''}>${ic(i)}<span>${l}</span>${b?`<span class="badge" aria-label="${b} überfällig">${b}</span>`:''}</button>`;
   $('#side').innerHTML=`<div class="brand">${brandSvg()}<span><span class="safi">SAF<i>I</i></span><small class="motto">Sicher arbeiten. Made in Austria.</small></span></div>`+NAV.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+
     `<div class="sync"><span class="dot ${Store.mode==='cloud'?'':'off'}"></span>${Store.mode==='cloud'?'Synchronisiert über dein Claude-Konto':'Lokaler Modus – nur auf diesem Gerät'}</div>`;
-  const mob=[['dash','Übersicht','home'],['kunden','Kunden','users'],['fristen','Fristen','cal'],['mass','Maßnahmen','list']];
-  $('#bnav').innerHTML=mob.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+`<button class="nav" data-act="more" ${['zeit','stamm','einst','rechner','trash'].includes(cur)?'aria-current="page"':''}>${ic('more')}<span>Mehr</span></button>`;
+  const mob=[['dash','Übersicht','home'],['kunden','Kunden','users'],['mass','Maßnahmen','list']];
+  $('#bnav').innerHTML=mob.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+`<button class="nav" data-act="more" ${['fristen','zeit','stamm','einst','rechner','trash'].includes(cur)?'aria-current="page"':''}>${ic('more')}${nLate?`<span class="badge">${nLate}</span>`:''}<span>Mehr</span></button>`;
 }
 const brandSvg=(s=36)=>`<svg width="${s}" height="${s}" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="120" fill="#12355B"/><g transform="translate(116 96)"><path d="M140 0 280 48v118c0 92-62 148-140 184C62 314 0 258 0 166V48z" fill="#E4002B"/><path d="M0 120h280v96H0z" fill="#fff"/><path d="M140 0 280 48v118c0 92-62 148-140 184C62 314 0 258 0 166V48z" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/><path d="M78 172l42 42 84-90" fill="none" stroke="#12355B" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
 function prefs(){let p={};try{p=JSON.parse(localStorage.getItem('sfk-prefs')||'{}')}catch(e){}const r=document.documentElement;
@@ -1764,7 +1766,7 @@ async function signLoop(p,u){
 /* ================= Aktionen ================= */
 const A={
  go:d=>go(d.v),
- more:()=>menuSheet('Mehr',[['go','calc','Rechner','data-v="rechner"'],['go','clock','Zeit & Finanzen','data-v="zeit"'],['go','db','Stammdaten','data-v="stamm"'],['go','gear','Einstellungen','data-v="einst"']]),
+ more:()=>menuSheet('Mehr',[['go','cal','Fristen und Kalender','data-v="fristen"'],['go','calc','Rechner','data-v="rechner"'],['go','clock','Zeit & Finanzen','data-v="zeit"'],['go','db','Stammdaten','data-v="stamm"'],['go','gear','Einstellungen','data-v="einst"']]),
  fab:()=>{const c=ctxKid();const it=[['beg-neu','camera','Begehung mit Fotos'],['zeit-neu','clock','Zeit erfassen'],[S.settings.timer?'timer-stop':'timer-start',S.settings.timer?'stop':'play',S.settings.timer?'Zeitmessung stoppen':'Zeitmessung starten'],['uw-quick','sign','Unterweisung unterschreiben lassen'],['unf-neu','alert','Unfall erfassen'],['termin-neu','cal','Termin anlegen'],['rueck-imp','inbox','Rückmeldung importieren']];
    if(c)it.splice(1,0,['platz-neu','plus','Arbeitsplatz anlegen'],['kmode','eye','Kundenmodus']);else it.push(['kunde-neu','users','Neuer Kunde']);menuSheet('Schnellaktionen',it)},
  ov:(d,el,e)=>{if(e.target===el)closeModal()},
