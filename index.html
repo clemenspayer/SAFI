@@ -455,6 +455,8 @@ main{padding-bottom:110px}
 .devi{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;color:#fff;flex:none}.devi-android{background:#3ddc84;color:#0b3d23}.devi-iphone{background:#1d1d1f}.devi-pc{background:#0b6bcb}.devi-apk{background:#f5b700;color:#3d2b00}
 :root[data-theme=dark] .devi-iphone{background:#3a3a3c}@media(prefers-color-scheme:dark){:root[data-theme=auto] .devi-iphone{background:#3a3a3c}}
 .syh{font-size:.95rem;margin:14px 0 4px}
+.rcnt{display:flex;align-items:center;gap:16px;width:100%;margin:0 0 14px;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:var(--sf);cursor:pointer;text-align:left;color:inherit;font:inherit;box-shadow:inset 5px 0 0 var(--ok)}.rcnt.warn{box-shadow:inset 5px 0 0 var(--warn)}.rcnt.bad{box-shadow:inset 5px 0 0 var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}
+.rcn{display:grid;justify-items:center;min-width:76px}.rcn b{font:800 2rem/1 var(--fh)}.rcnt.bad .rcn b{color:var(--bad)}.rcn small,.rcs small{font-size:.78rem;color:var(--mut)}.rcs{display:grid;flex:1;min-width:0}.rcs b{font:700 1.15rem var(--fh)}
 /* Animationen */
 @keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes ovin{from{opacity:0}to{opacity:1}}@keyframes modin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}@keyframes sheetin{from{transform:translateY(100%)}to{transform:none}}
@@ -1117,9 +1119,9 @@ function vKunde(){
   const k=kunde();if(!k){S.view='kunden';return vKunden()}
   const ps=plaetzeOf(k.id);const ms=measures(k.id);const om=ms.filter(r=>openM(r.m));const lt=om.filter(r=>late(r.m)).length;
   const t=S.tab.kunde;const cnt=typ=>D(typ,k.id).length;
-  S._kT=null;const T=[['ueb','Überblick'],['ap','Arbeitsplätze',ps.length],['beg','Begehungen',cnt('beg')],['mass','Maßnahmen',om.length,lt],['pruef','Prüfungen',cnt('pruef')],['stoffe','Arbeitsstoffe',stoffVerz(k.id).length],['plan','Pläne',cnt('plan')],['unf','Unfälle',cnt('unf')],['mschg','Mutterschutz',cnt('mschg')],['psy','Psych. Belastungen',cnt('psy')],['sitz','Sitzungen',cnt('sitz')],['psa','PSA',cnt('psa')],['vgu','Untersuchungen',cnt('vgu')],['ex','Explosionsschutz',cnt('ex')],['zeit','Zeiten'],['doku','Dokumente'],['portal','Kundenportal'],['daten','Stammdaten']];
-  S._kT=T;const body={ueb:kUeb,ap:kAp,beg:kBeg,mass:()=>rMass(ms,false),pruef:kPruef,stoffe:kStoffe,plan:kPlan,unf:kUnf,mschg:kMschg,psy:kPsy,sitz:kSitz,psa:kPsa,vgu:kVgu,ex:kEx,zeit:kZeit,doku:kDoku,portal:kPortal,daten:kDaten}[t]||kUeb;
-  const primary={ap:B('platz-neu','Arbeitsplatz',{c:'pri',i:'plus'})+B('tpl','Branchenvorlage',{i:'users'}),beg:B('beg-neu','Begehung',{c:'pri',i:'camera'}),pruef:B('pruef-neu','Prüfgegenstand',{c:'pri',i:'plus'}),unf:B('unf-neu','Unfall erfassen',{c:'pri',i:'plus'}),mschg:B('mschg-neu','Mutterschutzevaluierung',{c:'pri',i:'plus'}),psy:B('psy-neu','Grobcheck',{c:'pri',i:'plus'}),sitz:B('sitz-neu','Sitzung',{c:'pri',i:'plus'}),psa:B('psa-neu','PSA ausgeben',{c:'pri',i:'plus'}),vgu:B('vgu-neu','Untersuchung',{c:'pri',i:'plus'}),ex:B('ex-neu','Explosionsschutz',{c:'pri',i:'plus'}),zeit:B('zeit-neu','Zeit erfassen',{c:'pri',i:'clock'}),mass:B('verantw-send','An Verantwortliche senden',{i:'mail'})+B('portal','Kundenportal teilen',{i:'share'})+B('kmode','Kundenmodus',{c:'pri',i:'eye'}),plan:B('plan-neu','Neuer Plan',{c:'pri',i:'plus'})}[t]||B('kmode','Kundenmodus',{i:'eye'});
+  S._kT=null;const T=[['ueb','Überblick'],['ap','Arbeitsplätze',ps.length],['beg','Begehungen',cnt('beg')],['mass','Maßnahmen',om.length,lt],['pruef','Prüfungen',cnt('pruef')],['stoffe','Arbeitsstoffe',stoffVerz(k.id).length],['plan','Pläne',cnt('plan')],['unf','Unfälle',cnt('unf')],['mschg','Mutterschutz',cnt('mschg')],['psy','Psych. Belastungen',cnt('psy')],['sitz','Sitzungen',cnt('sitz')],['psa','PSA',cnt('psa')],['vgu','Untersuchungen',cnt('vgu')],['ex','Explosionsschutz',cnt('ex')],['zeit','Zeiten'],['rech','Rechnungen',D('rech',k.id).filter(r=>!r.bezahlt).length||'',D('rech',k.id).some(r=>!r.bezahlt&&rLate(r))],['doku','Dokumente'],['portal','Kundenportal'],['daten','Stammdaten']];
+  S._kT=T;const body={ueb:kUeb,ap:kAp,beg:kBeg,mass:()=>rMass(ms,false),pruef:kPruef,stoffe:kStoffe,plan:kPlan,unf:kUnf,mschg:kMschg,psy:kPsy,sitz:kSitz,psa:kPsa,vgu:kVgu,ex:kEx,zeit:kZeit,rech:kRech,doku:kDoku,portal:kPortal,daten:kDaten}[t]||kUeb;
+  const primary={ap:B('platz-neu','Arbeitsplatz',{c:'pri',i:'plus'})+B('tpl','Branchenvorlage',{i:'users'}),beg:B('beg-neu','Begehung',{c:'pri',i:'camera'}),pruef:B('pruef-neu','Prüfgegenstand',{c:'pri',i:'plus'}),unf:B('unf-neu','Unfall erfassen',{c:'pri',i:'plus'}),mschg:B('mschg-neu','Mutterschutzevaluierung',{c:'pri',i:'plus'}),psy:B('psy-neu','Grobcheck',{c:'pri',i:'plus'}),sitz:B('sitz-neu','Sitzung',{c:'pri',i:'plus'}),psa:B('psa-neu','PSA ausgeben',{c:'pri',i:'plus'}),vgu:B('vgu-neu','Untersuchung',{c:'pri',i:'plus'}),ex:B('ex-neu','Explosionsschutz',{c:'pri',i:'plus'}),zeit:B('zeit-neu','Zeit erfassen',{c:'pri',i:'clock'}),rech:B('rech-neu','Honorarnote',{c:'pri',i:'euro'}),mass:B('verantw-send','An Verantwortliche senden',{i:'mail'})+B('portal','Kundenportal teilen',{i:'share'})+B('kmode','Kundenmodus',{c:'pri',i:'eye'}),plan:B('plan-neu','Neuer Plan',{c:'pri',i:'plus'})}[t]||B('kmode','Kundenmodus',{i:'eye'});
   return `${top(esc(k.name||'Neuer Kunde')+(k.test?' <span class="chip warn" style="vertical-align:middle">Test</span>':''),esc([k.adresse,k.ort].filter(Boolean).join(', ')),primary+B('doc-gen','SiGe-Dokument',{i:'down',d:'data-d="sige"'}),crumb('Alle Kunden','go','data-v="kunden"'))}
   <div class="kwrap">${kSide(T,t)}<div class="kmain">${kMob(T,t)}${body(k,ps)}</div></div>${bar(crumb('Zurück','go','data-v="kunden"').replace('crumb','btn ghost')+primary)}`;
 }
@@ -1546,7 +1548,7 @@ function vEinst(){const s=S.settings;const p=prefs();
    <div class="checks" style="align-self:end"><label class="ck"><input type="checkbox" data-pref="hc"${p.hc?' checked':''}> Hoher Kontrast</label><label class="ck"><input type="checkbox" data-pref="lh"${p.lh?' checked':''}> Linkshändig (Plus-Taste links)</label></div></div></section>
   <section class="card"><h2 style="margin-bottom:12px">Daten</h2>${note(Store.mode==='cloud'?'Deine Daten werden privat in deinem Claude-Konto gespeichert und stehen am Handy und am PC gleich zur Verfügung. Fotos und Unterschriften liegen im Bildspeicher der App.':'Lokaler Modus: Die Daten bleiben nur in diesem Browser. '+(S.web?'Mit „Datensicherung herunterladen“ überträgst du sie auf ein anderes Gerät.':''+(S.web?'Mit „Datensicherung herunterladen“ überträgst du sie auf ein anderes Gerät.':'Öffne die App auf claude.ai, um geräteübergreifend zu arbeiten.'))+'',Store.mode==='cloud'?'ok':'warn')}
    <div class="acts" style="margin-top:12px">${B('backup','Datensicherung herunterladen',{i:'down'})}<label class="btn">Datensicherung einspielen<input type="file" accept=".json,application/json" data-file="restore" hidden></label></div>
-  <div class="danger-z"><h3>Auf Werkseinstellungen zurücksetzen</h3><p class="mut" style="margin:4px 0 10px">Löscht alle selbst eingegebenen Daten: Kunden, Arbeitsplätze, Dokumente, Zeiten, eigene Datenstamm-Einträge, Vorlagen und deine Einstellungen (Profil, Logo, Unterschrift, Schlüssel). Der mitgelieferte Datenstamm (Gefahren, Arbeitsmittel, Arbeitsstoffe, GKV-Werte, Branchen, Rechner) bleibt erhalten.</p>${B('factory-reset','Alle eigenen Daten löschen',{c:'dan',i:'trash'})}</div></section>
+  <div class="danger-z"><h3>Auf Werkseinstellungen zurücksetzen</h3><p class="mut" style="margin:4px 0 10px">Löscht alle selbst eingegebenen Daten: Kunden, Arbeitsplätze, Dokumente, Zeiten, eigene Datenstamm-Einträge, Vorlagen und deine Einstellungen (Profil, Logo, Unterschrift). Der Web3Forms-Schlüssel bleibt erhalten und kann bei Bedarf oben im Feld gelöscht werden. Der mitgelieferte Datenstamm (Gefahren, Arbeitsmittel, Arbeitsstoffe, GKV-Werte, Branchen, Rechner) bleibt erhalten.</p>${B('factory-reset','Alle eigenen Daten löschen',{c:'dan',i:'trash'})}</div></section>
   <section class="card"><h2 style="margin-bottom:8px">Hinweise</h2><p class="mut">Rechenwerte: § 82a ASchG (Präventionszeit), § 40 AStV (Ersthelfer:innen), SVP-VO, § 88 ASchG, VOLV (Lärm, Vibrationen), §§ 23–28, 33–34 AStV, § 10 BS-V, § 8 AM-VO, §§ 4, 6–8 MSchG, Kilometergeld 0,50 €/km. Einstufungen der Arbeitsstoffe sind typische Angaben; maßgeblich sind Etikett und aktuelles Sicherheitsdatenblatt. Generierte Beurteilungen, Übersetzungen und KI-Vorschläge sind Entwürfe zur fachlichen Prüfung.</p></section></div>`}
 
 /* ================= KI ================= */
@@ -2258,7 +2260,7 @@ async function pdfRech(r,kind){kind=kind||r.titel||S.settings.rechTitel||'Honora
   doc.setFontSize(8);doc.setTextColor(110);doc.text(T([s.name,s.firma,s.adresse].filter(Boolean).join(' · ')),14,y);doc.setTextColor(20);doc.setFontSize(10);
   const recvUid=sm.brutto>10000||k.uid;doc.text(T([k.reFirma||k.name,k.ansprech?'z. H. '+k.ansprech:'',k.adresse,k.ort,recvUid&&k.uid?'UID: '+k.uid:''].filter(Boolean).join('\n')),14,y+7);
   doc.setFontSize(9);const info=[[isR?'Rechnungsnummer':'Nummer',r.nr],[isR?'Rechnungsdatum':'Datum',fmtD(r.datum)],['Leistungszeitraum',fmtD(r.von)+' – '+fmtD(r.bis)],s.uid?['Unsere UID',s.uid]:null,s.stnr?['Steuernummer',s.stnr]:null,k.kdnr?['Kundennummer',k.kdnr]:null].filter(Boolean);
-  info.forEach((x,i)=>{doc.text(T(x[0]+':'),w-82,y+7+i*5);doc.text(T(x[1]||''),w-14,y+7+i*5,{align:'right'})});y+=Math.max(40,12+info.length*5);
+  const yi=tb(doc,{startY:y+3,margin:{left:w-14-84},tableWidth:84,theme:'plain',styles:{fontSize:9,cellPadding:{top:.7,bottom:.7,left:1,right:1}},columnStyles:{0:{cellWidth:34,textColor:[90,98,110]},1:{halign:'right',fontStyle:'bold'}},body:info.map(x=>[T(x[0]),T(x[1]||'')])});y=Math.max(y+40,yi+6);
   if(r.betreff||k.reText){y=para(doc,r.betreff||('Sicherheitstechnische Betreuung gemäß ASchG'+(k.reText?' – '+k.reText:'')),y,10)}
   y=tb(doc,{startY:y+2,head:[['Pos.','Leistung','Menge','Einheit','Einzelpreis','Betrag']],body:(r.pos||[]).map((p,i)=>[String(i+1),T(p.t),fN(num(p.menge),2),T(p.einh),eur(num(p.preis)),eur(num(p.menge)*num(p.preis))]),styles:{fontSize:9},columnStyles:{0:{cellWidth:12},2:{halign:'right',cellWidth:20},3:{cellWidth:18},4:{halign:'right',cellWidth:28},5:{halign:'right',cellWidth:28}}});
   const sums=[];if(sm.nl){sums.push(['Zwischensumme',eur(sm.sub)]);sums.push([`Nachlass${num(r.rabatt)?' '+fN(num(r.rabatt),1)+' %':''}`,'– '+eur(sm.nl)])}
@@ -2267,9 +2269,9 @@ async function pdfRech(r,kind){kind=kind||r.titel||S.settings.rechTitel||'Honora
   if(sm.klein)y=para(doc,'Umsatzsteuerfrei aufgrund der Kleinunternehmerregelung gemäß § 6 Abs. 1 Z 27 UStG. Im Rechnungsbetrag ist keine Umsatzsteuer enthalten.',y+4,9);
   if(r.bezahlt)y=para(doc,`Betrag dankend erhalten${r.bezDatum?' am '+fmtD(r.bezDatum):''}.`,y+4,9.5);
   else{const ziel=num(r.ziel??k.ziel??s.ziel??14);y=para(doc,`Zahlbar binnen ${ziel} Tagen ohne Abzug${r.datum?' bis '+fmtD(addD(r.datum,ziel)):''}.`,y+4,9);
-   if(s.iban)y=kv(doc,y+2,[['Kontoinhaber:in',s.name||s.firma],['Bank',s.bank],['IBAN',s.iban],['BIC',s.bic],['Verwendungszweck',kind+' '+r.nr]],40)}
+   if(s.iban)y=para(doc,`Bitte überweisen Sie ${eur(sm.brutto)} mit dem Verwendungszweck „${kind} ${r.nr||''}“ auf das unten angeführte Konto – am einfachsten mit dem QR-Code in Ihrer Banking-App.`,y+2,9)}
   if(isR&&sm.brutto>10000&&!k.uid)y=para(doc,'Hinweis: Bei Rechnungen über 10.000 € (brutto) an Unternehmen ist die UID-Nummer des Leistungsempfängers anzugeben.',y+3,8);
-  y=para(doc,r.text||'Vielen Dank für die gute Zusammenarbeit.',y+6,9);footer(doc,kind+' '+(r.nr||''));await savePdf(doc,kind+'_'+(r.nr||'').replace(/[^\w-]/g,'_')+'.pdf')})}
+  y=para(doc,r.text||'Vielen Dank für die gute Zusammenarbeit.',y+6,9);await rechFoot(doc,y,r,kind,sm);footer(doc,kind+' '+(r.nr||''));await savePdf(doc,kind+'_'+(r.nr||'').replace(/[^\w-]/g,'_')+'.pdf')})}
 
 /* ---------- Einnahmen-Ausgaben-Rechnung, Fahrtenbuch ---------- */
 async function pdfEar(y){const f=finJahr(y);const s=S.settings;await withPdf('Erstelle Einnahmen-Ausgaben-Rechnung …',async()=>{const doc=await newDoc_('portrait');let yy=await header(doc,'Einnahmen-Ausgaben-Rechnung '+f.y,[s.name,s.firma].filter(Boolean).join(' · ')||'SAFI');
@@ -2543,7 +2545,7 @@ const KGRP=[['','',[['ueb','Überblick','home']]],
  ['Evaluierung','',[['ap','Arbeitsplätze','wrench'],['beg','Begehungen','camera'],['mass','Maßnahmen','list'],['stoffe','Arbeitsstoffe','flask'],['plan','Pläne','doc']]],
  ['Prüfen und Schützen','',[['pruef','Prüfungen','check'],['psa','PSA','shield'],['vgu','Untersuchungen','eye'],['ex','Explosionsschutz','alert']]],
  ['Ereignisse und Gruppen','',[['unf','Unfälle','alert'],['mschg','Mutterschutz','baby'],['psy','Psych. Belastungen','brain'],['sitz','Sitzungen','meet']]],
- ['Verwaltung','',[['zeit','Zeiten','clock'],['doku','Dokumente','doc'],['portal','Kundenportal','share'],['daten','Stammdaten','gear']]]];
+ ['Verwaltung','',[['zeit','Zeiten','clock'],['rech','Rechnungen','euro'],['doku','Dokumente','doc'],['portal','Kundenportal','share'],['daten','Stammdaten','gear']]]];
 const kInfo=T=>Object.fromEntries(T.map(([k,l,n,bad])=>[k,{n,bad}]));
 const kLbl=k=>KGRP.flatMap(g=>g[2]).find(x=>x[0]===k)||['ueb','Überblick','home'];
 function kSide(T,t){const I=kInfo(T);return `<nav class="kside" aria-label="Bereiche des Kunden">${KGRP.map(([g,,xs])=>`${g?`<p class="kgh">${g}</p>`:''}${xs.map(([k,l,i])=>{const c=I[k]||{};return `<button class="kli" data-act="ktab" data-v="${k}" ${t===k?'aria-current="page"':''}>${ic(i)}<span>${l}</span>${c.n!=null&&c.n!==''&&c.n!==0?`<i class="${c.bad?'bad':''}">${c.n}</i>`:''}</button>`}).join('')}`).join('')}</nav>`}
@@ -4282,7 +4284,7 @@ A['factory-reset']=async()=>{
   $('#fr-ok').onclick=async()=>{if(($('#fr-in').value||'').trim().toUpperCase()!=='LÖSCHEN'){toast('Bitte LÖSCHEN eintippen.');return}
     $('#fr-ok').disabled=true;$('#fr-ok').textContent='Wird gelöscht …';
     for(const c of COLLS){const xs=c==='kunden'?[...S.kunden,...(S.kundenDel||[])]:[...S[c]];xs.forEach(o=>Store.del(c,o.id))}
-    S.settings={};Store.putSettings(true);
+    const keep={w3key:S.settings.w3key};S.settings={};if(keep.w3key)S.settings.w3key=keep.w3key;Store.putSettings(true);
     try{Object.keys(localStorage).filter(x=>/^(sfk-|safi-)/.test(x)&&x!=='sfk-seed').forEach(x=>localStorage.removeItem(x))}catch(e){}
     setTimeout(()=>{try{location.reload()}catch(e){closeModal();go('dash')}},1800)}};
 
@@ -4589,6 +4591,30 @@ let syBooted=false;const _renderSy=render;render=function(){_renderSy();if(!syBo
 const _vDashSy=vDash;vDash=function(){const h=_vDashSy();return S.syNeed?note(`Synchronisierung mit ${esc(syGet().name||'der Sync-Datei')} pausiert. ${B('sy-now','Fortsetzen',{c:'sm pri'})}`,'warn','W001')+h:h};
 
 const _vEinstSy=vEinst;vEinst=function(){return _vEinstSy().replace('<section class="card"><h2 style="margin-bottom:12px">Daten</h2>',syncCard()+zipCard()+'<section class="card"><h2 style="margin-bottom:12px">Daten</h2>')};
+
+/* ================= Rechnungen: Zähler, Kundenübersicht, Fußzeile mit Bankdaten und Zahlungs-QR ================= */
+const rDue=r=>!r.datum?"":r.mahn?.length?r.mahn[r.mahn.length-1].frist:rFaellig(r);
+function rStats(rs){const o={n:rs.length,open:0,openS:0,late:0,lateS:0,paid:0,paidS:0};for(const r of rs){const b=rSum2(r).brutto;if(r.bezahlt){o.paid++;o.paidS+=b}else{o.open++;o.openS+=b;if(rLate(r)){o.late++;o.lateS+=b}}}return o}
+function rechCounter(rs){const s=rStats(rs);if(!s.n)return '';
+  return `<button class="rcnt ${s.late?'bad':s.open?'warn':'ok'}" data-act="tab" data-c="zeit" data-v="rech"><span class="rcn"><b data-cu>${s.open}</b><small>offene Rechnung${s.open===1?'':'en'}</small></span><span class="rcs"><b>${eur(s.openS)}</b><small>${s.late?`davon ${s.late} überfällig (${eur(s.lateS)})`:s.open?'alle im Zahlungsziel':'alles bezahlt'}</small></span><span class="mut">›</span></button>`}
+const _vZeitF=vZeit;vZeit=function(){const h=_vZeitF();const fk=S.q.zk||'';const c=rechCounter(D('rech').filter(r=>!fk||r.kundeId===fk));const i=h.indexOf('<div class="tabs"');return i>0&&c?h.slice(0,i)+c+h.slice(i):h};
+function rechRow(r,withK){const s=rSum2(r);const late=rLate(r);return `<button class="item" data-act="doc" data-id="${r.id}"><div><h3>${esc(r.nr||'ohne Nr.')}${withK?' · '+esc(kBy(r.kundeId).name||''):''}</h3><span class="mut">${fmtD(r.datum)} · ${eur(s.brutto)}${r.von?' · Leistung '+fmtD(r.von)+' – '+fmtD(r.bis):''}</span><div class="chips">${r.bezahlt?`<span class="chip ok">bezahlt${r.bezDatum?' am '+fmtD(r.bezDatum):''}</span>`:late?`<span class="chip bad">überfällig seit ${fmtD(rDue(r))}</span>`:`<span class="chip warn">offen bis ${fmtD(rDue(r))}</span>`}${(r.mahn||[]).length?`<span class="chip">${r.mahn.length}. Mahnung</span>`:''}</div></div><span class="mut">›</span></button>`}
+function kRech(k){const rs=D('rech',k.id).sort((a,b)=>(b.datum||'').localeCompare(a.datum||''));const s=rStats(rs);const op=rs.filter(r=>!r.bezahlt),pd=rs.filter(r=>r.bezahlt);
+  const unb=D('zeit',k.id).filter(z=>!z.abger&&z.kat!=='fahrt');const unbH=unb.reduce((a,z)=>a+num(z.h),0);
+  return `<div class="kpis kpis2"><div class="kpi ${s.late?'bad':s.open?'warn':''}"><i class="ki">${ic('euro')}</i><b>${s.open}</b><span>offen · ${eur(s.openS)}</span></div><div class="kpi ${s.late?'bad':''}"><i class="ki">${ic('alert')}</i><b>${s.late}</b><span>überfällig · ${eur(s.lateS)}</span></div><div class="kpi"><i class="ki">${ic('check')}</i><b>${s.paid}</b><span>bezahlt · ${eur(s.paidS)}</span></div><div class="kpi ${unbH?'warn':''}"><i class="ki">${ic('clock')}</i><b>${fN(unbH,1)} h</b><span>noch nicht verrechnet</span></div></div>
+   <div class="acts" style="margin-bottom:12px">${B('rech-neu','Honorarnote erstellen',{c:'pri',i:'euro'})}${B('ang-neu','Angebot erstellen',{i:'doc'})}</div>
+   <section class="card"><h2 style="margin-bottom:8px">Offen (${op.length})</h2>${op.length?`<div class="list-card">${op.map(r=>rechRow(r)).join('')}</div>`:'<p class="mut">Keine offenen Rechnungen.</p>'}</section>
+   <section class="card" style="margin-top:14px"><h2 style="margin-bottom:8px">Bezahlt (${pd.length})</h2>${pd.length?`<div class="list-card">${pd.map(r=>rechRow(r)).join('')}</div>`:'<p class="mut">Noch keine bezahlten Rechnungen.</p>'}</section>`}
+/* EPC-QR (GiroCode) für Überweisungen */
+function epcText(s,r,kind,amount){const iban=String(s.iban||'').replace(/\s+/g,'').toUpperCase();const name=String(s.firma||s.name||'').slice(0,70);const ref=(kind+' '+(r.nr||'')).slice(0,140);
+  return ['BCD','002','1','SCT',String(s.bic||'').replace(/\s+/g,'').toUpperCase(),name,iban,'EUR'+Number(amount).toFixed(2),'','',ref,''].join('\n')}
+async function rechFoot(doc,y,r,kind,sm){const s=S.settings;const w=W_(doc),H=H_(doc);const top=H-44;if(y>top-4)doc.addPage();
+  doc.setDrawColor(210);doc.setLineWidth(.3);doc.line(14,top,w-14,top);doc.setFont(FF,'normal');doc.setFontSize(7.2);doc.setTextColor(80);
+  const qrW=s.iban&&!r.bezahlt?27:0;const cw=(w-28-qrW-(qrW?6:0))/3;
+  const cols=[[s.firma||s.name,s.firma&&s.name?s.name:'',s.adresse,s.qual||''],[s.tel?'Tel. '+s.tel:'',s.email||'',s.web||'',s.uid?'UID: '+s.uid:'',s.stnr?'St.-Nr.: '+s.stnr:''],[s.bank?'Bank: '+s.bank:'',s.iban?'IBAN: '+s.iban:'',s.bic?'BIC: '+s.bic:'',s.iban?'Kontoinhaber:in: '+(s.firma||s.name||''):'']].map(c=>c.filter(Boolean));
+  cols.forEach((c,i)=>{let yy=top+5;c.forEach(t=>{const l=doc.splitTextToSize(T(t),cw-3);doc.text(l,14+i*cw,yy);yy+=l.length*3.2})});
+  if(qrW){try{const q=await qrPng(epcText(s,r,kind,sm.brutto),300);const x=w-14-qrW;doc.addImage(q,'PNG',x,top+2,qrW,qrW);doc.setFontSize(6.2);doc.text(T('QR zum Bezahlen'),x+qrW/2,top+qrW+4,{align:'center'})}catch(e){}}
+  doc.setTextColor(20)}
 
 /* ================= Animationen und flüssiger Ablauf ================= */
 const motionOK=()=>!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
