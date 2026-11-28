@@ -57,6 +57,7 @@ Zum Ausprobieren gibt es einen **Beispielbetrieb**. Unter *Neuer Kunde → Testk
 - **Grundlagen-Check** mit Rechnern und Grenzwerten bei der ersten Datenerfassung: Präventionszeit, Ersthelfer:innen, SVP/ASA, Toiletten und Waschplätze, Raumhöhe/Fläche/Luftraum, Raumklima, Beleuchtung, Lärm, Erste-Hilfe-Mittel
 - Präventionszeit nach § 82a ASchG, laufend berechnet und mit dem Soll abgeglichen
 - Kundenfarben, Testkunden und Papierkorb
+- Auswertung Kunden mit Diagrammen: Branchen, Beschäftigte, Umsetzungsquote, Priorität, Präventionszeit
 
 ### Evaluierung
 - Arbeitsplatzevaluierung in fünf Schritten: Beschreibung, Auswahl, Beurteilung, Kennzeichnung, Unterweisung
@@ -88,9 +89,11 @@ Zum Ausprobieren gibt es einen **Beispielbetrieb**. Unter *Neuer Kunde → Testk
 - Zeiterfassung mit Timer, Kilometergeld und Präventionszeit-Zuordnung
 - Angebote, Honorarnoten und Pauschalrechnungen, Belegerfassung und BMD-Export
 - Jahresbericht und Tätigkeitsnachweis Präventivdienst
+- **Auswertung** mit Säulen-, Linien- und Tortendiagrammen und Filtern (Zeitraum, Kunden, Tätigkeit): Stunden, Umsatz, Zahlungseingang, Ausgaben, Ergebnis, Präventionszeit Ist/Soll, Kilometer, Umsatz je Stunde
 
 ### Komfort
-- Einführungsvideo mit 15 Kapiteln (ca. 8 Minuten) unter Hilfe
+- Einführungsvideo mit 15 Kapiteln (ca. 8 Minuten) unter Hilfe – mit echten Bildschirmfotos der App und animiertem Mauszeiger
+- Auswertungen mit Diagrammen auf den Seiten Fristen und Maßnahmen
 - Hell- und Dunkelmodus, kompakte Ansicht, Barrierefreiheit
 - Globale Suche, Kurzbefehle, Hilfe mit Schritt-für-Schritt-Tutorials
 - Fristenkalender mit Erinnerungen und Wochenüberblick
@@ -119,6 +122,8 @@ Außerdem kann er die Sicherheitsfachkraft direkt kontaktieren. Die Daten stecke
 ## Rechtsgrundlagen
 
 Die Berechnungen und Vorlagen stützen sich unter anderem auf:
+
+In den Stammdaten gibt es ein **Rechtsgrundlagenverzeichnis** mit Links ins RIS (geltende Fassung) und zu weiteren Quellen.
 
 ASchG (insbesondere §§ 4, 14, 15, 33–35, 82a, 88), AStV (§§ 23–28, 33–34, 39–40), SVP-VO, VOLV, GKV, AM-VO, BS-V, KennV, MSchG, KJBG und die ÖNORM EN 12464-1.
 

@@ -584,7 +584,34 @@ main{padding-bottom:110px}
 .kc3-f{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}.kc3-pv{display:flex;align-items:center;gap:8px;flex:1;min-width:160px}.kc3-pv small{font-size:.74rem;color:var(--mut)}.kc3-pb{flex:1;height:6px;border-radius:3px;background:var(--sf2);overflow:hidden}.kc3-pb i{display:block;height:100%;width:var(--w);background:var(--mint,var(--ok));border-radius:3px;animation:thg 1s cubic-bezier(.2,.7,.2,1) .3s both}.kc3-pv b{font-size:.8rem}
 
 @media(prefers-reduced-motion:reduce){.kc3,.dg-band,.dg-c,.dg-r,.dg-b,.dg-p,.hv-sc,.hv-big{animation:none}}
+/* Diagramme */
+.cx{width:100%;height:auto;display:block;overflow:visible}.cx-grid{stroke:var(--line);stroke-width:1}.cx-zero{stroke:var(--mut);stroke-width:1}.cx-ax{fill:var(--mut);font:500 10.5px var(--fb)}.cx-val{fill:var(--ink);font:700 10.5px var(--fb)}
+.cx-bar{transform-box:fill-box;transform-origin:50% 100%;animation:cxGrow .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.cx-ln{stroke-dasharray:1;stroke-dashoffset:1;animation:cxDraw 1.1s ease forwards;animation-delay:var(--d,0s)}.cx-dl{animation:cxFade .8s ease both;animation-delay:.4s}
+.cx-area{opacity:.12;animation:cxFade .9s ease both}.cx-dot{animation:cxPop .3s ease both;animation-delay:var(--d,0s);transform-box:fill-box;transform-origin:center}
+.cx-seg{animation:cxDon .9s cubic-bezier(.3,.7,.2,1) both;animation-delay:var(--d,0s)}.cx-gv{animation:cxDon 1.1s ease both}.cx-hc{animation:cxFade .4s ease both;animation-delay:var(--d,0s)}
+@keyframes cxGrow{from{transform:scaleY(0)}}@keyframes cxDraw{to{stroke-dashoffset:0}}@keyframes cxFade{from{opacity:0}}@keyframes cxPop{from{transform:scale(0)}}@keyframes cxDon{from{stroke-dasharray:0 100}}@keyframes cxW{from{width:0}}
+.cx-heat{max-width:560px}
+.cx-leg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:.8rem;color:var(--mut)}.cx-leg span{display:inline-flex;align-items:center;gap:6px}.cx-leg i{width:10px;height:10px;border-radius:3px;flex:none}.cx-leg b{color:var(--ink);font-weight:600;white-space:nowrap}
+.cx-don{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center}.cx-don svg{width:150px;height:150px}.cx-don .cx-leg{display:grid;gap:5px;margin:0}.cx-dc{fill:var(--ink);font:800 17px var(--fh,var(--fb))}.cx-ds{fill:var(--mut);font:500 8.5px var(--fb)}
+.cx-hb{display:grid;gap:8px}.cx-hr{display:grid;grid-template-columns:minmax(80px,34%) 1fr auto;gap:10px;align-items:center;font-size:.86rem}.cx-hr[role=button]{cursor:pointer;border-radius:8px}.cx-hr[role=button]:hover .cx-hl{color:var(--pri);text-decoration:underline}
+.cx-hl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cx-ht{position:relative;height:12px;border-radius:6px;background:var(--sf2)}.cx-ht i{position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:6px;animation:cxW .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.cx-soll{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1px;border-radius:2px;background:var(--ink)}.cx-hv{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.82rem}
+.cx-gauge{display:grid;justify-items:center;gap:4px;padding:6px 0}.cx-gauge svg{width:min(240px,100%)}.cx-gauge span{color:var(--mut);font-size:.86rem}
+.cx-grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:14px}.cx-card.wide{grid-column:span 2}.cx-card{min-width:0;animation:cxFade .5s ease both}
+.cx-h{display:grid!important;gap:2px;margin-bottom:10px}.cx-h h3{margin:0}.cx-h .mut{font-size:.8rem}.cx-none{color:var(--mut);font-size:.88rem;padding:22px 0;text-align:center}
+.cx-kpis{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important}.cx-k small{font-size:.74rem}.cx-k.ok b{color:var(--ok)}.cx-k.bad b{color:var(--bad)}.cx-k.warn b{color:var(--warn)}
+.cx-flt{display:grid;gap:10px;margin-bottom:14px}.cx-fr{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}.cx-fl{font-weight:700;font-size:.82rem;min-width:74px}.cx-chips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 300px}.cx-chips .chip{cursor:pointer;border:1px solid var(--line);background:var(--sf);display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.8rem}.cx-chips .chip.on{background:var(--pri);border-color:var(--pri);color:#fff}
+.cx-dot2{width:8px;height:8px;border-radius:50%;display:inline-block}.cx-note{margin:0;font-size:.78rem}.cx-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:0 10%;padding:0 6% 0 9%;margin-top:-4px}.cx-strip i{height:4px;border-radius:2px}
+.cx-wrap{margin:0 0 16px;border:1px solid var(--line);border-radius:var(--rad);background:color-mix(in srgb,var(--sf) 60%,transparent);padding:4px 14px}.cx-wrap>summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;padding:10px 0;font-size:.95rem}.cx-wrap>summary::-webkit-details-marker{display:none}.cx-wrap>summary svg{width:18px;height:18px;color:var(--acc)}.cx-wrap>summary .mut{margin-left:auto;font-size:.8rem}.cx-in{padding-bottom:12px}.cx-in>.kpis{margin-top:0}
+.rq-g{margin-bottom:14px}.rq{display:grid;grid-template-columns:86px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.rq:first-of-type{border-top:0}.rq-a{font-weight:800;color:var(--pri);font-size:.86rem}.rq-a svg{width:20px;height:20px}.rq-t{display:grid;gap:2px}.rq-t .sub{color:var(--mut);font-size:.82rem}.rq-l{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:760px){.cx-card.wide{grid-column:auto}.cx-grid2{grid-template-columns:minmax(0,1fr)}.cx-don{grid-template-columns:minmax(0,1fr);justify-items:center}.cx-don svg{width:140px;height:140px}.cx-don .cx-leg{justify-self:stretch}.cx-leg span{min-width:0;flex-wrap:wrap}.rq{grid-template-columns:1fr}.rq-l{justify-content:flex-start}.cx-wrap{padding:2px 10px}.cx-hr{grid-template-columns:minmax(70px,38%) 1fr auto}}
+@media(prefers-reduced-motion:reduce){.cx-bar,.cx-ln,.cx-seg,.cx-gv,.cx-hc,.cx-ht i,.cx-dot,.cx-area,.cx-card,.cx-dl{animation:none!important;stroke-dashoffset:0}}
 /* Fester Hauptbutton mobil */
+@media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
+.pbtop{display:none}
+@media(max-width:760px){.pbtop{display:block;position:sticky;top:calc(var(--pbt,64px) + env(safe-area-inset-top));z-index:29;margin:-12px -2px 12px;padding:6px 2px 8px;background:linear-gradient(var(--bg) 78%,transparent)}
+ .pbtop .pbmain{width:100%;min-height:48px;border-radius:14px;justify-content:center;font-size:1rem;box-shadow:0 6px 16px rgba(18,53,91,.18)}}
 #pbar{display:none}
 @media(max-width:760px){body.pbm #pbar:not([hidden]){display:flex;justify-content:center;position:fixed;left:16px;right:16px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:41;pointer-events:none}
  #pbar .pbmain{pointer-events:auto;min-height:48px;padding:0 22px;border-radius:99px;box-shadow:0 8px 22px rgba(18,53,91,.28);font-size:.98rem;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -603,6 +630,23 @@ main{padding-bottom:110px}
 .rkf{display:flex;gap:6px;flex-wrap:wrap;width:100%;margin:2px 0 6px}.rkf .chip{cursor:pointer;border:1px solid var(--line);padding:5px 11px;display:inline-flex;align-items:center;gap:6px}.rkf .chip i{width:8px;height:8px;border-radius:50%;background:var(--kc)}.rkf .chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}.rkf .chip.on i{box-shadow:0 0 0 2px #fff}
 /* Copyright */
 .copyr{margin:28px 0 6px;padding-top:12px;border-top:1px solid var(--line);text-align:center;font-size:.72rem;color:var(--mut);line-height:1.5}.copys{margin-top:10px;font-size:.66rem;color:var(--mut);line-height:1.4;padding:0 8px}.copym{text-align:center;font-size:.7rem;color:var(--mut);margin:12px 0 0}
+/* Einführungsvideo: echte Bildschirmfotos */
+.hv-real{height:100%;max-height:520px;aspect-ratio:390/844;position:relative;border-radius:26px;padding:7px;background:#0b1626;box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 0 0 2px rgba(255,255,255,.12);animation:hvin .5s both}
+.hv-scr{position:relative;width:100%;height:100%;border-radius:20px;overflow:hidden;background:#f3f5f9}.hv-scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hv-zm{position:absolute;inset:0}.hv-zm.z{animation:hvZm 3.6s ease-in-out .3s both}@keyframes hvZm{0%,30%{transform:scale(1)}48%,78%{transform:scale(var(--zs,1.35))}100%{transform:scale(1)}}
+.hv-scr .hv-b{opacity:0;animation:hvFadeB .6s ease 3.1s forwards}.hv-scr .hv-b.late{animation-delay:4.1s}@keyframes hvFadeB{to{opacity:1}}
+.hv-hl{position:absolute;border:3px solid #E4002B;border-radius:10px;box-shadow:0 0 0 2000px rgba(11,22,38,.28);opacity:0;animation:hvHl 2.4s ease 1.6s both;pointer-events:none}.hv-hl.look{animation:hvHlL 3.4s ease 1.6s both}
+@keyframes hvHl{0%{opacity:0;transform:scale(1.15)}20%{opacity:1;transform:scale(1)}70%{opacity:1}100%{opacity:0}}@keyframes hvHlL{0%{opacity:0;transform:scale(1.15)}15%{opacity:1;transform:scale(1)}50%{transform:scale(1.03)}85%{opacity:1;transform:scale(1)}100%{opacity:.9}}
+.hv-cur{position:absolute;left:var(--x0);top:var(--y0);width:30px;height:30px;margin:-3px 0 0 -5px;z-index:5;animation:hvMove 1.4s cubic-bezier(.45,.05,.25,1) .5s forwards;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}.hv-cur svg{width:100%;height:100%}
+.hv-cur em{position:absolute;left:24px;top:22px;font:700 .68rem var(--fb);font-style:normal;color:#fff;background:#E4002B;padding:3px 7px;border-radius:99px;white-space:nowrap;opacity:0;animation:hvin .3s ease 2s forwards}
+.act-t .hv-cur svg,.act-y .hv-cur svg{animation:hvPress .35s ease 2.25s}@keyframes hvPress{50%{transform:scale(.78)}}
+@keyframes hvMove{to{left:var(--x);top:var(--y)}}
+.drag .hv-cur{animation:hvMove 1.3s cubic-bezier(.45,.05,.25,1) .5s forwards,hvDrag 1.4s cubic-bezier(.5,0,.3,1) 2.4s forwards}@keyframes hvDrag{from{left:var(--x)}to{left:var(--x2)}}
+.hv-rip{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:rgba(228,0,43,.55);opacity:0;animation:hvRip .8s ease-out 2.3s;z-index:4;pointer-events:none}@keyframes hvRip{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(4.5)}}
+.hv-typ{position:absolute;display:flex;align-items:center;padding:0 3%;background:#fff;border:2px solid #12355B;border-radius:8px;opacity:0;animation:hvin .2s ease 2.5s forwards,hvFadeOut .3s ease 4.1s forwards;z-index:3;overflow:hidden}
+.hv-typ b{font:500 .62rem var(--fb);color:#111;white-space:nowrap;overflow:hidden;width:0;border-right:2px solid #12355B;animation:hvTy 1.1s steps(var(--n)) 2.7s forwards}@keyframes hvTy{to{width:calc(var(--n) * 1ch)}}@keyframes hvFadeOut{to{opacity:0}}
+@media(max-width:760px){.hv-zm{--zs:1.9}#hv .hv-screen.hv2{grid-template-rows:480px auto}.hv2 .hv-big{top:240px}.hv-real{max-height:460px;border-radius:22px;padding:5px}.hv-scr{border-radius:17px}}
+@media(prefers-reduced-motion:reduce){.hv-cur{left:var(--x);top:var(--y);animation:none}.hv-hl{opacity:1;animation:none}.hv-scr .hv-b{animation:none;opacity:0}}
 /* Einführungsvideo 2 */
 #hv .hv2{aspect-ratio:auto;height:min(560px,70vh);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}#hv .hv2 .hv-stage{position:relative;inset:auto;grid-column:1;display:grid;place-items:center;padding:20px 10px}
 #hv .hv2 .hv-txt{grid-column:2;display:flex;align-items:center;padding:24px 28px 24px 8px}
@@ -5014,7 +5058,7 @@ const HVC=[
  ['Maßnahmen',[
   ['stop','STOP-Prinzip','Maßnahmen nach Substitution, Technik, Organisation und Personenschutz.|Vorschläge kommen aus der Evaluierung – eigene ergänzen jederzeit.'],
   ['form:Maßnahme:Maßnahme=Schutzhaube einstellen|Verantwortlich=Thomas Holz|Frist=15.12.2026:Speichern','Verantwortliche und Frist','Jede Maßnahme bekommt Verantwortliche, Frist und optional Kosten.|Nur Maßnahmen mit Verantwortlichen im Betrieb erscheinen im Kundenportal.'],
-  ['tap:Neue Maßnahme festlegen:Maßnahmen','Neue Maßnahme festlegen','Auf der Seite Maßnahmen unten auf „Neue Maßnahme festlegen“.|Kunde und Arbeitsplatz wählen, Gefährdung zuordnen, fertig.'],
+  ['tap:Neue Maßnahme festlegen:Maßnahmen','Neue Maßnahme festlegen','Auf der Seite Maßnahmen oben auf „Neue Maßnahme festlegen“.|Kunde und Arbeitsplatz wählen, Gefährdung zuordnen, fertig.'],
   ['swipe','Erledigt abhaken','In der Liste nach rechts wischen setzt eine Maßnahme auf erledigt.|Die Wirksamkeit kann später geprüft werden.']]],
  ['Begehungen',[
   ['tap:Neu:Begehung mit Fotos','Begehung starten','Unten auf „Neu“ → „Begehung mit Fotos“.'],
@@ -5028,7 +5072,7 @@ const HVC=[
   ['doc','Nachweis','Der Unterweisungsnachweis nach § 14 ASchG entsteht als PDF.|Unter Dokumente siehst du offene und unterschriebene Unterweisungen.']]],
  ['Prüfungen, Fristen und Notfall',[
   ['form:Prüfgegenstand:Bezeichnung=Feuerlöscher Werkstatt|Art=Tragbarer Feuerlöscher|Letzte Prüfung=28.12.2024:Speichern','Prüfgegenstand anlegen','Prüfgegenstände mit Art, Standort und letzter Prüfung erfassen.|Die nächste Prüfung wird automatisch berechnet.'],
-  ['radar','Fristen im Blick','Das Sicherheitsradar zeigt Fristen: rot überfällig, gelb diese Woche, grün im Plan.|Auf der Seite Fristen: „Termin anlegen“.'],
+  ['radar','Fristen im Blick','Das Sicherheitsradar zeigt Fristen: rot überfällig, gelb diese Woche, grün im Plan.|Unten auf „Fristen“ tippen – oben auf der Seite: „Termin anlegen“.'],
   ['map','Alarmplan und Sammelplatz','Notfallorganisation eintragen, Lageplan hochladen und Sammelplätze antippen.|Der Alarmplan entsteht als Aushang mit Lageplan.']]],
  ['Kundenportal',[
   ['qr','Code, Link und QR-Code','Jeder Kunde bekommt einen 4-stelligen Code und einen Link mit QR-Code.'],
@@ -5101,6 +5145,27 @@ document.addEventListener('change',e=>{if(e.target.matches?.('.hv-chsel'))hvStar
 const _vHilfeV=vHilfe;vHilfe=function(){const h=_vHilfeV();const m=h.match(/^\s*<div class="top"><div class="t">[\s\S]*?<\/div>(?:<div class="acts hide-m">[\s\S]*?<\/div>)?<\/div>/);return m?m[0]+hvCard()+h.slice(m[0].length):hvCard()+h};
 const _renderHV=render;render=function(){_renderHV();if(S.view==='hilfe'&&$('#hv')&&!$('#hv .hv-txt').innerHTML){HV2.play=false;hvShow2(0);hvBtn2()}else if(S.view!=='hilfe'&&HV2.play){HV2.play=false;clearTimeout(HV2.t)}};
 
+/* Echte Bildschirmfotos für das Einführungsvideo: Schritt → [Zielrechteck x,y,b,h (0–1), Aktion t=tippen/l=zeigen/y=eingeben, Text, Folgebild] */
+const HVSH={"0":[[0.041,0.1043,0.9179,0.3862],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5197,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5004,0.3523,0.0427],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.526,0.7586,0.0427],"l","",0],"6":[[0.0436,0.0943,0.9128,1.8193],"l","",0],"7":[[0.1179,0.5218,0.544,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5518,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6787,0.5742,0.2803,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.1437],"l","",0],"16":[[0.041,0.2901,0.4462,0.0782],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5475,0.5348,0.0521],"t","",1],"20":[[0.0564,0.4614,0.9,0.1729],"t","",1],"21":[[0.2103,0.52,0.5513,0.0545],"l","",0],"22":[[0.0436,0.7971,0.9128,0.0569],"t","",1],"23":[[0.3149,0.9265,0.4321,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.3708,0.6228,0.5549,0.0474],"y","20 l",1],"26":[[0.3708,0.7295,0.5549,0.0474],"l","",0],"27":[[0.0846,0.5261,0.5855,0.0427],"l","",0],"28":[[0.041,0.3499,0.6602,0.0427],"l","",0],"29":[[0.4626,0.532,0.0667,0.0308],"l","",0],"30":[[0.3708,0.5236,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3357,0.8513,0.4236],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4707,0.0521],"l","",0],"35":[[0.041,0.5265,0.5129,0.0427],"t","",1],"36":[[0.0846,0.5,0.746,0.0427],"l","",0],"37":[[0.0436,0.5184,0.9128,0.0569],"t","",1],"38":[[0.041,0.5975,0.4059,0.0521],"t","",1],"39":[[0.041,0.7823,0.9179,0.0592],"t","",1],"40":[[0.041,0.3665,0.9179,0.5902],"l","",0],"41":[[0.3149,0.9265,0.4321,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4237,0.8308,0.1959],"l","",0],"44":[[0.0846,0.5717,0.4652,0.0427],"l","",0],"45":[[0.0359,0.2933,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2708,0.6496,0.1891,0.0521],"t","",1],"48":[[0.0462,0.6729,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.4953,0.401,0.0521],"l","",0],"51":[[0.1179,0.5208,0.7599,0.0521],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
+
+/* ================= Einführungsvideo mit echten Bildschirmfotos und Mauszeiger ================= */
+const HV_IMG=(i,s)=>`video/s${String(i).padStart(2,'0')}${s}.jpg`;
+HV2.cx=HV2.cx??.82;HV2.cy=HV2.cy??.88;HV2.noimg=HV2.noimg||false;
+const HV_CUR=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5 19.5 13.2l-6.6 1.1 3.9 7.1-2.9 1.5-3.9-7.2L5 20.4z" fill="#fff" stroke="#12355B" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+function hvShot(i,s){const d=HVSH[i];const [r,a,t,hasB]=d;const tx=r?r[0]+r[2]/2:.5,ty=r?r[1]+r[3]/2:.5;const drag=s.k==='swipe';
+  const x0=drag&&r?r[0]+.08:tx,y0=ty;const pct=v=>(v*100).toFixed(2)+'%';
+  const cur=`--x0:${pct(HV2.cx)};--y0:${pct(HV2.cy)};--x:${pct(drag?x0:tx)};--y:${pct(y0)};--x2:${pct(drag&&r?r[0]+r[2]-.08:tx)}`;
+  HV2.cx=drag&&r?r[0]+r[2]-.08:tx;HV2.cy=ty;
+  const hl=r?`<i class="hv-hl ${a==='l'?'look':''}" style="left:${pct(r[0])};top:${pct(r[1])};width:${pct(r[2])};height:${pct(r[3])}"></i>`:'';
+  const typ=a==='y'&&r?`<span class="hv-typ" style="left:${pct(r[0])};top:${pct(r[1])};width:${pct(r[2])};height:${pct(r[3])};--n:${t.length}"><b>${esc(t)}</b></span>`:'';
+  const lab=a==='t'?'Tippen':a==='y'?'Eingeben':drag?'Wischen':'Hier';
+  return `<div class="hv-real ${drag?'drag':''} act-${a}"><div class="hv-scr"><div class="hv-zm ${r&&r[3]<.2&&!drag?'z':''}" style="transform-origin:${pct(tx)} ${pct(ty)}"><img class="hv-a" src="${HV_IMG(i,'a')}" alt="" onerror="hvNoImg()">${hasB?`<img class="hv-b ${a==='y'?'late':''}" src="${HV_IMG(i,'b')}" alt="">`:''}${hl}${typ}
+   ${a!=='l'&&r?`<i class="hv-rip" style="left:${pct(tx)};top:${pct(ty)}"></i>`:''}<span class="hv-cur" style="${cur}">${HV_CUR}<em>${lab}</em></span></div></div></div>`}
+function hvNoImg(){if(HV2.noimg)return;HV2.noimg=true;const s=HVS2[HV2.i];const st=$('#hv .hv-stage');if(st)st.innerHTML=`<div class="hv-sc hv-${s.k.split(':')[0]}">${hvMock(s.k)}</div>`}
+const _hvShow2R=hvShow2;hvShow2=function(i,keep){_hvShow2R(i,keep);if(HV2.noimg||!HVSH[i])return;const st=$('#hv .hv-stage');if(!st)return;st.innerHTML=hvShot(i,HVS2[i]);
+  /* nächste Bilder vorladen */
+  [i+1,i+2].forEach(j=>{if(HVSH[j]){const im=new Image();im.src=HV_IMG(j,'a');if(HVSH[j][3]){const ib=new Image();ib.src=HV_IMG(j,'b')}}})};
+
 /* ================= Kundenliste – professionell mit Grafiken ================= */
 function klStats(ks){const ma=ks.reduce((a,k)=>a+num(k.ma),0);const om=ks.flatMap(k=>measures(k.id)).filter(r=>openM(r.m));const lt=om.filter(r=>late(r.m)).length;const rs=ks.map(k=>doneRate(k.id)).filter(x=>x!=null);const avg=rs.length?rs.reduce((a,b)=>a+b,0)/rs.length:0;return {n:ks.length,ma,om:om.length,lt,avg}}
 function klCard(k,j){const ps=plaetzeOf(k.id);const om=measures(k.id).filter(r=>openM(r.m));const lt=om.filter(r=>late(r.m)).length;const evl=events(k.id).filter(e=>e.date<today()).length;const p=praev(k);const r=doneRate(k.id);
@@ -5126,10 +5191,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-ks]');if(!
 const PB_MQ=()=>window.innerWidth<=760;
 const PB_MAIN={kunden:['kunde-neu','Neuer Kunde','plus',''],fristen:['termin-neu','Termin anlegen','cal',''],mass:['fabgo','Neue Maßnahme festlegen','list','data-a="q-mass"']};
 function pbEnsure(){let b=$('#pbar');if(!b&&document.body&&document.body.appendChild){b=document.createElement('div');b.id='pbar';document.body.appendChild(b)}return b}
-function pbPlace(){const b=pbEnsure();if(!b)return;const mob=PB_MQ();document.body.classList.toggle('pbm',mob);if(!mob){b.innerHTML='';return}
+function pbPlace(){const b=pbEnsure();if(!b)return;const mob=PB_MQ();document.body.classList.toggle('pbm',mob);if(!mob){b.innerHTML='';const o=$('#main .pbtop');if(o)o.remove();return}
   const src=$('#main .actbar');const m=PB_MAIN[S.view];
-  if(m){if(src)src.remove();const key=S.view;if(b.dataset.k!==key){b.dataset.k=key;b.innerHTML=`<button class="btn pri pbmain" data-act="${m[0]}" ${m[3]}>${ic(m[2])}${esc(m[1])}</button>`}b.hidden=false}
-  else{b.dataset.k='';b.innerHTML='';b.hidden=true;if(S.view==='dash'&&src)src.remove();else if(src)src.classList.add('acinl')}}
+  b.innerHTML='';b.hidden=true;const mn=$('#main');const old=mn&&mn.querySelector('.pbtop');
+  if(m){if(src)src.remove();if(!old&&mn){const d=document.createElement('div');d.className='pbtop';d.innerHTML=`<button class="btn pri pbmain" data-act="${m[0]}" ${m[3]}>${ic(m[2])}${esc(m[1])}</button>`;const g=mn.querySelector(':scope > .gs');if(g)g.after(d);else mn.insertBefore(d,mn.firstChild)}}
+  else{if(old)old.remove();if(S.view==='dash'&&src)src.remove();else if(src)src.classList.add('acinl')}}
 const _renderPB=render;render=function(){_renderPB();try{pbPlace()}catch(e){console.warn(e)}};
 let pbRT=null;window.addEventListener('resize',()=>{clearTimeout(pbRT);pbRT=setTimeout(()=>{if(PB_MQ()!==document.body.classList.contains('pbm'))render()},200)});
 
@@ -5163,6 +5229,241 @@ portalP=(f=>function(k,max){const P=f(k,max);const sfk=(S.settings.name||'').tri
   P.items=P.items.filter(it=>ok.has(it.id));P.text='Hier sehen Sie die Maßnahmen, die Personen in Ihrem Betrieb umsetzen sollen, dazu Termine, Unterweisungen, Prüfungen und Auswertungen. Erledigtes abhaken, optional Notiz oder Foto ergänzen, unterschreiben und absenden – oder einfach eine Nachricht schicken.';
   if(k.logo&&/^d:|^data:/.test(k.logo)){}return P})(portalP);
 
+/* ================= Diagramm-Bibliothek (SVG, animiert) + Auswertungen ================= */
+IC.chart=IC.chart||'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>';IC.law=IC.law||'<path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/>';
+const CXP=['#12355B','#E4002B','#2E7DD1','#F2A900','#2BA36B','#8E5BD0','#14A3B8','#E86A33','#7A8899','#C2185B','#5C6BC0','#9E9D24'];
+const cxMob=()=>typeof window!=='undefined'&&window.innerWidth<=760;
+const cxC=i=>CXP[i%CXP.length];
+const cxN=(v,f)=>f?f(v):fN(v,Math.abs(v)<10&&v%1?1:0);
+const cxEmpty=t=>`<p class="cx-none">${esc(t||'Noch keine Daten für diese Auswahl.')}</p>`;
+const cxShort=(s,n=14)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s};
+const cxNice=m=>{if(m<=0)return 1;const e=Math.pow(10,Math.floor(Math.log10(m)));const f=m/e;return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*e};
+/* Legende */
+const cxLeg=items=>`<div class="cx-leg">${items.map(i=>`<span><i style="background:${i.c}"></i>${esc(i.l)}${i.v!=null?` <b>${esc(i.v)}</b>`:''}</span>`).join('')}</div>`;
+/* Säulen (gestapelt oder gruppiert) */
+function chBars(o){const L=o.labels||[],S2=o.series||[];if(!L.length||!S2.some(s=>s.v.some(x=>x)))return cxEmpty(o.empty);
+  const ww=o.w||(cxMob()?380:600);const W=ww,H=o.h||(ww<500?260:230),pl=42,pr=8,pt=12,pb=34,iw=W-pl-pr,ih=H-pt-pb,n=L.length,st=o.stacked!==false;
+  const tot=L.map((_,i)=>st?S2.reduce((a,s)=>a+(+s.v[i]||0),0):Math.max(...S2.map(s=>+s.v[i]||0)));const isInt=S2.every(x=>x.v.every(v=>Number.isInteger(+v||0)));const max=cxNice(Math.max(isInt?4:0,...tot));
+  const bw=iw/n,gap=Math.min(10,bw*.28),cw=bw-gap;let g='';
+  for(let k=0;k<=4;k++){const y=pt+ih-ih*k/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${y}" y2="${y}" class="cx-grid"/><text x="${pl-6}" y="${y+4}" class="cx-ax" text-anchor="end">${cxN(max*k/4,o.fmtA||o.fmt)}</text>`}
+  const every=Math.ceil(n/(o.maxL||(ww<500?6:12)));
+  L.forEach((l,i)=>{const x=pl+i*bw+gap/2;let y0=pt+ih;
+    S2.forEach((s,j)=>{const v=+s.v[i]||0;if(!v)return;const h=ih*v/max;const xx=st?x:x+j*cw/S2.length,ww=st?cw:cw/S2.length-1;const y=st?y0-h:pt+ih-h;
+      g+=`<rect x="${xx.toFixed(1)}" y="${y.toFixed(1)}" width="${Math.max(1,ww).toFixed(1)}" height="${h.toFixed(1)}" rx="${st?2:3}" fill="${s.c}" class="cx-bar" style="--d:${(i*.035).toFixed(2)}s"><title>${esc(l)} · ${esc(s.n)}: ${cxN(v,o.fmt)}</title></rect>`;if(st)y0-=h});
+    if(o.top&&tot[i])g+=`<text x="${(x+cw/2).toFixed(1)}" y="${(pt+ih-ih*tot[i]/max-4).toFixed(1)}" class="cx-val" text-anchor="middle">${cxN(tot[i],o.fmt)}</text>`;
+    if(i%every===0)g+=`<text x="${(x+cw/2).toFixed(1)}" y="${H-pb+16}" class="cx-ax" text-anchor="middle">${esc(cxShort(l,8))}</text>`});
+  return `<svg class="cx" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria||'Säulendiagramm')}">${g}</svg>${S2.length>1?cxLeg(S2.map(s=>({l:s.n,c:s.c}))):''}`}
+/* Linien (mit Fläche) */
+function chLine(o){const L=o.labels||[],S2=(o.series||[]).filter(s=>s.v.length);if(L.length<2||!S2.some(s=>s.v.some(x=>x)))return cxEmpty(o.empty);
+  const ww=o.w||(cxMob()?380:600);const W=ww,H=o.h||(ww<500?260:230),pl=50,pr=10,pt=14,pb=34,iw=W-pl-pr,ih=H-pt-pb,n=L.length;const all=S2.flatMap(s=>s.v.map(Number));
+  const st0=cxNice(((Math.max(0,...all))-Math.min(0,...all))/4||1);const mn=Math.floor(Math.min(0,...all)/st0)*st0,mx=Math.max(st0,Math.ceil(Math.max(0,...all)/st0)*st0),rng=mx-mn||1;const X=i=>pl+iw*i/(n-1),Y=v=>pt+ih-ih*(v-mn)/rng;let g='';
+  for(let v=mn;v<=mx+1e-9;v+=st0){const y=Y(v);g+=`<line x1="${pl}" x2="${W-pr}" y1="${y}" y2="${y}" class="cx-grid"/><text x="${pl-6}" y="${y+4}" class="cx-ax" text-anchor="end">${cxN(v,o.fmtA||o.fmt)}</text>`}
+  if(mn<0)g+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(0)}" y2="${Y(0)}" class="cx-zero"/>`;
+  const every=Math.ceil(n/(o.maxL||(ww<500?6:12)));L.forEach((l,i)=>{if(i%every===0)g+=`<text x="${X(i)}" y="${H-pb+16}" class="cx-ax" text-anchor="middle">${esc(cxShort(l,8))}</text>`});
+  S2.forEach((s,j)=>{const pts=s.v.map((v,i)=>[X(i),Y(+v||0)]);const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join('');
+    if(s.area)g+=`<path d="${d}L${X(n-1)} ${Y(Math.max(0,mn))}L${X(0)} ${Y(Math.max(0,mn))}Z" fill="${s.c}" class="cx-area"/>`;
+    g+=`<path d="${d}" pathLength="1" fill="none" stroke="${s.c}" stroke-width="${s.w||2.6}" ${s.dash?'stroke-dasharray="6 5"':''} stroke-linejoin="round" stroke-linecap="round" class="${s.dash?'cx-dl':'cx-ln'}" style="--d:${(j*.15).toFixed(2)}s"/>`;
+    pts.forEach((p,i)=>{g+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${n>18?2.2:3.4}" fill="var(--sf)" stroke="${s.c}" stroke-width="2" class="cx-dot" style="--d:${(.6+i*.03).toFixed(2)}s"><title>${esc(L[i])} · ${esc(s.n)}: ${cxN(+s.v[i]||0,o.fmt)}</title></circle>`})});
+  return `<svg class="cx" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria||'Liniendiagramm')}">${g}</svg>${cxLeg(S2.map(s=>({l:s.n,c:s.c})))}`}
+/* Torte / Ring */
+function chDonut(o){const it=(o.items||[]).filter(i=>i.v>0);const sum=it.reduce((a,i)=>a+i.v,0);if(!sum)return cxEmpty(o.empty);
+  let acc=0,g='';const R=o.pie?27:42;it.forEach((i,k)=>{const p=i.v/sum*100;g+=`<circle cx="60" cy="60" r="${R}" pathLength="100" fill="none" stroke="${i.c}" stroke-width="${o.pie?54:18}" stroke-dasharray="${Math.max(0,p-(it.length>1?.6:0)).toFixed(2)} 100" stroke-dashoffset="${(-acc).toFixed(2)}" class="cx-seg" style="--d:${(k*.08).toFixed(2)}s"><title>${esc(i.l)}: ${cxN(i.v,o.fmt)} (${fN(p,0)} %)</title></circle>`;acc+=p});
+  const ctr=o.pie?'':`<text x="60" y="${o.sub?58:65}" text-anchor="middle" class="cx-dc">${esc(o.center!=null?o.center:cxN(sum,o.fmt))}</text>${o.sub?`<text x="60" y="74" text-anchor="middle" class="cx-ds">${esc(o.sub)}</text>`:''}`;
+  return `<div class="cx-don"><svg viewBox="0 0 120 120" role="img" aria-label="${esc(o.aria||'Ringdiagramm')}"><g transform="rotate(-90 60 60)">${o.pie?'':`<circle cx="60" cy="60" r="${R}" fill="none" stroke="var(--line)" stroke-width="18"/>`}${g}</g>${ctr}</svg>
+  ${cxLeg(it.slice(0,9).map(i=>({l:i.l,c:i.c,v:cxN(i.v,o.fmt)+' · '+fN(i.v/sum*100,0)+' %'})))}</div>`}
+/* Balken waagrecht (optional mit Sollmarke) */
+function chHBars(o){const it=(o.items||[]).filter(i=>i.v>0||i.soll>0);if(!it.length)return cxEmpty(o.empty);const max=o.max||Math.max(...it.map(i=>Math.max(i.v,i.soll||0)))||1;
+  return `<div class="cx-hb">${it.slice(0,o.n||10).map((i,k)=>`<div class="cx-hr"${i.go?` data-act="${i.go[0]}" data-id="${esc(i.go[1])}" role="button" tabindex="0"`:''}><span class="cx-hl" title="${esc(i.l)}">${esc(i.l)}</span><span class="cx-ht"><i style="--w:${Math.min(100,i.v/max*100).toFixed(1)}%;background:${i.c||cxC(k)};--d:${(k*.05).toFixed(2)}s"></i>${i.soll?`<b class="cx-soll" style="left:${Math.min(100,i.soll/max*100).toFixed(1)}%" title="Soll ${cxN(i.soll,o.fmt)}"></b>`:''}</span><span class="cx-hv">${esc(i.t!=null?i.t:cxN(i.v,o.fmt))}</span></div>`).join('')}</div>`}
+/* Halbkreis-Tacho */
+function chGauge(p,label,col){p=Math.max(0,Math.min(1,p||0));const c=col||(p>=.8?'var(--ok)':p>=.5?'var(--warn)':'var(--bad)');
+  return `<div class="cx-gauge"><svg viewBox="0 0 120 70" role="img" aria-label="${esc(label)} ${fN(p*100,0)} %"><path d="M10 62a50 50 0 0 1 100 0" fill="none" stroke="var(--line)" stroke-width="12" stroke-linecap="round"/><path d="M10 62a50 50 0 0 1 100 0" pathLength="100" fill="none" stroke="${c}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(p*100).toFixed(1)} 100" class="cx-gv"/><text x="60" y="58" text-anchor="middle" class="cx-dc">${fN(p*100,0)} %</text></svg><span>${esc(label)}</span></div>`}
+/* Kachel-Heatmap (Wochen × Tage) */
+function chHeat(start,days,cnt,lab){const W=Math.ceil(days/7);let g='';const mx=Math.max(1,...Object.values(cnt));
+  for(let i=0;i<days;i++){const d=addD(start,i);const w=Math.floor(i/7),r=i%7;const v=cnt[d]||0;const a=v?(.25+.75*v/mx):0;
+    g+=`<rect x="${26+w*17}" y="${r*17}" width="14" height="14" rx="3" fill="${v?`rgba(228,0,43,${a.toFixed(2)})`:'var(--sf2)'}" class="cx-hc" style="--d:${(i*.006).toFixed(3)}s"><title>${fmtD(d)}: ${v} ${v===1?'Frist':'Fristen'}</title></rect>`}
+  ['Mo','','Mi','','Fr','','So'].forEach((t,r)=>{if(t)g+=`<text x="0" y="${r*17+11}" class="cx-ax">${t}</text>`});
+  return `<svg class="cx cx-heat" viewBox="0 0 ${26+W*17} ${7*17}" role="img" aria-label="${esc(lab||'Fristen-Kalender')}">${g}</svg>`}
+/* Karte + Raster + KPI */
+const cxCard=(t,sub,body,cls)=>`<section class="card cx-card ${cls||''}"><header class="cx-h"><h3>${esc(t)}</h3>${sub?`<span class="mut">${esc(sub)}</span>`:''}</header>${body}</section>`;
+const cxKpi=(v,l,cls,sub)=>`<div class="kpi cx-k ${cls||''}"><b>${esc(v)}</b><span>${esc(l)}</span>${sub?`<small class="mut">${esc(sub)}</small>`:''}</div>`;
+S.chx=S.chx||{};
+const cxWrap=(key,title,inner)=>`<details class="cx-wrap" data-chx="${key}"${S.chx[key]===false?'':' open'}><summary>${ic('chart')}<b>${esc(title)}</b><span class="mut">${S.chx[key]===false?'einblenden':'ausblenden'}</span></summary><div class="cx-in">${inner}</div></details>`;
+document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.chx){S.chx[d.dataset.chx]=d.open;const s=d.querySelector('summary .mut');if(s)s.textContent=d.open?'ausblenden':'einblenden'}},true);
+function cxAfterTop(h,ins){const i=h.indexOf('<div class="top">');if(i<0)return ins+h;let depth=0,j=i;const re=/<\/?div\b/g;re.lastIndex=i;let m;
+  while((m=re.exec(h))){if(m[0]==='<div')depth++;else{depth--;if(depth===0){j=h.indexOf('>',m.index)+1;break}}}return h.slice(0,j)+ins+h.slice(j)}
+const cxMonths=(a,b)=>{const r=[];let [y,m]=a.split('-').map(Number);const [y2,m2]=b.split('-').map(Number);while(y<y2||(y===y2&&m<=m2)){r.push(`${y}-${String(m).padStart(2,'0')}`);m++;if(m>12){m=1;y++}if(r.length>60)break}return r};
+const cxMLab=k=>{const [y,m]=k.split('-');return MON[+m-1].slice(0,3)+' '+y.slice(2)};
+const cxGroup=(items,n)=>{items.sort((a,b)=>b.v-a.v);if(items.length<=n)return items;const rest=items.slice(n-1).reduce((a,i)=>a+i.v,0);return [...items.slice(0,n-1),{l:'Sonstige',v:rest,c:'#A7B1BE'}]};
+const kCol=(k,i)=>typeof kColor==='function'?kColor(k):cxC(i);
+
+/* ---------- Zeit & Finanzen: Auswertung ---------- */
+S.za=S.za||{p:'12m',y:year(),k:[],c:[]};
+function zaRange(){const z=S.za,t=today().slice(0,7);
+  if(z.p==='3m'||z.p==='12m'){const n=z.p==='3m'?3:12;const d=new Date(+t.slice(0,4),+t.slice(5)-n,1);return cxMonths(iso(d).slice(0,7),t)}
+  if(z.p==='jahr')return cxMonths(z.y+'-01',z.y+'-12');
+  const ds=[...D('zeit').map(x=>x.datum),...D('rech').map(x=>x.datum)].filter(Boolean).sort();const a=(ds[0]||t).slice(0,7);const ms=cxMonths(a<t?a:t,t);return ms.slice(-36)}
+function vZAusw(){const z=S.za,ms=zaRange(),set=new Set(ms),kf=new Set(z.k),cf=new Set(z.c);const inK=id=>!kf.size||kf.has(id);
+  const zs=D('zeit').filter(x=>x.datum&&set.has(x.datum.slice(0,7))&&inK(x.kundeId)&&(!cf.size||cf.has(x.kat||'sonst')));
+  const rs=D('rech').filter(r=>r.datum&&set.has(r.datum.slice(0,7))&&inK(r.kundeId));
+  const as=kf.size?[]:allAusg().filter(a=>{const d=a.bez||a.datum;return d&&set.has(String(d).slice(0,7))});
+  const mi=Object.fromEntries(ms.map((m,i)=>[m,i])),zero=()=>ms.map(()=>0),labs=ms.map(cxMLab);
+  const hK={},kmM=zero(),revM=zero(),payM=zero(),ausM=zero(),wd=[0,0,0,0,0,0,0],byK={},byKat={},revK={};
+  ZKAT.forEach(([k])=>hK[k]=zero());
+  zs.forEach(x=>{const i=mi[x.datum.slice(0,7)];const h=num(x.h);const kat=hK[x.kat]?x.kat:'sonst';hK[kat][i]+=h;kmM[i]+=num(x.km);wd[(new Date(x.datum).getDay()+6)%7]+=h;byK[x.kundeId]=(byK[x.kundeId]||0)+h;byKat[kat]=(byKat[kat]||0)+h});
+  rs.forEach(r=>{const s=rSum2(r);revM[mi[r.datum.slice(0,7)]]+=s.net;revK[r.kundeId]=(revK[r.kundeId]||0)+s.net});
+  D('rech').filter(r=>r.bezahlt&&r.bezDatum&&set.has(r.bezDatum.slice(0,7))&&inK(r.kundeId)).forEach(r=>payM[mi[r.bezDatum.slice(0,7)]]+=rSum2(r).net);
+  const ausK={};as.forEach(a=>{const n=aNet(a).net;ausM[mi[String(a.bez||a.datum).slice(0,7)]]+=n;ausK[a.kat||'sonst']=(ausK[a.kat||'sonst']||0)+n});
+  const H=zs.reduce((a,x)=>a+num(x.h),0),PH=zs.filter(x=>x.praev!==false&&x.kat!=='fahrt').reduce((a,x)=>a+num(x.h),0),KM=kmM.reduce((a,b)=>a+b,0);
+  const REV=revM.reduce((a,b)=>a+b,0),AUS=ausM.reduce((a,b)=>a+b,0);
+  const openR=D('rech').filter(r=>!r.bezahlt&&inK(r.kundeId));const OPEN=openR.reduce((a,r)=>a+rSum2(r).brutto,0);
+  const st={b:0,o:0,u:0};rs.forEach(r=>{const v=rSum2(r).brutto;if(r.bezahlt)st.b+=v;else if(typeof rLate==='function'&&rLate(r))st.u+=v;else st.o+=v});
+  const cum=[];revM.reduce((a,v,i)=>(cum[i]=a+v),0);
+  const prevM=ms.map(m=>{const [y,mm]=m.split('-');return (+y-1)+'-'+mm});const prevRev=prevM.map(m=>D('rech').filter(r=>r.datum&&r.datum.startsWith(m)&&inK(r.kundeId)).reduce((a,r)=>a+rSum2(r).net,0));const pc=[];prevRev.reduce((a,v,i)=>(pc[i]=a+v),0);
+  const kName=id=>kBy(id).name||'Ohne Kunde';const ks=S.kunden;
+  const eurK=v=>v>=10000?fN(v/1000,0)+' k':fN(v,0);
+  const yrs=[...new Set([year(),...D('zeit').map(x=>+String(x.datum).slice(0,4)),...D('rech').map(x=>+String(x.datum).slice(0,4))].filter(y=>y>2000))].sort((a,b)=>b-a);
+  const flt=`<section class="card cx-flt"><div class="cx-fr"><span class="cx-fl">Zeitraum</span><div class="seg">${[['3m','3 Monate'],['12m','12 Monate'],['jahr','Kalenderjahr'],['alle','Gesamt']].map(([v,l])=>`<button aria-pressed="${z.p===v}" data-act="za-p" data-v="${v}">${l}</button>`).join('')}</div>
+   ${z.p==='jahr'?`<div class="chips cx-chips">${yrs.map(y=>`<button class="chip ${z.y===y?'on':''}" data-act="za-y" data-v="${y}">${y}</button>`).join('')}</div>`:''}</div>
+   <div class="cx-fr"><span class="cx-fl">Kunden</span><div class="chips cx-chips"><button class="chip ${!kf.size?'on':''}" data-act="za-k" data-v="">Alle</button>${ks.map((k,i)=>`<button class="chip ${kf.has(k.id)?'on':''}" data-act="za-k" data-v="${esc(k.id)}"><i class="cx-dot2" style="background:${kCol(k,i)}"></i>${esc(cxShort(k.name||'Ohne Namen',22))}</button>`).join('')}</div></div>
+   <div class="cx-fr"><span class="cx-fl">Tätigkeit</span><div class="chips cx-chips"><button class="chip ${!cf.size?'on':''}" data-act="za-c" data-v="">Alle</button>${ZKAT.map(([k,l],i)=>`<button class="chip ${cf.has(k)?'on':''}" data-act="za-c" data-v="${k}"><i class="cx-dot2" style="background:${cxC(i)}"></i>${esc(l)}</button>`).join('')}</div></div>
+   <p class="mut cx-note">${esc(ms.length?cxMLab(ms[0])+' – '+cxMLab(ms.at(-1)):'')} · Umsatz = Honorarnoten netto nach Rechnungsdatum${kf.size?' · Ausgaben ohne Kundenbezug sind bei Kundenfilter ausgeblendet':''}${cf.size?' · Tätigkeitsfilter gilt für Stunden und Kilometer':''}</p></section>`;
+  const kp=`<div class="kpis cx-kpis">${cxKpi(fN(H,1)+' h','Stunden',H?'':'')}${cxKpi(fN(PH,1)+' h','davon Präventionszeit','',H?fN(PH/H*100,0)+' %':'')}${cxKpi(eur(REV),'Umsatz netto')}${cxKpi(H?eur(REV/H):'–','Umsatz je Stunde')}${cxKpi(fN(KM,0)+' km','gefahren','',eur(KM*(num(S.settings.kmSatz)||.5))+' Kilometergeld')}${cxKpi(eur(OPEN),'offene Forderungen',OPEN?'warn':'',openR.length+' Honorarnoten')}${kf.size?'':cxKpi(eur(AUS),'Ausgaben netto')}${kf.size?'':cxKpi(eur(REV-AUS),'Ergebnis',REV-AUS<0?'bad':'ok')}</div>`;
+  const katSeries=ZKAT.map(([k,l],i)=>({n:l,c:cxC(i),v:hK[k]})).filter(s=>s.v.some(x=>x));
+  const prae=ks.filter(k=>inK(k.id)).map((k,i)=>{const p=praev(k,z.p==='jahr'?z.y:year());return {l:k.name||'Ohne Namen',v:p.ist,soll:p.sfk,c:p.set?(p.pct>=1?'var(--ok)':p.pct>=.6?'var(--warn)':'var(--bad)'):'#A7B1BE',t:p.set?`${fN(p.ist,1)} / ${fN(p.sfk,1)} h`:`${fN(p.ist,1)} h`}}).sort((a,b)=>(b.soll||0)-(a.soll||0));
+  const rate=Object.keys(byK).filter(id=>byK[id]>0&&revK[id]).map(id=>({l:kName(id),v:revK[id]/byK[id],t:eur(revK[id]/byK[id])})).sort((a,b)=>b.v-a.v);
+  const grid=`<div class="cx-grid2">
+   ${cxCard('Stunden pro Monat','nach Tätigkeit gestapelt',chBars({labels:labs,series:katSeries,top:true,fmt:v=>fN(v,v%1?1:0),aria:'Stunden pro Monat'}),'wide')}
+   ${cxCard('Umsatz, Zahlungseingang'+(kf.size?'':' und Ausgaben'),'netto pro Monat in Euro',chLine({labels:labs,series:[{n:'Umsatz (Rechnungsdatum)',c:'#12355B',v:revM,area:1},{n:'Zahlungseingang',c:'#2BA36B',v:payM},...(kf.size?[]:[{n:'Ausgaben',c:'#E4002B',v:ausM},{n:'Ergebnis',c:'#F2A900',v:revM.map((v,i)=>v-ausM[i]),dash:1}])],fmt:v=>eur(v),fmtA:eurK}),'wide')}
+   ${cxCard('Umsatz kumuliert','im Vergleich zum Vorjahreszeitraum',chLine({w:380,labels:labs,series:[{n:'aktueller Zeitraum',c:'#E4002B',v:cum,area:1},{n:'Vorjahr',c:'#7A8899',v:pc,dash:1}],fmt:v=>eur(v),fmtA:eurK}))}
+   ${cxCard('Stunden nach Kunde','Anteil an den Einsatzstunden',chDonut({items:cxGroup(Object.entries(byK).map(([id,v])=>({l:kName(id),v,c:kCol(kBy(id),0)})),7).map((x,i)=>({...x,c:x.l==='Sonstige'?x.c:(x.c||cxC(i))})),center:fN(H,0)+' h',sub:'gesamt',fmt:v=>fN(v,1)+' h'}))}
+   ${cxCard('Umsatz nach Kunde','Honorarnoten netto',chDonut({items:cxGroup(Object.entries(revK).map(([id,v])=>({l:kName(id),v,c:kCol(kBy(id),0)})),7),center:eurK(REV),sub:'Euro netto',fmt:v=>eur(v)}))}
+   ${cxCard('Stunden nach Tätigkeit','',chDonut({items:ZKAT.map(([k,l],i)=>({l,v:byKat[k]||0,c:cxC(i)})),pie:1,fmt:v=>fN(v,1)+' h'}))}
+   ${cxCard('Honorarnoten-Status','Beträge brutto im Zeitraum',chDonut({items:[{l:'bezahlt',v:st.b,c:'#2BA36B'},{l:'offen',v:st.o,c:'#F2A900'},{l:'überfällig',v:st.u,c:'#E4002B'}],center:rs.length,sub:rs.length===1?'Rechnung':'Rechnungen',fmt:v=>eur(v)}))}
+   ${cxCard('Präventionszeit Ist / Soll','SFK-Anteil '+(z.p==='jahr'?z.y:year())+' je Kunde · Strich = Soll',chHBars({items:prae,fmt:v=>fN(v,1)+' h',empty:'Keine Kunden mit Beschäftigtenzahlen.'}),'wide')}
+   ${cxCard('Kilometer pro Monat','',chBars({w:380,labels:labs,series:[{n:'km',c:'#14A3B8',v:kmM}],top:ms.length<=12,fmt:v=>fN(v,0)}))}
+   ${cxCard('Umsatz je Einsatzstunde','nach Kunde (netto)',chHBars({items:rate,fmt:v=>eur(v),empty:'Für Kunden mit Zeiten und Honorarnoten.'}))}
+   ${cxCard('Stunden nach Wochentag','',chBars({w:380,labels:['Mo','Di','Mi','Do','Fr','Sa','So'],series:[{n:'Stunden',c:'#2E7DD1',v:wd}],top:true,fmt:v=>fN(v,1)}))}
+   ${kf.size?'':cxCard('Ausgaben nach Kategorie','netto',chDonut({items:cxGroup(Object.entries(ausK).map(([k,v],i)=>({l:AKL[k]||k,v,c:cxC(i+2)})),7),center:eurK(AUS),sub:'Euro netto',fmt:v=>eur(v)}))}
+  </div>`;
+  return flt+kp+grid}
+const _zAusgCX=zAusg;
+const _vZeitCX=vZeit;vZeit=function(){if(S.tab.zeit!=='ausw'){const h=_vZeitCX();return h.replace(/(<button class="tab" role="tab" aria-selected="(?:true|false)" data-act="tab" data-c="zeit" data-v="jahr">[^]*?<\/button>)/,`$1<button class="tab" role="tab" aria-selected="false" data-act="tab" data-c="zeit" data-v="ausw">Auswertung</button>`)}
+  S.tab.zeit='ausg';zAusg=()=>'<!--CXAUSW-->';let h;try{h=_vZeitCX()}finally{zAusg=_zAusgCX;S.tab.zeit='ausw'}
+  h=h.replace('aria-selected="true" data-act="tab" data-c="zeit" data-v="ausg"','aria-selected="false" data-act="tab" data-c="zeit" data-v="ausg"');
+  h=h.replace(/(<button class="tab" role="tab" aria-selected="false" data-act="tab" data-c="zeit" data-v="jahr">[^]*?<\/button>)/,`$1<button class="tab" role="tab" aria-selected="true" data-act="tab" data-c="zeit" data-v="ausw">Auswertung</button>`);
+  return h.replace('<!--CXAUSW-->',vZAusw())};
+const zaTog=(arr,v)=>{if(!v)return [];const s=new Set(arr);s.has(v)?s.delete(v):s.add(v);return [...s]};
+A['za-p']=d=>{S.za.p=d.v;softRender()};A['za-y']=d=>{S.za.y=+d.v;softRender()};
+A['za-k']=d=>{S.za.k=zaTog(S.za.k,d.v);softRender()};A['za-c']=d=>{S.za.c=zaTog(S.za.c,d.v);softRender()};
+
+/* ---------- Kunden: Auswertung ---------- */
+function kuAusw(){const ks=S.kunden;if(!ks.length)return '';const t=today();
+  const br={};ks.forEach(k=>{const b=(k.branche||'').trim()||'ohne Angabe';br[b]=(br[b]||0)+1});
+  const dr=ks.map((k,i)=>({k,i,r:doneRate(k.id)}));const withR=dr.filter(x=>x.r!=null);
+  const buckets=[['0–25 %',0,.25,'#E4002B'],['25–50 %',.25,.5,'#E86A33'],['50–75 %',.5,.75,'#F2A900'],['75–100 %',.75,1.01,'#2BA36B']];
+  const pr={A:0,B:0,C:0,'':0};ks.forEach(k=>{pr[KPRIO&&KPRIO[k.prio]?k.prio:'']++});
+  const pz=ks.map((k,i)=>{const p=praev(k);return p.set?{l:k.name||'Ohne Namen',v:Math.min(1.5,p.pct)*100,t:fN(p.pct*100,0)+' %',c:p.pct>=1?'var(--ok)':p.pct>=.6?'var(--warn)':'var(--bad)',go:['go-k',k.id]}:null}).filter(Boolean).sort((a,b)=>a.v-b.v);
+  const inner=`<div class="cx-grid2">${cxCard('Branchen','Kunden je Branche',chDonut({items:Object.entries(br).map(([l,v],i)=>({l,v,c:cxC(i)})),center:ks.length,sub:'Kunden'}))}
+  ${cxCard('Beschäftigte je Kunde','',chHBars({items:ks.map((k,i)=>({l:k.name||'Ohne Namen',v:num(k.ma),c:kCol(k,i),go:['go-k',k.id]})).sort((a,b)=>b.v-a.v),fmt:v=>fN(v,0),empty:'Beschäftigtenzahlen fehlen.'}))}
+  ${cxCard('Umsetzungsquote','Verteilung der Kunden nach erledigten Maßnahmen',chBars({w:380,labels:buckets.map(b=>b[0]),series:[{n:'Kunden',c:'#12355B',v:buckets.map(b=>withR.filter(x=>x.r>=b[1]&&x.r<b[2]).length)}],top:true,fmt:v=>fN(v,0)})+`<div class="cx-strip">${buckets.map(b=>`<i style="background:${b[3]}"></i>`).join('')}</div>`)}
+  ${cxCard('Priorität','A = hoch · B = mittel · C = niedrig',chDonut({items:[{l:'A',v:pr.A,c:'#E4002B'},{l:'B',v:pr.B,c:'#F2A900'},{l:'C',v:pr.C,c:'#2BA36B'},{l:'ohne',v:pr[''],c:'#A7B1BE'}],center:ks.length,sub:'Kunden'}))}
+  ${cxCard('Präventionszeit erfüllt','SFK-Anteil '+year()+' · niedrigste zuerst',chHBars({items:pz,max:150,empty:'Beschäftigtenzahlen fehlen.'}),'wide')}
+  ${cxCard('Umsetzungsquote je Kunde','',chHBars({items:withR.map(x=>({l:x.k.name||'Ohne Namen',v:Math.max(.8,x.r*100),t:fN(x.r*100,0)+' %',c:x.r>=.75?'var(--ok)':x.r>=.5?'var(--warn)':'var(--bad)',go:['go-k',x.k.id]})).sort((a,b)=>a.v-b.v),max:100,empty:'Noch keine Maßnahmen.'}),'wide')}</div>`;
+  return cxWrap('kunden','Auswertung Kunden',inner)}
+A['go-k']=d=>go('kunde',d.id);
+const _vKundenCX=vKunden;vKunden=function(){const h=_vKundenCX();try{const i=h.indexOf('<div id="r-kunden"');const a=kuAusw();return i>0?h.slice(0,i)+`<div style="margin-top:14px">${a}</div>`+h.slice(i):h+a}catch(e){console.warn(e);return h}};
+
+/* ---------- Fristen: Auswertung ---------- */
+function frAusw(){const fk=S.q.fk||'';const ev=events(fk||null);const t=today();if(!ev.length)return '';
+  const od=ev.filter(e=>e.date<t),n7=ev.filter(e=>e.date>=t&&e.date<=addD(t,7)),n30=ev.filter(e=>e.date>=t&&e.date<=addD(t,30)),n90=ev.filter(e=>e.date>=t&&e.date<=addD(t,90));
+  const kinds={};[...od,...n90].forEach(e=>kinds[e.kind]=(kinds[e.kind]||0)+1);const top=Object.entries(kinds).sort((a,b)=>b[1]-a[1]);const main=top.slice(0,6).map(x=>x[0]);const kc=k=>{const i=main.indexOf(k);return i<0?'#A7B1BE':cxC(i)};
+  const ws=new Date(t);ws.setDate(ws.getDate()-((ws.getDay()+6)%7));const w0=iso(ws);const labs=['überf.'];for(let i=0;i<12;i++)labs.push(fmtD(addD(w0,i*7)).slice(0,6));
+  const ser=[...main,'Sonstige'].map(k=>({n:k,c:k==='Sonstige'?'#A7B1BE':kc(k),v:labs.map(()=>0)}));
+  const idx=k=>main.includes(k)?main.indexOf(k):main.length;
+  od.forEach(e=>ser[idx(e.kind)].v[0]++);ev.filter(e=>e.date>=t).forEach(e=>{const w=Math.floor((new Date(e.date)-new Date(w0))/864e5/7);if(w>=0&&w<12)ser[idx(e.kind)].v[w+1]++});
+  const cnt={};ev.filter(e=>e.date>=w0&&e.date<addD(w0,91)).forEach(e=>cnt[e.date]=(cnt[e.date]||0)+1);
+  const byK={};[...od,...n30].forEach(e=>{if(e.kid)byK[e.kid]=(byK[e.kid]||0)+1});
+  const share=(od.length+n90.length)?1-od.length/(od.length+n90.length):1;
+  const inner=`<div class="kpis cx-kpis">${cxKpi(od.length,'überfällig',od.length?'bad':'ok')}${cxKpi(n7.length,'nächste 7 Tage',n7.length?'warn':'')}${cxKpi(n30.length,'nächste 30 Tage')}${cxKpi(n90.length,'nächste 90 Tage')}</div>
+  <div class="cx-grid2">${cxCard('Fristen pro Woche','überfällig und die nächsten 12 Wochen nach Art',chBars({labels:labs,series:ser.filter(s=>s.v.some(x=>x)),top:true,fmt:v=>fN(v,0)}),'wide')}
+  ${cxCard('Fristen nach Art','überfällig und nächste 90 Tage',chDonut({items:top.map(([l,v])=>({l,v,c:kc(l)})),center:od.length+n90.length,sub:'Fristen'}))}
+  ${cxCard('Im Plan','Anteil nicht überfälliger Fristen',chGauge(share,od.length?od.length+' überfällig':'alles im Plan'))}
+  ${cxCard('Kalender der nächsten 13 Wochen','je dunkler, desto mehr Fristen am Tag',chHeat(w0,91,cnt),'wide')}
+  ${fk?'':cxCard('Kunden mit den meisten Fristen','überfällig und nächste 30 Tage',chHBars({items:Object.entries(byK).map(([id,v],i)=>({l:kBy(id).name||'Ohne Namen',v,c:kCol(kBy(id),i),go:['go-k',id]})).sort((a,b)=>b.v-a.v),n:8,fmt:v=>fN(v,0),empty:'Keine Fristen in den nächsten 30 Tagen.'}),'wide')}</div>`;
+  return cxWrap('fristen','Auswertung Fristen',inner)}
+const _vFristenCX=vFristen;vFristen=function(){const h=_vFristenCX();if(S.view!=='fristen')return h;try{const i=h.indexOf('<div class="acts" style="margin-bottom:14px">');const a=frAusw();return i>0?h.slice(0,i)+a+h.slice(i):cxAfterTop(h,a)}catch(e){console.warn(e);return h}};
+
+/* ---------- Maßnahmen: Auswertung ---------- */
+function maAusw(){const rows=measures(null).filter(r=>r.m.on!==false&&r.m.st!=='vorhanden');if(!rows.length)return '';const t=today();
+  const done=rows.filter(r=>r.m.st==='erledigt'),op=rows.filter(r=>openM(r.m)),lt=op.filter(r=>late(r.m)),arb=op.filter(r=>r.m.st==='arbeit'&&!late(r.m)),of=op.filter(r=>r.m.st!=='arbeit'&&!late(r.m));
+  const q=rows.length?done.length/rows.length:0;
+  const L4=[['gering','#2BA36B'],['mittel','#F2A900'],['hoch','#E86A33'],['sehr hoch','#E4002B']];const lv=[0,0,0,0];op.forEach(r=>{if(r.r)lv[lvl(r.r)-1]++});
+  const stop=['S','T','O','P'].map(l=>({l:{S:'S – Substitution',T:'T – Technisch',O:'O – Organisatorisch',P:'P – Persönlich'}[l],v:op.filter(r=>(r.m.l||'')===l).length,c:`var(--${l==='S'?'r4':l==='T'?'r3':l==='O'?'r2':'r1'})`}));
+  const wk=new Date(t);wk.setDate(wk.getDate()-((wk.getDay()+6)%7)-77);const w0=iso(wk);const labs=[],dw=[],fw=[];
+  for(let i=0;i<12;i++){const a=addD(w0,i*7),b=addD(a,7);labs.push(fmtD(a).slice(0,6));dw.push(done.filter(r=>r.m.erledigt&&r.m.erledigt>=a&&r.m.erledigt<b).length);fw.push(rows.filter(r=>r.m.bis&&r.m.bis>=a&&r.m.bis<b).length)}
+  const byK={};op.forEach(r=>{const k=r.kid||'';byK[k]=byK[k]||{o:0,l:0};byK[k].o++;if(late(r.m))byK[k].l++});
+  const wer={};op.forEach(r=>{const w=(r.m.wer||'').trim()||'nicht zugeordnet';wer[w]=(wer[w]||0)+1});
+  const inner=`<div class="kpis cx-kpis">${cxKpi(op.length,'offen')}${cxKpi(lt.length,'überfällig',lt.length?'bad':'ok')}${cxKpi(done.length,'erledigt','ok')}${cxKpi(fN(q*100,0)+' %','Umsetzungsquote',q>=.75?'ok':q>=.5?'warn':'bad')}</div>
+  <div class="cx-grid2">${cxCard('Status','alle Maßnahmen',chDonut({items:[{l:'erledigt',v:done.length,c:'#2BA36B'},{l:'in Arbeit',v:arb.length,c:'#2E7DD1'},{l:'offen',v:of.length,c:'#F2A900'},{l:'überfällig',v:lt.length,c:'#E4002B'}],center:fN(q*100,0)+' %',sub:'umgesetzt'}))}
+  ${cxCard('Umsetzungsgrad','erledigt von gesamt',chGauge(q,done.length+' von '+rows.length+' erledigt'))}
+  ${cxCard('Offene nach Risiko','Risikostufe der zugehörigen Gefahr',chBars({w:380,labels:L4.map(x=>x[0]),series:L4.map((x,i)=>({n:x[0],c:x[1],v:L4.map((_,j)=>j===i?lv[i]:0)})),top:true,fmt:v=>fN(v,0)}))}
+  ${cxCard('Offene nach STOP-Prinzip','Rangfolge der Schutzmaßnahmen',chHBars({items:stop,fmt:v=>fN(v,0),empty:'Keine offenen Maßnahmen mit STOP-Zuordnung.'}))}
+  ${cxCard('Erledigt und fällig pro Woche','letzte 12 Wochen',chLine({labels:labs,series:[{n:'erledigt',c:'#2BA36B',v:dw,area:1},{n:'Frist in dieser Woche',c:'#E4002B',v:fw,dash:1}],fmt:v=>fN(v,0)}),'wide')}
+  ${cxCard('Offene Maßnahmen je Kunde','überfällige rot',chHBars({items:Object.entries(byK).map(([id,x],i)=>({l:kBy(id).name||'Ohne Kunde',v:x.o,t:x.l?`${x.o} · ${x.l} überf.`:String(x.o),c:x.l?'var(--bad)':kCol(kBy(id),i),go:id?['go-k',id]:null})).sort((a,b)=>b.v-a.v),n:8,fmt:v=>fN(v,0)}),'wide')}
+  ${cxCard('Offene nach Verantwortlichen','',chDonut({items:cxGroup(Object.entries(wer).map(([l,v],i)=>({l,v,c:l==='nicht zugeordnet'?'#A7B1BE':cxC(i)})),7),center:op.length,sub:'offen'}))}</div>`;
+  return cxWrap('mass','Auswertung Maßnahmen',inner)}
+const _vMassCX=vMass;vMass=function(){const h=_vMassCX();try{return cxAfterTop(h,maAusw())}catch(e){console.warn(e);return h}};
+
+/* ---------- Stammdaten: Rechtsgrundlagenverzeichnis ---------- */
+const RIS_G=n=>`https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=${n}`;
+const RIS_S=t=>`https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Bundesnormen&Titel=${encodeURIComponent(t)}`;
+/* [Abkürzung, Titel, Kurzbeschreibung, RIS-Gesetzesnummer (nur geprüfte) oder '', Fundstelle (nur geprüfte), JUSLINE-Pfad (nur geprüfte)] */
+const RECHT=[
+ ['Grundlagen',[
+  ['ASchG','ArbeitnehmerInnenschutzgesetz','Grundpflichten: Evaluierung, Unterweisung, Präventivdienste, Präventionszeit (§ 82a)','','BGBl. Nr. 450/1994','aschg'],
+  ['DOK-VO','Verordnung über die Sicherheits- und Gesundheitsschutzdokumente','Inhalt und Form der Evaluierungsdokumente','10009021','BGBl. Nr. 478/1996','dok-vo'],
+  ['SVP-VO','Verordnung über die Sicherheitsvertrauenspersonen','Anzahl, Bestellung und Aufgaben der SVP','10009007','BGBl. Nr. 172/1996',''],
+  ['ArbIG','Arbeitsinspektionsgesetz 1993','Befugnisse und Aufgaben der Arbeitsinspektion','','',''],
+  ['ArbVG','Arbeitsverfassungsgesetz','Mitwirkung des Betriebsrats, auch im Arbeitnehmerschutz','10008329','BGBl. Nr. 22/1974','']]],
+ ['Arbeitsstätten, Baustellen, Arbeitsmittel',[
+  ['AStV','Arbeitsstättenverordnung','Räume, Verkehrswege, Fluchtwege, Erste Hilfe, Brandschutz','10009098','BGBl. II Nr. 368/1998','astv'],
+  ['BauV','Bauarbeiterschutzverordnung','Sicherheit auf Baustellen und auswärtigen Arbeitsstellen','10008904','BGBl. Nr. 340/1994','bauv'],
+  ['AM-VO','Arbeitsmittelverordnung','Benutzung, Prüfung und Beschaffenheit von Arbeitsmitteln','20000727','BGBl. II Nr. 164/2000','am-vo'],
+  ['ESV 2012','Elektroschutzverordnung 2012','Schutz bei elektrischen Anlagen, Prüfungen, Arbeiten unter Spannung','20007682','BGBl. II Nr. 33/2012','esv_2012'],
+  ['BS-V','Bildschirmarbeitsverordnung','Bildschirmarbeitsplätze, Pausen, Augenuntersuchung','10009121','BGBl. II Nr. 124/1998',''],
+  ['KennV','Kennzeichnungsverordnung','Sicherheits- und Gesundheitsschutzkennzeichnung','10009067','BGBl. II Nr. 101/1997','kennv'],
+  ['PSA-V','Verordnung Persönliche Schutzausrüstung','Auswahl, Bereitstellung und Benutzung von PSA','','','']]],
+ ['Arbeitsstoffe und physikalische Einwirkungen',[
+  ['GKV','Grenzwerteverordnung','MAK- und TRK-Werte, krebserzeugende und gefährliche Arbeitsstoffe','20001418','BGBl. II Nr. 253/2001',''],
+  ['VEXAT','Verordnung explosionsfähige Atmosphären','Explosionsschutzdokument, Zonen, Schutzmaßnahmen','20003475','BGBl. II Nr. 309/2004','vexat'],
+  ['VOLV','Verordnung Lärm und Vibrationen','Auslöse- und Expositionsgrenzwerte, Gehörschutz','20004576','BGBl. II Nr. 22/2006','volv'],
+  ['BAV','Verordnung biologische Arbeitsstoffe','Einstufung und Schutzmaßnahmen bei biologischen Arbeitsstoffen','','',''],
+  ['VOPST','Verordnung optische Strahlung','Schutz vor künstlicher optischer Strahlung','','','']]],
+ ['Gesundheit und besondere Personengruppen',[
+  ['VGÜ','Verordnung über die Gesundheitsüberwachung am Arbeitsplatz','Eignungs- und Folgeuntersuchungen','10009034','BGBl. II Nr. 27/1997',''],
+  ['MSchG','Mutterschutzgesetz 1979','Beschäftigungsverbote, Mutterschutzevaluierung','10008464','BGBl. Nr. 221/1979','mschg'],
+  ['KJBG','Kinder- und Jugendlichen-Beschäftigungsgesetz 1987','Arbeitszeit und Schutz Jugendlicher','10008632','BGBl. Nr. 599/1987','kjbg'],
+  ['KJBG-VO','Verordnung über Beschäftigungsverbote und -beschränkungen für Jugendliche','Verbotene und eingeschränkte Arbeiten für Jugendliche','10009096','',''],
+  ['NSchG','Nachtschwerarbeitsgesetz','Nachtschwerarbeit, Zusatzurlaub, Untersuchungen','','','']]],
+ ['Arbeitszeit und Sozialversicherung',[
+  ['AZG','Arbeitszeitgesetz','Höchstarbeitszeit, Ruhepausen, Aufzeichnungen','','',''],
+  ['ARG','Arbeitsruhegesetz','Wochenend- und Feiertagsruhe','','',''],
+  ['ASVG','Allgemeines Sozialversicherungsgesetz','Unfallversicherung, Meldung von Arbeitsunfällen (§ 363)','','','']]]];
+const RECHT_W=[['AUVA – Sicherheit und Gesundheit','https://www.auva.at','Merkblätter, Evaluierungshilfen, Unfallmeldung'],['Arbeitsinspektion','https://www.arbeitsinspektion.gv.at','Erläuterungen, Erlässe, Checklisten'],['RIS – Bundesrecht konsolidiert','https://www.ris.bka.gv.at','Rechtsinformationssystem des Bundes'],['JUSLINE','https://www.jusline.at','Gesetzestexte mit Paragrafenverweisen'],['EUR-Lex','https://eur-lex.europa.eu','EU-Richtlinien (z. B. Rahmenrichtlinie 89/391/EWG)']];
+function vRecht(){const q=(S.q.recht||'').toLowerCase();const m=x=>!q||x.slice(0,3).join(' ').toLowerCase().includes(q);
+  const grp=RECHT.map(([g,xs])=>{const ys=xs.filter(m);return ys.length?`<section class="card rq-g"><h3>${esc(g)} <span class="mut">(${ys.length})</span></h3>${ys.map(([a,t,d,n,f,j])=>`<div class="rq"><span class="rq-a">${esc(a)}</span><span class="rq-t"><b>${esc(t)}</b><span class="sub">${esc(d)}${f?' · '+esc(f):''}</span></span><span class="rq-l"><a class="btn sm ${n?'pri':''}" href="${n?RIS_G(n):RIS_S(a)}" target="_blank" rel="noopener">${ic('doc')} ${n?'RIS geltende Fassung':'RIS-Suche'}</a>${j?`<a class="btn sm ghost" href="https://www.jusline.at/gesetz/${j}" target="_blank" rel="noopener">JUSLINE</a>`:''}</span></div>`).join('')}</section>`:''}).join('');
+  return `<p class="mut" style="margin:0 0 10px">Verzeichnis der wichtigsten österreichischen Rechtsgrundlagen für den Arbeitnehmerschutz. „RIS geltende Fassung“ öffnet die konsolidierte Fassung direkt, „RIS-Suche“ sucht nach der Abkürzung im RIS. Maßgeblich ist immer der Text im RIS.</p>
+  <input class="search" type="search" placeholder="Gesetz oder Verordnung suchen" data-q="recht" value="${esc(S.q.recht||'')}" aria-label="Rechtsgrundlagen durchsuchen">
+  <div id="r-recht" style="margin-top:12px">${grp||'<p class="mut">Kein Treffer.</p>'}
+  <section class="card rq-g"><h3>Weitere Informationsquellen</h3>${RECHT_W.map(([t,u,d])=>`<div class="rq"><span class="rq-a">${ic('law')}</span><span class="rq-t"><b>${esc(t)}</b><span class="sub">${esc(d)}</span></span><span class="rq-l"><a class="btn sm ghost" href="${u}" target="_blank" rel="noopener">Öffnen</a></span></div>`).join('')}</section></div>`}
+const _rEigeneCX=rEigene;
+const _vStammCX=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(data-c="stamm" data-v="eig">[^]*?<\/button>)/,`$1<button class="tab" role="tab" aria-selected="${on}" data-act="tab" data-c="stamm" data-v="recht">Rechtsgrundlagen</button>`);
+  if(S.tab.stamm!=='recht')return addTab(_vStammCX(),false);
+  S.tab.stamm='eig';rEigene=()=>'<!--CXRECHT-->';let h;try{h=_vStammCX()}finally{rEigene=_rEigeneCX;S.tab.stamm='recht'}
+  h=h.replace('aria-selected="true" data-act="tab" data-c="stamm" data-v="eig"','aria-selected="false" data-act="tab" data-c="stamm" data-v="eig"');
+  return addTab(h,true).replace('<!--CXRECHT-->',vRecht())};
+document.addEventListener('input',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.q==='recht'){S.q.recht=t.value;const r=$('#r-recht');if(r){const tmp=document.createElement('div');tmp.innerHTML=vRecht();const n=tmp.querySelector('#r-recht');if(n)r.innerHTML=n.innerHTML;e.stopImmediatePropagation()}}},true);
+
 /* ================= Copyright und Entwickler ================= */
 const COPY_Y=Math.max(2026,new Date().getFullYear());
 const COPY_T=`© ${COPY_Y===2026?'2026':'2026–'+COPY_Y} Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer`;
@@ -5192,7 +5493,7 @@ zugriffCard=()=>'';offlineCard=()=>'';vertretCard=()=>'';newsCard=()=>'';
   prefs();
   try{const [hp,gef,am,st]=EMB?.data?[EMB.data.hp,EMB.data.gefahren,EMB.data.arbeitsmittel,EMB.data.stoffe]:await Promise.all(['hp','gefahren','arbeitsmittel','stoffe'].map(n=>fetch('data/'+n+'.json').then(r=>{if(!r.ok)throw 0;return r.json()})));Object.assign(S,{hp,gef,am,st})}
   catch(e){$('#main').innerHTML='<div class="note bad">Der Datenstamm konnte nicht geladen werden. Bitte die Seite neu laden.</div>';return}
-  try{window.__sfk={A,S,go,render,importRueck,offImport:t=>offImport(t),planPng:pl=>planPng(pl)}}catch(e){}await Store.init();try{newsInit();roInit();runStartAction()}catch(e){}try{for(const k of S.kunden)if(k.test===undefined&&/\(Beispiel\)/.test(k.name||'')){k.test=true;Store.put('kunden',k)}}catch(e){}try{const n=purgeTrash();if(n)setTimeout(()=>toast(n+' Kunde(n) nach 30 Tagen aus dem Papierkorb entfernt.'),1500)}catch(e){}S.ready=true;if(S.standalone&&'serviceWorker' in navigator&&location.protocol==='https:'&&window.top===window){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+  try{window.__sfk={A,S,go,render,D,plaetzeOf,importRueck,offImport:t=>offImport(t),planPng:pl=>planPng(pl)}}catch(e){}await Store.init();try{newsInit();roInit();runStartAction()}catch(e){}try{for(const k of S.kunden)if(k.test===undefined&&/\(Beispiel\)/.test(k.name||'')){k.test=true;Store.put('kunden',k)}}catch(e){}try{const n=purgeTrash();if(n)setTimeout(()=>toast(n+' Kunde(n) nach 30 Tagen aus dem Papierkorb entfernt.'),1500)}catch(e){}S.ready=true;if(S.standalone&&'serviceWorker' in navigator&&location.protocol==='https:'&&window.top===window){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
   const h=location.hash.slice(1);if(HASHV.includes(h))S.view=h;render();
   setInterval(()=>{const el=$('#tmv');const tm=S.settings.timer;if(el&&tm){const s=Math.floor((Date.now()-tm.start)/1000);el.textContent=String(Math.floor(s/3600)).padStart(2,'0')+':'+String(Math.floor(s/60)%60).padStart(2,'0')}},20000);
 })();
