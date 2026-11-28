@@ -607,6 +607,55 @@ main{padding-bottom:110px}
 .rq-g{margin-bottom:14px}.rq{display:grid;grid-template-columns:86px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.rq:first-of-type{border-top:0}.rq-a{font-weight:800;color:var(--pri);font-size:.86rem}.rq-a svg{width:20px;height:20px}.rq-t{display:grid;gap:2px}.rq-t .sub{color:var(--mut);font-size:.82rem}.rq-l{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 @media(max-width:760px){.cx-card.wide{grid-column:auto}.cx-grid2{grid-template-columns:minmax(0,1fr)}.cx-don{grid-template-columns:minmax(0,1fr);justify-items:center}.cx-don svg{width:140px;height:140px}.cx-don .cx-leg{justify-self:stretch}.cx-leg span{min-width:0;flex-wrap:wrap}.rq{grid-template-columns:1fr}.rq-l{justify-content:flex-start}.cx-wrap{padding:2px 10px}.cx-hr{grid-template-columns:minmax(70px,38%) 1fr auto}}
 @media(prefers-reduced-motion:reduce){.cx-bar,.cx-ln,.cx-seg,.cx-gv,.cx-hc,.cx-ht i,.cx-dot,.cx-area,.cx-card,.cx-dl{animation:none!important;stroke-dashoffset:0}}
+/* Auswertung seitlich */
+.awp{position:fixed;top:0;right:0;bottom:0;width:clamp(380px,34vw,560px);z-index:35;background:var(--bg);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(10,20,40,.08);transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.awp.on{transform:none}.awp-h{display:flex;align-items:center;gap:8px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--sf)}.awp-h svg{width:18px;height:18px;color:var(--acc)}.awp-h b{font-size:1rem}.awp-hint{font-size:.72rem;margin-left:auto}.awp-h .ib{margin-left:auto}.awp-hint+.ib{margin-left:6px}
+.awp-sw{margin:0 0 10px;font-size:.74rem;color:var(--mut);text-align:center}.awp-b{flex:1;overflow-y:auto;padding:14px 14px 40px;overscroll-behavior:contain}.awp .cx-grid2{grid-template-columns:minmax(0,1fr)}.awp .cx-card.wide{grid-column:auto}.awp .cx-kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}.awp .cx-don{grid-template-columns:120px 1fr}.awp .cx-don svg{width:120px;height:120px}
+.awtab{position:fixed;right:0;top:46%;z-index:36;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 7px;border:0;border-radius:12px 0 0 12px;background:var(--pri);color:#fff;font:700 .74rem var(--fb);cursor:pointer;box-shadow:-4px 4px 14px rgba(18,53,91,.25);writing-mode:vertical-rl}.awtab svg{width:16px;height:16px;writing-mode:horizontal-tb}.awtab[hidden]{display:none}
+body.awon .awtab{display:none}
+@media(min-width:861px){body.awon .app{padding-right:clamp(380px,34vw,560px);transition:padding .35s}body.awon #main .kpis{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
+@media(max-width:860px){.awp{width:100%;top:0;bottom:0;z-index:45;border:0;padding-bottom:env(safe-area-inset-bottom)}.awp-b{padding-bottom:110px}.awtab{top:auto;bottom:calc(150px + env(safe-area-inset-bottom));padding:9px 5px;font-size:.66rem;opacity:.92}.awtab span{display:none}body.awon .awtab{display:none}.awp .cx-don{grid-template-columns:minmax(0,1fr)}}
+/* Wissenstest */
+.qz-bar{height:6px;border-radius:3px;background:var(--sf2);overflow:hidden;margin:-4px 0 12px}.qz-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));transition:width .4s}
+.qz-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.82rem}.qz-cat{font-weight:700;padding:4px 10px;border-radius:99px;background:var(--sf2)}.qz-cat.c-Maßnahme{background:#e3f4ea;color:#14783f}.qz-cat.c-Gefahr{background:#fde7ea;color:#b4001f}.qz-cat.c-Thema{background:#e7effa;color:#12355B}
+.qz h2{margin:10px 0 14px;line-height:1.3}.qz-a{display:grid;gap:8px}.qz-a button{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:center;text-align:left;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:var(--sf);color:inherit;font:inherit;cursor:pointer;animation:hvin .35s both;animation-delay:var(--d)}
+.qz-a button b{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:var(--sf2)}.qz-a button:hover{border-color:var(--pri)}.qz-a button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--sf))}.qz-a button.right b{background:var(--ok);color:#fff}
+.qz-a button.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--sf));animation:qzShake .4s}.qz-a button.wrong b{background:var(--bad);color:#fff}.qz-a button.dim{opacity:.5}@keyframes qzShake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qz-fb{margin-top:12px;padding:12px 14px;border-radius:12px;font-size:.9rem;line-height:1.45;animation:hvin .3s both}.qz-fb.ok{background:color-mix(in srgb,var(--ok) 13%,transparent)}.qz-fb.no{background:color-mix(in srgb,var(--bad) 10%,transparent)}
+.qz-res{display:flex;gap:16px;align-items:center;margin-bottom:10px}.qz-ring{width:110px;height:110px;flex:none}.qz-list{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:6px;max-height:44vh;overflow:auto}.qz-list li{display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:.86rem}.qz-list li>span{font-weight:800}.qz-list li.ok>span{color:var(--ok)}.qz-list li.no>span{color:var(--bad)}.qz-list small{display:block;color:var(--mut)}.qz-list em{font-size:.7rem;color:var(--mut);font-style:normal}
+/* Unterweisung: Themenkarten */
+.uint{border-radius:var(--rad);padding:20px;margin:0 0 16px;background:linear-gradient(135deg,#12355B,#1d4f86);color:#fff;opacity:0;transform:translateY(14px);transition:all .6s cubic-bezier(.2,.8,.2,1)}.uint.in{opacity:1;transform:none}
+.ui-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}.ui-top small{text-transform:uppercase;letter-spacing:.08em;font-weight:700;font-size:.7rem;color:#9cc4ff}.ui-top h3{margin:4px 0 2px;font:800 1.5rem var(--fh);color:#fff}.ui-top p{margin:0;opacity:.85}
+.ui-k{display:flex;gap:10px}.ui-k div{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;text-align:center;min-width:78px}.ui-k b{display:block;font-size:1.25rem}.ui-k span{font-size:.72rem;opacity:.85}
+.ui-steps{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;counter-reset:x}.ui-steps li{position:relative;background:rgba(255,255,255,.08);border-radius:12px;padding:10px 10px 10px 44px;opacity:0;transform:translateX(-10px)}.uint.in .ui-steps li{animation:utIn .5s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.3s + var(--d))}
+.ui-steps i{position:absolute;left:10px;top:10px;width:26px;height:26px;border-radius:50%;background:#E4002B;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.8rem}.ui-steps b{display:block;font-size:.82rem;line-height:1.25;hyphens:auto;-webkit-hyphens:auto}.ui-steps span{display:block;font-size:.7rem;line-height:1.3;opacity:.8;margin-top:2px}
+@keyframes utIn{to{opacity:1;transform:none}}
+.ug2>summary{font-size:1rem}.uthm{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--sf);padding:16px 16px 14px;margin:12px 0;box-shadow:var(--sh);opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}.uthm.in{opacity:1;transform:none}
+.uthm::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:0 4px 4px 0;background:var(--acc)}.uthm.k-am::before{background:#2E7DD1}.uthm.k-st::before{background:#F2A900}.uthm.k-notfall::before{background:#2BA36B}.uthm.k-grund::before{background:#12355B}
+.ut-h{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.ut-n{font:800 1.4rem var(--fh);color:var(--acc);min-width:36px}.ut-ht{flex:1;min-width:180px}.ut-ht small{text-transform:uppercase;letter-spacing:.06em;font-size:.66rem;font-weight:700;color:var(--mut)}.ut-ht h3{margin:2px 0 0;font-size:1.12rem}.ut-pics{display:flex;gap:4px}
+.ut-rk{display:flex;align-items:center;gap:6px;font-size:.74rem;font-weight:700}.ut-rk span{padding:4px 8px;border-radius:99px;color:#fff}.ut-rk i{font-style:normal;color:var(--mut)}.lv1{background:#2BA36B}.lv2{background:#d99a00}.lv3{background:#E86A33}.lv4{background:#E4002B}
+.ut-lead{font-size:1rem;line-height:1.55;margin:12px 0;color:var(--ink)}.ut-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:10px}
+.ut-b{border-radius:12px;padding:12px 14px;background:var(--sf2);opacity:0;transform:translateY(10px)}.uthm.in .ut-b{animation:utIn .5s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.25s + var(--d)*2)}
+.ut-b h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:.86rem}.ut-b h4 svg{width:18px;height:18px}.ut-b.gef{background:color-mix(in srgb,#E4002B 8%,var(--sf))}.ut-b.gef h4{color:#c0001f}.ut-b.sch{background:color-mix(in srgb,#2E7DD1 9%,var(--sf))}.ut-b.sch h4{color:#1f63ad}.ut-b.reg{background:color-mix(in srgb,#2BA36B 10%,var(--sf))}.ut-b.reg h4{color:#17834a}
+.ut-b ul,.ut-b ol{margin:0;padding-left:18px;font-size:.86rem;line-height:1.45;display:grid;gap:4px}.ut-stop{display:grid;grid-template-columns:26px 1fr;gap:8px;margin:6px 0}.ut-stop .L{width:24px;height:24px}.ut-stop small{font-size:.68rem;color:var(--mut);text-transform:uppercase;font-weight:700}.ut-stop p{margin:2px 0;font-size:.85rem;line-height:1.4}
+.uthm.in .ut-stop .L{animation:cxPop .4s cubic-bezier(.3,1.6,.5,1) both;animation-delay:.6s}
+.ut-merk{display:flex;gap:10px;align-items:center;margin-top:12px;padding:10px 12px;border-radius:12px;border:1.5px dashed var(--acc);font-size:.88rem}.ut-merk b{background:var(--acc);color:#fff;border-radius:8px;padding:3px 8px;font-size:.74rem;text-transform:uppercase}
+.uout{margin:18px 0;padding:18px;border-radius:var(--rad);background:color-mix(in srgb,var(--ok) 9%,var(--sf));border:1px solid color-mix(in srgb,var(--ok) 30%,var(--line));opacity:0;transform:translateY(14px);transition:all .6s}.uout.in{opacity:1;transform:none}.uout h3{display:flex;gap:8px;align-items:center;margin:0 0 10px}.uout h3 svg{width:20px;height:20px;color:var(--ok)}
+.uout ul{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:6px}.uout li{display:grid;gap:2px;padding:8px 12px;border-radius:10px;background:var(--sf);font-size:.88rem;opacity:0}.uout.in li{animation:utIn .45s forwards;animation-delay:calc(.2s + var(--d))}.uout li b{font-size:.78rem;color:var(--mut)}.uout p{margin:0;font-size:.85rem;color:var(--mut)}
+/* Unterschriftenfelder */
+.uslots{margin:12px 0}.us-h{display:grid;gap:6px;margin-bottom:8px}.us-bar{height:8px;border-radius:4px;background:var(--sf2);overflow:hidden}.us-bar i{display:block;height:100%;background:var(--ok);animation:cxW .8s ease both}
+.us-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.uslot{position:relative;display:grid;justify-items:center;align-content:center;gap:3px;min-height:112px;padding:10px 8px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:#111;text-align:center;font:inherit;font-size:.8rem}
+.uslot img{max-width:100%;height:46px;object-fit:contain}.uslot b{font-size:.82rem}.uslot small{font-size:.68rem;color:#667}.usn{position:absolute;left:8px;top:6px;font-size:.66rem;font-weight:800;color:#99a}.uslot.ok{border-color:var(--ok)}.uslot.pap{background:#f6f7f9}
+.uslot.em{border-style:dashed;border-color:#E4002B;cursor:pointer;color:#E4002B;background:#fff}.uslot.em svg{width:22px;height:22px}.uslot.em:hover{background:#fff5f6}
+/* Rechner-Richtwerte */
+.rw-wrap{margin-top:16px}.rw header h2{display:flex;align-items:center;gap:8px}.rw header h2 svg{width:20px;height:20px;color:var(--acc)}.rw .search{margin:8px 0}
+.rw-leg{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px;font-size:.74rem}.rw-leg span{padding:3px 8px;border-radius:99px;color:#fff}.rw-leg .ok,.rw-v.ok,.rw-bar .ok{background:var(--ok)}.rw-leg .warn,.rw-v.warn,.rw-bar .warn{background:var(--warn)}.rw-leg .bad,.rw-v.bad,.rw-bar .bad{background:var(--bad)}
+.rw-g{margin:14px 0 4px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}.rw-r{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(60px,22%) auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.rw-n b{display:block;font-size:.9rem}.rw-n small{font-size:.72rem;color:var(--mut)}.rw-v{color:#fff;font-weight:800;font-size:.8rem;padding:4px 8px;border-radius:8px;white-space:nowrap}.rw-bar{height:8px;border-radius:4px;background:var(--sf2);overflow:hidden}.rw-bar b{display:block;height:100%;animation:cxW .7s ease both}
+.rw-src{font-size:.74rem;margin:10px 0 0}.rw-lux{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}.rw-l{position:relative;overflow:hidden;display:flex;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--sf);color:inherit;font:inherit;font-size:.84rem;text-align:left;cursor:pointer}.rw-l i{position:absolute;left:0;bottom:0;height:3px;background:#F2A900}.rw-l.on{border-color:var(--pri);box-shadow:0 0 0 2px var(--pri2)}
+.rw-lim{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.rw-lim div{display:grid;gap:6px;padding:12px;border-radius:12px;background:var(--sf2)}.rw-lim span{display:flex;justify-content:space-between;font-size:.86rem}.rw-lim em{font-style:normal;font-weight:800;color:#fff;padding:2px 8px;border-radius:6px}.rw-lim em.warn{background:var(--warn)}.rw-lim em.bad{background:var(--bad)}
+@media(max-width:760px){.rw-r{grid-template-columns:minmax(0,1fr) auto;row-gap:6px}.rw-bar{grid-column:1/-1}.rw-r .btn{grid-column:1/-1;justify-self:start}.us-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ui-k div{min-width:64px;padding:8px}}
+@media(prefers-reduced-motion:reduce){.uthm,.uint,.uout,.ut-b,.ui-steps li,.uout li{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}.awp{transition:none}}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -1924,7 +1973,7 @@ async function pdfUnterw(ps,uId){await withPdf('Erstelle Unterweisungsnachweis �
     y=tb(doc,{startY:y+4,head:[[tr?'Inhalte der Unterweisung / '+LANGL[lang]:'Inhalte der Unterweisung']],body,theme:'plain',styles:{fontSize:8.5,cellPadding:{top:.8,bottom:.8,left:2,right:2}}});
     const sg=signsFor(p);if(sg.length&&y<H_(doc)-40){doc.setFontSize(8.5);doc.text(T('Kennzeichnung am Arbeitsplatz:'),14,y+6);y=await picsRow(doc,sg.slice(0,16),14,y+8,11,W_(doc)-28)}
     const sigs=u?.sig||[];const tn=(u?.tn||'').split(/\n+/).map(x=>x.trim()).filter(Boolean);const names=[...sigs.map(s=>s.n+(s.q?' (Wissenstest '+s.q+')':'')),...tn];const imgs=await Promise.all(sigs.map(s=>imgData(s.s)));
-    const rowsN=Math.max(names.length,u?names.length+2:12);
+    const NN=typeof uwN==='function'?uwN(p):0;const rowsN=Math.max(names.length,NN||(u?names.length+2:12));
     y=tb(doc,{startY:y+6,head:[['Nr','Name','Unterschrift']],body:Array.from({length:rowsN},(_,i)=>[String(i+1),T(names[i]||''),'']),styles:{fontSize:9.5,minCellHeight:11,valign:'middle'},columnStyles:{0:{cellWidth:12},1:{cellWidth:75}},rowPageBreak:'avoid',
       didDrawCell:d=>{if(d.section==='body'&&d.column.index===2&&imgs[d.row.index]){try{doc.addImage(imgs[d.row.index].d,imgs[d.row.index].f,d.cell.x+2,d.cell.y+1,Math.min(d.cell.width-4,32),d.cell.height-2)}catch(e){}}}});
     y=para(doc,'Mit der Unterschrift bestätigen die Teilnehmer:innen, an der Unterweisung teilgenommen und die Inhalte verstanden zu haben. Fragen konnten gestellt werden.',y+6,8.5);
@@ -4911,7 +4960,7 @@ function swDo(dir){/* dir: +1 = nach links gewischt (weiter), -1 = nach rechts g
   if(['dash','kunden','mass','fristen'].includes(S.view)){const M=['dash','kunden','mass','fristen'];const i=M.indexOf(S.view);const j=i+dir;if(j>=0&&j<M.length){go(M[j]);swFeedback(dir,{dash:'Übersicht',kunden:'Kunden',mass:'Maßnahmen',fristen:'Fristen',rechner:'Rechner'}[M[j]]);return true}}
   return false}
 function swBack(){const b=$('#main .crumb[data-act]');if(b){b.click();swFeedback(-1,'Zurück');return true}if(S.view!=='dash'){go('dash');swFeedback(-1,'Übersicht');return true}return false}
-(()=>{let s=null;const NO='#pbar,#bnav,input,textarea,select,canvas,.dswipe,.tabs,.tl,.spv,.sped,.pe,.planwrap,table.stack tr,.ampg,.enav,.dsnav,.kbar,.hscroll,[data-noswipe],.sigbox,svg.chart,.map';
+(()=>{let s=null;const NO='#awp,#awtab,#pbar,#bnav,input,textarea,select,canvas,.dswipe,.tabs,.tl,.spv,.sped,.pe,.planwrap,table.stack tr,.ampg,.enav,.dsnav,.kbar,.hscroll,[data-noswipe],.sigbox,svg.chart,.map';
   document.addEventListener('touchstart',e=>{if(e.touches.length!==1){s=null;return}const t=e.target;const pr=$('#praes');if(!pr&&t.closest(NO)){s=null;return}
     let n=t;while(n&&n!==document.body){if(n.scrollWidth>n.clientWidth+4&&/(auto|scroll)/.test(getComputedStyle(n).overflowX)){s=null;return}n=n.parentElement}
     s={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now(),edge:e.touches[0].clientX<24}},{passive:true});
@@ -5146,7 +5195,7 @@ const _vHilfeV=vHilfe;vHilfe=function(){const h=_vHilfeV();const m=h.match(/^\s*
 const _renderHV=render;render=function(){_renderHV();if(S.view==='hilfe'&&$('#hv')&&!$('#hv .hv-txt').innerHTML){HV2.play=false;hvShow2(0);hvBtn2()}else if(S.view!=='hilfe'&&HV2.play){HV2.play=false;clearTimeout(HV2.t)}};
 
 /* Echte Bildschirmfotos für das Einführungsvideo: Schritt → [Zielrechteck x,y,b,h (0–1), Aktion t=tippen/l=zeigen/y=eingeben, Text, Folgebild] */
-const HVSH={"0":[[0.041,0.1043,0.9179,0.3862],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5197,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5004,0.3523,0.0427],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.526,0.7586,0.0427],"l","",0],"6":[[0.0436,0.0943,0.9128,1.8193],"l","",0],"7":[[0.1179,0.5218,0.544,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5518,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6787,0.5742,0.2803,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.1437],"l","",0],"16":[[0.041,0.2901,0.4462,0.0782],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5475,0.5348,0.0521],"t","",1],"20":[[0.0564,0.4614,0.9,0.1729],"t","",1],"21":[[0.2103,0.52,0.5513,0.0545],"l","",0],"22":[[0.0436,0.7971,0.9128,0.0569],"t","",1],"23":[[0.3149,0.9265,0.4321,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.3708,0.6228,0.5549,0.0474],"y","20 l",1],"26":[[0.3708,0.7295,0.5549,0.0474],"l","",0],"27":[[0.0846,0.5261,0.5855,0.0427],"l","",0],"28":[[0.041,0.3499,0.6602,0.0427],"l","",0],"29":[[0.4626,0.532,0.0667,0.0308],"l","",0],"30":[[0.3708,0.5236,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3357,0.8513,0.4236],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4707,0.0521],"l","",0],"35":[[0.041,0.5265,0.5129,0.0427],"t","",1],"36":[[0.0846,0.5,0.746,0.0427],"l","",0],"37":[[0.0436,0.5184,0.9128,0.0569],"t","",1],"38":[[0.041,0.5975,0.4059,0.0521],"t","",1],"39":[[0.041,0.7823,0.9179,0.0592],"t","",1],"40":[[0.041,0.3665,0.9179,0.5902],"l","",0],"41":[[0.3149,0.9265,0.4321,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4237,0.8308,0.1959],"l","",0],"44":[[0.0846,0.5717,0.4652,0.0427],"l","",0],"45":[[0.0359,0.2933,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2708,0.6496,0.1891,0.0521],"t","",1],"48":[[0.0462,0.6729,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.4953,0.401,0.0521],"l","",0],"51":[[0.1179,0.5208,0.7599,0.0521],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
+const HVSH={"0":[[0.041,0.1043,0.9179,0.3862],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5197,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5004,0.3523,0.0427],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.526,0.7586,0.0427],"l","",0],"6":[[0.0436,-0.3619,0.9128,1.8193],"l","",0],"7":[[0.1179,0.5218,0.544,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6787,0.5742,0.2803,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.1437],"l","",0],"16":[[0.041,0.2901,0.4462,0.0782],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5214,0.5348,0.0521],"t","",1],"20":[[0.0564,0.4614,0.9,0.1729],"t","",1],"21":[[0.2103,0.52,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3149,0.6493,0.4321,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.3708,0.5233,0.5549,0.0474],"y","20 l",1],"26":[[0.3708,0.5233,0.5549,0.0474],"l","",0],"27":[[0.0846,0.5261,0.5855,0.0427],"l","",0],"28":[[0.041,0.3499,0.6602,0.0427],"l","",0],"29":[[0.4626,0.5324,0.0667,0.0308],"l","",0],"30":[[0.3708,0.524,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3361,0.8513,0.4236],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4707,0.0521],"l","",0],"35":[[0.041,0.4866,0.5129,0.0427],"t","",1],"36":[[0.0846,0.5,0.746,0.0427],"l","",0],"37":[[0.0436,0.5184,0.9128,0.0569],"t","",1],"38":[[0.041,0.5217,0.4059,0.0521],"t","",1],"39":[[0.041,0.5181,0.9179,0.0592],"t","",1],"40":[[0.041,0.2397,0.9179,0.6143],"l","",0],"41":[[0.3149,0.6493,0.4321,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4237,0.8308,0.1959],"l","",0],"44":[[0.0846,0.5266,0.4652,0.0427],"l","",0],"45":[[0.0359,0.2933,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2708,0.6496,0.1891,0.0521],"t","",1],"48":[[0.0462,0.6729,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.4953,0.401,0.0521],"l","",0],"51":[[0.1179,0.4947,0.7599,0.0521],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
 
 /* ================= Einführungsvideo mit echten Bildschirmfotos und Mauszeiger ================= */
 const HV_IMG=(i,s)=>`video/s${String(i).padStart(2,'0')}${s}.jpg`;
@@ -5232,7 +5281,7 @@ portalP=(f=>function(k,max){const P=f(k,max);const sfk=(S.settings.name||'').tri
 /* ================= Diagramm-Bibliothek (SVG, animiert) + Auswertungen ================= */
 IC.chart=IC.chart||'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>';IC.law=IC.law||'<path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/>';
 const CXP=['#12355B','#E4002B','#2E7DD1','#F2A900','#2BA36B','#8E5BD0','#14A3B8','#E86A33','#7A8899','#C2185B','#5C6BC0','#9E9D24'];
-const cxMob=()=>typeof window!=='undefined'&&window.innerWidth<=760;
+const cxMob=()=>(typeof CX_NARROW!=='undefined'&&CX_NARROW)||(typeof window!=='undefined'&&window.innerWidth<=760);
 const cxC=i=>CXP[i%CXP.length];
 const cxN=(v,f)=>f?f(v):fN(v,Math.abs(v)<10&&v%1?1:0);
 const cxEmpty=t=>`<p class="cx-none">${esc(t||'Noch keine Daten für diese Auswahl.')}</p>`;
@@ -5346,12 +5395,7 @@ function vZAusw(){const z=S.za,ms=zaRange(),set=new Set(ms),kf=new Set(z.k),cf=n
    ${kf.size?'':cxCard('Ausgaben nach Kategorie','netto',chDonut({items:cxGroup(Object.entries(ausK).map(([k,v],i)=>({l:AKL[k]||k,v,c:cxC(i+2)})),7),center:eurK(AUS),sub:'Euro netto',fmt:v=>eur(v)}))}
   </div>`;
   return flt+kp+grid}
-const _zAusgCX=zAusg;
-const _vZeitCX=vZeit;vZeit=function(){if(S.tab.zeit!=='ausw'){const h=_vZeitCX();return h.replace(/(<button class="tab" role="tab" aria-selected="(?:true|false)" data-act="tab" data-c="zeit" data-v="jahr">[^]*?<\/button>)/,`$1<button class="tab" role="tab" aria-selected="false" data-act="tab" data-c="zeit" data-v="ausw">Auswertung</button>`)}
-  S.tab.zeit='ausg';zAusg=()=>'<!--CXAUSW-->';let h;try{h=_vZeitCX()}finally{zAusg=_zAusgCX;S.tab.zeit='ausw'}
-  h=h.replace('aria-selected="true" data-act="tab" data-c="zeit" data-v="ausg"','aria-selected="false" data-act="tab" data-c="zeit" data-v="ausg"');
-  h=h.replace(/(<button class="tab" role="tab" aria-selected="false" data-act="tab" data-c="zeit" data-v="jahr">[^]*?<\/button>)/,`$1<button class="tab" role="tab" aria-selected="true" data-act="tab" data-c="zeit" data-v="ausw">Auswertung</button>`);
-  return h.replace('<!--CXAUSW-->',vZAusw())};
+const _vZeitCX=vZeit;vZeit=function(){if(S.tab.zeit==='ausw')S.tab.zeit='liste';return _vZeitCX()};
 const zaTog=(arr,v)=>{if(!v)return [];const s=new Set(arr);s.has(v)?s.delete(v):s.add(v);return [...s]};
 A['za-p']=d=>{S.za.p=d.v;softRender()};A['za-y']=d=>{S.za.y=+d.v;softRender()};
 A['za-k']=d=>{S.za.k=zaTog(S.za.k,d.v);softRender()};A['za-c']=d=>{S.za.c=zaTog(S.za.c,d.v);softRender()};
@@ -5369,9 +5413,8 @@ function kuAusw(){const ks=S.kunden;if(!ks.length)return '';const t=today();
   ${cxCard('Priorität','A = hoch · B = mittel · C = niedrig',chDonut({items:[{l:'A',v:pr.A,c:'#E4002B'},{l:'B',v:pr.B,c:'#F2A900'},{l:'C',v:pr.C,c:'#2BA36B'},{l:'ohne',v:pr[''],c:'#A7B1BE'}],center:ks.length,sub:'Kunden'}))}
   ${cxCard('Präventionszeit erfüllt','SFK-Anteil '+year()+' · niedrigste zuerst',chHBars({items:pz,max:150,empty:'Beschäftigtenzahlen fehlen.'}),'wide')}
   ${cxCard('Umsetzungsquote je Kunde','',chHBars({items:withR.map(x=>({l:x.k.name||'Ohne Namen',v:Math.max(.8,x.r*100),t:fN(x.r*100,0)+' %',c:x.r>=.75?'var(--ok)':x.r>=.5?'var(--warn)':'var(--bad)',go:['go-k',x.k.id]})).sort((a,b)=>a.v-b.v),max:100,empty:'Noch keine Maßnahmen.'}),'wide')}</div>`;
-  return cxWrap('kunden','Auswertung Kunden',inner)}
+  return inner}
 A['go-k']=d=>go('kunde',d.id);
-const _vKundenCX=vKunden;vKunden=function(){const h=_vKundenCX();try{const i=h.indexOf('<div id="r-kunden"');const a=kuAusw();return i>0?h.slice(0,i)+`<div style="margin-top:14px">${a}</div>`+h.slice(i):h+a}catch(e){console.warn(e);return h}};
 
 /* ---------- Fristen: Auswertung ---------- */
 function frAusw(){const fk=S.q.fk||'';const ev=events(fk||null);const t=today();if(!ev.length)return '';
@@ -5390,8 +5433,7 @@ function frAusw(){const fk=S.q.fk||'';const ev=events(fk||null);const t=today();
   ${cxCard('Im Plan','Anteil nicht überfälliger Fristen',chGauge(share,od.length?od.length+' überfällig':'alles im Plan'))}
   ${cxCard('Kalender der nächsten 13 Wochen','je dunkler, desto mehr Fristen am Tag',chHeat(w0,91,cnt),'wide')}
   ${fk?'':cxCard('Kunden mit den meisten Fristen','überfällig und nächste 30 Tage',chHBars({items:Object.entries(byK).map(([id,v],i)=>({l:kBy(id).name||'Ohne Namen',v,c:kCol(kBy(id),i),go:['go-k',id]})).sort((a,b)=>b.v-a.v),n:8,fmt:v=>fN(v,0),empty:'Keine Fristen in den nächsten 30 Tagen.'}),'wide')}</div>`;
-  return cxWrap('fristen','Auswertung Fristen',inner)}
-const _vFristenCX=vFristen;vFristen=function(){const h=_vFristenCX();if(S.view!=='fristen')return h;try{const i=h.indexOf('<div class="acts" style="margin-bottom:14px">');const a=frAusw();return i>0?h.slice(0,i)+a+h.slice(i):cxAfterTop(h,a)}catch(e){console.warn(e);return h}};
+  return inner}
 
 /* ---------- Maßnahmen: Auswertung ---------- */
 function maAusw(){const rows=measures(null).filter(r=>r.m.on!==false&&r.m.st!=='vorhanden');if(!rows.length)return '';const t=today();
@@ -5411,8 +5453,7 @@ function maAusw(){const rows=measures(null).filter(r=>r.m.on!==false&&r.m.st!=='
   ${cxCard('Erledigt und fällig pro Woche','letzte 12 Wochen',chLine({labels:labs,series:[{n:'erledigt',c:'#2BA36B',v:dw,area:1},{n:'Frist in dieser Woche',c:'#E4002B',v:fw,dash:1}],fmt:v=>fN(v,0)}),'wide')}
   ${cxCard('Offene Maßnahmen je Kunde','überfällige rot',chHBars({items:Object.entries(byK).map(([id,x],i)=>({l:kBy(id).name||'Ohne Kunde',v:x.o,t:x.l?`${x.o} · ${x.l} überf.`:String(x.o),c:x.l?'var(--bad)':kCol(kBy(id),i),go:id?['go-k',id]:null})).sort((a,b)=>b.v-a.v),n:8,fmt:v=>fN(v,0)}),'wide')}
   ${cxCard('Offene nach Verantwortlichen','',chDonut({items:cxGroup(Object.entries(wer).map(([l,v],i)=>({l,v,c:l==='nicht zugeordnet'?'#A7B1BE':cxC(i)})),7),center:op.length,sub:'offen'}))}</div>`;
-  return cxWrap('mass','Auswertung Maßnahmen',inner)}
-const _vMassCX=vMass;vMass=function(){const h=_vMassCX();try{return cxAfterTop(h,maAusw())}catch(e){console.warn(e);return h}};
+  return inner}
 
 /* ---------- Stammdaten: Rechtsgrundlagenverzeichnis ---------- */
 const RIS_G=n=>`https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=${n}`;
@@ -5463,6 +5504,235 @@ const _vStammCX=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(data-c
   h=h.replace('aria-selected="true" data-act="tab" data-c="stamm" data-v="eig"','aria-selected="false" data-act="tab" data-c="stamm" data-v="eig"');
   return addTab(h,true).replace('<!--CXRECHT-->',vRecht())};
 document.addEventListener('input',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.q==='recht'){S.q.recht=t.value;const r=$('#r-recht');if(r){const tmp=document.createElement('div');tmp.innerHTML=vRecht();const n=tmp.querySelector('#r-recht');if(n)r.innerHTML=n.innerHTML;e.stopImmediatePropagation()}}},true);
+
+/* ================= Unterweisung: professionelle Darstellung, Wissenstest zu Maßnahmen und Gefahren, Unterschriften je Beschäftigte ================= */
+const QSH=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+const QRN=a=>a[Math.floor(Math.random()*a.length)];
+const qCut=(t,n=90)=>{t=String(t||'').replace(/\s+/g,' ').trim().replace(/\.$/,'');return t.length>n?t.slice(0,n-1)+'…':t};
+const STOPL={S:'Substitution',T:'technische Maßnahme',O:'organisatorische Maßnahme',P:'persönliche Schutzausrüstung'};
+const GHSB={GHS01:'Explosionsgefahr',GHS02:'Entzündbar – Brandgefahr',GHS03:'Brandfördernd (oxidierend)',GHS04:'Gas unter Druck – kann bei Erwärmung bersten',GHS05:'Ätzend – schwere Verätzungen von Haut und Augen',GHS06:'Akut giftig – Lebensgefahr schon in kleinen Mengen',GHS07:'Gesundheitsschädlich bzw. reizend',GHS08:'Schwere Gesundheitsschäden, z. B. krebserzeugend oder Schädigung der Atemwege',GHS09:'Umweltgefährlich – schädlich für Gewässer'};
+/* Falsche, aber typische Fehlverhalten je STOP-Stufe */
+const QWRONG={S:['Den gefährlicheren Stoff weiterverwenden, weil er billiger ist','Das gefährliche Verfahren beibehalten, weil es immer so war'],
+ T:['Schutzhaube oder Abdeckung abnehmen, um besser zu sehen','Absaugung ausschalten, weil sie laut ist','Not-Aus überbrücken, damit die Maschine nicht stoppt','Schutzeinrichtung bei Zeitdruck kurz außer Betrieb nehmen'],
+ O:['Die Einweisung auslassen, wenn man ähnliche Geräte kennt','Gefährliche Arbeiten allein und ohne Absprache durchführen','Prüffristen bei Zeitmangel einfach verschieben','Mängel erst bei der nächsten Unterweisung erwähnen'],
+ P:['Schutzausrüstung nur bei Kontrollen tragen','Gehörschutz nur bei den lautesten Spitzen kurz einsetzen','Beschädigte Handschuhe oder Brillen weiterverwenden','Auf Schutzausrüstung verzichten, wenn es nur kurz dauert'],
+ G:['Die Gefahr ist bekannt – besondere Maßnahmen sind nicht nötig','Defekte Geräte selbst provisorisch reparieren und weiterarbeiten','Warnhinweise abdecken, damit sie nicht stören','Arbeit trotz Beschwerden fortsetzen und nichts sagen']};
+const QUNREL=['Ertrinken bei Arbeiten an offenen Gewässern','Lawinenabgang im alpinen Gelände','Strahlenbelastung durch Röntgenanlagen','Bisse und Tritte durch Nutztiere','Druckunfälle beim Berufstauchen','Sauerstoffmangel in Bergwerksstollen'];
+/* Themenbezogene Fragen: [Schlüsselwörter, Frage, richtig, [falsch, falsch], Erklärung] */
+const QTOPIC=[
+ [/lärm|gehör/i,'Ab welchem Tages-Lärmexpositionspegel muss Gehörschutz getragen werden?','Ab 85 dB(A) – Gehörschutz ist dann Pflicht',['Erst ab 100 dB(A)','Schon ab 65 dB(A) – normale Gesprächslautstärke'],'Expositionsgrenzwert nach VOLV. Ab 80 dB(A) muss Gehörschutz zur Verfügung gestellt werden.'],
+ [/lärm|gehör/i,'Woran erkennen Sie ohne Messung, dass Lärm gehörgefährdend sein kann?','Normale Verständigung auf 1 m Abstand ist nicht mehr möglich',['Erst wenn die Ohren schmerzen','Wenn es nach der Arbeit ungewohnt still wirkt'],'Faustregel: Kein Verstehen auf 1 m bedeutet mindestens etwa 85 dB.'],
+ [/bildschirm/i,'Wann ist bei ununterbrochener Bildschirmarbeit eine Pause oder ein Tätigkeitswechsel vorgesehen?','Nach jeweils 50 Minuten für 10 Minuten',['Nur in der Mittagspause','Alle 3 Stunden für 2 Minuten'],'Geregelt in der Bildschirmarbeitsverordnung (BS-V).'],
+ [/bildschirm/i,'Wie sollte ein Bildschirmarbeitsplatz zum Fenster ausgerichtet sein?','Blickrichtung parallel zur Fensterfront – Fenster seitlich',['Mit dem Rücken zum Fenster','Direkt mit Blick ins Fenster'],'So werden Blendung und Spiegelungen vermieden.'],
+ [/heben|tragen|last|manuelle hand/i,'Wie heben Sie eine schwere Last richtig?','Aus den Knien, mit geradem Rücken und der Last nah am Körper',['Mit gestreckten Beinen und rundem Rücken','Schwungvoll mit Drehung des Oberkörpers'],'Schont die Bandscheiben. Wenn möglich Hebehilfen verwenden oder zu zweit tragen.'],
+ [/brand|feuer|entzünd|flamm/i,'Wie setzen Sie einen Feuerlöscher richtig ein?','In Windrichtung und von vorne beginnend löschen – nur ohne Eigengefährdung',['Gegen den Wind auf die Flammenspitzen sprühen','Weiterlöschen, auch wenn der Rauch immer dichter wird'],'Zuerst alarmieren und Menschen in Sicherheit bringen, dann löschen.'],
+ [/brand|feuer|flucht|notfall/i,'Darf im Brandfall der Aufzug benutzt werden?','Nein – nur Treppen und gekennzeichnete Fluchtwege benutzen',['Ja, er ist der schnellste Weg','Ja, solange er noch fährt'],'Aufzüge können stecken bleiben und sich mit Rauch füllen.'],
+ [/elektr|strom|kabel|steckdos|leitungsroller/i,'Wer darf elektrische Anlagen und Geräte reparieren?','Nur Elektrofachkräfte',['Alle, die sich damit auskennen','Jede Person mit Isolierband und Vorsicht'],'Beschädigte Geräte nicht benutzen, kennzeichnen und melden (ESV 2012).'],
+ [/arbeitsstoff|gefahrstoff|lösemittel|sicherheitsdatenblatt|chemik|lack|reinig/i,'Wo finden Sie verlässliche Angaben zu Gefahren und Schutzmaßnahmen eines Arbeitsstoffes?','Im Sicherheitsdatenblatt, am Etikett und in der Betriebsanweisung',['Auf dem Lieferschein','In Internet-Foren'],'Das Sicherheitsdatenblatt muss am Arbeitsplatz verfügbar sein.'],
+ [/arbeitsstoff|gefahrstoff|lösemittel|chemik|lack|reinig/i,'Was ist beim Umgang mit Arbeitsstoffen verboten?','Umfüllen in Getränkeflaschen oder Lebensmittelbehälter',['Verwenden des gekennzeichneten Originalbehälters','Lagern im dafür vorgesehenen Schrank'],'Verwechslungsgefahr – schwere Vergiftungen sind die Folge.'],
+ [/säge|maschine|schleif|fräs|hobel|bohr|presse|walze/i,'Bei einer Störung müssen Sie in eine Maschine greifen. Was ist zuerst zu tun?','Abschalten, Stillstand abwarten und gegen Wiedereinschalten sichern',['Bei laufender Maschine vorsichtig hineingreifen','Not-Aus überbrücken und weiterarbeiten'],'Unerwarteter Anlauf ist eine der häufigsten Ursachen schwerer Handverletzungen.'],
+ [/stapler|hubwagen|flurförder/i,'Wer darf einen Gabelstapler fahren?','Nur ausgebildete und dazu beauftragte Personen mit Staplerschein',['Alle mit Führerschein B','Jede Person, die kurz etwas umstellen muss'],'Für das Lenken von Staplern ist ein Fachkenntnisnachweis erforderlich.'],
+ [/leiter|absturz|höhe|gerüst|tritt/i,'Was prüfen Sie vor der Benutzung einer Leiter?','Standsicherheit und Zustand: Holme, Sprossen, Spreizsicherung, rutschfeste Füße',['Nichts – Leitern sind wartungsfrei','Nur ob sie hoch genug ist'],'Beschädigte Leitern sofort aus dem Verkehr ziehen und melden.'],
+ [/rutsch|stolper|sturz|fußb/i,'Auf dem Boden ist Öl ausgelaufen. Was tun Sie?','Sofort absichern, beseitigen bzw. beseitigen lassen und melden',['Darüber steigen und weiterarbeiten','Später darum kümmern'],'Ausrutschen und Stolpern zählen zu den häufigsten Arbeitsunfällen.'],
+ [/psych|stress|zeitdruck|belastung|überforder/i,'Sie fühlen sich dauerhaft überlastet. Was ist richtig?','Mit Vorgesetzten, Sicherheitsvertrauensperson oder Arbeitsmedizin sprechen',['Nichts sagen und durchhalten','Aufgaben ohne Rücksprache liegen lassen'],'Psychische Belastungen werden ebenfalls evaluiert – Rückmeldungen helfen bei den Maßnahmen.'],
+ [/hitze|sonnen|\buv\b|im freien/i,'Was schützt bei Arbeiten in großer Hitze?','Ausreichend trinken und Pausen im Schatten bzw. kühlen Bereich',['Durcharbeiten, um früher fertig zu sein','Alkoholische Getränke zur Abkühlung'],'Hitze belastet den Kreislauf und erhöht die Unfallgefahr.'],
+ [/staub|holzstaub|mehl/i,'Wie vermeiden Sie Staub am Arbeitsplatz am besten?','Absaugung an der Entstehungsstelle nutzen, nicht mit Druckluft abblasen',['Arbeitsplatz mit Druckluft sauber blasen','Trocken zusammenkehren'],'Holzstaub (Eiche, Buche) gilt als krebserzeugend.'],
+ [/vibration|schwingung/i,'Was verringert die Belastung durch Hand-Arm-Vibrationen?','Vibrationsarme Geräte verwenden, Einwirkzeit begrenzen, Pausen machen',['Das Gerät fester umklammern','Lange Einsätze ohne Pause'],'Auslösewert A(8) 2,5 m/s², Expositionsgrenzwert 5 m/s² (VOLV).'],
+ [/schutzbrille|augen|splitter/i,'Ihre Schutzbrille ist zerkratzt. Was tun Sie?','Melden und austauschen lassen',['Weiterverwenden, solange man noch etwas sieht','Ohne Brille weiterarbeiten'],'Beschädigte Schutzausrüstung schützt nicht mehr zuverlässig.']];
+const QBASE=[['Wann muss eine Unterweisung stattfinden?','Vor Arbeitsaufnahme, bei Änderungen und regelmäßig wiederholt',['Nur einmal bei der Einstellung','Nur nach einem Arbeitsunfall'],'§ 14 ASchG.'],
+ ['Sie erkennen eine unmittelbare, erhebliche Gefahr. Was dürfen Sie tun?','Die Arbeit unterbrechen, sich in Sicherheit bringen und Vorgesetzte informieren',['Weiterarbeiten, bis jemand etwas anordnet','Nichts – das ist Sache der Führungskraft'],'Daraus darf kein Nachteil entstehen (§ 8 ASchG).']];
+const qMk=(q,ok,wrong,why,cat)=>({q,ok,a:QSH([ok,...wrong]),why,cat});
+function quizBuild(p){const out=[];const seen=new Set();const add=x=>{if(!x||seen.has(x.q)||new Set(x.a).size<3)return;seen.add(x.q);out.push(x)};
+  const hz=(p.hz||[]).filter(h=>(h.m||[]).some(m=>m.on));
+  /* 1. Maßnahmen, die umgesetzt werden sollen */
+  QSH(hz).slice(0,4).forEach(h=>{const m=QRN(h.m.filter(x=>x.on));const l=QWRONG[m.l]?m.l:'O';const wr=QSH(QWRONG[l]).slice(0,1).concat(QSH(QWRONG.G).slice(0,1));
+    add(qMk(`Gefährdung „${qCut(h.n,70)}“: Welche Schutzmaßnahme ist an Ihrem Arbeitsplatz festgelegt?`,qCut(m.t,140),wr,`Festgelegt in der Evaluierung als ${STOPL[l]}.${h.f?' Ohne diese Maßnahme drohen: '+qCut(h.f,120)+'.':''}`,'Maßnahme'))});
+  /* 2. STOP-Vorrang */
+  const hs=QSH(hz).find(h=>{const on=h.m.filter(x=>x.on);return on.some(x=>x.l==='P')&&on.some(x=>x.l==='T'||x.l==='S'||x.l==='O')});
+  if(hs){const on=hs.m.filter(x=>x.on);const hi=on.find(x=>x.l==='S')||on.find(x=>x.l==='T')||on.find(x=>x.l==='O');const lo=on.find(x=>x.l==='P');
+    add(qMk(`STOP-Prinzip bei „${qCut(hs.n,60)}“: Welche Maßnahme hat Vorrang?`,qCut(hi.t,140),[qCut(lo.t,140),QRN(QWRONG.G)],'Gefahren an der Quelle beseitigen und technische bzw. organisatorische Maßnahmen gehen vor persönlicher Schutzausrüstung (§ 7 ASchG).','Maßnahme'))}
+  /* 3. Gefahren, die vermieden werden sollen – Arbeitsmittel */
+  const ctx=JSON.stringify([p.name,p.taet,(p.hz||[]).map(h=>h.n)]).toLowerCase();const unrel=QUNREL.filter(u=>!ctx.includes(u.split(' ')[0].toLowerCase()));
+  QSH(p.am||[]).slice(0,2).forEach(id=>{const a=amBy(id);if(!a)return;const hzA=(p.hz||[]).filter(h=>h.key&&h.key.startsWith('am:'+a.id+':'));if(!hzA.length)return;const h=QRN(hzA);
+    add(qMk(`Welche Gefahr besteht beim Arbeiten mit ${a.n}?`,qCut(h.n,120),QSH(unrel).slice(0,2),`${h.f?'Mögliche Folgen: '+qCut(h.f,120)+'. ':''}Die Schutzmaßnahmen dazu sind verbindlich.`,'Gefahr'))});
+  /* 4. Gefahren vermeiden – Folgen kennen */
+  const hf=QSH(hz.filter(h=>h.f)).slice(0,2);if(hf.length===2){const [a,b]=hf;
+    add(qMk(`Was kann passieren, wenn bei „${qCut(a.n,60)}“ die Schutzmaßnahmen missachtet werden?`,qCut(a.f,130),['Nichts – die Maßnahmen sind nur Empfehlungen','Höchstens eine kurze Arbeitsunterbrechung'],'Genau deshalb wurden die Maßnahmen in der Evaluierung festgelegt.','Gefahr'))}
+  /* 5. Arbeitsstoffe: Kennzeichnung und Schutz */
+  QSH(p.st||[]).slice(0,2).forEach(id=>{const s=stBy(id);if(!s)return;const g=(s.ghs||[]).filter(x=>GHSB[x]);
+    if(g.length){const one=QRN(g);const wr=QSH(Object.keys(GHSB).filter(x=>!g.includes(x))).slice(0,2).map(x=>GHSB[x]);add(qMk(`${s.n} ist mit dem Piktogramm „${S.hp.GHS[one]||one}“ gekennzeichnet. Was bedeutet das?`,GHSB[one],wr,`Signalwort: ${s.sw||'–'}. Etikett und Sicherheitsdatenblatt beachten.`,'Gefahr'))}
+    const pp=pOf(s).map(c=>pText(c)).filter(t=>t&&t.length<150);if(pp.length)add(qMk(`Welche Schutzregel gilt beim Umgang mit ${s.n}?`,QRN(pp),['Bei kurzen Arbeiten ist kein Schutz nötig','Reste in Getränkeflaschen aufbewahren'],'Sicherheitshinweis (P-Satz) aus dem Sicherheitsdatenblatt.','Maßnahme'))});
+  /* 6. Themenbezogene Punkte */
+  const txt=JSON.stringify(uContent(p).map(s=>[s.h,s.x,s.i])).toLowerCase();
+  QSH(QTOPIC.filter(t=>t[0].test(txt))).slice(0,4).forEach(([,q,ok,wr,why])=>add(qMk(q,ok,wr,why,'Thema')));
+  /* 7. Grundlagen und Notfall */
+  add(qMk(...QRN(QBASE),'Grundlagen'));
+  QSH(GENQ).slice(0,2).forEach(([q,ok,wr])=>add(qMk(q,ok,wr,'Teil der Notfall- und Grundregeln.','Notfall')));
+  /* ausgewogen: Maßnahmen und Gefahren zuerst, höchstens 12 Fragen */
+  const ord={Maßnahme:0,Gefahr:1,Thema:2,Grundlagen:3,Notfall:4};const pick=[];const by=c=>out.filter(x=>x.cat===c);
+  pick.push(...by('Maßnahme').slice(0,4),...by('Gefahr').slice(0,3),...by('Thema').slice(0,3),...by('Grundlagen').slice(0,1),...by('Notfall').slice(0,1));
+  out.forEach(x=>{if(pick.length<10&&!pick.includes(x))pick.push(x)});
+  return pick.slice(0,12).sort((a,b)=>ord[a.cat]-ord[b.cat])}
+quizQs=function(p){try{return quizBuild(p)}catch(e){console.warn(e);return []}};
+/* Wissenstest mit sofortiger Rückmeldung und Erklärung */
+quizRun=function(p,done){const qs=quizQs(p);if(qs.length<3){toast('Für einen Wissenstest sind zu wenige Inhalte vorhanden.');return}let i=0,pts=0;const ans=[];const k=kBy(p.kundeId)||{};
+  const bar=()=>`<div class="qz-bar"><i style="width:${(i/qs.length*100).toFixed(1)}%"></i></div>`;
+  const step=()=>{if(i>=qs.length){const pass=pts/qs.length>=.75;const ring=`<svg viewBox="0 0 120 120" class="qz-ring"><circle cx="60" cy="60" r="50" fill="none" stroke="var(--line)" stroke-width="12"/><circle cx="60" cy="60" r="50" pathLength="100" fill="none" stroke="${pass?'var(--ok)':'var(--warn)'}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(pts/qs.length*100).toFixed(1)} 100" transform="rotate(-90 60 60)" class="cx-gv"/><text x="60" y="68" text-anchor="middle" class="cx-dc">${pts}/${qs.length}</text></svg>`;
+      modal(`<div class="qz-res">${ring}<div><h2 style="margin:0">${pass?'Bestanden':'Nochmals besprechen'}</h2><p class="mut" style="margin:4px 0 0">${pass?'Die Inhalte wurden verstanden.':'Unter 75 % – bitte die markierten Punkte gemeinsam wiederholen.'}</p></div></div>
+       <ul class="qz-list">${qs.map((q,j)=>`<li class="${ans[j]?'ok':'no'}"><span>${ans[j]?'✓':'✗'}</span><div><b>${esc(q.q)}</b>${ans[j]?'':`<small>Richtig: ${esc(q.ok)}</small>`}<em>${esc(q.cat)}</em></div></li>`).join('')}</ul>
+       <div class="acts"><button class="btn" data-act="m-no">Ohne Unterschrift schließen</button><button class="btn pri" id="qz-sign">${ic('sign')} Jetzt unterschreiben</button></div>`,{label:'Ergebnis'});$('#qz-sign').onclick=()=>{closeModal();done(pts+'/'+qs.length)};return}
+    const q=qs[i];modal(`<div class="qz">${bar()}<div class="qz-top"><span class="qz-cat c-${esc(q.cat)}">${esc(q.cat==='Maßnahme'?'Schutzmaßnahme':q.cat==='Gefahr'?'Gefahr erkennen':q.cat)}</span><span class="mut">Frage ${i+1} von ${qs.length}</span></div><h2>${esc(q.q)}</h2>
+      <div class="qz-a">${q.a.map((a,j)=>`<button data-qa="${j}" style="--d:${j*.06}s"><b>${'ABC'[j]}</b><span>${esc(a)}</span></button>`).join('')}</div><div class="qz-fb" hidden></div><div class="acts" id="qz-nx" hidden><button class="btn pri" id="qz-go">${i<qs.length-1?'Weiter':'Zum Ergebnis'}</button></div></div>`,{label:'Wissenstest'});
+    const L=$('#layer');L.querySelectorAll('[data-qa]').forEach(b=>b.onclick=()=>{if(L.querySelector('.qz-a.done'))return;const ok=q.a[+b.dataset.qa]===q.ok;ans.push(ok);if(ok)pts++;
+      const box=L.querySelector('.qz-a');box.classList.add('done');box.querySelectorAll('button').forEach(x=>{const t=q.a[+x.dataset.qa];x.classList.add(t===q.ok?'right':x===b?'wrong':'dim')});
+      const fb=L.querySelector('.qz-fb');fb.hidden=false;fb.className='qz-fb '+(ok?'ok':'no');fb.innerHTML=`<b>${ok?'Richtig!':'Leider falsch.'}</b> ${ok?'':'Richtig ist: „'+esc(q.ok)+'“. '}${esc(q.why||'')}`;
+      L.querySelector('#qz-nx').hidden=false;L.querySelector('#qz-go').onclick=()=>{i++;step()};buzz&&buzz(ok?8:[20,40,20])})};step()};
+
+/* ---------- Beschäftigtenzahl für Unterschriftenfelder ---------- */
+const uwN=p=>{const k=kBy(p.kundeId)||{};return Math.round(num(p.ma)||num(k.ma)||0)};
+/* ---------- Professionelle Themenkarten ---------- */
+const UMERK={grund:'Sicherheit geht vor Tempo – Schutzmaßnahmen gelten immer.',notfall:'Ruhe bewahren · Eigenschutz · Notruf 144 · Erste Hilfe · Ersthelfer:in holen.',taet:'Nur Tätigkeiten ausführen, für die Sie unterwiesen und befugt sind.',am:'Nur eingewiesen arbeiten – Schutzeinrichtungen nie entfernen oder umgehen.',st:'Erst Etikett und Sicherheitsdatenblatt lesen, dann mit der vorgesehenen Schutzausrüstung arbeiten.',gef:'Gefahr erkennen – Maßnahme anwenden – Mängel sofort melden.',zus:'Bei Unklarheiten nachfragen, bevor Sie beginnen.'};
+const uWhy=s=>{const x=String(s.x||'');const m=x.replace(/^Warum:\s*/,'').split(/ Gefahrenpotenziale:| Wie wir uns schützen:/)[0];return m.trim()};
+const uRiskL=s=>{const h=(s.hzl||[]).reduce((a,b)=>b.r>(a?.r||0)?b:a,null);return h?{v:lvl(h.r),v2:lvl(h.r2),r:h.r,r2:h.r2}:null};
+const LVT=['','gering','mittel','hoch','sehr hoch'];
+function uThema(s,n){const rk=uRiskL(s);const why=uWhy(s);
+  const gef=s.kind==='st'?(s.hcodes||[]).map(c=>(S.hp.H[c]||'').replace(/\.$/,'')).filter(Boolean):(s.hzl||[]).map(h=>h.n+(h.f?' – '+h.f:''));
+  const stop=s.m?['S','T','O','P'].filter(l=>(s.m[l]||[]).length):[];
+  const blk=(cls,ico,t,body,d)=>`<div class="ut-b ${cls}" style="--d:${d}s"><h4>${ico}<span>${t}</span></h4>${body}</div>`;
+  return `<article class="uthm k-${s.kind}" data-uth><header class="ut-h"><span class="ut-n">${String(n).padStart(2,'0')}</span><div class="ut-ht"><small>${esc(s.g||'')}</small><h3>${esc(s.h)}</h3></div><div class="ut-pics">${pics(s.pic,'sm')}</div>
+   ${rk?`<div class="ut-rk" title="Risiko ohne und mit Maßnahmen"><span class="lv${rk.v}">${LVT[rk.v]}</span><i>→</i><span class="lv${rk.v2}">${LVT[rk.v2]}</span></div>`:''}</header>
+   ${why?`<p class="ut-lead">${esc(why)}</p>`:''}${uDiag(s)}
+   <div class="ut-grid">${gef.length?blk('gef',ic('alert'),'Gefahren, die wir vermeiden',`<ul>${gef.slice(0,6).map(g=>`<li>${esc(g)}</li>`).join('')}</ul>`,.1):''}
+    ${stop.length?blk('sch',ic('shield'),'So schützen wir uns (STOP)',stop.map(l=>`<div class="ut-stop"><span class="L ${l}">${l}</span><div><small>${esc(STOPL[l])}</small>${s.m[l].slice(0,4).map(t=>`<p>${esc(t)}</p>`).join('')}</div></div>`).join(''),.2):''}
+    ${(s.i||[]).length?blk('reg',ic('check'),s.kind==='taet'?'Tätigkeiten':s.kind==='zus'?'Ergänzungen':'Ihre Verhaltensregeln',`<ol>${s.i.slice(0,8).map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`,.3):''}</div>
+   <div class="ut-merk"><b>Merke</b><span>${esc(UMERK[s.kind]||UMERK.gef)}</span></div></article>`}
+function uIntro(p,secs){const n=uwN(p);const dauer=Math.max(15,Math.min(90,secs.length*4));
+  const st=[['Begrüßung und Ziel','Warum wir unterweisen'],['Gefahren erkennen','am Arbeitsplatz '+(p.name||'')],['Schutzmaßnahmen','nach dem STOP-Prinzip'],['Notfall','Rettungskette und Brandschutz'],['Wissenstest','Maßnahmen und Gefahren'],['Unterschrift','Bestätigung der Teilnahme']];
+  return `<section class="uint"><div class="ui-top"><div><small>Sicherheitsunterweisung gemäß § 14 ASchG</small><h3>${esc(p.name||'Arbeitsplatz')}</h3><p>${esc(kBy(p.kundeId).name||'')}</p></div>
+   <div class="ui-k"><div><b>${secs.length}</b><span>Themen</span></div><div><b>ca. ${dauer}</b><span>Minuten</span></div><div><b>${n||'–'}</b><span>Beschäftigte</span></div></div></div>
+   <ol class="ui-steps">${st.map(([a,b],i)=>`<li style="--d:${i*.12}s"><i>${i+1}</i><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol></section>`}
+function uOutro(p,secs){const rules=secs.filter(s=>s.kind!=='grund'&&(s.i||[]).length).map(s=>[s.h,s.i[0]]).slice(0,6);
+  return `<section class="uout"><h3>${ic('check')} Zusammenfassung – das Wichtigste</h3><ul>${rules.map(([h,r],i)=>`<li style="--d:${i*.08}s"><b>${esc(h)}</b><span>${esc(r)}</span></li>`).join('')}</ul><p>Mit Ihrer Unterschrift bestätigen Sie, an der Unterweisung teilgenommen und die Inhalte verstanden zu haben. Fragen zur Sicherheit können Sie jederzeit stellen.</p></section>`}
+/* Inhalte ersetzen und Unterschriftenfelder je Beschäftigte */
+function uSlots(p,u){const N=uwN(p);const sigs=u.sig||[];const tn=(u.tn||'').split(/\n+/).map(x=>x.trim()).filter(Boolean);const done=sigs.length+tn.length;const tot=Math.max(N,done);
+  const show=Math.min(tot,60);const cells=[];for(let i=0;i<show;i++){if(i<sigs.length){const s=sigs[i];cells.push(`<div class="uslot ok"><span class="usn">${i+1}</span>${img(s.s,'Unterschrift '+s.n)}<b>${esc(s.n)}</b><small>${new Date(s.t).toLocaleString('de-AT',{dateStyle:'short',timeStyle:'short'})}${s.q?' · Test '+esc(s.q):''}</small><button class="btn sm ghost" data-act="uw-cert" data-u="${u.id}" data-i="${i}">Bestätigung</button></div>`)}
+    else if(i<done){cells.push(`<div class="uslot pap"><span class="usn">${i+1}</span><b>${esc(tn[i-sigs.length])}</b><small>Unterschrift auf Papier</small></div>`)}
+    else cells.push(`<button class="uslot em" data-act="uw-addsig" data-u="${u.id}"><span class="usn">${i+1}</span>${ic('sign')}<b>Unterschreiben</b><small>offen</small></button>`)}
+  const pc=tot?done/tot:0;
+  return `<div class="uslots"><div class="us-h"><b>Unterschriften: ${done} von ${N||tot} ${N?'Beschäftigten':'Personen'}</b><div class="us-bar"><i style="width:${(pc*100).toFixed(1)}%"></i></div>${N?'':'<small class="mut">Beschäftigtenzahl fehlt – im Arbeitsplatz (1 Beschreibung) oder beim Kunden eintragen.</small>'}</div>
+   <div class="us-grid">${cells.join('')}</div>${tot>show?`<p class="mut" style="font-size:.82rem">+ ${tot-show} weitere Felder im Nachweis (PDF)</p>`:''}</div>`}
+const _pUnterwQ=pUnterw;pUnterw=function(p){let html=_pUnterwQ(p);
+  try{const lang=S.uLang;const tr=lang&&p.uTrans&&p.uTrans[lang];
+    /* Unterschriftenfelder */
+    for(const u of p.uw||[]){const mk=`data-act="uw-addsig" data-u="${u.id}"`;const bi=html.indexOf(mk);if(bi<0)continue;const ai=html.lastIndexOf('<div class="acts">',bi);if(ai<0)continue;
+      const si=html.lastIndexOf('<div><b style="font-size:.88rem">Digitale Unterschriften',ai);const from=si>html.lastIndexOf('<div class="rec">',ai)?si:ai;html=html.slice(0,from)+uSlots(p,u)+html.slice(ai)}
+    if(tr)return html;
+    /* Inhalte als Themenkarten */
+    const secs=uContent(p);const a=html.indexOf('<details class="ugrp"');if(a<0)return html;const zi=html.indexOf('data-pf="uZusatz"');const b=zi>0?html.lastIndexOf('<label',zi):html.lastIndexOf('</details>')+10;if(b<a)return html;
+    let n=0;const body=uIntro(p,secs)+uGroups(secs).map(([g,xs],gi)=>`<details class="ugrp ug2"${gi<3?' open':''}><summary><span>${esc(g)}</span><small>${xs.length} Thema${xs.length>1?'en':''}</small></summary>${xs.map(([s])=>uThema(s,++n)).join('')}</details>`).join('')+uOutro(p,secs);
+    return html.slice(0,a)+body+html.slice(b)}catch(e){console.warn(e);return html}};
+/* Einblend-Animation der Themenkarten */
+let uthIO=null;const uthObs=()=>{if(!('IntersectionObserver' in window)){document.querySelectorAll('[data-uth],.uint,.uout').forEach(e=>e.classList.add('in'));return}
+  uthIO=uthIO||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');uthIO.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('[data-uth]:not(.in),.uint:not(.in),.uout:not(.in)').forEach(e=>uthIO.observe(e))};
+const _renderUQ=render;render=function(){_renderUQ();try{if(S.view==='platz')uthObs()}catch(e){}};
+document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('ug2'))uthObs()},true);
+
+/* ================= Auswertungen seitlich (PC) bzw. per Wischgeste (Handy) ================= */
+let CX_NARROW=false;
+const AWV={kunden:['Auswertung Kunden',()=>kuAusw()],mass:['Auswertung Maßnahmen',()=>maAusw()],fristen:['Auswertung Fristen',()=>frAusw()],zeit:['Auswertung Zeit & Finanzen',()=>vZAusw()]};
+const awMob=()=>window.innerWidth<=860;
+S.aw=S.aw||{};const awIs=()=>!!(AWV[S.view]&&S.aw[S.view]);
+function awEnsure(){let p=$('#awp');if(!p&&document.body&&document.body.appendChild){p=document.createElement('aside');p.id='awp';p.className='awp';p.setAttribute('aria-label','Auswertung');document.body.appendChild(p);
+  const t=document.createElement('button');t.id='awtab';t.className='awtab';t.setAttribute('data-act','aw-tog');t.setAttribute('aria-label','Auswertung ein- oder ausblenden');document.body.appendChild(t)}return p}
+function awPaint(){const p=awEnsure();if(!p)return;const t=$('#awtab');const v=AWV[S.view];
+  document.body.classList.toggle('awv',!!v);
+  if(!v){p.classList.remove('on');document.body.classList.remove('awon');if(t)t.hidden=true;return}
+  if(S.aw[S.view]===undefined)S.aw[S.view]=!awMob()&&window.innerWidth>=1440;
+  const on=S.aw[S.view];if(t){t.hidden=false;t.innerHTML=`${ic('chart')}<span>${on?'Auswertung schließen':'Auswertung'}</span>`;t.classList.toggle('on',on)}
+  document.body.classList.toggle('awon',on);p.classList.toggle('on',on);
+  if(!on){p.innerHTML='';return}
+  CX_NARROW=true;let inner='';try{inner=v[1]()||'<p class="cx-none">Noch keine Daten für eine Auswertung.</p>'}catch(e){console.warn(e);inner='<p class="cx-none">Auswertung nicht verfügbar.</p>'}CX_NARROW=false;
+  const sc=p.querySelector('.awp-b')?.scrollTop||0;
+  p.innerHTML=`<header class="awp-h">${ic('chart')}<b>${esc(v[0])}</b><button class="ib" data-act="aw-tog" aria-label="Auswertung schließen">${ic('x')}</button></header><div class="awp-b">${awMob()?'<p class="awp-sw">→ nach rechts wischen: zurück zur Liste · ← nach links: nächste Seite</p>':''}${inner}</div>`;
+  const b=p.querySelector('.awp-b');if(b)b.scrollTop=sc}
+const _renderAW=render;render=function(){_renderAW();try{awPaint()}catch(e){console.warn(e)}};
+A['aw-tog']=()=>{if(!AWV[S.view])return;S.aw[S.view]=!S.aw[S.view];awPaint();if(S.aw[S.view]&&awMob())buzz(6)};
+const awOpen=v=>{S.aw[S.view]=v;awPaint();swFeedback&&swFeedback(v?1:-1,v?AWV[S.view][0]:'Liste')};
+/* Wischgesten: in der Liste nach links wischen öffnet die Auswertung, in der Auswertung nach rechts zurück */
+const _swDoAW=swDo;swDo=function(dir){if(awMob()&&AWV[S.view]){if(!S.aw[S.view]&&dir>0){awOpen(true);return true}if(S.aw[S.view]){if(dir<0){awOpen(false);return true}S.aw[S.view]=false;awPaint()}}return _swDoAW(dir)};
+/* Touch im Panel: horizontales Wischen wie auf der Seite behandeln */
+(()=>{let s=null;document.addEventListener('touchstart',e=>{const p=e.target.closest&&e.target.closest('#awp');if(!p||e.touches.length!==1){s=null;return}if(e.target.closest('input,select,textarea,.cx-chips,.seg')){s=null;return}s={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now()}},{passive:true});
+  document.addEventListener('touchend',e=>{if(!s)return;const c=e.changedTouches[0];const dx=c.clientX-s.x,dy=c.clientY-s.y,dt=Date.now()-s.t;s=null;if(Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx)*.6||dt>900)return;swDo(dx<0?1:-1)},{passive:true})})();
+window.addEventListener('resize',()=>{clearTimeout(window._awR);window._awR=setTimeout(()=>{try{awPaint()}catch(e){}},200)});
+
+/* ================= Rechner: Richtwerte je Kategorie ================= */
+/* Lärm: [Bezeichnung, LAeq Mittelwert dB(A), Bereich, Quelle] – Quellen: AUVA Report 85 (Zimmerei/Tischlerei), AUVA Report 83 (Kfz-Werkstätten), WKO-Folder Lärm, BG ETEM Anhaltswerte */
+const RW_SRC={a85:'AUVA Report 85 – Zimmereien und Tischlereien (Mittelwert, 5.–95. Perzentil)',a83:'AUVA Report 83 – Kfz-Werkstätten (Mittelwert, 5.–95. Perzentil)',wko:'WKO-Folder „Lärm“ (Beispiele für Lärmbelastungen)',bg:'BG ETEM – Anhaltswerte für Schalldruckpegel'};
+const RW_LAERM=[
+ ['Holzbearbeitung',[['Formatkreissäge',94.7,'86,5–99,0','a85'],['Plattensäge',95.3,'83,7–99,7','a85'],['Tischkreissäge',92.5,'85–100','wko'],['Kappsäge',97.2,'87,6–101,2','a85'],['Handkreissäge',98.2,'87,2–104,6','a85'],['Bandsäge',88.8,'80,2–94,1','a85'],['Dickenhobel',95.2,'85,1–99,7','a85'],['Abrichte',95.4,'87,7–99,5','a85'],['Handhobelmaschine',96.9,'89,0–102,2','a85'],['Tischfräse',93.2,'82,2–98,0','a85'],['Handoberfräse',92.3,'85,8–96,4','a85'],['Stichsäge',92.6,'88,5–96,7','a85'],['Exzenterschleifer',84.7,'78,8–89,3','a85'],['Kantenanleimmaschine',86.9,'80,3–89,0','a85'],['CNC-Bearbeitungszentrum',84.7,'78,0–88,9','a85'],['Ständerbohrmaschine',81.6,'70,3–85,5','a85'],['Druckluftnagler',99.9,'93,0–103,8','a85'],['Motorkettensäge (Benzin)',101.9,'95,0–104,8','a85'],['Motorkettensäge (elektrisch)',96.6,'89,7–101,7','a85'],['Gattersäge',92.5,'90–95','wko'],['Lackieren (Tischlerei)',80.1,'70,2–85,6','a85'],['Hallenpegel Tischlerei',70.7,'54,7–76,0','a85']]],
+ ['Metall und Kfz',[['Winkelschleifer',96.6,'91–100','a83'],['Druckluftschlagschrauber',95.9,'89–100','a83'],['Druckluftratsche',94.5,'86–100','a83'],['Druckluftpistole (Abblasen)',96.8,'86–102','a83'],['Druckluftsäge',101.5,'90–107','a83'],['Druckluftmeißel',106.9,'94–111','a83'],['Druckluftbohrmaschine',93.0,'82–100','a83'],['Richtarbeiten',97.4,'89–102','a83'],['Schutzgasschweißen',87.8,'80–94','a83'],['Poliermaschine',83.7,'74–89','a83'],['Hochdruckreiniger',85.7,'80–89','a83'],['Industriestaubsauger',82.9,'73–88','a83'],['Stanze',92.5,'85–100','wko'],['Drehmaschine',80,'75–85','wko'],['Hallenpegel Kfz-Werkstatt',70.9,'55–81','a83']]],
+ ['Fahrzeuge und Umgebung',[['Schwerer Lkw (5 m Entfernung)',90,'Anhaltswert','bg'],['Dieselstapler (Fahrerplatz)',82.5,'73,8–86,3','a85'],['Drucklufthammer (2 m Entfernung)',100,'Anhaltswert','bg'],['Straßenverkehrslärm',80,'Anhaltswert','bg'],['Staubsauger (Haushalt)',70,'Anhaltswert','bg'],['Gesprächsrunde',60,'Anhaltswert','bg']]]];
+function rwLaerm(){const q=(S.rwq||'').toLowerCase();const lv=v=>v>=85?'bad':v>=80?'warn':'ok';
+  const grp=RW_LAERM.map(([g,xs])=>{const ys=xs.filter(x=>!q||x[0].toLowerCase().includes(q));return ys.length?`<h4 class="rw-g">${esc(g)}</h4>${ys.map(([n,v,r,s])=>`<div class="rw-r"><span class="rw-n"><b>${esc(n)}</b><small>${esc(r)} dB(A) · ${esc(RW_SRC[s].split(' – ')[0].split(' (')[0])}</small></span><span class="rw-v ${lv(v)}">${fN(v,v%1?1:0)} dB(A)</span><i class="rw-bar"><b class="${lv(v)}" style="width:${Math.max(4,Math.min(100,(v-55)/55*100)).toFixed(0)}%"></b></i><button class="btn sm" data-act="rw-add" data-n="${esc(n)}" data-v="${v}">${ic('plus')} Übernehmen</button></div>`).join('')}`:''}).join('');
+  return `<section class="card rw"><header><div><h2>${ic('chart')} Richtwerte: typische Schallpegel</h2><small>Mittelwerte aus Messreihen – zur Abschätzung. Für die Evaluierung Herstellerangaben oder eigene Messungen verwenden.</small></div></header>
+   <input class="search" type="search" placeholder="Maschine oder Tätigkeit suchen, z. B. Kappsäge, Lkw" data-rwq value="${esc(S.rwq||'')}" aria-label="Richtwerte durchsuchen">
+   <div class="rw-leg"><span class="ok">unter 80 dB(A)</span><span class="warn">ab 80 dB(A) – Auslösewert</span><span class="bad">ab 85 dB(A) – Expositionsgrenzwert</span></div>
+   <div id="rw-list">${grp||'<p class="mut">Kein Treffer.</p>'}</div>
+   <p class="mut rw-src">„Übernehmen“ fügt den Wert als Zeile in den Rechner ein – Dauer ergänzen. Quellen: ${Object.values(RW_SRC).map(esc).join(' · ')}.</p></section>`}
+function rwLicht(){const cur=+(S.calcIn.licht?.a||0);
+  return `<section class="card rw"><header><div><h2>${ic('chart')} Richtwerte: Beleuchtungsstärke</h2><small>Wartungswerte nach ÖNORM EN 12464-1 (gerundet) – Antippen wählt den Bereich im Rechner.</small></div></header>
+   <div class="rw-lux">${LUX.map((x,i)=>`<button class="rw-l ${i===cur?'on':''}" data-act="rw-lux" data-i="${i}"><span>${esc(x[0])}</span><b>${x[1]} lx</b><i style="width:${Math.min(100,x[1]/10).toFixed(0)}%"></i></button>`).join('')}</div></section>`}
+function rwVib(){return `<section class="card rw"><header><div><h2>${ic('chart')} Richtwerte: Vibrationen</h2><small>Grenzwerte nach VOLV – Schwingungswerte aus der Betriebsanleitung des Geräts bzw. Fahrzeugs verwenden.</small></div></header>
+   <div class="rw-lim"><div><b>Hand-Arm-Vibrationen</b><span>Auslösewert A(8) <em class="warn">2,5 m/s²</em></span><span>Expositionsgrenzwert A(8) <em class="bad">5 m/s²</em></span></div><div><b>Ganzkörper-Vibrationen</b><span>Auslösewert A(8) <em class="warn">0,5 m/s²</em></span><span>Expositionsgrenzwert A(8) <em class="bad">1,15 m/s²</em></span></div></div>
+   <p class="mut rw-src">Typisch kritisch sind z. B. Kettensägen, Presslufthämmer, Schleifer, Bagger, Radlader und schwere Lkw im Gelände (AUVA-Evaluierungshilfe „Vibrationen“). Liegt der Herstellerwert über 2,5 m/s², ist die Exposition genauer zu beurteilen.</p></section>`}
+const RW={laerm:rwLaerm,licht:rwLicht,vib:rwVib};
+const _vRechRW=vRechner;vRechner=function(){const h=_vRechRW();const id=S.rech in RECH?S.rech:'praev';const f=RW[id];if(!f)return h;const m='<style>@media(max-width:860px){#rgrid';const i=h.indexOf(m);const c=`<div class="rw-wrap">${f()}</div>`;return i>0?h.slice(0,i)+c+h.slice(i):h+c};
+A['rw-add']=d=>{const v=S.calcIn.laerm=S.calcIn.laerm||{};v.rows=v.rows||[];let r=v.rows.find(x=>!num(x.L)&&!num(x.T));if(!r){r={};v.rows.push(r)}r.L=String(d.v).replace('.',',');r.n=d.n;softRender();toast(d.n+' übernommen – bitte die Dauer in Stunden ergänzen.');setTimeout(()=>{const i=v.rows.indexOf(r);const el=$(`[data-cr="${i}|T"]`);if(el){el.focus();el.scrollIntoView({block:'center',behavior:'smooth'})}},120)};
+A['rw-lux']=d=>{const v=S.calcIn.licht=S.calcIn.licht||{};v.a=String(d.i);softRender();setTimeout(()=>$('#r-calc')?.scrollIntoView({block:'center',behavior:'smooth'}),80)};
+document.addEventListener('input',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.rwq!=null){S.rwq=t.value;const l=$('#rw-list');if(l){const d=document.createElement('div');d.innerHTML=rwLaerm();const n=d.querySelector('#rw-list');if(n)l.innerHTML=n.innerHTML}e.stopImmediatePropagation()}},true);
+
+/* ================= Hilfe: zusätzliche Anleitungen ================= */
+const goEG=g=>()=>{S._eg={[g]:true};go('einst');setTimeout(()=>$('#eg-'+g)?.scrollIntoView({block:'start',behavior:'smooth'}),150)};
+HELP.push(
+ {id:'sync',t:'Synchronisieren: OneDrive, Google Drive & Co.',i:'share',d:'Gleicher Datenstand auf PC, Laptop, Tablet und Handy – über deinen eigenen Cloud-Speicher.',s:[
+  ['Wozu synchronisieren?','SAFI speichert deine Daten im Browser des jeweiligen Geräts. Mit einer Sync-Datei in deinem OneDrive- oder Google-Drive-Speicher arbeiten alle Geräte mit demselben Stand. Die Daten liegen nur in deinem eigenen Cloud-Speicher.'],
+  ['Zur Synchronisierung','Einstellungen → Gruppe „Daten, Sync und Export“ → Karte „Synchronisieren über OneDrive oder Google Drive“.',goEG('daten'),'Synchronisierung öffnen'],
+  ['PC oder Mac: Sync-Datei anlegen','„Sync-Datei anlegen“ wählen und als Speicherort den OneDrive-Ordner bzw. den Ordner von „Google Drive für den Desktop“ angeben. Ab jetzt speichert SAFI jede Änderung automatisch dort und übernimmt neuere Stände anderer Geräte. Das funktioniert in Chrome und Edge am Computer.'],
+  ['Zweiten Computer verbinden','Am anderen Computer „Vorhandene verbinden“ wählen und dieselbe Datei SAFI-Sync.json im Cloud-Ordner auswählen. Neuere Einträge werden zusammengeführt.'],
+  ['Nach einem Neustart','Der Browser fragt nach einem Neustart einmal nach der Erlaubnis für die Sync-Datei. In der Übersicht erscheint dann ein Hinweis – „Fortsetzen“ antippen.'],
+  ['Handy und Tablet','„In Cloud speichern“ öffnet das Teilen-Menü: OneDrive oder Google Drive wählen und speichern. Am anderen Gerät „Aus Cloud laden“ tippen und die Datei im Drive auswählen. So überträgst du den Stand in beide Richtungen.'],
+  ['Andere Cloud-Dienste','Am Computer funktioniert es mit jedem Dienst, der einen Ordner synchronisiert – z. B. Dropbox, iCloud Drive oder Nextcloud. Am Handy über das Teilen-Menü der jeweiligen App.'],
+  ['Gut zu wissen','Fotos und Unterschriften im Bildspeicher der Claude-Version werden nicht mitsynchronisiert. Vor der ersten Synchronisierung eine Datensicherung herunterladen. Nicht auf zwei Geräten gleichzeitig denselben Eintrag bearbeiten.']]},
+ {id:'export',t:'Export, ZIP und Datensicherung',i:'down',d:'Unterlagen als ZIP mit Ordnerstruktur, Datensicherung und Zurücksetzen.',s:[
+  ['ZIP-Export','Einstellungen → „Daten, Sync und Export“ → „Unterlagen exportieren (ZIP)“: einen Kunden oder alle Kunden wählen. Die ZIP-Datei enthält PDFs, CSV-Listen und Pläne in Ordnern je Bereich.',goEG('daten'),'Zum Export'],
+  ['Beim Kunden','Unter Kunde → Dokumente: „Alle Unterlagen als ZIP“ lädt nur die Unterlagen dieses Kunden.'],
+  ['Datensicherung','„Datensicherung herunterladen“ speichert alle Daten in einer Datei. Regelmäßig machen – SAFI erinnert dich. Am besten zusätzlich in OneDrive oder Google Drive ablegen.'],
+  ['Datensicherung einspielen','Auf einem neuen Gerät „Datensicherung einspielen“ wählen und die Datei hochladen.'],
+  ['Werkseinstellungen','Setzt eigene Daten zurück. Der Datenstamm und dein Web3Forms-Schlüssel bleiben erhalten. Vorher unbedingt eine Datensicherung machen.']]},
+ {id:'ausw',t:'Auswertungen und Diagramme',i:'chart',d:'Diagramme zu Kunden, Fristen, Maßnahmen sowie Zeit und Finanzen.',s:[
+  ['Am PC','Auf den Seiten Kunden, Maßnahmen, Fristen sowie Zeit & Finanzen blendet der Button „Auswertung“ am rechten Rand die Diagramme seitlich neben der Liste ein.',()=>go('mass'),'Maßnahmen öffnen'],
+  ['Am Handy','Auf diesen Seiten nach links wischen – die Auswertung schiebt sich von rechts herein. Nach rechts wischen führt zurück zur Liste, nochmals nach links zur nächsten Seite.'],
+  ['Zeit & Finanzen filtern','In der Auswertung Zeitraum, Kunden und Tätigkeiten wählen – mehrere gleichzeitig möglich. Stunden, Umsatz, Ausgaben, Ergebnis und Präventionszeit passen sich sofort an.',()=>go('zeit'),'Zeit & Finanzen öffnen'],
+  ['Details öffnen','Balken mit Kundennamen antippen öffnet den jeweiligen Kunden.']]},
+ {id:'portal',t:'Kundenportal',i:'users',d:'Kund:innen sehen Maßnahmen, Risiken, Unterweisungen und geben Rückmeldung.',s:[
+  ['Portal einrichten','Beim Kunden → Kundenportal: 4-stelligen Kundencode, Link und QR-Code. Optional mit Code schützen.',()=>goK('portal'),'Kundenportal öffnen'],
+  ['Was der Kunde sieht','Maßnahmen für das eigene Team, Risikobewertung, gefährlichste Tätigkeiten, Unterweisungen, Prüfmatrix, Arbeitsstoffe und Unfälle – jeder Bereich als PDF.'],
+  ['Neuen Link senden','Die Daten stecken im Link. Nach Änderungen einen neuen Link bzw. QR-Code schicken.'],
+  ['Rückmeldungen','Mit Web3Forms-Schlüssel kommen Rückmeldungen per E-Mail. In SAFI über „Rückmeldung importieren“ übernehmen – erledigte Maßnahmen werden abgehakt.']]},
+ {id:'install',t:'App installieren',i:'phone',d:'SAFI als App auf Handy, Tablet und PC.',s:[
+  ['Android','Die Web-Adresse in Chrome öffnen → Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“.',goEG('app'),'Zu „App und Geräte“'],
+  ['iPhone und iPad','In Safari öffnen → Teilen-Symbol → „Zum Home-Bildschirm“.'],
+  ['PC und Mac','In Chrome oder Edge das Installieren-Symbol in der Adressleiste anklicken.'],
+  ['Neues App-Symbol','Nach einem Logo-Update das alte Symbol löschen und die App erneut hinzufügen.']]},
+ {id:'recht',t:'Rechner, Richtwerte und Rechtsgrundlagen',i:'calc',d:'Berechnungen mit typischen Werten und Links zu Gesetzen und Verordnungen.',s:[
+  ['Rechner öffnen','Über „Mehr“ bzw. das Menü „Rechner“ – z. B. Präventionszeit, Lärm, Vibrationen, Beleuchtung.',()=>go('rechner'),'Rechner öffnen'],
+  ['Richtwerte übernehmen','Beim Lärm-Rechner zeigt die Liste typische Schallpegel von Maschinen und Fahrzeugen. „Übernehmen“ setzt den Wert als Zeile ein – Dauer ergänzen. Bei der Beleuchtung wählt ein Antippen den Bereich.'],
+  ['Rechtsgrundlagen','Stammdaten → „Rechtsgrundlagen“: ASchG und Verordnungen mit Links ins RIS (geltende Fassung).',()=>{go('stamm');S.tab.stamm='recht';render()},'Rechtsgrundlagen öffnen']]});
+/* Unterweisung: Wissenstest und Unterschriften ergänzen */
+try{const u=HELP.find(h=>h.id==='uw');if(u){u.s.push(['Wissenstest','„Wissenstest + Unterschrift“ fragt gezielt die festgelegten Schutzmaßnahmen und die Gefahren am Arbeitsplatz ab – mit Erklärung nach jeder Antwort. Ab 75 % richtig gilt der Test als bestanden.']);
+  u.s.push(['Unterschriftenfelder','Die Anzahl der Felder richtet sich nach den Beschäftigten des Arbeitsplatzes bzw. Kunden. Offene Felder antippen, um weitere Personen unterschreiben zu lassen.'])}
+  const d=HELP.find(h=>h.id==='daten');if(d){const x=d.s.find(s=>s[0]==='Als App am Handy');if(x)x[1]='Android: in Chrome → ⋮ → „App installieren“. iPhone: in Safari → Teilen → „Zum Home-Bildschirm“.'}}catch(e){}
 
 /* ================= Copyright und Entwickler ================= */
 const COPY_Y=Math.max(2026,new Date().getFullYear());
