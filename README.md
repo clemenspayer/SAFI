@@ -90,6 +90,7 @@ Zum Ausprobieren gibt es einen **Beispielbetrieb**. Unter *Neuer Kunde → Testk
 - Jahresbericht und Tätigkeitsnachweis Präventivdienst
 
 ### Komfort
+- Einführungsvideo mit 15 Kapiteln (ca. 8 Minuten) unter Hilfe
 - Hell- und Dunkelmodus, kompakte Ansicht, Barrierefreiheit
 - Globale Suche, Kurzbefehle, Hilfe mit Schritt-für-Schritt-Tutorials
 - Fristenkalender mit Erinnerungen und Wochenüberblick
@@ -136,5 +137,9 @@ ASchG (insbesondere §§ 4, 14, 15, 33–35, 82a, 88), AStV (§§ 23–28, 33–
 - Grenzwerte und Rechtsstand bitte regelmäßig prüfen (RIS, AUVA, Arbeitsinspektion).
 
 ---
+
+## Copyright und Lizenz
+
+© 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer. Alle Rechte vorbehalten.
 
 <p align="center"><img src="docs/safi-icon.png" alt="" width="64"><br><b>SAFI</b> · Sicher arbeiten. Made in Austria.</p>
