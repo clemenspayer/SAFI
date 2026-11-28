@@ -356,6 +356,13 @@ table thead th{position:sticky;top:0;background:var(--sf);z-index:1;font-size:.7
 @keyframes shim{to{background-position:-200% 0}}.skel{border-radius:16px;background:linear-gradient(90deg,var(--sf2) 25%,var(--sf) 50%,var(--sf2) 75%);background-size:200% 100%;animation:shim 1.2s linear infinite}
 @media(max-width:860px){.actbar{left:10px;right:10px;bottom:calc(84px + env(safe-area-inset-bottom));border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 20px rgba(10,20,40,.12);gap:10px}.actbar .btn{flex:0 1 auto;min-width:120px;justify-content:center}
  .bnav{justify-content:space-between}.bnav .nav{flex:1 1 0;position:relative}.bnav .bplus{margin-left:6px;margin-right:6px}.hero-a.hide-m{display:none}.hero{text-align:center}.hero-l button{text-align:left}.hero-r{justify-content:center}main{padding-bottom:170px}}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.hcard{display:flex;gap:14px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--sf);border-radius:var(--rad);padding:16px;cursor:pointer;color:inherit;font:inherit;box-shadow:var(--sh)}.hcard:hover{border-color:var(--pri)}
+.hic{width:44px;height:44px;border-radius:14px;background:var(--pri2);color:var(--pri);display:grid;place-items:center;flex:none}.hic svg{width:22px;height:22px}.hcard b{display:block;font-size:1rem}.hcard small{display:block;color:var(--mut);margin-top:2px}.hcard em{display:block;font-style:normal;font-size:.78rem;color:var(--pri);margin-top:6px;font-weight:600}
+.hbar{height:6px;border-radius:3px;background:var(--sf2);margin-top:8px;overflow:hidden}.hbar i{display:block;height:100%;background:var(--acc);transition:width .3s}
+.tutpill{position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:82;display:flex;align-items:center;gap:4px;background:var(--pri);color:#fff;border-radius:999px;padding:4px 6px 4px 4px;box-shadow:0 10px 30px rgba(10,20,40,.3);max-width:94vw;animation:toastin .25s both}.tutpill button{border:0;background:none;color:inherit;font:600 .86rem var(--fb);cursor:pointer;display:flex;gap:8px;align-items:center;padding:6px 10px;white-space:nowrap;min-width:0}.tutpill button span{overflow:hidden;text-overflow:ellipsis}.tutpill svg{flex:none}.tutpill .x{font-size:1.1rem;opacity:.8}
+@media(max-width:860px){.btn{white-space:normal;max-width:100%;text-align:center}.tabs{flex-wrap:wrap;border-bottom:0;gap:6px;overflow:visible}.tabs .tab{border:1px solid var(--line);border-radius:999px;padding:7px 14px;margin:0}.tabs .tab[aria-selected="true"]{background:var(--pri);color:#fff;border-color:var(--pri)}.tabs .tab[aria-selected="true"]::after{display:none}
+ .toast,.snack{top:calc(12px + env(safe-area-inset-top))!important;bottom:auto!important;height:auto;max-height:40vh}}
+main{padding-bottom:110px}
 /* Animationen */
 @keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes ovin{from{opacity:0}to{opacity:1}}@keyframes modin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}@keyframes sheetin{from{transform:translateY(100%)}to{transform:none}}
@@ -896,7 +903,7 @@ function shell(){
   $('#side').innerHTML=`<div class="brand">${brandSvg()}<span><span class="safi">SAF<i>I</i></span><small class="motto">Sicher arbeiten. Made in Austria.</small></span></div>`+NAV.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+
     `<div class="sync"><span class="dot ${Store.mode==='cloud'?'':'off'}"></span>${Store.mode==='cloud'?'Synchronisiert über dein Claude-Konto':'Lokaler Modus – nur auf diesem Gerät'}</div>`;
   const mob=[['dash','Übersicht','home'],['kunden','Kunden','users'],['mass','Maßnahmen','list']];
-  $('#bnav').innerHTML=mob.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+`<button class="nav" data-act="more" ${['fristen','zeit','stamm','einst','rechner','trash'].includes(cur)?'aria-current="page"':''}>${ic('more')}${nLate?`<span class="badge">${nLate}</span>`:''}<span>Mehr</span></button>`;
+  $('#bnav').innerHTML=mob.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+`<button class="nav" data-act="more" ${['fristen','zeit','stamm','einst','rechner','trash','hilfe'].includes(cur)?'aria-current="page"':''}>${ic('more')}${nLate?`<span class="badge">${nLate}</span>`:''}<span>Mehr</span></button>`;
 }
 const brandSvg=(s=36)=>`<svg width="${s}" height="${s}" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="120" fill="#12355B"/><g transform="translate(116 96)"><path d="M140 0 280 48v118c0 92-62 148-140 184C62 314 0 258 0 166V48z" fill="#E4002B"/><path d="M0 120h280v96H0z" fill="#fff"/><path d="M140 0 280 48v118c0 92-62 148-140 184C62 314 0 258 0 166V48z" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/><path d="M78 172l42 42 84-90" fill="none" stroke="#12355B" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
 function prefs(){let p={};try{p=JSON.parse(localStorage.getItem('sfk-prefs')||'{}')}catch(e){}const r=document.documentElement;
@@ -906,7 +913,7 @@ function setPref(k,v){const p=prefs();p[k]=v;try{localStorage.setItem('sfk-prefs
 let rPend=false;
 function render(){
   if(!S.ready)return;const m=$('#main');const v=S.view;
-  const V={dash:vDash,kunden:vKunden,kunde:vKunde,platz:vPlatz,doc:vDoc,fristen:vFristen,mass:vMass,zeit:vZeit,rechner:vRechner,stamm:vStamm,einst:vEinst,kmode:vKmode,termin:vTermin,suche:vSuche,wiz:vWiz,trash:vTrash}[v]||vDash;
+  const V={dash:vDash,kunden:vKunden,kunde:vKunde,platz:vPlatz,doc:vDoc,fristen:vFristen,mass:vMass,zeit:vZeit,rechner:vRechner,stamm:vStamm,einst:vEinst,hilfe:vHilfe,kmode:vKmode,termin:vTermin,suche:vSuche,wiz:vWiz,trash:vTrash}[v]||vDash;
   try{m.innerHTML=gsBar()+V()}catch(e){console.error(e);m.innerHTML=`<div class="note bad">Diese Ansicht konnte nicht angezeigt werden (${esc(e.message)}).</div><p><button class="btn" data-act="go" data-v="dash">Zur Übersicht</button></p>`}
   shell();m.querySelectorAll('.mrow textarea,textarea.auto').forEach(fit);
   $('#fab').style.display=v==='kmode'?'none':'';
@@ -1046,7 +1053,7 @@ function pBesch(p){return `<section class="card"><div class="form">${fld('Bezeic
   ${fld('Evaluiert am','data-pf="evDat"',p.evDat,'date')}${fld('Evaluiert von','data-pf="evVon"',p.evVon)}${fld('Beteiligte (Arbeitsmedizin, SVP, Führungskraft …)','data-pf="beteiligt"',p.beteiligt,'text','full')}${fld('Notizen','data-pf="notiz"',p.notiz,'textarea','full')}</div></section>`}
 function pAusw(p){return `${note('Wähle aus dem Datenstamm, was an diesem Arbeitsplatz vorkommt. Daraus entsteht die Gefährdungsbeurteilung mit Maßnahmen nach dem STOP-Prinzip.','','M001')}
   <div class="acts" style="margin:14px 0"><input class="search" style="flex:1;min-width:220px" type="search" placeholder="Im Datenstamm suchen" data-q="ausw" value="${esc(S.q.ausw||'')}" aria-label="Datenstamm durchsuchen">${S.ki?B('ki-ausw','KI-Auswahlvorschlag',{c:'ki',i:'brain'})+B('sdb-imp','SDB importieren',{c:'ki',i:'camera',d:`data-pid="${p.id}" data-kid="${p.kundeId}"`}):''}</div>
-  <div id="r-ausw">${rAusw(p)}</div><div class="acts hide-m" style="margin-top:16px">${B('gen','Gefährdungsbeurteilung erstellen bzw. aktualisieren',{c:'pri',i:'check'})}</div>`}
+  <div id="r-ausw">${rAusw(p)}</div>`}
 function rAusw(p){
   const q=(S.q.ausw||'').toLowerCase();const m=o=>!q||JSON.stringify([o.n,o.k,o.cas,o.h]).toLowerCase().includes(q);
   const chips=(t,ids,by)=>ids.map(id=>{const o=by(id);return o?`<span class="sel-chip">${esc(o.n)}<button data-act="unsel" data-t="${t}" data-id="${esc(id)}" aria-label="${esc(o.n)} entfernen">×</button></span>`:''}).join('');
@@ -1695,7 +1702,7 @@ function csvPruef(k){save(fname(k,'Pruefverzeichnis','csv'),csv([['Prüfgegensta
 function csvStoff(k){const inf=k.stoffInfo||{};save(fname(k,'Arbeitsstoffverzeichnis','csv'),csv([['Arbeitsstoff','CAS','Signalwort','Piktogramme','H-Sätze','Arbeitsplätze','Menge','Lagerort','SDB-Stand'],...stoffVerz(k.id).map(({s,pl})=>[s.n,s.cas,s.sw,(s.ghs||[]).join(' '),(s.h||[]).join(' '),pl.join(', '),inf[s.id]?.menge,inf[s.id]?.ort,fmtD(inf[s.id]?.sdb)])]))}
 
 /* ================= Navigation ================= */
-const HASHV=['dash','kunden','fristen','mass','zeit','rechner','stamm','einst','suche','trash'];
+const HASHV=['dash','kunden','fristen','mass','zeit','rechner','stamm','einst','suche','trash','hilfe'];
 function go(v){S.view=v;if(HASHV.includes(v))try{history.replaceState(null,'',v==='dash'?location.pathname+location.search:'#'+v)}catch(e){}closeModal();render();window.scrollTo(0,0);$('#main').focus({preventScroll:true})}
 function openKunde(id,t){S.kid=id;S.tab.kunde=t||'ueb';go('kunde')}
 function openPlatz(id,t,h){const p=getP(id);if(!p)return;S.kid=p.kundeId;S.pid=id;S.tab.platz=t||(p.hz.length?'beurt':'besch');S.open=new Set(h?[h]:[]);go('platz');if(h)setTimeout(()=>document.getElementById('hz-'+h)?.scrollIntoView({block:'start'}),60)}
@@ -3857,6 +3864,98 @@ function runStartAction(){try{const a=new URLSearchParams(location.search).get('
 /* --- Hooks --- */
 const _renderF=render;render=function(){_renderF();try{if(S.view==='mass'&&!$('#main [data-act="voice-open"]')){const bar=$('#main .mbar');if(bar)bar.insertAdjacentHTML('beforeend',B('voice-open','Per Sprache abhaken',{c:'sm',i:'brain'}))}}catch(e){}};
 Object.assign(A,{'voice-open':()=>voiceModal(),'voice-go':()=>voiceGo(),'voice-set':d=>{const r=S._vc&&S._vc.rows[+d.i];if(!r)return;if(S._vc.st==='erledigt'&&r.m.st!=='erledigt')r.m.erledigt=today();r.m.st=S._vc.st;r.save();closeModal();render();buzz(20);toast('Maßnahme aktualisiert: '+(r.m.t||'').slice(0,50));if(S._vc.st==='erledigt')checkCelebrate(r.kid)}});
+
+/* ================= Hilfe: Schritt-für-Schritt-Anleitungen ================= */
+const ICONS_HELP='<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6"/><circle cx="12" cy="17" r=".8" fill="currentColor"/>';
+const icHelp=(a='')=>`<svg viewBox="0 0 24 24" ${a||'width="20" height="20"'} fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS_HELP}</svg>`;
+const firstK=()=>S.kunden.find(k=>!k.deleted)?.id;
+const goK=t=>{const k=ctxKid()||firstK();if(!k){toast('Lege zuerst einen Kunden an.');return}openKunde(k,t)};
+const goP=t=>{const k=ctxKid()||firstK();const p=k&&plaetzeOf(k)[0];if(!p){toast('Lege zuerst einen Arbeitsplatz an.');goK('ap');return}S.pid=p.id;S.tab.platz=t;go('platz')};
+const HELP=[
+ {id:'start',t:'Erste Schritte',i:'gear',d:'Profil, Logo und Unterschrift einrichten – erscheinen auf allen Dokumenten.',s:[
+  ['Einstellungen öffnen','Über „Mehr“ bzw. links im Menü „Einstellungen“ öffnen.',()=>go('einst'),'Einstellungen öffnen'],
+  ['Deine Daten eintragen','Name, Firma, Qualifikation, Adresse, Telefon und E-Mail ausfüllen. Diese Angaben stehen in Protokollen, Honorarnoten und im Kundenportal.'],
+  ['Logo und Unterschrift','Logo hochladen und deine Unterschrift einmal zeichnen – SAFI setzt beides automatisch in PDFs ein.'],
+  ['Stundensatz und Steuer','Stundensatz, Kilometergeld, Kleinunternehmerregelung und Zahlungsziel einstellen – für die automatische Honorarnote.'],
+  ['Web3Forms-Schlüssel (optional)','Damit Rückmeldungen aus Kundenportal und Unterweisung per Link automatisch per E-Mail zu dir kommen. Kostenlos auf web3forms.com mit deiner E-Mail-Adresse anfordern und in den Einstellungen eintragen.'],
+  ['Beispielbetrieb ausprobieren','Mit „Beispielbetrieb laden“ (Übersicht, solange keine Kunden da sind) kannst du alles gefahrlos testen. Testkunden lassen sich später mit einem Klick entfernen.']]},
+ {id:'kunde',t:'Kunden erfassen',i:'users',d:'Neuen Betrieb mit dem geführten Assistenten anlegen.',s:[
+  ['Neuen Kunden starten','Rotes Plus → „Neuer Kunde“ (oder unter Kunden). Wähle „Assistent“ für die geführte Erfassung.',()=>A['kunde-neu'](),'Neuen Kunden anlegen'],
+  ['Stammdaten Schritt für Schritt','Name, Adresse, Branche, Beschäftigtenzahl, Ansprechperson und E-Mail eingeben. Die Branche entscheidet, welche Arbeitsplätze und Gefährdungen vorgeschlagen werden.'],
+  ['Branche automatisch umsetzen','Am Ende legt SAFI passende Arbeitsplätze an, berechnet die Präventionszeit und plant die ersten Termine.'],
+  ['Verantwortliche erfassen','Kunde → Stammdaten → „Verantwortliche und Arbeitsplatzverantwortliche“: Personen mit Foto, Kontakt und zuständigen Arbeitsplätzen.',()=>goK('daten'),'Stammdaten öffnen'],
+  ['Pflichten-Check ansehen','In der Kundenübersicht zeigt der Pflichten-Check, was laut Beschäftigtenzahl noch fehlt (SVP, Ersthelfer, ASA …).',()=>goK('ueb'),'Kundenübersicht öffnen']]},
+ {id:'eval',t:'Evaluierung durchführen',i:'shield',d:'Von der Auswahl der Gefahren bis zum fertigen SiGe-Dokument.',s:[
+  ['Arbeitsplatz anlegen','Kunde → Arbeitsplätze → „Arbeitsplatz“ oder eine Branchenvorlage wählen.',()=>goK('ap'),'Arbeitsplätze öffnen'],
+  ['1 Beschreibung','Bezeichnung, Tätigkeiten, Anzahl Beschäftigte und besonders schutzbedürftige Gruppen angeben. Arbeitsplatzverantwortliche zuordnen.',()=>goP('besch'),'Beschreibung öffnen'],
+  ['2 Auswahl','Arbeitsmittel, Arbeitsstoffe und Gefahren aus dem Datenstamm anhaken – oder das Sicherheitsdatenblatt fotografieren.',()=>goP('ausw'),'Auswahl öffnen'],
+  ['Gefährdungsbeurteilung erstellen','„Gefährdungsbeurteilung erstellen“ tippen: SAFI erzeugt alle Gefährdungen mit Bewertung nach Wahrscheinlichkeit × Schadensausmaß.'],
+  ['3 Beurteilung und Maßnahmen','Je Gefährdung passende Maßnahmenvorschläge einzeln markieren und „Markierte übernehmen“ – als offen oder bereits vorhanden. Verantwortliche und Fristen setzen.',()=>goP('beurt'),'Beurteilung öffnen'],
+  ['4 Kennzeichnung','Benötigte Sicherheitszeichen werden automatisch vorgeschlagen.',()=>goP('kenn'),'Kennzeichnung öffnen'],
+  ['5 Unterweisung','Inhalte entstehen aus der Beurteilung – präsentieren, unterschreiben lassen oder per Link verschicken.',()=>goP('unterw'),'Unterweisung öffnen'],
+  ['SiGe-Dokument ausgeben','Kunde → Dokumente → „Sicherheits- und Gesundheitsschutzdokument (PDF)“ – mit Deckblatt, Methodik, Gefährdungen, Maßnahmen und Unterschriften.',()=>goK('doku'),'Dokumente öffnen']]},
+ {id:'beg',t:'Begehung durchführen',i:'camera',d:'Vor Ort Mängel mit Foto, Sprache oder Vorlage erfassen.',s:[
+  ['Begehung starten','Rotes Plus → „Begehung mit Fotos“. Datum, Anlass und Teilnehmende sind vorausgefüllt.',()=>A['beg-neu'](),'Begehung starten'],
+  ['Rundgang abhaken','Mit einer Rundgang-Route je Kunde hakst du Bereich für Bereich ab.'],
+  ['Mängel erfassen','„Mangel mit Foto“ – die KI schlägt Feststellung und Maßnahme vor. Oder „Aus Vorlage“ bzw. „Sprachnotiz“ für mehrere Mängel auf einmal.'],
+  ['Risiko und Frist','W × S antippen – die Frist wird nach Risiko automatisch gesetzt, Verantwortliche aus den Stammdaten vorgeschlagen.'],
+  ['Im Plan markieren','Mit „Im Plan markieren“ den Mangel im Raum- oder Brandschutzplan verorten.'],
+  ['Protokoll und Unterschrift','Unterschriften einholen und „Protokoll (PDF)“ bzw. „Word“ erzeugen. Beim nächsten Mal offene Mängel übernehmen und mit Nachher-Foto als erledigt belegen.']]},
+ {id:'mass',t:'Maßnahmen verfolgen',i:'list',d:'Offene Punkte bis zur Umsetzung begleiten.',s:[
+  ['Maßnahmen öffnen','Alle Kunden und Quellen an einem Ort, sortiert nach Fälligkeit und Risiko.',()=>go('mass'),'Maßnahmen öffnen'],
+  ['Liste oder Board','Zwischen Liste und Board wechseln. Am Handy nach rechts wischen = erledigt. Oder „Per Sprache abhaken“.'],
+  ['An Verantwortliche senden','Kunde → Maßnahmen → „An Verantwortliche senden“: jede Person bekommt nur ihre Punkte zum Abhaken und Unterschreiben.'],
+  ['Kundenportal','„Kundenportal teilen“: der Betrieb meldet Erledigtes mit Foto und Unterschrift zurück.'],
+  ['Rückmeldung importieren','Den Importcode aus der E-Mail (oder die Datei) unter „Rückmeldung importieren“ einfügen – Maßnahmen werden erledigt, das Protokoll steht als PDF bereit.',()=>A['rueck-imp']?.(),'Import öffnen'],
+  ['Erinnern und eskalieren','„Nächste Schritte“ schlägt Fristerinnerungen und – nach 30 Tagen – eine Eskalation an die Geschäftsführung vor.']]},
+ {id:'uw',t:'Unterweisung',i:'sign',d:'Präsentieren, unterschreiben lassen oder per Link verschicken.',s:[
+  ['Unterweisung öffnen','Arbeitsplatz → Schritt 5 „Unterweisung“.',()=>goP('unterw'),'Unterweisung öffnen'],
+  ['Präsentieren','Vollbild-Präsentation mit Piktogrammen – ideal am Tablet oder Beamer.'],
+  ['Unterschreiben lassen','„Unterweisung durchführen und unterschreiben lassen“ – Person für Person am Gerät.'],
+  ['Per Link verschicken','Beschäftigte lesen am eigenen Handy, machen den Wissenstest und unterschreiben. Bestätigungen importierst du wie Rückmeldungen.'],
+  ['Nachweise','Bestätigung als PDF je Person, Unterweisungsnachweise unter Dokumente, fällige Wiederholungen in „Nächste Schritte“.']]},
+ {id:'stoffe',t:'Arbeitsstoffe und Sicherheitsdatenblätter',i:'flask',d:'SDB fotografieren – SAFI übernimmt GHS, H- und P-Sätze.',s:[
+  ['Arbeitsstoffe öffnen','Kunde → Arbeitsstoffe.',()=>goK('stoffe'),'Arbeitsstoffe öffnen'],
+  ['SDB importieren','„SDB importieren“ → Fotos oder PDF wählen. Werte prüfen, Arbeitsplätze anhaken, übernehmen (nur in der claude.ai-Version).'],
+  ['Automatik','Gefährdungen, Schutzmaßnahmen, Ersatzstoffprüfung (CMR) und Explosionsschutz werden automatisch angelegt.'],
+  ['Betriebsanweisung','Direkt nach dem Import oder je Stoff als PDF.'],
+  ['Aktualität','Ältere SDB als 3 Jahre werden markiert – Anfrage-Mail an den Lieferanten mit einem Klick.']]},
+ {id:'plan',t:'Pläne zeichnen',i:'doc',d:'Raumplan nach Maß oder Brandschutzplan hochladen und darauf zeichnen.',s:[
+  ['Pläne öffnen','Kunde → Pläne → „Neuer Plan“.',()=>goK('plan'),'Pläne öffnen'],
+  ['Raum nach Maß','Länge und Breite in Metern eingeben – Fenster, Tür und Leuchten werden automatisch platziert.'],
+  ['Einrichten','Symbole (Tisch, Feuerlöscher, Notausgang …) antippen und in den Plan tippen bzw. am PC ziehen.'],
+  ['Plan hochladen und Maßstab','Foto oder PDF als Hintergrund, Maßstab 1:100 übernehmen oder eine bekannte Strecke nachziehen.'],
+  ['Export','Als PDF, Bild oder Raumliste. Feuerlöscher und Erste-Hilfe-Kästen landen automatisch im Prüfverzeichnis.']]},
+ {id:'pruef',t:'Prüfungen und Checklisten',i:'check',d:'Wiederkehrende Prüfungen und Checklisten führen.',s:[
+  ['Prüfungen öffnen','Kunde → Prüfungen → „Prüfgegenstand“.',()=>goK('pruef'),'Prüfungen öffnen'],
+  ['Prüfung eintragen','Datum und Ergebnis eintragen, Befund fotografieren. Mängel werden automatisch zur Maßnahme.'],
+  ['Sammelprüfung und QR-Etiketten','Mehrere Gegenstände auf einmal eintragen; Etiketten mit QR-Code ausdrucken.'],
+  ['Checklisten','Kunde → Dokumente → Checklisten: Homeoffice, Leitern, Regale, Notdusche, Räumungsübung …',()=>goK('doku'),'Dokumente öffnen']]},
+ {id:'zeit',t:'Zeit und Abrechnung',i:'euro',d:'Zeiten erfassen, Honorarnote erstellen, Jahresabschluss.',s:[
+  ['Zeit erfassen','Rotes Plus → „Zeit erfassen“ oder Zeitmessung starten.',()=>A['zeit-neu'](),'Zeit erfassen'],
+  ['Honorarnote','Zeit & Finanzen → Rechnungen → Zeitraum wählen. Nachlässe und Pauschalen je Kunde in den Stammdaten.',()=>{S.tab.zeit='rech';go('zeit')},'Rechnungen öffnen'],
+  ['Ausgaben','Beleg fotografieren – die KI liest Lieferant, Betrag und Steuer aus.'],
+  ['Jahresabschluss','Einnahmen-Ausgaben-Rechnung, UVA-Übersicht, Kundenrentabilität und Buchungsjournal für die Steuerberatung.']]},
+ {id:'daten',t:'Daten sichern und App installieren',i:'down',d:'Datensicherung, Android-App und Vertretung.',s:[
+  ['Datensicherung','Einstellungen → „Datensicherung herunterladen“. Regelmäßig machen – SAFI erinnert dich daran.',()=>go('einst'),'Einstellungen öffnen'],
+  ['Als App am Handy','Die Web-Adresse in Chrome öffnen → ⋮ → „App installieren“.'],
+  ['Daten übertragen','Datensicherung auf dem anderen Gerät unter Einstellungen → „Datensicherung einspielen“ hochladen.'],
+  ['Tastenkürzel am PC','N = Plus, B = Begehung, D/K/F/M/Z = Bereiche, ? = alle Kürzel.']]}];
+function vHilfe(){return `${top('Hilfe','Schritt-für-Schritt-Anleitungen für die wichtigsten Abläufe')}
+  <div class="hgrid">${HELP.map((h,i)=>`<button class="hcard" data-act="help-open" data-id="${h.id}"><span class="hic">${ic(h.i)}</span><span><b>${esc(h.t)}</b><small>${esc(h.d)}</small><em>${h.s.length} Schritte${(S.settings.helpDone||[]).includes(h.id)?' · ✓ gelesen':''}</em></span></button>`).join('')}</div>
+  <section class="card" style="margin-top:16px"><h2 style="margin-top:0">Noch Fragen?</h2><p class="mut" style="margin:0 0 10px">Die Einführungs-Tour zeigt die Grundlagen in einer Minute. Über die Suche oben findest du jede Funktion, jeden Kunden und jede Maßnahme.</p><div class="acts">${B('tour-start','Einführungs-Tour',{c:'sm'})}${B('keys','Tastenkürzel',{c:'sm ghost'})}</div></section>`}
+function helpStep(id,i){const h=HELP.find(x=>x.id===id);if(!h)return;i=Math.max(0,Math.min(h.s.length-1,i));const [t,d,fn,lab]=h.s[i];S.tut={id,i};
+  modal(`<div class="hstep"><p class="mut" style="margin:0">${esc(h.t)} · Schritt ${i+1} von ${h.s.length}</p><div class="hbar"><i style="width:${Math.round((i+1)/h.s.length*100)}%"></i></div><h2 style="margin:12px 0 6px">${esc(t)}</h2><p>${esc(d)}</p>
+   ${fn?`<p><button class="btn pri" data-act="help-do" data-id="${id}" data-i="${i}">${esc(lab||'Zeig mir das')} →</button></p>`:''}
+   <div class="acts" style="justify-content:space-between"><button class="btn ghost" data-act="${i?'help-step':'m-no'}" data-id="${id}" data-i="${i-1}">${i?'‹ Zurück':'Schließen'}</button><button class="btn ${fn?'':'pri'}" data-act="help-step" data-id="${id}" data-i="${i+1}" ${i===h.s.length-1?'data-end="1"':''}>${i===h.s.length-1?'Fertig ✓':'Weiter ›'}</button></div></div>`,{label:'Anleitung'})}
+function tutPill(){$$('.tutpill').forEach(x=>x.remove());const t=S.tut;if(!t||!t.away)return;const h=HELP.find(x=>x.id===t.id);if(!h)return;const d=document.createElement('div');d.className='tutpill';d.innerHTML=`<button data-act="help-step" data-id="${t.id}" data-i="${t.i+1}">${icHelp()}<span>${esc(h.t)} · weiter mit Schritt ${Math.min(t.i+2,h.s.length)}</span></button><button class="x" data-act="tut-end" aria-label="Anleitung beenden">×</button>`;document.body.appendChild(d)}
+const _renderH=render;render=function(){_renderH();try{tutPill()}catch(e){}};
+Object.assign(A,{'help-open':d=>helpStep(d.id,0),
+ 'help-step':(d,el)=>{if(S.tut)S.tut.away=false;$$('.tutpill').forEach(x=>x.remove());if(el&&el.dataset.end){const dn=S.settings.helpDone||[];if(!dn.includes(d.id)){dn.push(d.id);S.settings.helpDone=dn;Store.putSettings(true)}closeModal();S.tut=null;toast('Anleitung abgeschlossen.');if(S.view==='hilfe')render();return}helpStep(d.id,+d.i)},
+ 'help-do':d=>{const h=HELP.find(x=>x.id===d.id);const st=h&&h.s[+d.i];closeModal();S.tut={id:d.id,i:+d.i,away:true};try{st[2]()}catch(e){}setTimeout(tutPill,350)},
+ 'tut-end':()=>{S.tut=null;$$('.tutpill').forEach(x=>x.remove())}});
+IC.help=ICONS_HELP;NAV.splice(NAV.length-1,0,['hilfe','Hilfe','help']);
+const _moreA=A.more;A.more=()=>{_moreA();const m=$('#layer .menu');if(m)m.insertAdjacentHTML('beforeend',`<button data-act="go" data-v="hilfe">${icHelp()}Hilfe und Anleitungen</button>`)};
 
 /* ================= Animationen und flüssiger Ablauf ================= */
 const motionOK=()=>!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
