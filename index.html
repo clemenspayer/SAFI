@@ -584,6 +584,16 @@ main{padding-bottom:110px}
 .kc3-f{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}.kc3-pv{display:flex;align-items:center;gap:8px;flex:1;min-width:160px}.kc3-pv small{font-size:.74rem;color:var(--mut)}.kc3-pb{flex:1;height:6px;border-radius:3px;background:var(--sf2);overflow:hidden}.kc3-pb i{display:block;height:100%;width:var(--w);background:var(--mint,var(--ok));border-radius:3px;animation:thg 1s cubic-bezier(.2,.7,.2,1) .3s both}.kc3-pv b{font-size:.8rem}
 .kc3 .ktr{position:absolute;right:8px;bottom:8px;opacity:0;transition:opacity .2s}.kc3:hover .ktr,.kc3:focus-within .ktr{opacity:1}@media(hover:none){.kc3 .ktr{opacity:.6;top:30px;bottom:auto}}
 @media(prefers-reduced-motion:reduce){.kc3,.dg-band,.dg-c,.dg-r,.dg-b,.dg-p,.hv-sc,.hv-big{animation:none}}
+/* Feste Aktionsleiste mobil */
+#pbar{display:none}
+@media(max-width:760px){body.pbm #pbar{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);align-items:center;gap:8px;position:fixed;left:10px;right:10px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:41;padding:8px 10px;border:1px solid var(--line);border-radius:20px;background:color-mix(in srgb,var(--sf) 94%,transparent);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(10,20,40,.12)}
+ body.pbm #main .actbar{display:none!important}body.pbm .bnav .bplus{display:none!important}
+ #pbar .pb-l,#pbar .pb-r{display:flex;gap:6px;min-width:0}#pbar .pb-r{justify-content:flex-end}#pbar .btn{flex:1 1 0;min-width:0;justify-content:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:8px;padding-right:8px;margin:0}
+ #pbar[data-n="0"] .pb-l,#pbar[data-n="0"] .pb-r{visibility:hidden}
+ #pbar .pplus{width:58px;height:58px;justify-self:center;margin-top:-22px;border-radius:20px;border:4px solid var(--bg);background:var(--acc);color:#fff;display:grid;place-items:center;box-shadow:0 4px 10px rgba(16,24,40,.18);cursor:pointer}
+ #pbar .pplus:active{transform:scale(.94)}
+ .lf-more{position:relative}.lf-more em{position:absolute;top:2px;right:2px;min-width:16px;height:16px;border-radius:8px;background:var(--bad);color:#fff;font:700 .6rem/16px var(--fb);font-style:normal;padding:0 4px}.lf-more em.w{background:var(--warn)}
+ main{padding-bottom:190px}}
 /* Animationen */
 @keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes ovin{from{opacity:0}to{opacity:1}}@keyframes modin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}@keyframes sheetin{from{transform:translateY(100%)}to{transform:none}}
@@ -4805,10 +4815,10 @@ function swDo(dir){/* dir: +1 = nach links gewischt (weiter), -1 = nach rechts g
   if(S.view==='platz'){const i=Math.max(0,SW_PL.indexOf(S.tab.platz||'besch'));const j=i+dir;if(j<0||j>=SW_PL.length)return false;S.tab.platz=SW_PL[j];render();window.scrollTo(0,0);swFeedback(dir,['1 Beschreibung','2 Auswahl','3 Beurteilung','4 Kennzeichnung','5 Unterweisung','Versionen'][j]);return true}
   if(S.view==='wiz'&&S.wz){const st=S.wz.step||0;if(dir>0&&st<6){A['wz-next']&&A['wz-next']();swFeedback(dir,WSTEPS[S.wz?.step]||'');return true}if(dir<0&&st>0){A['wz-back']?A['wz-back']():($('[data-act="wz-back"]')?.click());swFeedback(dir,WSTEPS[S.wz?.step]||'');return true}return false}
   const tb=$('#main .tabs');if(tb&&!['kunden','mass','fristen','dash'].includes(S.view)){const bs=[...tb.querySelectorAll('.tab')];const i=bs.findIndex(b=>b.getAttribute('aria-selected')==='true');const b=bs[i+dir];if(b){b.click();swFeedback(dir,b.childNodes[0]?.textContent||'');return true}}
-  if(['dash','kunden','mass','fristen','zeit'].includes(S.view)){const M=['dash','kunden','mass','fristen','zeit'];const i=M.indexOf(S.view);const j=i+dir;if(j>=0&&j<M.length){go(M[j]);swFeedback(dir,{dash:'Übersicht',kunden:'Kunden',mass:'Maßnahmen',fristen:'Fristen',zeit:'Zeit & Finanzen'}[M[j]]);return true}}
+  if(['dash','kunden','mass','fristen','rechner'].includes(S.view)){const M=['dash','kunden','mass','fristen','rechner'];const i=M.indexOf(S.view);const j=i+dir;if(j>=0&&j<M.length){go(M[j]);swFeedback(dir,{dash:'Übersicht',kunden:'Kunden',mass:'Maßnahmen',fristen:'Fristen',rechner:'Rechner'}[M[j]]);return true}}
   return false}
 function swBack(){const b=$('#main .crumb[data-act]');if(b){b.click();swFeedback(-1,'Zurück');return true}if(S.view!=='dash'){go('dash');swFeedback(-1,'Übersicht');return true}return false}
-(()=>{let s=null;const NO='input,textarea,select,canvas,.dswipe,.tabs,.tl,.spv,.sped,.pe,.planwrap,table.stack tr,.ampg,.enav,.dsnav,.kbar,.hscroll,[data-noswipe],.sigbox,svg.chart,.map';
+(()=>{let s=null;const NO='#pbar,#bnav,input,textarea,select,canvas,.dswipe,.tabs,.tl,.spv,.sped,.pe,.planwrap,table.stack tr,.ampg,.enav,.dsnav,.kbar,.hscroll,[data-noswipe],.sigbox,svg.chart,.map';
   document.addEventListener('touchstart',e=>{if(e.touches.length!==1){s=null;return}const t=e.target;const pr=$('#praes');if(!pr&&t.closest(NO)){s=null;return}
     let n=t;while(n&&n!==document.body){if(n.scrollWidth>n.clientWidth+4&&/(auto|scroll)/.test(getComputedStyle(n).overflowX)){s=null;return}n=n.parentElement}
     s={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now(),edge:e.touches[0].clientX<24}},{passive:true});
@@ -4817,14 +4827,14 @@ function swBack(){const b=$('#main .crumb[data-act]');if(b){b.click();swFeedback
     if(st.h)lfRelease();const quick=dt<700&&Math.abs(dx)>=70,far=Math.abs(dx)>window.innerWidth*.33;if(!(quick||far)||Math.abs(dy)>Math.abs(dx)*.6)return;if(st.edge&&dx>0&&!$('#praes')&&!($('#layer')?.innerHTML)){swBack();return}swDo(dx<0?1:-1)},{passive:true})})();
 
 /* ================= Mobile Laufleiste statt Menüpunkten ================= */
-const LP=[['dash','Übersicht','home'],['kunden','Kunden','users'],['mass','Maßnahmen','list'],['fristen','Fristen','cal'],['zeit','Finanzen','euro']];
+const LP=[['dash','Übersicht','home'],['kunden','Kunden','users'],['mass','Maßnahmen','list'],['fristen','Fristen','cal'],['rechner','Rechner','calc']];
 const PLN=['1 Beschreibung','2 Auswahl','3 Beurteilung','4 Kennzeichnung','5 Unterweisung','Versionen'];
 function laufHTML(){const v=S.view;const t=today();const nLate=events().filter(e=>e.date<t).length;const nR=D('rech').filter(r=>!r.bezahlt).length;const nM=S.kunden.flatMap(k=>measures(k.id)).filter(r=>openM(r.m)&&late(r.m)).length;
-  const bd={fristen:nLate,zeit:nR,mass:nM};
+  const bd={fristen:nLate,mass:nM};
   if(v==='kunde'||v==='platz'){const isK=v==='kunde';const L=isK?KGRP.flatMap(g=>g[2]):SW_PL.map((k,i)=>[k,PLN[i]]);const cur=isK?(S.tab.kunde||'ueb'):(S.tab.platz||'besch');const i=Math.max(0,L.findIndex(x=>x[0]===cur));
     return `<div class="lauf lf-sub" style="--i:${i};--n:${L.length}"><button class="lf-arr" data-lf="-1" aria-label="Vorheriger Bereich" ${i?'':'disabled'}>‹</button><div class="lf-mid"><b>${esc(L[i][1])}</b><span class="lf-dots" aria-hidden="true">${L.map((x,j)=>`<i class="${j===i?'on':''}"></i>`).join('')}</span><small>${i+1} / ${L.length} · ${isK?'Kunde':'Evaluierung'}</small></div><button class="lf-arr" data-lf="1" aria-label="Nächster Bereich" ${i<L.length-1?'':'disabled'}>›</button></div>`}
   const i=LP.findIndex(x=>x[0]===v);
-  return `<div class="lauf lf-main" style="--i:${i<0?-5:i};--n:${LP.length}"><div class="lf-track"><i class="lf-ind" aria-hidden="true"></i>${LP.map(([k,l,ico],j)=>`<button class="lf-seg${j===i?' on':''}" data-act="go" data-v="${k}" ${j===i?'aria-current="page"':''}>${ic(ico)}<span>${l}</span>${bd[k]?`<em class="${k==='zeit'&&!D('rech').some(r=>!r.bezahlt&&rLate(r))?'w':''}">${bd[k]}</em>`:''}</button>`).join('')}</div><button class="lf-more" data-act="more" aria-label="Mehr">${ic('more')}</button><div class="lf-prog" aria-hidden="true"><i></i></div></div>`}
+  return `<div class="lauf lf-main" style="--i:${i<0?-5:i};--n:${LP.length}"><div class="lf-track"><i class="lf-ind" aria-hidden="true"></i>${LP.map(([k,l,ico],j)=>`<button class="lf-seg${j===i?' on':''}" data-act="go" data-v="${k}" ${j===i?'aria-current="page"':''}>${ic(ico)}<span>${l}</span>${bd[k]?`<em>${bd[k]}</em>`:''}</button>`).join('')}</div><button class="lf-more" data-act="more" aria-label="Mehr${nR?', '+nR+' offene Rechnungen':''}">${ic('more')}${nR?`<em class="${D('rech').some(r=>!r.bezahlt&&rLate(r))?'':'w'}">${nR}</em>`:''}</button><div class="lf-prog" aria-hidden="true"><i></i></div></div>`}
 const _shellL=shell;shell=function(){_shellL();const bn=$('#bnav');if(!bn||!bn.classList)return;bn.classList.add('lfm');const keep=bn.querySelector('.bplus');bn.innerHTML=laufHTML();if(keep)bn.appendChild(keep)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lf]');if(!b)return;swDo(+b.dataset.lf)});
 /* Live-Ziehen: Seite und Laufleiste folgen dem Finger */
@@ -4971,6 +4981,17 @@ const _rKundenKL=rKunden;rKunden=function(){if(!S.kunden.length)return _rKundenK
    <div class="kc3-grid">${ks.map(klCard).join('')}</div>
    <div class="acts" style="margin-top:12px;flex-wrap:wrap">${S.kunden.some(k=>k.test)?B('test-trash','Alle Testkunden entfernen',{c:'sm ghost',i:'trash'}):''}${B('go','Papierkorb'+((S.kundenDel||[]).length?' ('+S.kundenDel.length+')':''),{c:'sm ghost',i:'trash',d:'data-v="trash"'})}</div>`};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ks]');if(!b)return;S.q.ksort=b.dataset.ks;const r=$('#r-kunden');if(r){r.innerHTML=rKunden();try{countUp(r)}catch(er){}}});
+
+/* ================= Mobile: feste Aktionsleiste mit rotem Plus in der Mitte ================= */
+const PB_MQ=()=>window.innerWidth<=760;
+function pbEnsure(){let b=$('#pbar');if(!b&&document.body&&document.body.appendChild){b=document.createElement('div');b.id='pbar';b.setAttribute('role','toolbar');b.setAttribute('aria-label','Aktionen');
+  b.innerHTML=`<div class="pb-l"></div><button class="pplus" data-act="fab" aria-label="Hinzufügen"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button><div class="pb-r"></div>`;document.body.appendChild(b)}return b}
+function pbPlace(){const b=pbEnsure();if(!b)return;document.body.classList.toggle('pbm',PB_MQ());if(!PB_MQ())return;const src=$('#main .actbar');const L=b.querySelector('.pb-l'),R=b.querySelector('.pb-r');
+  const items=src?[...src.children]:[];L.innerHTML='';R.innerHTML='';
+  if(items.length===1)L.appendChild(items[0]);else if(items.length){const half=Math.ceil(items.length/2);items.forEach((x,i)=>(i<half?L:R).appendChild(x))}
+  b.dataset.n=items.length;if(src)src.remove()}
+const _renderPB=render;render=function(){_renderPB();try{pbPlace()}catch(e){console.warn(e)}};
+let pbRT=null;window.addEventListener('resize',()=>{clearTimeout(pbRT);pbRT=setTimeout(()=>{if(PB_MQ()!==document.body.classList.contains('pbm'))render()},200)});
 
 /* ================= Animationen und flüssiger Ablauf ================= */
 const motionOK=()=>!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
