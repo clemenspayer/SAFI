@@ -105,7 +105,7 @@ textarea.inp{padding-right:48px}
 .nav{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;border:0;background:none;color:var(--ink);font-weight:600;cursor:pointer;width:100%;text-align:left;min-height:44px;position:relative}
 .nav:hover{background:var(--sf2)}.nav[aria-current=page]{background:var(--pri2);color:var(--pri)}
 .nav svg{width:22px;height:22px;flex:none}
-.nav .badge{margin-left:auto}
+.nav .badge{margin-left:auto}.badge.warn{background:var(--warn);color:#2b1d00}
 .badge{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--bad);color:#fff;font-size:.75rem;font-weight:700}
 .side .sync{margin-top:auto;font-size:.82rem;color:var(--mut);padding:12px;border-top:1px solid var(--line);display:flex;gap:8px;align-items:center}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--ok);flex:none}.dot.off{background:var(--warn)}
@@ -1023,13 +1023,13 @@ function pickPhoto(){return new Promise(res=>{const i=document.createElement('in
 /* ================= Schale und Navigation ================= */
 const NAV=[['dash','Übersicht','home'],['kunden','Kunden','users'],['fristen','Fristen','cal'],['mass','Maßnahmen','list'],['zeit','Zeit & Finanzen','clock'],['rechner','Rechner','calc'],['stamm','Stammdaten','db'],['einst','Einstellungen','gear']];
 function shell(){
-  const ev=events();const nLate=ev.filter(e=>e.date<today()).length;
+  const ev=events();const nLate=ev.filter(e=>e.date<today()).length;const rO=D('rech').filter(r=>!r.bezahlt);const nRech=rO.length;const rBad=rO.some(r=>rLate(r));
   const cur=S.view==='kunde'||S.view==='platz'||S.view==='doc'||S.view==='kmode'||S.view==='wiz'?'kunden':S.view;
-  const nb=(k,l,i,b)=>`<button class="nav" data-act="go" data-v="${k}" ${cur===k?'aria-current="page"':''}>${ic(i)}<span>${l}</span>${b?`<span class="badge" aria-label="${b} überfällig">${b}</span>`:''}</button>`;
+  const nb=(k,l,i,b)=>{const z=k==='zeit';if(z)b=nRech;return `<button class="nav" data-act="go" data-v="${k}" ${cur===k?'aria-current="page"':''}>${ic(i)}<span>${l}</span>${b?`<span class="badge${z&&!rBad?' warn':''}" aria-label="${b} ${z?'offene Rechnung'+(b>1?'en':''):'überfällig'}">${b}</span>`:''}</button>`};
   $('#side').innerHTML=`<div class="brand">${brandSvg()}<span><span class="safi">SAF<i>I</i></span><small class="motto">Sicher arbeiten. Made in Austria.</small></span></div>`+NAV.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+
     `<div class="sync"><span class="dot ${Store.mode==='cloud'?'':'off'}"></span>${Store.mode==='cloud'?'Synchronisiert über dein Claude-Konto':'Lokaler Modus – nur auf diesem Gerät'}</div>`;
   const mob=[['dash','Übersicht','home'],['kunden','Kunden','users'],['mass','Maßnahmen','list']];
-  $('#bnav').innerHTML=mob.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+`<button class="nav" data-act="more" ${['fristen','zeit','stamm','einst','rechner','trash','hilfe'].includes(cur)?'aria-current="page"':''}>${ic('more')}${nLate?`<span class="badge">${nLate}</span>`:''}<span>Mehr</span></button>`;
+  $('#bnav').innerHTML=mob.map(([k,l,i])=>nb(k,l,i,k==='fristen'?nLate:0)).join('')+`<button class="nav" data-act="more" ${['fristen','zeit','stamm','einst','rechner','trash','hilfe'].includes(cur)?'aria-current="page"':''}>${ic('more')}${nLate+nRech?`<span class="badge${!nLate&&!rBad?' warn':''}">${nLate+nRech}</span>`:''}<span>Mehr</span></button>`;
 }
 const brandSvg=(s=36)=>`<svg width="${s}" height="${s}" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="120" fill="#12355B"/><g transform="translate(116 96)"><path d="M140 0 280 48v118c0 92-62 148-140 184C62 314 0 258 0 166V48z" fill="#E4002B"/><path d="M0 120h280v96H0z" fill="#fff"/><path d="M140 0 280 48v118c0 92-62 148-140 184C62 314 0 258 0 166V48z" fill="none" stroke="#fff" stroke-width="14" stroke-linejoin="round"/><path d="M78 172l42 42 84-90" fill="none" stroke="#12355B" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
 function prefs(){let p={};try{p=JSON.parse(localStorage.getItem('sfk-prefs')||'{}')}catch(e){}const r=document.documentElement;
@@ -1901,7 +1901,7 @@ async function signLoop(p,u){
 /* ================= Aktionen ================= */
 const A={
  go:d=>go(d.v),
- more:()=>menuSheet('Mehr',[['go','cal','Fristen und Kalender','data-v="fristen"'],['go','calc','Rechner','data-v="rechner"'],['go','clock','Zeit & Finanzen','data-v="zeit"'],['go','db','Stammdaten','data-v="stamm"'],['go','gear','Einstellungen','data-v="einst"']]),
+ more:()=>menuSheet('Mehr',[['go','cal','Fristen und Kalender'+(events().filter(e=>e.date<today()).length?' · '+events().filter(e=>e.date<today()).length+' überfällig':''),'data-v="fristen"'],['go','calc','Rechner','data-v="rechner"'],['go','clock','Zeit & Finanzen'+(D('rech').filter(r=>!r.bezahlt).length?' · '+D('rech').filter(r=>!r.bezahlt).length+' offen':''),'data-v="zeit"'],['go','db','Stammdaten','data-v="stamm"'],['go','gear','Einstellungen','data-v="einst"']]),
  fab:()=>{const c=ctxKid();const it=[['beg-neu','camera','Begehung mit Fotos'],['zeit-neu','clock','Zeit erfassen'],[S.settings.timer?'timer-stop':'timer-start',S.settings.timer?'stop':'play',S.settings.timer?'Zeitmessung stoppen':'Zeitmessung starten'],['uw-quick','sign','Unterweisung unterschreiben lassen'],['unf-neu','alert','Unfall erfassen'],['termin-neu','cal','Termin anlegen'],['rueck-imp','inbox','Rückmeldung importieren']];
    if(c)it.splice(1,0,['platz-neu','plus','Arbeitsplatz anlegen'],['kmode','eye','Kundenmodus']);else it.push(['kunde-neu','users','Neuer Kunde']);menuSheet('Schnellaktionen',it)},
  ov:(d,el,e)=>{if(e.target===el)closeModal()},
