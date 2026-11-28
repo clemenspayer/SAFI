@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kundenportal Arbeitnehmerschutz</title>
+<style>
+:root{--pri:#1f5aa6;--bg:#f3f5f9;--card:#fff;--ink:#0f1b2d;--mut:#5b6678;--line:#dfe4ec;--ok:#1f8a4c;--bad:#c4332f;--warn:#b7791f;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1420;--card:#172131;--ink:#e8edf5;--mut:#9aa6b8;--line:#2a3648}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#0b1f3d;color:#fff;padding:18px 16px 22px}header .in,main{max-width:760px;margin:0 auto}
+header img{max-height:44px;max-width:160px;background:#fff;border-radius:8px;padding:4px;margin-bottom:10px}
+h1{font-size:1.45rem;margin:0 0 4px;line-height:1.2}h2{font-size:1.1rem;margin:0 0 10px}header p{margin:0;opacity:.85}
+main{padding:16px 14px 120px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+a.c,button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 .95rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+button.pri{background:var(--pri);border-color:var(--pri);color:#fff}button.ok{background:var(--ok);border-color:var(--ok);color:#fff}button:disabled{opacity:.5}
+.m{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}.m:first-of-type{border-top:0}
+.m input[type=checkbox]{width:30px;height:30px;accent-color:var(--ok);margin:2px 0 0}.m.done b{text-decoration:line-through;opacity:.7}
+.m small{color:var(--mut);display:block}.chip{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;background:rgba(127,127,127,.15);margin:4px 4px 0 0}.chip.bad{background:rgba(196,51,47,.15);color:var(--bad)}
+.ex{display:none;margin-top:8px;gap:8px}.m.open .ex{display:grid}
+textarea,input[type=text]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.th{max-width:160px;border-radius:8px;display:block;margin-top:6px}label.f{display:block;font-weight:600;font-size:.9rem;margin:10px 0 4px}
+canvas{width:100%;height:170px;border:1px dashed var(--mut);border-radius:12px;background:#fff;touch-action:none}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.bar .in{max-width:760px;margin:0 auto;display:flex;gap:10px}.bar button{flex:1}
+.note{padding:12px 14px;border-radius:12px;background:rgba(31,90,166,.1);font-size:.92rem}.note.ok{background:rgba(31,138,76,.12)}.note.bad{background:rgba(196,51,47,.12)}
+.mut{color:var(--mut)}.row{display:flex;gap:8px;flex-wrap:wrap}.hide{display:none!important}
+@media print{header{background:none;color:#000}.bar,.contact,.noprint,button{display:none!important}.card{border:0;padding:0}.ex{display:block!important}}
+.stars{display:flex;gap:6px;margin:4px 0 10px}.stars button{font-size:2rem;line-height:1;background:none;border:0;color:#cfd6e0;cursor:pointer;padding:0}.stars button.on{color:#f5a524}</style>
+</head>
+<body>
+<header><div class="in" id="hd"></div></header>
+<main>
+ <section class="card noprint" id="kontakt"><h2>Kontakt zur Sicherheitsfachkraft</h2><div class="contact" id="cbtn"></div></section>
+ <section class="card" id="liste"><h2>Offene Maßnahmen</h2><p class="mut" id="intro" style="margin-top:0"></p><div id="items"></div></section>
+ <section class="card"><h2>Nachricht, Frage oder Mangel melden</h2><textarea id="msg" rows="3" placeholder="Optional: z. B. Frage zu einer Maßnahme, neuer Mangel, Terminwunsch"></textarea>
+  <div class="row" style="margin-top:8px"><button type="button" id="msgFotoBtn">Foto hinzufügen</button></div><img id="msgFotoTh" class="th hide" alt="Foto zur Nachricht"></section>
+ <section class="card"><h2>Wie zufrieden sind Sie mit der Betreuung?</h2><div class="stars" role="radiogroup" aria-label="Bewertung"><button type="button" data-star="1" aria-label="1 von 5 Sternen">★</button><button type="button" data-star="2" aria-label="2 von 5 Sternen">★</button><button type="button" data-star="3" aria-label="3 von 5 Sternen">★</button><button type="button" data-star="4" aria-label="4 von 5 Sternen">★</button><button type="button" data-star="5" aria-label="5 von 5 Sternen">★</button></div><input type="text" id="fbt" placeholder="Optional: Lob, Kritik, Wünsche"></section>
+ <section class="card"><h2>Bestätigung</h2><p class="mut" style="margin-top:0">Mit der Unterschrift bestätigst du, dass die angehakten Maßnahmen umgesetzt sind.</p>
+  <label class="f" for="nm">Name</label><input type="text" id="nm" autocomplete="name"><label class="f" for="fk">Funktion</label><input type="text" id="fk" placeholder="z. B. Geschäftsführung">
+  <label class="f">Unterschrift</label><canvas id="sig" aria-label="Unterschriftsfeld"></canvas><div class="row" style="margin-top:6px"><button type="button" id="sigClr">Unterschrift löschen</button></div></section>
+ <section class="card hide" id="done"></section>
+ <p class="mut" style="font-size:.8rem">Diese Seite speichert deine Eingaben nur in diesem Browser auf diesem Gerät, bis du sie absendest. Erstellt mit SAFI.</p>
+</main>
+<div class="bar"><div class="in"><button type="button" class="pri" id="send">Rückmeldung senden</button></div></div>
+<script type="application/json" id="data"></script>
+<script>
+(async function(){
+const main=document.querySelector('main');const bar=document.querySelector('.bar');
+const show=(t,extra)=>{main.innerHTML='<section class="card"><h2>Kundenportal</h2><p>'+t+'</p>'+(extra||'')+'</section>';if(bar)bar.style.display='none'};
+const h=location.hash.replace(/^#p=/,'').replace(/^#/,'');
+if(!h){show('Dieser Link ist unvollständig. Bitte verwenden Sie den Link oder QR-Code Ihrer Sicherheitsfachkraft.');return}
+if(!window.DecompressionStream||!crypto.subtle){show('Ihr Browser ist zu alt für das Kundenportal. Bitte einen aktuellen Browser (Chrome, Edge, Safari, Firefox) verwenden.');return}
+const b64=s=>{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';const r=atob(s);const a=new Uint8Array(r.length);for(let i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a};
+const inflate=async u=>new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+const run=txt=>{document.getElementById('data').textContent=txt;const s=document.createElement('script');s.textContent=document.getElementById('main-js').textContent;document.body.appendChild(s)};
+let raw;try{raw=b64(h)}catch(e){show('Der Link ist beschädigt. Bitte den Link erneut von Ihrer Sicherheitsfachkraft anfordern.');return}
+if(raw[0]===1){try{run(await inflate(raw.slice(1)))}catch(e){show('Der Link ist beschädigt.')}return}
+if(raw[0]!==2){show('Unbekanntes Linkformat.');return}
+const salt=raw.slice(1,17),iv=raw.slice(17,29),ct=raw.slice(29);
+const tryCode=async code=>{const km=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:150000,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv},key,ct);return inflate(new Uint8Array(pt))};
+const saved=sessionStorage.getItem('safi-code-'+h.slice(0,16));if(saved){try{run(await tryCode(saved));return}catch(e){}}
+show('Bitte geben Sie Ihren 4-stelligen Kundencode ein. Sie finden ihn im Schreiben bzw. auf dem Aushang Ihrer Sicherheitsfachkraft.','<form id="pf" style="display:flex;gap:8px;align-items:center;margin-top:10px"><input id="pc" inputmode="numeric" autocomplete="one-time-code" maxlength="4" pattern="[0-9]{4}" style="font-size:1.6rem;letter-spacing:.4em;width:8ch;text-align:center;padding:8px;border:1px solid var(--line);border-radius:10px" aria-label="Kundencode"><button class="pri" style="padding:12px 18px;border:0;border-radius:10px;background:var(--pri);color:#fff;font-weight:700">Öffnen</button></form><p id="pe" style="color:var(--bad)"></p>');
+const f=document.getElementById('pf');document.getElementById('pc').focus();
+f.onsubmit=async e=>{e.preventDefault();const c=document.getElementById('pc').value.trim();if(!/^\d{4}$/.test(c)){document.getElementById('pe').textContent='Bitte 4 Ziffern eingeben.';return}
+ document.getElementById('pe').textContent='Wird geöffnet …';try{const t=await tryCode(c);sessionStorage.setItem('safi-code-'+h.slice(0,16),c);main.innerHTML="\n <section class=\"card noprint\" id=\"kontakt\"><h2>Kontakt zur Sicherheitsfachkraft<\/h2><div class=\"contact\" id=\"cbtn\"><\/div><\/section>\n <section class=\"card\" id=\"liste\"><h2>Offene Maßnahmen<\/h2><p class=\"mut\" id=\"intro\" style=\"margin-top:0\"><\/p><div id=\"items\"><\/div><\/section>\n <section class=\"card\"><h2>Nachricht, Frage oder Mangel melden<\/h2><textarea id=\"msg\" rows=\"3\" placeholder=\"Optional: z. B. Frage zu einer Maßnahme, neuer Mangel, Terminwunsch\"><\/textarea>\n  <div class=\"row\" style=\"margin-top:8px\"><button type=\"button\" id=\"msgFotoBtn\">Foto hinzufügen<\/button><\/div><img id=\"msgFotoTh\" class=\"th hide\" alt=\"Foto zur Nachricht\"><\/section>\n <section class=\"card\"><h2>Wie zufrieden sind Sie mit der Betreuung?<\/h2><div class=\"stars\" role=\"radiogroup\" aria-label=\"Bewertung\"><button type=\"button\" data-star=\"1\" aria-label=\"1 von 5 Sternen\">★<\/button><button type=\"button\" data-star=\"2\" aria-label=\"2 von 5 Sternen\">★<\/button><button type=\"button\" data-star=\"3\" aria-label=\"3 von 5 Sternen\">★<\/button><button type=\"button\" data-star=\"4\" aria-label=\"4 von 5 Sternen\">★<\/button><button type=\"button\" data-star=\"5\" aria-label=\"5 von 5 Sternen\">★<\/button><\/div><input type=\"text\" id=\"fbt\" placeholder=\"Optional: Lob, Kritik, Wünsche\"><\/section>\n <section class=\"card\"><h2>Bestätigung<\/h2><p class=\"mut\" style=\"margin-top:0\">Mit der Unterschrift bestätigst du, dass die angehakten Maßnahmen umgesetzt sind.<\/p>\n  <label class=\"f\" for=\"nm\">Name<\/label><input type=\"text\" id=\"nm\" autocomplete=\"name\"><label class=\"f\" for=\"fk\">Funktion<\/label><input type=\"text\" id=\"fk\" placeholder=\"z. B. Geschäftsführung\">\n  <label class=\"f\">Unterschrift<\/label><canvas id=\"sig\" aria-label=\"Unterschriftsfeld\"><\/canvas><div class=\"row\" style=\"margin-top:6px\"><button type=\"button\" id=\"sigClr\">Unterschrift löschen<\/button><\/div><\/section>\n <section class=\"card hide\" id=\"done\"><\/section>\n <p class=\"mut\" style=\"font-size:.8rem\">Diese Seite speichert deine Eingaben nur in diesem Browser auf diesem Gerät, bis du sie absendest. Erstellt mit SAFI.<\/p>\n";if(bar)bar.style.display='';run(t)}catch(er){document.getElementById('pe').textContent='Der Code stimmt nicht.'}}
+})();
+</script>
+<script type="text/plain" id="main-js">
+
+(function(){
+const P=JSON.parse(document.getElementById('data').textContent);const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtD=d=>d?d.split('-').reverse().join('.'):'';const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const KEY='sfk-portal-'+P.pid;let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}st.it=st.it||{};
+const saveSt=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+if(/^#[0-9a-f]{6}$/i.test(P.sfk.farbe||''))document.documentElement.style.setProperty('--pri',P.sfk.farbe);
+const s=P.sfk;
+$('#hd').innerHTML=(s.logo&&/^data:image\//.test(s.logo)?`<img src="${s.logo}" alt="Logo">`:'')+`<h1>${P.info?'Kundenportal':'Maßnahmen-Rückmeldung'}<br>${esc(P.kname)}</h1>${P.info&&P.info.code?`<p style="margin:0 0 6px;opacity:.85">Kundencode <b style="letter-spacing:.15em">${esc(P.info.code)}</b> · Stand ${fmtD(P.info.stand)}</p>`:''}${P.who?`<p style="margin-bottom:6px">für <b>${esc(P.who)}</b></p>`:''}<p>Betreut durch ${esc([s.name,s.firma].filter(Boolean).join(' · '))}${s.qual?' – '+esc(s.qual):''}</p>`;
+document.title='Rückmeldung '+P.kname;
+const tel=(s.tel||'').replace(/[^\d+]/g,''),mob=(s.mobil||s.tel||'').replace(/[^\d+]/g,'');const wa=mob.replace(/^\+/,'').replace(/^0/,'43');
+const btns=[];if(tel)btns.push(`<a class="c" href="tel:${esc(tel)}">📞 Anrufen</a>`);if(s.email)btns.push(`<a class="c" href="mailto:${esc(s.email)}?subject=${encodeURIComponent('Frage – '+P.kname)}">✉️ E-Mail</a>`);
+if(s.mobil)btns.push(`<a class="c" href="https://wa.me/${esc(wa)}?text=${encodeURIComponent('Hallo, hier '+P.kname+': ')}" target="_blank" rel="noopener">💬 WhatsApp</a>`);
+if(s.email)btns.push(`<a class="c" href="mailto:${esc(s.email)}?subject=${encodeURIComponent('Terminanfrage – '+P.kname)}&body=${encodeURIComponent('Wir würden gerne einen Termin vereinbaren. Vorschläge:\n\n')}">📅 Termin anfragen</a>`);
+if(s.web&&/^https:\/\//.test(s.web))btns.push(`<a class="c" href="${esc(s.web)}" target="_blank" rel="noopener">🌐 Website</a>`);
+$('#cbtn').innerHTML=btns.join('')||'<p class="mut">Keine Kontaktdaten hinterlegt.</p>';
+if(P.info){const I=P.info;const box=(h,c)=>`<section class="card"><h2>${h}</h2>${c}</section>`;const li=a=>a.length?`<ul class="il">${a.join('')}</ul>`:'<p class="mut">Keine Einträge.</p>';let H='';
+ const om=P.items.length,late=P.items.filter(m=>m.bis&&m.bis<today()).length;const pok=(I.pf||[]).filter(x=>x[1]).length;
+ H+=box('Ihr Betrieb auf einen Blick',`<div class="kg"><div><b>${om}</b><span>offene Maßnahmen</span></div><div class="${late?'bad':''}"><b>${late}</b><span>überfällig</span></div>${I.pf&&I.pf.length?`<div><b>${pok}/${I.pf.length}</b><span>Pflichten erfüllt</span></div>`:''}${I.pv?`<div><b>${I.pv[0]}/${I.pv[1]} h</b><span>Präventionszeit SFK</span></div>`:''}</div>`+(I.pf&&I.pf.length?`<details style="margin-top:10px"><summary>Pflichten im Arbeitnehmerschutz</summary>${li(I.pf.map(x=>`<li class="${x[1]?'ok':'op'}">${x[1]?'✓':'○'} ${esc(x[0])}</li>`))}</details>`:''));
+ if((I.ev||[]).length)H+=box('Nächste Termine und Fristen',li(I.ev.map(e=>`<li><b>${fmtD(e[0])}</b> · ${esc(e[1])}</li>`)));
+ const nf=I.nf||{};const nfl=[nf.sammel&&`<li><b>Sammelplatz:</b> ${esc(nf.sammel)}</li>`,(nf.eh||[]).length&&`<li><b>Ersthelfer:innen:</b> ${esc(nf.eh.join(', '))}</li>`,nf.bsb&&`<li><b>Brandschutz:</b> ${esc(nf.bsb)}</li>`,nf.intern&&`<li><b>Intern:</b> ${esc(nf.intern)}</li>`,nf.kh&&`<li><b>Krankenhaus:</b> ${esc(nf.kh)}</li>`].filter(Boolean);
+ H+=box('Notfall',`<p class="nfb" style="margin-top:0"><a class="c" href="tel:144">🚑 144 Rettung</a> <a class="c" href="tel:122">🚒 122 Feuerwehr</a> <a class="c" href="tel:133">🚓 133 Polizei</a> <a class="c" href="tel:112">🆘 112</a></p>${li(nfl)}`);
+ if((I.vp||[]).length)H+=box('Ansprechpersonen im Betrieb',li(I.vp.map(v=>`<li><b>${esc(v[0])}</b>${v[1]?' · '+esc(v[1]):''}${v[2]?` · <a href="tel:${esc(String(v[2]).replace(/[^\d+]/g,''))}">${esc(v[2])}</a>`:''}</li>`)));
+ if((I.uw||[]).length)H+=box('Unterweisungen',li(I.uw.map(u=>`<li><b>${esc(u[0])}</b> · zuletzt ${u[1]?fmtD(u[1]):'–'}${u[2]?` · nächste bis ${fmtD(u[2])}`:''}</li>`)));
+ const st0=document.createElement('style');st0.textContent='.kg{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.kg div{border:1px solid var(--line);border-radius:12px;padding:10px}.kg b{display:block;font-size:1.4rem}.kg span{font-size:.8rem;color:var(--mut)}.kg .bad b{color:var(--bad)}.nfb{display:grid;grid-template-columns:1fr 1fr;gap:6px}.nfb .c{margin:0}.il{margin:0;padding-left:0;list-style:none}.il li{padding:6px 0;border-bottom:1px solid var(--line)}.il li.ok{color:var(--ok)}summary{cursor:pointer;font-weight:600}';document.head.appendChild(st0);
+ document.getElementById('kontakt').insertAdjacentHTML('afterend',H);}
+
+$('#intro').textContent=P.text||'Bitte hake die Maßnahmen an, die umgesetzt sind. Optional kannst du eine Notiz oder ein Foto als Nachweis hinzufügen. Zum Schluss unterschreiben und absenden.';
+function renderItems(){$('#items').innerHTML=P.items.length?P.items.map(m=>{const x=st.it[m.id]||{};const late=m.bis&&m.bis<today();return `<div class="m ${x.done?'done open':''}" data-id="${esc(m.id)}"><input type="checkbox" ${x.done?'checked':''} aria-label="Erledigt: ${esc(m.t)}"><div><b>${esc(m.t)}</b><small>${esc([m.src,m.where].filter(Boolean).join(' · '))}</small>${m.wer?`<span class="chip">Verantwortlich: ${esc(m.wer)}</span>`:''}${m.bis?`<span class="chip ${late?'bad':''}">Frist ${fmtD(m.bis)}</span>`:''}
+  <div class="ex"><textarea rows="2" placeholder="Notiz (optional), z. B. wie umgesetzt" data-n>${esc(x.note||'')}</textarea><div class="row"><button type="button" data-f>${x.foto?'Foto ersetzen':'Foto als Nachweis'}</button>${x.foto?'<button type="button" data-fx>Foto entfernen</button>':''}</div>${x.foto?`<img class="th" src="${x.foto}" alt="Nachweisfoto">`:''}</div></div></div>`}).join(''):'<p>Aktuell sind keine Maßnahmen offen. 🎉</p>'}
+renderItems();
+const pick=()=>new Promise(r=>{const i=document.createElement('input');i.type='file';i.accept='image/*';i.onchange=()=>r(i.files&&i.files[0]);i.click()});
+const shrink=(f,max,q)=>new Promise((res,rej)=>{const u=URL.createObjectURL(f);const im=new Image();im.onload=()=>{const k=Math.min(1,max/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',q))};im.onerror=rej;im.src=u});
+$('#items').addEventListener('change',e=>{const m=e.target.closest('.m');if(!m||e.target.type!=='checkbox')return;const x=st.it[m.dataset.id]=st.it[m.dataset.id]||{};x.done=e.target.checked;m.classList.toggle('done',x.done);m.classList.toggle('open',x.done);saveSt();upd()});
+$('#items').addEventListener('input',e=>{if(!e.target.hasAttribute('data-n'))return;const m=e.target.closest('.m');const x=st.it[m.dataset.id]=st.it[m.dataset.id]||{};x.note=e.target.value;saveSt()});
+$('#items').addEventListener('click',async e=>{const m=e.target.closest('.m');if(!m)return;const x=st.it[m.dataset.id]=st.it[m.dataset.id]||{};
+  if(e.target.hasAttribute('data-f')){const f=await pick();if(!f)return;try{x.foto=await shrink(f,900,.6);saveSt();renderItems();upd()}catch(er){alert('Foto konnte nicht gelesen werden.')}}
+  if(e.target.hasAttribute('data-fx')){delete x.foto;saveSt();renderItems()}});
+$('#msg').value=st.msg||'';$('#msg').addEventListener('input',()=>{st.msg=$('#msg').value;saveSt();upd()});
+const showMF=()=>{const t=$('#msgFotoTh');if(st.msgFoto){t.src=st.msgFoto;t.classList.remove('hide');$('#msgFotoBtn').textContent='Foto ersetzen'}else t.classList.add('hide')};showMF();
+$('#msgFotoBtn').onclick=async()=>{const f=await pick();if(!f)return;try{st.msgFoto=await shrink(f,900,.6);saveSt();showMF()}catch(er){}};
+$('#nm').value=st.nm||P.who||'';$('#fk').value=st.fk||'';$('#nm').oninput=()=>{st.nm=$('#nm').value;saveSt()};$('#fk').oninput=()=>{st.fk=$('#fk').value;saveSt()};
+const cv=$('#sig'),cx=cv.getContext('2d');let drawn=false,down=false;
+const fitC=()=>{const r=cv.getBoundingClientRect();cv.width=r.width*2;cv.height=r.height*2;cx.scale(2,2);cx.lineWidth=2.4;cx.lineCap='round';cx.strokeStyle='#0b1f3d';drawn=false};fitC();
+const pt=e=>{const r=cv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};
+cv.addEventListener('pointerdown',e=>{down=true;cv.setPointerCapture(e.pointerId);const [x,y]=pt(e);cx.beginPath();cx.moveTo(x,y)});
+cv.addEventListener('pointermove',e=>{if(!down)return;const [x,y]=pt(e);cx.lineTo(x,y);cx.stroke();drawn=true});
+cv.addEventListener('pointerup',()=>{down=false;upd()});$('#sigClr').onclick=()=>{cx.clearRect(0,0,cv.width,cv.height);drawn=false;upd()};
+const nDone=()=>P.items.filter(m=>st.it[m.id]?.done).length;
+function upd(){const n=nDone();$('#send').textContent=n?`${n} erledigt – Rückmeldung senden`:(st.msg?'Nachricht senden':'Rückmeldung senden')}upd();
+const sigUrl=()=>{const c=document.createElement('canvas');c.width=600;c.height=Math.round(600*cv.height/cv.width);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(cv,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.7)};
+const b64=s2=>btoa(unescape(encodeURIComponent(s2)));
+function build(){return {t:'sfk-rueckmeldung',v:1,pid:P.pid,kid:P.kid,kname:P.kname,rid:Date.now().toString(36)+Math.random().toString(36).slice(2,8),datum:today(),zeit:new Date().toTimeString().slice(0,5),name:$('#nm').value.trim(),funktion:$('#fk').value.trim(),sig:drawn?sigUrl():'',
+  items:P.items.filter(m=>st.it[m.id]?.done).map(m=>({id:m.id,t:m.t,src:[m.src,m.where].filter(Boolean).join(' – '),note:st.it[m.id].note||'',foto:st.it[m.id].foto||''})),msg:st.msg||'',msgFoto:st.msgFoto||'',rating:+(window._stars||0),fbText:($('#fbt')||{}).value||''}}
+document.querySelectorAll('[data-star]').forEach(b=>b.onclick=()=>{window._stars=+b.dataset.star;document.querySelectorAll('[data-star]').forEach(x=>x.classList.toggle('on',+x.dataset.star<=window._stars))});
+function summary(r){return `Rückmeldung aus dem Kundenportal\nBetrieb: ${r.kname}\nDatum: ${fmtD(r.datum)} ${r.zeit}\nBestätigt von: ${r.name}${r.funktion?' ('+r.funktion+')':''}\n\nAls umgesetzt gemeldet (${r.items.length}):\n${r.items.map((i,n)=>`${n+1}. ${i.t}${i.note?'\n   Notiz: '+i.note:''}${i.foto?'\n   (Foto vorhanden)':''}`).join('\n')||'–'}\n${r.msg?'\nNachricht:\n'+r.msg+'\n':''}`}
+let last=null;
+$('#send').onclick=async()=>{const n=nDone();if(!n&&!st.msg){alert('Bitte mindestens eine Maßnahme anhaken oder eine Nachricht schreiben.');return}
+  if(!$('#nm').value.trim()){alert('Bitte deinen Namen eintragen.');$('#nm').focus();return}if(n&&!drawn){alert('Bitte unterschreiben.');cv.scrollIntoView({block:'center'});return}
+  const r=build();last=r;const json=JSON.stringify(r);const fname=`Rueckmeldung_${P.kname.replace(/[^\wäöüÄÖÜß-]+/g,'_').slice(0,30)}_${r.datum}.sfk.json`;
+  $('#send').disabled=true;$('#send').textContent='Wird gesendet …';let mailed=false;
+  if(P.notify&&P.notify.key){try{let code=b64(json);if(code.length>180000){const lite=Object.assign({},r,{items:r.items.map(i=>Object.assign({},i,{foto:''})),msgFoto:''});code=b64(JSON.stringify(lite))}
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:P.notify.key,subject:`Rückmeldung ${P.kname}${P.who?' ('+P.who+')':''}: ${n} Maßnahme(n) erledigt`,from_name:'SAFI Kundenportal – '+P.kname,message:summary(r)+'\n\n--- Importcode für SAFI (komplett kopieren) ---\nSFKR1:'+code+'\n--- Ende ---'})});
+    const j=await res.json().catch(()=>({}));mailed=res.ok&&j.success!==false}catch(e){mailed=false}}
+  st.sent=st.sent||[];st.sent.push({rid:r.rid,datum:r.datum,n});for(const i of r.items)st.it[i.id].sentAt=r.datum;saveSt();
+  const blob=new Blob([json],{type:'application/json'});const file=new File([blob],fname,{type:'application/json'});
+  const mailto=`mailto:${encodeURIComponent(s.email||'')}?subject=${encodeURIComponent('Rückmeldung '+P.kname)}&body=${encodeURIComponent(summary(r)+'\nDie Rückmeldedatei ('+fname+') ist angehängt.')}`;
+  const d=$('#done');d.classList.remove('hide');
+  d.innerHTML=`<h2>${mailed?'✅ Rückmeldung übermittelt':'Fast fertig'}</h2>${mailed?`<div class="note ok">Die Rückmeldung wurde automatisch an ${esc(s.name||'die Sicherheitsfachkraft')} gesendet. Vielen Dank!</div><p class="mut">Optional kannst du die Rückmeldedatei zusätzlich speichern.</p>`:`<div class="note">Bitte sende die Rückmeldedatei an ${esc(s.name||'die Sicherheitsfachkraft')}${s.email?' ('+esc(s.email)+')':''}. Am Handy geht das direkt über „Teilen“, am PC wird die Datei gespeichert und eine E-Mail geöffnet – die Datei dann bitte anhängen.</div>`}
+   <div class="row" style="margin-top:12px">${navigator.canShare&&navigator.canShare({files:[file]})?'<button class="pri" id="shr">Teilen / per E-Mail senden</button>':''}<button ${mailed?'':'class="pri"'} id="dl">Datei speichern${mailed?'':' und E-Mail öffnen'}</button><button id="pr">Protokoll drucken</button></div>`;
+  d.scrollIntoView({behavior:'smooth'});
+  const dl=()=>{const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=fname;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)};
+  $('#dl').onclick=()=>{dl();if(!mailed&&s.email)setTimeout(()=>{location.href=mailto},400)};
+  $('#pr').onclick=()=>window.print();
+  if($('#shr'))$('#shr').onclick=async()=>{try{await navigator.share({files:[file],title:'Rückmeldung '+P.kname,text:summary(r)})}catch(e){}};
+  $('#send').disabled=false;upd()};
+})();
+</script>
+</body>
+</html>
