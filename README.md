@@ -43,6 +43,14 @@ Zum Ausprobieren gibt es einen **Beispielbetrieb**. Unter *Neuer Kunde → Testk
 
 ## Funktionen im Überblick
 
+### Übersicht (Dashboard)
+- **Sicherheitsradar** im Kopfbereich: Fristen als Punkte, rot überfällig, gelb diese Woche, grün im Plan; ein Tipp auf einen Punkt öffnet die Frist
+- Zeitleiste „Heute“ mit Jetzt-Markierung, nächster Termin mit Countdown und Route
+- Kennzahlen mit Hochzähl-Animation, Wochenvergleich mit Verlauf der letzten 8 Wochen
+- Kunden-Ampel als Kacheln, Präventionszeit-Thermometer mit Prognose bis Jahresende
+- Erfolgsmeldungen, wenn bei einem Kunden alle Maßnahmen umgesetzt sind
+- Optional: Wetter zur nächsten Begehung mit Sicherheitshinweisen (Open-Meteo)
+
 ### Kunden und Betreuung
 - Kundenakte mit Stammdaten, Beschäftigten, Verantwortlichen, Arbeitsplatzverantwortlichen (mit Foto) und Organigramm Arbeitsschutz
 - **123 Branchenvorlagen** mit passenden Arbeitsplätzen, Gefährdungen, Arbeitsmitteln und Arbeitsstoffen

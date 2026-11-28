@@ -376,7 +376,7 @@ main{padding-bottom:110px}
 .kpis2{gap:12px}.kpis2 .kpi{grid-template-rows:auto auto auto 1fr;align-content:start;padding:14px 16px;min-height:132px;box-shadow:none}
 .kpis2 .kpi .ki{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--sf2);color:var(--pri);margin-bottom:6px}.kpis2 .kpi .ki svg{width:17px;height:17px}
 .kpis2 .kpi b{color:var(--ink,inherit)}.kpis2 .kpi.warn b,.kpis2 .kpi.ok b{color:inherit}.kpis2 .kpi.bad b{color:var(--bad)}
-.kpis2 .kpi span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.84rem}
+.kpis2 .kpi span{font-size:.84rem;line-height:1.3}@media(max-width:760px){.kpis2 .kpi span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .kpis2 .kpi.bad .ki{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}.kpis2 .kpi.warn .ki{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
 .kpis2 .kpi.warn{border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}.kpis2 .kpi.bad{border-color:color-mix(in srgb,var(--bad) 45%,var(--line))}
 .kpis2 .kc{position:absolute;top:14px;right:14px;font:600 .74rem var(--fb);font-style:normal;padding:3px 8px;border-radius:99px;background:var(--sf2);color:var(--mut)}.kpis2 .kc.bad{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
@@ -415,6 +415,41 @@ main{padding-bottom:110px}
 .onb-s{display:flex;gap:8px;list-style:none;padding:0;margin:16px 0 0;flex-wrap:wrap}.onb-s li{display:flex;gap:6px;align-items:center;font-size:.85rem;opacity:.7}.onb-s li.cur{opacity:1;font-weight:700}.onb-s span{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);font-size:.75rem}.onb-s li.cur span{background:#E4002B}
 .onb-x{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.onb-ph{aspect-ratio:3/1;margin:6px 0;display:grid;place-items:center;background:#fff;border-radius:10px;width:100%!important}
 .onb-a{flex-wrap:wrap;margin-top:8px}@media(max-width:560px){.onb-x{grid-template-columns:1fr}.onb-a .btn{width:100%;justify-content:center}}
+/* Dashboard 3 */
+.hero3{align-items:center}.hero3 .hero-t{flex:1;min-width:0}
+.radar{position:relative;flex:0 0 150px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.04)}
+.radar .rr{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.2)}.radar .r1{inset:0}.radar .r2{inset:15%}.radar .r3{inset:31%}.radar .rc{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#fff;opacity:.7}
+.radar .rsw{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(228,0,43,.55),rgba(228,0,43,0) 70deg,transparent 360deg);animation:rsw 4s linear infinite}
+@keyframes rsw{to{transform:rotate(360deg)}}
+.rdot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px solid rgba(255,255,255,.85);padding:0;cursor:pointer;z-index:2;animation:rpu 2.2s ease-in-out infinite}.rdot.r{background:#E4002B}.rdot.y{background:#F5B700}.rdot.g{background:#3ddcab}
+.rdot:hover,.rdot:focus-visible{transform:scale(1.5);outline:none}
+@keyframes rpu{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.45)}50%{box-shadow:0 0 0 7px rgba(255,255,255,0)}}
+.rleg{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}.rleg button{display:inline-flex;align-items:center;gap:6px;border:0;background:rgba(255,255,255,.1);color:#fff;border-radius:99px;padding:6px 11px;font:500 .86rem var(--fb);cursor:pointer}.rleg i{width:9px;height:9px;border-radius:50%}.rleg i.r{background:#ff4d6a}.rleg i.y{background:#F5B700}.rleg i.g{background:#3ddcab}
+.d3top,.d3mid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:16px}
+.tl{position:relative;height:84px;margin:6px 4px 2px}.tlb{position:absolute;left:0;right:0;top:50px;height:4px;border-radius:4px;background:var(--sf2)}.tlh{position:absolute;top:60px;transform:translateX(-50%);font-size:.72rem;color:var(--mut)}
+.tli{position:absolute;top:0;transform:translateX(-50%);display:grid;justify-items:center;gap:1px;border:0;background:none;cursor:pointer;max-width:110px;color:inherit;font:inherit}.tli b{font-size:.78rem;color:var(--pri)}.tli span{font-size:.74rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100px;background:var(--sf2);padding:2px 6px;border-radius:6px}.tli:after{content:'';width:10px;height:10px;border-radius:50%;background:var(--pri);margin-top:6px;box-shadow:0 0 0 3px var(--sf)}
+.tlnow{position:absolute;top:36px;width:2px;height:32px;background:var(--acc);border-radius:2px;transition:left 1s}.tlnow:before{content:'Jetzt';position:absolute;top:-14px;left:50%;transform:translateX(-50%);font:700 .64rem var(--fb);color:var(--acc)}
+.tlg{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.tlg .chip{cursor:pointer;border:1px solid var(--line)}
+.nxa{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}.nxa h2{margin:2px 0 4px}.nxa p{margin:0 0 2px}.nxa .acts{margin-top:8px}.nxa-l{min-width:0;flex:1 1 200px}
+.cd{display:flex;gap:6px}.cd span{display:grid;justify-items:center;min-width:54px;padding:8px 6px;border-radius:12px;background:#12355B;color:#fff}.cd b{font:800 1.5rem/1 var(--fh)}.cd small{font-size:.7rem;opacity:.8}
+.wkg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.wki{display:grid;gap:2px}.wki b{font:800 1.5rem var(--fh)}.wki span{font-size:.8rem;color:var(--mut)}.wki em{font:600 .76rem var(--fb);font-style:normal;color:var(--mut)}.wki em.up{color:var(--ok)}.wki em.dn{color:var(--bad)}
+.wkbars{display:flex;align-items:flex-end;gap:6px;height:46px;margin-top:12px}.wkbars i{flex:1;height:var(--h);background:var(--pri);opacity:.85;border-radius:5px 5px 2px 2px;transform-origin:bottom;animation:wkg .6s cubic-bezier(.2,.7,.2,1) both}.wkbars i:last-child{background:var(--acc)}@keyframes wkg{from{transform:scaleY(0)}}
+.ampg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}.ampt{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--sf);cursor:pointer;text-align:left;color:inherit;font:inherit;position:relative;overflow:hidden;box-shadow:inset 4px 0 0 var(--kc)}
+.ampi{flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--kc);color:#fff;font:800 .78rem var(--fh)}.ampn{min-width:0;flex:1}.ampn b{display:block;font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ampn small{color:var(--mut);font-size:.76rem}
+.ampd{flex:0 0 12px;height:12px;border-radius:50%;background:var(--ok)}.ampt.warn .ampd{background:var(--warn)}.ampt.bad .ampd{background:var(--bad);animation:rpu2 1.6s infinite}.ampt.bad{border-color:color-mix(in srgb,var(--bad) 40%,var(--line))}@keyframes rpu2{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--bad) 55%,transparent)}50%{box-shadow:0 0 0 7px transparent}}
+.thr{display:grid;gap:6px;width:100%;border:0;background:none;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;text-align:left;color:inherit;font:inherit}.thn b{display:block}.thn small{color:var(--mut);font-size:.8rem}
+.tht{position:relative;height:12px;border-radius:99px;background:var(--sf2)}.thf{position:absolute;left:0;top:0;bottom:0;width:var(--w);border-radius:99px;background:var(--ok);animation:thg 1s cubic-bezier(.2,.7,.2,1) both}.tht.warn .thf{background:var(--warn)}.tht.bad .thf{background:var(--bad)}@keyframes thg{from{width:0}}
+.thp{position:absolute;top:-4px;width:3px;height:20px;border-radius:2px;background:var(--pri);margin-left:-1px}.ths{position:absolute;top:-3px;width:0;height:18px;border-left:2px dashed var(--mut)}
+.thl{font-size:.78rem;display:flex;gap:6px;align-items:center;margin:8px 0 0}.ths-l{display:inline-block;width:0;height:12px;border-left:2px dashed var(--mut)}.thp-l{display:inline-block;width:3px;height:12px;background:var(--pri);margin-left:8px}
+.winc{display:flex;gap:14px;align-items:center;margin-bottom:16px;border-color:color-mix(in srgb,var(--ok) 45%,var(--line));animation:winp .7s cubic-bezier(.2,.7,.2,1.3) both}.wint{flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}.winc h2{margin:0}@keyframes winp{from{transform:scale(.92);opacity:0}}
+.wxc[hidden]{display:none!important}.wxc{display:flex;gap:14px;align-items:flex-start}.wxi{font-size:2.2rem;line-height:1}.wxt{margin:6px 0;padding-left:18px;font-size:.88rem}
+.inbx .row{animation:fly .55s cubic-bezier(.2,.7,.2,1.2) both}.inbx .row:nth-child(3){animation-delay:.08s}.inbx .row:nth-child(4){animation-delay:.16s}@keyframes fly{from{transform:translateX(40px);opacity:0}}
+.dsnav{display:none}
+@media(max-width:760px){.radar{flex-basis:130px;width:130px;height:130px;margin:6px auto 0}.hero3{flex-direction:column}.rleg{justify-content:center}
+ .dsnav{display:flex;gap:6px;margin:0 0 10px;overflow-x:auto}.dsnav button{border:1px solid var(--line);background:var(--sf);border-radius:99px;padding:7px 14px;font:600 .85rem var(--fb);color:var(--mut);white-space:nowrap}.dsnav button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+ .dswipe{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none;padding-bottom:4px}.dswipe::-webkit-scrollbar{display:none}.dswipe>section{flex:0 0 88%;scroll-snap-align:start;max-height:70vh;overflow:auto}
+ .cd span{min-width:46px}.cd b{font-size:1.25rem}.wki b{font-size:1.25rem}}
+@media(prefers-reduced-motion:reduce){.radar .rsw,.rdot,.ampt.bad .ampd{animation:none}}
 /* Animationen */
 @keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes ovin{from{opacity:0}to{opacity:1}}@keyframes modin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}@keyframes sheetin{from{transform:translateY(100%)}to{transform:none}}
@@ -1483,7 +1518,7 @@ function rEigene(){const e=S.ef;const kind=e.kind||'st';
 
 /* ================= Einstellungen ================= */
 function vEinst(){const s=S.settings;const p=prefs();
-  return `${top('Einstellungen','Angaben für Dokumente, Honorarnoten, Fristen und Darstellung')}${installCard()}${themeCard().replace('</section>',looksCard()+'</section>')}${satzCard()}${tplCard()}${vertretCard()}<section class="card"><h2 style="margin-bottom:6px">Hilfen und Automatik</h2><label class="ck"><input type="checkbox" data-sset="stamp" ${S.settings.stamp!==false?'checked':''}> Begehungsfotos mit Datum und Kunde stempeln</label>${S.ki?`<label class="ck"><input type="checkbox" data-sset="kiFoto" ${S.settings.kiFoto!==false?'checked':''}> KI-Vorschlag zu Mängelfotos</label>`:''}<p class="acts" style="margin-top:10px">${B('tour-start','Einführung starten',{c:'sm'})}${B('keys','Tastenkürzel',{c:'sm ghost'})}</p></section>${logCard()}${S.standalone?offlineCard()+zugriffCard():zugriffCard()+offlineCard()}
+  return `${top('Einstellungen','Angaben für Dokumente, Honorarnoten, Fristen und Darstellung')}${installCard()}${themeCard().replace('</section>',looksCard()+'</section>')}${satzCard()}${tplCard()}${vertretCard()}<section class="card"><h2 style="margin-bottom:6px">Hilfen und Automatik</h2><label class="ck"><input type="checkbox" data-sset="stamp" ${S.settings.stamp!==false?'checked':''}> Begehungsfotos mit Datum und Kunde stempeln</label><label class="ck"><input type="checkbox" data-sset="wetter" ${S.settings.wetter!==false?'checked':''}> Wetter zur nächsten Begehung auf der Übersicht (Open-Meteo, braucht Internet)</label>${S.ki?`<label class="ck"><input type="checkbox" data-sset="kiFoto" ${S.settings.kiFoto!==false?'checked':''}> KI-Vorschlag zu Mängelfotos</label>`:''}<p class="acts" style="margin-top:10px">${B('tour-start','Einführung starten',{c:'sm'})}${B('keys','Tastenkürzel',{c:'sm ghost'})}</p></section>${logCard()}${S.standalone?offlineCard()+zugriffCard():zugriffCard()+offlineCard()}
   <div class="grid">
   <section class="card"><h2 style="margin-bottom:12px">Sicherheitsfachkraft</h2><div class="form">${fld('Name','data-sf="name"',s.name)}${fld('Qualifikation / Zusatz','data-sf="qual" placeholder="z. B. Sicherheitsfachkraft gem. § 74 ASchG"',s.qual)}
    ${fld('Firma / Büro','data-sf="firma"',s.firma)}${fld('Anschrift','data-sf="adresse"',s.adresse)}${fld('Telefon','data-sf="tel" inputmode="tel"',s.tel)}${fld('E-Mail','data-sf="email" inputmode="email"',s.email)}${fld('Website','data-sf="web"',s.web)}</div></section>
@@ -4374,12 +4409,92 @@ A['onb-demo']=()=>{onbDone();demo()};
 A['onb-skip']=()=>{onbDone();render()};
 const _vDashOnb=vDash;vDash=function(){return needOnb()?vOnb():_vDashOnb()};
 
+/* ================= Dashboard 3: Radar-Header, Zeitleiste, Countdown, Wochenvergleich, Ampel-Kacheln, Thermometer, Erfolge, Wetter ================= */
+const dDays=d=>days(today(),d);
+/* Header A – Sicherheitsradar */
+heroCard=function(){const t=today();const ev=events().filter(e=>e.date>=addD(t,-120)&&e.date<=addD(t,60));const xs=nextSteps();const urgent=xs.filter(x=>x.prio<=2);
+  const late=ev.filter(e=>e.date<t),week=ev.filter(e=>e.date>=t&&e.date<=addD(t,7)),plan=ev.filter(e=>e.date>addD(t,7));
+  const nm=(S.settings.name||'').split(' ')[0];const h=new Date().getHours();const hi=h<11?'Guten Morgen':h<18?'Servus':'Guten Abend';
+  const pick=[...late.slice(0,6),...week.slice(0,5),...plan.slice(0,5)];
+  const dots=pick.map((e,i)=>{const d=dDays(e.date);const band=d<0?[.16,.34]:d<=7?[.42,.62]:[.7,.9];const hs=[...(e.title+e.kind+i)].reduce((a,c)=>a+c.charCodeAt(0),0);const ang=(hs*37+i*53)%360;
+    const r=band[0]+(band[1]-band[0])*((hs%100)/100);const x=50+Math.cos(ang*Math.PI/180)*r*50,y=50+Math.sin(ang*Math.PI/180)*r*50;const c=d<0?'r':d<=7?'y':'g';
+    return `<button class="rdot ${c}" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;animation-delay:${(i*.23%2).toFixed(2)}s" data-act="go-ev" data-g='${esc(JSON.stringify(e.go||{}))}' data-k="${esc(e.kid||'')}" title="${esc(e.kind+': '+e.title+' · '+fmtD(e.date))}" aria-label="${esc(e.kind+': '+e.title+', '+(d<0?-d+' Tage überfällig':'in '+d+' Tagen'))}"></button>`}).join('');
+  return `<section class="hero hero3"><div class="hero-t"><p class="hero-d">${new Date().toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long'})}</p><h1>${hi}${nm?' '+esc(nm):''}</h1>
+    <div class="rleg"><button data-act="go" data-v="fristen"><i class="r"></i><b data-cu>${late.length}</b> überfällig</button><button data-act="go" data-v="fristen"><i class="y"></i><b data-cu>${week.length}</b> diese Woche</button><button data-act="go" data-v="fristen"><i class="g"></i><b data-cu>${plan.length}</b> im Plan</button></div>
+    <div class="hero-a hide-m"><button data-act="beg-neu">${ic('camera')} Begehung starten</button><button data-act="zeit-neu">${ic('clock')} Zeit erfassen</button></div>${urgent.length?`<div class="hero-l">${urgent.slice(0,3).map(x=>`<button data-act="${x.act}" ${x.d}>${ic(x.icon)}<span>${esc(x.title)}</span>›</button>`).join('')}</div>`:''}</div>
+   <div class="radar" role="group" aria-label="Sicherheitsradar: Fristen nach Dringlichkeit"><i class="rr r1"></i><i class="rr r2"></i><i class="rr r3"></i><i class="rsw" aria-hidden="true"></i><i class="rc" aria-hidden="true"></i>${dots}</div></section>`};
+/* 1 Heute-Zeitleiste */
+function tlCard(){const t=today();const ev=events().filter(e=>e.date===t);const tms=S.docs.filter(d=>d.typ==='termin'&&d.datum===t&&!d.done);
+  const items=[...tms.map(d=>({t:d.zeit||d.von||'',l:d.titel||'Termin',k:d.kundeId,go:{a:'termin',id:d.id}})),...ev.filter(e=>e.kind!=='Termin').map(e=>({t:'',l:e.kind+': '+e.title,k:e.kid,go:e.go}))];
+  const z=items.filter(x=>/^\d{1,2}:\d{2}/.test(x.t)),g=items.filter(x=>!/^\d{1,2}:\d{2}/.test(x.t));const pos=hm=>{const [h,m]=hm.split(':').map(Number);return Math.max(0,Math.min(100,((h+m/60)-7)/12*100))};
+  const now=new Date();const np=pos(now.getHours()+':'+now.getMinutes());
+  return `<section class="card tlc"><header><h2>Heute</h2><small>${items.length?items.length+' Einträge':'frei für Prävention'}</small></header>
+   <div class="tl"><div class="tlb"></div>${[7,9,11,13,15,17,19].map(h=>`<span class="tlh" style="left:${(h-7)/12*100}%">${h}</span>`).join('')}${z.map(x=>`<button class="tli" style="left:${pos(x.t)}%" data-act="go-ev" data-g='${esc(JSON.stringify(x.go))}' data-k="${esc(x.k||'')}"><b>${esc(x.t.slice(0,5))}</b><span>${esc(x.l)}</span></button>`).join('')}<i class="tlnow" style="left:${np}%" aria-label="Jetzt"></i></div>
+   ${g.length?`<div class="tlg">${g.slice(0,6).map(x=>`<button class="chip" data-act="go-ev" data-g='${esc(JSON.stringify(x.go))}' data-k="${esc(x.k||'')}">${esc(x.l)}</button>`).join('')}</div>`:''}</section>`}
+/* 5 Nächster Termin mit Countdown */
+function nextApptCard(){const t=today();const tm=S.docs.filter(d=>d.typ==='termin'&&!d.done&&d.datum>=t).map(d=>({d:d.datum,z:d.zeit||'',l:d.titel||'Termin',k:d.kundeId,go:{a:'termin',id:d.id}}));
+  const bg=events().filter(e=>e.kind==='Begehung'&&e.date>=t&&e.date<=addD(t,45)).map(e=>({d:e.date,z:'',l:'Begehung',k:e.kid,go:e.go}));const ts=x=>new Date(x.d+'T'+(/^\d{1,2}:\d{2}/.test(x.z)?x.z.padStart(5,'0'):'23:59')+':00').getTime();const n=[...tm,...bg].filter(x=>ts(x)>Date.now()).sort((a,b)=>ts(a)-ts(b))[0];if(!n)return '';
+  const k=kBy(n.k)||{};const addr=[k.adresse,k.ort].filter(Boolean).join(', ');const due=new Date(n.d+'T'+(/^\d{1,2}:\d{2}/.test(n.z)?n.z.padStart(5,'0'):'08:00')+':00');
+  return `<section class="card nxa"><div class="nxa-l"><small>Nächster Termin</small><h2>${esc(n.l)}</h2><p class="mut">${esc(k.name||'')}${addr?' · '+esc(addr):''}</p><p class="mut">${new Date(n.d).toLocaleDateString('de-AT',{weekday:'long',day:'numeric',month:'long',...(n.d.slice(0,4)!==t.slice(0,4)?{year:'numeric'}:{})})}${n.z?' · '+esc(n.z)+' Uhr':''}</p>
+   <div class="acts">${B('go-ev','Öffnen',{c:'sm',d:`data-g='${esc(JSON.stringify(n.go))}' data-k="${esc(n.k||'')}"`})}${addr?`<a class="btn sm pri" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(addr)}" target="_blank" rel="noopener">${ic('walk')} Route</a>`:''}</div></div>
+   <div class="cd" data-due="${due.getTime()}"><span><b class="cd-d">–</b><small>Tage</small></span><span><b class="cd-h">–</b><small>Std.</small></span><span><b class="cd-m">–</b><small>Min.</small></span></div></section>`}
+function cdTick(){$$('.cd[data-due]').forEach(c=>{let s=Math.max(0,(+c.dataset.due-Date.now())/1000);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);c.querySelector('.cd-d').textContent=d;c.querySelector('.cd-h').textContent=h;c.querySelector('.cd-m').textContent=m});
+  const n=$('.tlnow');if(n){const now=new Date();n.style.left=Math.max(0,Math.min(100,((now.getHours()+now.getMinutes()/60)-7)/12*100))+'%'}}
+setInterval(()=>{if(S.view==='dash')cdTick()},30000);
+/* 4 Wochenvergleich */
+function weekCard(){const t=today();const w0=addD(t,-6),w1=addD(t,-13);const all=S.kunden.flatMap(k=>measures(k.id));
+  const done=(a,b)=>all.filter(r=>r.m.erledigt&&r.m.erledigt>=a&&r.m.erledigt<=b).length;const hrs=(a,b)=>S.docs.filter(d=>d.typ==='zeit'&&d.datum>=a&&d.datum<=b).reduce((s,z)=>s+num(z.h),0);
+  const begs=(a,b)=>S.docs.filter(d=>d.typ==='beg'&&d.datum>=a&&d.datum<=b).length;
+  const rows=[['Maßnahmen erledigt',done(w0,t),done(w1,addD(t,-7)),0],['Stunden erfasst',hrs(w0,t),hrs(w1,addD(t,-7)),1],['Begehungen',begs(w0,t),begs(w1,addD(t,-7)),0]];
+  const hist=[...Array(8)].map((_,i)=>done(addD(t,-7*(8-i)+1),addD(t,-7*(7-i))));
+  return `<section class="card wkc"><header><h2>Diese Woche</h2><small>gegenüber Vorwoche</small></header><div class="wkg">${rows.map(([l,a,b,dec])=>{const df=a-b;return `<div class="wki"><b data-cu>${fN(a,dec)}</b><span>${l}</span><em class="${df>0?'up':df<0?'dn':''}">${df>0?'▲ +':df<0?'▼ ':'= '}${df?fN(Math.abs(df),dec):'gleich'}</em></div>`}).join('')}</div>
+   <div class="wkbars" aria-label="Erledigte Maßnahmen der letzten 8 Wochen">${hist.map((v,i)=>`<i style="--h:${Math.max(6,v/Math.max(...hist,1)*100)}%;animation-delay:${i*.06}s" title="${v}"></i>`).join('')}</div></section>`}
+/* 2 Ampel je Kunde als Kacheln */
+ampelCard=function(){const ks=S.kunden.filter(k=>!k.test);const use=ks.length?ks:S.kunden;if(!use.length)return '';
+  const rows=use.map(k=>{const om=measures(k.id).filter(r=>openM(r.m));const lt=om.filter(r=>late(r.m)).length;let miss=0;try{miss=pflichten(k).filter(x=>!x.ok).length}catch(e){}const lv=lt>2||miss>4?'bad':lt||miss>1?'warn':'ok';return {k,om:om.length,lt,miss,lv,r:doneRate(k.id)}}).sort((a,b)=>({bad:0,warn:1,ok:2})[a.lv]-({bad:0,warn:1,ok:2})[b.lv]);
+  return `<section class="card amp3"><header><h2>Kunden-Ampel</h2><small>${rows.filter(x=>x.lv==='bad').length} rot · ${rows.filter(x=>x.lv==='warn').length} gelb · ${rows.filter(x=>x.lv==='ok').length} grün</small></header><div class="ampg">${rows.slice(0,12).map(x=>`<button class="ampt ${x.lv}" data-act="kunde" data-id="${x.k.id}" style="--kc:${kColor(x.k)}"><span class="ampi">${esc(kInit(x.k))}</span><span class="ampn"><b>${esc(x.k.name||'')}</b><small>${x.om} offen${x.lt?' · '+x.lt+' überfällig':''}</small></span><i class="ampd" aria-label="${x.lv==='bad'?'rot':x.lv==='warn'?'gelb':'grün'}"></i></button>`).join('')}</div>${rows.length>12?`<p class="mut" style="margin:8px 0 0">${B('go','Alle '+rows.length+' Kunden',{c:'sm ghost',d:'data-v="kunden"'})}</p>`:''}</section>`};
+/* 6 Präventionszeit-Thermometer mit Prognose */
+function thermoCard(){const t=today();const exp=Math.max(.02,(dObj(t)-new Date(year(),0,1))/(365*864e5));const ks=S.kunden.filter(k=>!k.test).map(k=>({k,p:praev(k)})).filter(x=>x.p.sfk>0);if(!ks.length)return '';
+  return `<section class="card thc"><header><h2>Präventionszeit ${year()}</h2><small>Ist, Soll heute und Prognose bis Dezember</small></header>${ks.map(({k,p})=>{const v=p.ist/p.sfk,f=Math.min(1.6,p.ist/exp/p.sfk);const cls=v>=1?'ok':v<exp*.7?'bad':v<exp?'warn':'ok';
+    return `<button class="thr" data-act="kunde" data-id="${k.id}"><span class="thn"><b>${esc(k.name||'')}</b><small>${fN(p.ist,1)} / ${fN(p.sfk,1)} h · Prognose ${fN(Math.min(f,1.6)*p.sfk,1)} h</small></span><span class="tht ${cls}"><i class="thf" style="--w:${Math.min(100,v*100)}%"></i><i class="thp" style="left:${Math.min(100,f*100)}%" title="Prognose"></i><i class="ths" style="left:${Math.min(100,exp*100)}%" title="Soll heute"></i></span></button>`}).join('')}
+   <p class="mut thl"><i class="ths-l"></i> Soll heute <i class="thp-l"></i> Prognose Jahresende</p></section>`}
+/* 8 Erfolgsmomente */
+function winsCard(){const ws=S.kunden.filter(k=>{const ms=measures(k.id).filter(r=>r.m.on!==false);return ms.length>=3&&!ms.some(r=>openM(r.m))});if(!ws.length)return '';
+  const key='safi-win-'+today();let seen=false;try{seen=localStorage.getItem(key)===String(ws.length);localStorage.setItem(key,String(ws.length))}catch(e){}if(!seen)setTimeout(()=>{try{confetti()}catch(e){}},700);
+  return `<section class="card winc"><span class="wint" aria-hidden="true">${ic('check','width="26" height="26"')}</span><div><h2>Stark!</h2><p class="mut" style="margin:0">Alle Maßnahmen umgesetzt bei: ${ws.map(k=>`<button class="crumb" data-act="kunde" data-id="${k.id}">${esc(k.name)}</button>`).join(', ')}</p></div></section>`}
+/* 10 Wetter für die nächste Begehung (optional, braucht Internet) */
+function wxCard(){if(S.settings.wetter===false)return '';const t=today();const n=events().filter(e=>(e.kind==='Begehung'||e.kind==='Termin')&&e.date>=t&&e.date<=addD(t,6)&&e.kid).sort((a,b)=>a.date.localeCompare(b.date))[0];if(!n)return '';const k=kBy(n.kid);if(!k?.ort)return '';
+  setTimeout(()=>wxLoad(k,n.date),60);return `<section class="card wxc" id="wxc" data-kid="${k.id}" hidden></section>`}
+async function wxLoad(k,date){const el=$('#wxc');if(!el)return;const ck='safi-wx-'+k.ort+'-'+date;let w=null;try{w=JSON.parse(sessionStorage.getItem(ck)||'null')}catch(e){}
+  try{if(!w){const g=await (await fetch('https://geocoding-api.open-meteo.com/v1/search?count=1&language=de&country=AT&name='+encodeURIComponent(String(k.ort).replace(/^\d{4}\s*/,'')))).json();const p=g.results&&g.results[0];if(!p)return;
+     const f=await (await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${p.latitude}&longitude=${p.longitude}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,weathercode&timezone=Europe%2FVienna&start_date=${date}&end_date=${date}`)).json();
+     w={min:f.daily.temperature_2m_min[0],max:f.daily.temperature_2m_max[0],pr:f.daily.precipitation_sum[0],c:f.daily.weathercode[0],o:p.name};try{sessionStorage.setItem(ck,JSON.stringify(w))}catch(e){}}}catch(e){return}
+  const tips=[];if(w.min<=0)tips.push('Frost: Glättegefahr auf Verkehrswegen, Kälteschutz und warme Pausenräume prüfen');if(w.max>=30)tips.push('Hitze: Trinkwasser, Beschattung, Pausen und UV-Schutz bei Arbeiten im Freien');if(w.pr>=5)tips.push(w.min<=1?'Schneefall möglich: Räumung, Streuung und Absturzsicherung bei Dacharbeiten':'Regen: Rutschgefahr, Wetterschutzkleidung, Elektrogeräte im Freien schützen');
+  const ico=w.c>=71&&w.c<=77?'❄':w.c>=51?'☔':w.c>=2?'☁':'☀';const el2=$('#wxc');if(!el2)return;el2.hidden=false;
+  el2.innerHTML=`<div class="wxi" aria-hidden="true">${ico}</div><div><small class="mut">Wetter zur Begehung · ${esc(w.o)} · ${fmtD(date)}</small><h2 style="margin:2px 0">${Math.round(w.min)}° bis ${Math.round(w.max)}°C${w.pr?` · ${fN(w.pr,1)} mm`:''}</h2>${tips.length?`<ul class="wxt">${tips.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="mut" style="margin:0">Keine besonderen Wetterrisiken.</p>'}<small class="mut">Quelle: Open-Meteo</small></div>`}
+/* 3 Zahlen zählen hoch (auch Dezimal, € und h) */
+function countUp(root){if(!motionOK())return;(root||document).querySelectorAll('.kpis2 .kpi b,[data-cu]').forEach(b=>{if(b.dataset.cud)return;b.dataset.cud=1;const txt=b.textContent;const m=txt.match(/^(\D*?)(\d{1,3}(?:\.\d{3})*(?:,\d+)?)(.*)$/);if(!m)return;
+  const dec=(m[2].split(',')[1]||'').length;const val=parseFloat(m[2].replace(/\./g,'').replace(',','.'));if(!val||val<1)return;const t0=performance.now(),D=900;
+  const f=now=>{const p=Math.min(1,(now-t0)/D);const e=1-Math.pow(1-p,3);b.textContent=m[1]+fN(val*e,dec)+m[3];if(p<1)requestAnimationFrame(f);else b.textContent=txt};requestAnimationFrame(f)})}
+/* Dashboard zusammensetzen */
+const _vDash3=vDash;vDash=function(){let h=_vDash3();if(!S.kunden.length||h.indexOf('kpis2')<0)return h;
+  const ki=h.indexOf('<div class="kpis kpis2">');if(ki>0)h=h.slice(0,ki)+`<div class="d3top">${tlCard()}${nextApptCard()}</div>`+h.slice(ki);
+  const gi=h.indexOf('<div class="grid g-dash">');if(gi>0)h=h.slice(0,gi)+`${winsCard()}<div class="d3mid">${weekCard()}${wxCard()}</div>`+h.slice(gi);
+  h=h.replace(/<section class="card"><header><h2>Präventionszeit [\s\S]*?<\/section>/,thermoCard());
+  h=h.replace('<div class="grid g-dash">\n   <div class="grid" style="align-content:start">','<div class="dsnav hide-d" role="tablist" aria-label="Bereiche"><button data-dsw="0" class="on">Fristen</button><button data-dsw="1">Prävention</button><button data-dsw="2">Maßnahmen</button></div><div class="grid g-dash">\n   <div class="grid dswipe" style="align-content:start">');
+  return h};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dsw]');if(!b)return;const s=$('.dswipe');const c=s&&s.children[+b.dataset.dsw];if(c)s.scrollTo({left:c.offsetLeft-s.offsetLeft,behavior:'smooth'})});
+document.addEventListener('scroll',e=>{const s=e.target;if(!s.classList||!s.classList.contains('dswipe'))return;const i=Math.round(s.scrollLeft/(s.clientWidth*.88));$$('[data-dsw]').forEach(b=>b.classList.toggle('on',+b.dataset.dsw===i))},true);
+const _renderD3=render;render=function(){_renderD3();if(S.view==='dash'){try{cdTick();countUp($('#main'))}catch(e){}}};
+
+const _inbox3=inboxCard;inboxCard=function(){return _inbox3().replace('<section class="card">','<section class="card inbx">')};
+
 /* ================= Animationen und flüssiger Ablauf ================= */
 const motionOK=()=>!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
 let _vkey='';
 const _renderA=render;render=function(){const key=[S.view,S.kid,S.pid,S.tab&&S.tab.kunde,S.tab&&S.tab.platz,S.tab&&S.tab.zeit].join('|');const changed=key!==_vkey;_vkey=key;_renderA();
   if(!changed||!motionOK())return;const m=$('#main');if(!m)return;m.classList.remove('vin');void m.offsetWidth;m.classList.add('vin');clearTimeout(render._t);render._t=setTimeout(()=>m.classList.remove('vin'),900);
-  m.querySelectorAll('.kpi b').forEach(b=>{const t=b.textContent.trim();if(t.length>7)b.classList.add('lng');if(!/^\d{1,4}$/.test(t))return;const n=+t;if(n<2)return;const t0=performance.now();const f=now=>{const p=Math.min(1,(now-t0)/600);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})};
+  m.querySelectorAll('.kpi b:not([data-cud])').forEach(b=>{const t=b.textContent.trim();if(t.length>7)b.classList.add('lng');if(!/^\d{1,4}$/.test(t))return;const n=+t;if(n<2)return;const t0=performance.now();const f=now=>{const p=Math.min(1,(now-t0)/600);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})};
 /* Ripple-Feedback beim Tippen */
 document.addEventListener('pointerdown',e=>{if(!motionOK())return;const b=e.target.closest('.btn,.ktile,.fabg button,.krow,.kpi,.item');if(!b||b.disabled)return;const r=b.getBoundingClientRect();const s=document.createElement('span');s.className='rip';const d=Math.max(r.width,r.height)*2;
   s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;if(getComputedStyle(b).position==='static')b.style.position='relative';b.style.overflow=b.style.overflow||'hidden';b.appendChild(s);setTimeout(()=>s.remove(),550)},{passive:true});
