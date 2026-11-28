@@ -450,6 +450,11 @@ main{padding-bottom:110px}
  .dswipe{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;scrollbar-width:none;padding-bottom:4px}.dswipe::-webkit-scrollbar{display:none}.dswipe>section{flex:0 0 88%;scroll-snap-align:start;max-height:70vh;overflow:auto}
  .cd span{min-width:46px}.cd b{font-size:1.25rem}.wki b{font-size:1.25rem}}
 @media(prefers-reduced-motion:reduce){.radar .rsw,.rdot,.ampt.bad .ampd{animation:none}}
+/* Paket 5 */
+.insts summary{display:flex;align-items:center;gap:10px}.insts summary::-webkit-details-marker{display:none}.insts summary:after{content:'›';margin-left:auto;color:var(--mut);font-size:1.2rem;transition:transform .2s}.insts details[open] summary:after{transform:rotate(90deg)}
+.devi{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;color:#fff;flex:none}.devi-android{background:#3ddc84;color:#0b3d23}.devi-iphone{background:#1d1d1f}.devi-pc{background:#0b6bcb}.devi-apk{background:#f5b700;color:#3d2b00}
+:root[data-theme=dark] .devi-iphone{background:#3a3a3c}@media(prefers-color-scheme:dark){:root[data-theme=auto] .devi-iphone{background:#3a3a3c}}
+.syh{font-size:.95rem;margin:14px 0 4px}
 /* Animationen */
 @keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes ovin{from{opacity:0}to{opacity:1}}@keyframes modin{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}@keyframes sheetin{from{transform:translateY(100%)}to{transform:none}}
@@ -4161,28 +4166,33 @@ const _rEigA=rEigene;rEigene=function(){return `<section class="card" style="mar
 
 /* ================= App installieren (Android, iPhone, PC) ================= */
 const WEBAPP_URL='https://clemenspayer.github.io/SAFI/';
+const DEVI={android:`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 18.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="9" r="2.4" fill="currentColor"/></svg>`,
+ iphone:`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.2 4.6h3.6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+ pc:`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M1.5 19.5h21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`,
+ apk:`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z M3.5 7.5 12 12l8.5-4.5 M12 12v9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>`};
+const devT=(k,l)=>`<span class="devi devi-${k}">${DEVI[k]}</span><span>${l}</span>`;
 function installCard(){setTimeout(async()=>{const b=$('#inst-qr');if(!b||b.dataset.done)return;b.dataset.done=1;try{b.innerHTML=`<img src="${await qrPng(WEBAPP_URL,360)}" alt="QR-Code zur SAFI-App" width="150" height="150">`}catch(e){b.innerHTML='<p class="mut" style="font-size:.8rem">QR-Code braucht Internet.</p>'}},40);
   const ios=/iPhone|iPad|iPod/i.test(navigator.userAgent),and=/Android/i.test(navigator.userAgent);
   return `<section class="card inst"><h2 style="margin-bottom:4px">SAFI als App installieren</h2><p class="mut" style="margin-top:0">Kostenlos, ohne App-Store und ohne „Unbekannte Quellen“. QR-Code mit dem Handy scannen oder die Adresse öffnen.</p>
    <div class="instg"><div id="inst-qr" class="instqr"><span class="skel" style="display:block;width:150px;height:150px"></span></div><div><code class="instu">${WEBAPP_URL}</code><div class="acts" style="margin-top:8px;flex-wrap:wrap"><button class="btn sm" data-act="inst-copy">Adresse kopieren</button><a class="btn sm ghost" href="${WEBAPP_URL}" target="_blank" rel="noopener">Öffnen</a></div></div></div>
    <div class="insts">
-    <details ${and?'open':''}><summary>${ic('phone')} Android</summary><ol><li>Adresse in <b>Chrome</b> öffnen.</li><li>Menü <b>⋮</b> → <b>App installieren</b> (bzw. „Zum Startbildschirm hinzufügen“).</li><li>SAFI liegt danach bei deinen Apps – mit Symbol, Vollbild und offline nutzbar.</li></ol></details>
-    <details ${ios?'open':''}><summary>${ic('phone')} iPhone und iPad</summary><ol><li>Adresse in <b>Safari</b> öffnen (nicht in Chrome).</li><li>Unten auf <b>Teilen</b> (Quadrat mit Pfeil) tippen.</li><li><b>Zum Home-Bildschirm</b> → <b>Hinzufügen</b>.</li></ol><p class="mut" style="font-size:.82rem">Apple erlaubt Apps außerhalb des App Store nicht als Datei – das ist der vorgesehene Weg ohne Entwicklerkonto.</p></details>
-    <details><summary>${ic('home')} PC und Mac</summary><ol><li>Adresse in Chrome oder Edge öffnen.</li><li>In der Adressleiste rechts auf das <b>Installieren</b>-Symbol klicken.</li></ol></details>
-    <details><summary>${ic('down')} Als APK-Datei (optional)</summary><p style="margin-top:0">Für Geräte ohne Chrome kann aus der Adresse eine APK erzeugt werden: auf <b>pwabuilder.com</b> die Adresse eingeben → „Package for stores“ → Android → herunterladen. Eine selbst verteilte APK löst beim Installieren die Warnung „Unbekannte Quellen“ aus – der Weg über Chrome ist einfacher.</p></details>
+    <details ${and?'open':''}><summary>${devT('android','Android')}</summary><ol><li>Adresse in <b>Chrome</b> öffnen.</li><li>Menü <b>⋮</b> → <b>App installieren</b> (bzw. „Zum Startbildschirm hinzufügen“).</li><li>SAFI liegt danach bei deinen Apps – mit Symbol, Vollbild und offline nutzbar.</li></ol></details>
+    <details ${ios?'open':''}><summary>${devT('iphone','iPhone und iPad')}</summary><ol><li>Adresse in <b>Safari</b> öffnen (nicht in Chrome).</li><li>Unten auf <b>Teilen</b> (Quadrat mit Pfeil) tippen.</li><li><b>Zum Home-Bildschirm</b> → <b>Hinzufügen</b>.</li></ol><p class="mut" style="font-size:.82rem">Apple erlaubt Apps außerhalb des App Store nicht als Datei – das ist der vorgesehene Weg ohne Entwicklerkonto.</p></details>
+    <details><summary>${devT('pc','PC und Mac')}</summary><ol><li>Adresse in Chrome oder Edge öffnen.</li><li>In der Adressleiste rechts auf das <b>Installieren</b>-Symbol klicken.</li></ol></details>
+    <details><summary>${devT('apk','Als APK-Datei (optional)')}</summary><p style="margin-top:0">Für Geräte ohne Chrome kann aus der Adresse eine APK erzeugt werden: auf <b>pwabuilder.com</b> die Adresse eingeben → „Package for stores“ → Android → herunterladen. Eine selbst verteilte APK löst beim Installieren die Warnung „Unbekannte Quellen“ aus – der Weg über Chrome ist einfacher.</p></details>
    </div><p class="mut" style="font-size:.82rem;margin-bottom:0">Die installierte App speichert Daten auf dem jeweiligen Gerät und hat keine KI-Funktionen. Daten überträgst du mit Datensicherung herunterladen bzw. einspielen.</p></section>`}
 A['inst-copy']=async()=>{try{await navigator.clipboard.writeText(WEBAPP_URL);toast('Adresse kopiert.')}catch(e){toast(WEBAPP_URL)}};
 const _renderI=render;render=function(){_renderI();try{$$('#main .kpi b').forEach(b=>b.classList.toggle('lng',b.textContent.trim().length>7))}catch(e){}};
 
 /* ================= Layout-Feinschliff 2 ================= */
 /* Einstellungen in Gruppen */
-const EGRP=[['profil','Profil und Dokumente',/Sicherheitsfachkraft|Logo, Farbe|Textvorlagen/],['honorar','Honorar und Steuer',/Honorar|Stundens|Steuer/],['kunden','Kunden und Fristen',/Kundenportal|Intervalle|Hilfen und Automatik/],['darst','Darstellung',/Erscheinungsbild|Darstellung/],['app','App und Geräte',/installieren|Zugriff|Offline|Vertretung/],['daten','Daten und Protokoll',/Daten|Änderungsprotokoll|Hinweise/]];
+const EGRP=[['profil','Profil und Dokumente',/Sicherheitsfachkraft|Logo, Farbe|Textvorlagen/],['honorar','Honorar und Steuer',/Honorar|Stundens|Steuer/],['kunden','Kunden und Fristen',/Kundenportal|Intervalle|Hilfen und Automatik/],['darst','Darstellung',/Erscheinungsbild|Darstellung/],['app','App und Geräte',/installieren|Zugriff|Offline|Vertretung/],['daten','Daten, Sync und Export',/^Daten$|Synchronisieren|exportieren|Hinweise/],['prot','Protokoll',/Änderungsprotokoll/]];
 S._eg=S._eg||{};
 function einstGroups(){const m=$('#main');if(!m||S.view!=='einst'||m.querySelector('.egrp'))return;const cards=[...m.querySelectorAll('section.card')];if(cards.length<4)return;
   const box=document.createElement('div');box.className='egrps';const nav=document.createElement('nav');nav.className='enav';nav.setAttribute('aria-label','Bereiche der Einstellungen');
   const buckets=EGRP.map(g=>({g,cs:[]}));const rest=[];
   cards.forEach(c=>{const h=(c.querySelector('h2')?.textContent||'');const b=buckets.find(x=>x.g[2].test(h));(b?b.cs:rest).push(c)});
-  if(rest.length)buckets[buckets.length-1].cs.push(...rest);
+  if(rest.length)buckets.find(b=>b.g[0]==='daten').cs.push(...rest);
   buckets.filter(b=>b.cs.length).forEach(({g,cs})=>{const d=document.createElement('details');d.className='egrp';d.id='eg-'+g[0];if(S._eg[g[0]])d.open=true;
     d.innerHTML=`<summary><span>${esc(g[1])}</span><small>${cs.map(c=>esc(c.querySelector('h2')?.textContent||'')).filter(Boolean).slice(0,3).join(' · ')}</small></summary><div class="egb"></div>`;
     cs.forEach(c=>d.querySelector('.egb').appendChild(c));d.addEventListener('toggle',()=>{S._eg[g[0]]=d.open});box.appendChild(d);
@@ -4488,6 +4498,97 @@ document.addEventListener('scroll',e=>{const s=e.target;if(!s.classList||!s.clas
 const _renderD3=render;render=function(){_renderD3();if(S.view==='dash'){try{cdTick();countUp($('#main'))}catch(e){}}};
 
 const _inbox3=inboxCard;inboxCard=function(){return _inbox3().replace('<section class="card">','<section class="card inbx">')};
+
+/* ================= ZIP-Export aller Unterlagen je Kunde oder gesamt ================= */
+const _saveZ=save;save=async function(name,data){if(S.sink){S.sink.push({name,blob:data instanceof Blob?data:new Blob([data])});return}return _saveZ(name,data)};
+const zSafe=s=>String(s||'').replace(/[\\/:*?"<>|]+/g,'-').replace(/\s+/g,' ').trim().slice(0,70)||'ohne-Name';
+async function zipKunde(k,root,files,log){const enc=new TextEncoder();const add=(p,d)=>files.push({name:root+p,data:typeof d==='string'?enc.encode(d):d});
+  const keepK=S.kid,keepD=S.did,keepV=S.view;S.kid=k.id;const ps=plaetzeOf(k.id);
+  const run=async(dir,fn)=>{const n=S.sink.length;try{await fn()}catch(e){log.push(dir+': '+(e&&e.message||e))}for(let i=n;i<S.sink.length;i++)S.sink[i].dir=dir};
+  const step=t=>{const el=$('#layer p');if(el)el.lastChild.textContent=' '+zSafe(k.name)+': '+t};
+  step('Evaluierung');await run('01_Evaluierung/',()=>pdfSige(k,ps));await run('01_Evaluierung/',()=>csvGef(k,ps));
+  step('Maßnahmen');await run('02_Massnahmen/',()=>pdfMass(k,measures(k.id).filter(r=>r.m.st!=='erledigt')));await run('02_Massnahmen/',()=>csvMass(k,measures(k.id)));
+  step('Begehungen');for(const b of D('beg',k.id)){S.did=b.id;await run('03_Begehungen/',()=>pdfBeg(b))}
+  if(ps.length){step('Unterweisungen');await run('04_Unterweisungen/',()=>pdfUnterw(ps,''))}
+  step('Prüfungen');if(D('pruef',k.id).length){await run('05_Pruefungen/',()=>pdfPruef(k));await run('05_Pruefungen/',()=>csvPruef(k))}
+  step('Arbeitsstoffe');const sv=stoffVerz(k.id);if(sv.length){await run('06_Arbeitsstoffe/',()=>pdfStoff(k));await run('06_Arbeitsstoffe/',()=>csvStoff(k))}
+  for(const {s} of sv)await run('06_Arbeitsstoffe/Betriebsanweisungen/',()=>pdfBA('st',s.id));
+  for(const id of [...new Set(ps.flatMap(p=>p.am))])await run('07_Arbeitsmittel/Betriebsanweisungen/',()=>pdfBA('am',id));
+  step('Notfall');for(const v of ['alarm','eh','bso'])await run('08_Notfall/',()=>pdfVorlage(k,v));
+  step('Weitere Dokumente');const T={unf:['09_Unfaelle/',pdfUnf],mschg:['10_Mutterschutz/',pdfMschg],psy:['11_Psychische_Belastungen/',pdfPsy],sitz:['12_Sitzungen/',pdfSitz],psa:['13_PSA/',pdfPsa],ex:['14_Explosionsschutz/',pdfEx],kbest:['15_Rueckmeldungen/',pdfKbest],calc:['16_Berechnungen/',pdfCalc]};
+  for(const [typ,[dir,fn]] of Object.entries(T))for(const x of D(typ,k.id)){S.did=x.id;await run(dir,()=>fn(x))}
+  for(const pl of D('plan',k.id)){try{const b=await planPng(pl);add('17_Plaene/'+zSafe(pl.name||'Plan')+'_'+pl.id.slice(-4)+'.png',new Uint8Array(await b.arrayBuffer()))}catch(e){log.push('Plan: '+(pl.name||''))}}
+  step('Zeit und Rechnungen');await run('18_Zeit_und_Rechnungen/',()=>pdfNachweis(k));for(const r of D('rech',k.id)){S.did=r.id;await run('18_Zeit_und_Rechnungen/Rechnungen/',()=>pdfRech(r))}for(const a of D('ang',k.id)){S.did=a.id;await run('18_Zeit_und_Rechnungen/Angebote/',()=>pdfAng(a))}
+  step('Fotos');let nf=0;const foto=async(ref,p)=>{if(!ref)return;try{const u=imgSrc(ref);if(!u)return;const r=await fetch(u);if(!r.ok)throw 0;const b=new Uint8Array(await r.arrayBuffer());add(p+(b[0]===0x89?'.png':'.jpg'),b);nf++}catch(e){}};
+  for(const b of D('beg',k.id))for(const [i,m] of (b.maengel||[]).entries()){await foto(m.foto,`03_Begehungen/Fotos/${b.datum||'ohne-Datum'}_Mangel-${i+1}`);await foto(m.foto2,`03_Begehungen/Fotos/${b.datum||'ohne-Datum'}_Mangel-${i+1}_nachher`)}
+  if(k.spPlan)await foto(k.spPlan,'08_Notfall/Lageplan_Sammelplaetze');
+  add('00_Stammdaten/Stammdaten.txt',[`Kunde: ${k.name||''}`,`Adresse: ${[k.adresse,k.ort].filter(Boolean).join(', ')}`,`Branche: ${k.branche||''}`,`Beschäftigte: ${k.ma||''} (Büro ${k.maBuero||0}, sonstige ${k.maSonst||0})`,`Ansprechperson: ${k.ansprech||''}`,`Telefon: ${k.tel||''}`,`E-Mail: ${k.email||''}`,`Arbeitsmedizin: ${k.amed||''}`,`Kundencode: ${k.code||''}`,`Arbeitsplätze: ${ps.map(p=>p.name).join(', ')}`,'',`Exportiert am ${fmtD(today())} mit SAFI`].join('\r\n'));
+  const data={app:'sfk-pilot-novel',v:2,date:today(),kunden:[k],plaetze:ps,eigene:[],docs:S.docs.filter(d=>d.kundeId===k.id)};add('00_Stammdaten/SAFI-Daten_'+zSafe(k.name)+'.json',JSON.stringify(data));
+  S.kid=keepK;S.did=keepD;S.view=keepV;return nf}
+async function zipExport(kids){const ks=kids.map(kBy).filter(k=>k&&k.id);if(!ks.length){toast('Keine Kunden ausgewählt.');return}
+  const date=today();const base=ks.length===1?`SAFI_${zSafe(ks[0].name)}_${date}`:`SAFI_Alle-Kunden_${date}`;const files=[],log=[];let nf=0;
+  modal(`<h2>ZIP wird erstellt</h2><p style="display:flex;gap:12px;align-items:center"><span class="spin"></span> Vorbereitung …</p><p class="mut" style="font-size:.85rem">Bitte warten – je nach Umfang kann das eine Minute dauern.</p>`,{label:'ZIP-Export'});
+  const keepM=$("#layer").innerHTML;S.sink=[];S.zipping=true;
+  try{for(const k of ks){const root=ks.length===1?base+'/':base+'/'+zSafe(k.name)+'/';const n0=S.sink.length;nf+=await zipKunde(k,root,files,log);
+      for(const x of S.sink.slice(n0))files.push({name:root+(x.dir||'99_Sonstiges/')+zSafe(x.name.replace(/\.[a-z0-9]+$/i,''))+(x.name.match(/\.[a-z0-9]+$/i)||['.pdf'])[0],data:new Uint8Array(await x.blob.arrayBuffer())});if($('#layer').innerHTML!==keepM)$('#layer').innerHTML=keepM}
+    if(ks.length>1){const o={app:'sfk-pilot-novel',v:2,date,settings:S.settings};for(const c of COLLS)o[c]=c==='kunden'?[...S.kunden,...(S.kundenDel||[])]:S[c];files.push({name:base+'/SAFI-Datensicherung_gesamt.json',data:new TextEncoder().encode(JSON.stringify(o))})}
+    files.push({name:base+'/LIESMICH.txt',data:new TextEncoder().encode(['SAFI – Export der Unterlagen',`Erstellt am ${fmtD(date)} von ${S.settings.name||'Sicherheitsfachkraft'}`,'',`Kunden: ${ks.map(k=>k.name).join(', ')}`,`Dateien: ${files.length}, davon ${nf} Fotos`,'','Ordnerstruktur je Kunde:','00_Stammdaten – Stammdaten und Daten zum Wiedereinspielen in SAFI','01_Evaluierung – SiGe-Dokument und Gefährdungsbeurteilung','02_Massnahmen – Maßnahmenliste','03_Begehungen – Protokolle und Fotos','04_Unterweisungen – Nachweise','05_Pruefungen – Prüfverzeichnis','06_Arbeitsstoffe / 07_Arbeitsmittel – Verzeichnis und Betriebsanweisungen','08_Notfall – Alarmplan, Erste Hilfe, Brandschutzordnung, Lageplan','09–16 – Unfälle, Mutterschutz, psychische Belastungen, Sitzungen, PSA, Explosionsschutz, Rückmeldungen, Berechnungen','17_Plaene – Pläne als Bild','18_Zeit_und_Rechnungen – Tätigkeitsnachweis, Rechnungen, Angebote',...(log.length?['','Hinweise:',...log.slice(0,30)]:[])].join('\r\n'))});
+  }finally{S.sink=null;S.zipping=false}
+  const zip=makeZip(files);closeModal();await save(base+'.zip',zip);toast(`ZIP mit ${files.length} Dateien erstellt.`)}
+function zipCard(){const ks=S.kunden.filter(k=>k.name);return `<section class="card"><h2 style="margin-bottom:4px">Unterlagen exportieren (ZIP)</h2><p class="mut" style="margin-top:0">Alle Dokumente als PDF, Listen als CSV, Fotos und Pläne – sauber in Ordnern je Kunde. Ideal zur Übergabe, Archivierung oder für die Arbeitsinspektion.</p>
+  <div class="form"><label class="f full">Kunde${sel('id="zip-k"',[['*','Alle Kunden'],...ks.map(k=>[k.id,k.name+(k.test?' (Test)':'')])],'*')}</label></div><div class="acts" style="margin-top:10px">${B('zip-go','ZIP erstellen',{c:'pri',i:'down'})}</div></section>`}
+A['zip-go']=()=>{const v=$('#zip-k')?.value||'*';zipExport(v==='*'?S.kunden.filter(k=>!k.test&&k.name).map(k=>k.id).concat(S.kunden.every(k=>k.test)?S.kunden.map(k=>k.id):[]):[v])};
+A['zip-k']=d=>zipExport([d.id||S.kid]);
+const _kDokuZ=kDoku;kDoku=function(k,ps){return `<div class="acts" style="margin-bottom:14px">${B('zip-k','Alle Unterlagen als ZIP',{c:'pri',i:'down',d:`data-id="${k.id}"`})}</div>`+_kDokuZ(k,ps)};
+
+/* ================= Synchronisieren über OneDrive oder Google Drive (Sync-Datei) ================= */
+const syDev=(()=>{let d=null;try{d=JSON.parse(localStorage.getItem('safi-dev')||'null')}catch(e){}if(!d){const ua=navigator.userAgent;d={id:Math.random().toString(36).slice(2,10),name:/iPhone|iPad/.test(ua)?'iPhone/iPad':/Android/.test(ua)?'Android':/Windows/.test(ua)?'Windows-PC':/Mac/.test(ua)?'Mac':'Gerät'};try{localStorage.setItem('safi-dev',JSON.stringify(d))}catch(e){}}return d})();
+const syGet=()=>{try{return JSON.parse(localStorage.getItem('safi-sync')||'{}')}catch(e){return {}}};const sySet=o=>{try{localStorage.setItem('safi-sync',JSON.stringify(Object.assign(syGet(),o)))}catch(e){}};
+const tombGet=()=>{try{return JSON.parse(localStorage.getItem('safi-tomb')||'{}')}catch(e){return {}}};
+const _delSy=Store.del.bind(Store);Store.del=function(c,id){if(!S._syMerge){const t=tombGet();t[c+'/'+id]=Date.now();try{localStorage.setItem('safi-tomb',JSON.stringify(t))}catch(e){}}return _delSy(c,id)};
+const _putSy=Store.put.bind(Store);Store.put=function(c,o,now){const r=_putSy(c,o,now);if(!S._syMerge){if(c==='meta')sySet({setAt:Date.now()});syDirty()}return r};
+const _delSy2=Store.del;Store.del=function(c,id){const r=_delSy2(c,id);if(!S._syMerge)syDirty();return r};
+function sySnap(){const o={app:'sfk-pilot-novel',kind:'safi-sync',v:1,date:today(),savedAt:Date.now(),dev:syDev,setAt:syGet().setAt||0,settings:Object.assign({},S.settings,{timer:null}),tomb:tombGet()};for(const c of COLLS)o[c]=c==='kunden'?[...S.kunden,...(S.kundenDel||[])]:S[c];return o}
+function syMerge(o){let nIn=0,nDel=0;S._syMerge=true;try{
+  for(const c of COLLS){const loc=new Map((c==='kunden'?[...S.kunden,...(S.kundenDel||[])]:S[c]).map(x=>[x.id,x]));for(const x of o[c]||[]){const l=loc.get(x.id);if(!l||(x.updated||0)>(l.updated||0)){const t=(o.tomb||{})[c+'/'+x.id];if(t&&t>(x.updated||0))continue;Store.put(c,clone(x),true);nIn++}}}
+  const lt=tombGet();for(const [key,ts] of Object.entries(o.tomb||{})){if(!lt[key]||lt[key]<ts)lt[key]=ts;const i=key.indexOf('/'),c=key.slice(0,i),id=key.slice(i+1);const arr=c==='kunden'?[...S.kunden,...(S.kundenDel||[])]:(S[c]||[]);const l=arr.find(x=>x.id===id);if(l&&ts>(l.updated||0)){Store.del(c,id);nDel++}}
+  try{localStorage.setItem('safi-tomb',JSON.stringify(lt))}catch(e){}
+  if((o.setAt||0)>(syGet().setAt||0)&&o.settings){S.settings=Object.assign({},S.settings,o.settings,{timer:S.settings.timer||null});Store.putSettings(true);sySet({setAt:o.setAt})}
+ }finally{S._syMerge=false}return {nIn,nDel}}
+/* Datei-Modus (PC: Ordner von OneDrive / Google Drive) */
+const syFS=()=>'showSaveFilePicker' in window;let syH=null,syT=null,syBusy=false;
+async function syHandle(){if(syH)return syH;try{syH=await Store.idbGet('syncHandle')}catch(e){}return syH}
+function syDirty(){if(!syGet().file)return;clearTimeout(syT);syT=setTimeout(()=>syRun(false),6000)}
+async function syRun(interactive){const h=await syHandle();if(!h||syBusy)return;syBusy=true;try{
+  let p=await h.queryPermission({mode:'readwrite'});if(p!=='granted'){if(!interactive){S.syNeed=true;if(S.view==='dash')softRender();return}p=await h.requestPermission({mode:'readwrite'});if(p!=='granted')return}S.syNeed=false;
+  const f=await h.getFile();let o=null;if(f.size){try{o=JSON.parse(await f.text())}catch(e){}}
+  if(o&&o.savedAt&&o.savedAt>(syGet().at||0)&&o.dev?.id!==syDev.id){const r=syMerge(o);if(r.nIn||r.nDel){toast(`Stand von ${o.dev?.name||'anderem Gerät'} übernommen (${r.nIn} Einträge).`);render()}}
+  const snap=sySnap();const w=await h.createWritable();await w.write(JSON.stringify(snap));await w.close();sySet({at:snap.savedAt,last:Date.now(),name:h.name});if(S.view==='einst')softRender()
+ }catch(e){console.warn(e);if(interactive)toast('Synchronisieren nicht möglich: '+(e&&e.message||e))}finally{syBusy=false}}
+A['sy-new']=async()=>{try{const h=await window.showSaveFilePicker({suggestedName:'SAFI-Sync.json',types:[{description:'SAFI-Sync',accept:{'application/json':['.json']}}]});syH=h;await Store.idbSet('syncHandle',h);sySet({file:true,at:0});await syRun(true);toast('Sync-Datei verbunden. Änderungen werden automatisch gespeichert.')}catch(e){if(e&&e.name==='AbortError')return;toast('In dieser Ansicht nicht möglich – bitte „Manuell“ verwenden oder die App im Browser öffnen.')}};
+A['sy-open']=async()=>{try{const [h]=await window.showOpenFilePicker({types:[{description:'SAFI-Sync',accept:{'application/json':['.json']}}]});syH=h;await Store.idbSet('syncHandle',h);sySet({file:true,at:0});await syRun(true);toast('Mit vorhandener Sync-Datei verbunden.')}catch(e){if(e&&e.name==='AbortError')return;toast('In dieser Ansicht nicht möglich – bitte „Manuell“ verwenden.')}};
+A['sy-now']=()=>syRun(true);
+A['sy-off']=async()=>{syH=null;try{await Store.idbSet('syncHandle',null)}catch(e){}sySet({file:false});softRender();toast('Automatische Synchronisierung beendet.')};
+/* Manuell (Handy, Tablet, claude.ai) */
+A['sy-share']=async()=>{const snap=sySnap();const name='SAFI-Sync.json';const blob=new Blob([JSON.stringify(snap)],{type:'application/json'});
+  try{const file=new File([blob],name,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'SAFI-Sync'});sySet({at:snap.savedAt,last:Date.now()});toast('Gespeichert. In Google Drive bzw. OneDrive die vorhandene Datei ersetzen.');return}}catch(e){if(e&&e.name==='AbortError')return}
+  await save(name,blob);sySet({at:snap.savedAt,last:Date.now()})};
+document.addEventListener('change',async e=>{const t=e.target;if(!t.matches?.('[data-syfile]'))return;const f=t.files&&t.files[0];t.value='';if(!f)return;let o;try{o=JSON.parse(await f.text())}catch(er){toast('Datei ist keine SAFI-Sync-Datei.');return}
+  if(o.app!=='sfk-pilot-novel'&&o.app!=='sfk-evaluierung'){toast('Datei ist keine SAFI-Datei.');return}
+  if(!await ask('Stand übernehmen?',`Stand vom ${o.savedAt?new Date(o.savedAt).toLocaleString('de-AT',{dateStyle:'short',timeStyle:'short'}):fmtD(o.date)}${o.dev?.name?' ('+o.dev.name+')':''}: ${(o.kunden||[]).length} Kunden, ${(o.docs||[]).length} Einträge. Neuere Einträge werden übernommen, deine neueren bleiben erhalten.`,'Übernehmen'))return;
+  const r=syMerge(o);sySet({at:o.savedAt||Date.now()});render();toast(`${r.nIn} Einträge übernommen${r.nDel?', '+r.nDel+' gelöscht':''}.`)});
+function syncCard(){const g=syGet();const last=g.last?new Date(g.last).toLocaleString('de-AT',{dateStyle:'short',timeStyle:'short'}):'noch nie';
+  return `<section class="card syc"><h2 style="margin-bottom:4px">Synchronisieren über OneDrive oder Google Drive</h2><p class="mut" style="margin-top:0">Gleicher Stand auf mehreren Geräten über eine Sync-Datei in deinem Cloud-Speicher. Deine Daten gehen dabei nur in deinen eigenen OneDrive- bzw. Google-Drive-Speicher. Zuletzt synchronisiert: <b>${esc(last)}</b>${g.name?' · '+esc(g.name):''}.</p>
+   ${S.syNeed?note('Die Sync-Datei braucht nach dem Neustart deine Freigabe.','warn','W001'):''}
+   <h3 class="syh">Automatisch (PC und Mac)</h3><p class="mut" style="margin:0 0 8px;font-size:.88rem">Sync-Datei im OneDrive- bzw. Google-Drive-Ordner deines Computers anlegen. SAFI speichert jede Änderung dort und übernimmt neuere Stände anderer Geräte.</p>
+   <div class="acts">${g.file?B('sy-now','Jetzt synchronisieren',{c:'pri',i:'check'})+B('sy-off','Trennen',{c:'ghost'}):(syFS()?B('sy-new','Sync-Datei anlegen',{c:'pri',i:'plus'})+B('sy-open','Vorhandene verbinden',{i:'down'}):'<span class="mut" style="font-size:.85rem">Auf diesem Gerät nicht verfügbar – bitte „Manuell“ verwenden.</span>')}</div>
+   <h3 class="syh">Manuell (Handy, Tablet, alle Geräte)</h3><p class="mut" style="margin:0 0 8px;font-size:.88rem">„In Cloud speichern“ öffnet das Teilen-Menü: Google Drive oder OneDrive wählen. Am anderen Gerät „Aus Cloud laden“ und die Datei im Drive auswählen.</p>
+   <div class="acts">${B('sy-share','In Cloud speichern',{c:'pri',i:'share'})}<label class="btn">${ic('down')} Aus Cloud laden<input type="file" accept=".json,application/json" data-syfile hidden></label></div>
+   <p class="mut" style="font-size:.8rem;margin:10px 0 0">Fotos und Unterschriften im Bildspeicher der Claude-Version werden nicht mitsynchronisiert. Dieses Gerät: ${esc(syDev.name)}.</p></section>`}
+let syBooted=false;const _renderSy=render;render=function(){_renderSy();if(!syBooted&&S.kunden){syBooted=true;setTimeout(async()=>{if(syGet().file&&await syHandle())syRun(false)},1500)}};
+const _vDashSy=vDash;vDash=function(){const h=_vDashSy();return S.syNeed?note(`Synchronisierung mit ${esc(syGet().name||'der Sync-Datei')} pausiert. ${B('sy-now','Fortsetzen',{c:'sm pri'})}`,'warn','W001')+h:h};
+
+const _vEinstSy=vEinst;vEinst=function(){return _vEinstSy().replace('<section class="card"><h2 style="margin-bottom:12px">Daten</h2>',syncCard()+zipCard()+'<section class="card"><h2 style="margin-bottom:12px">Daten</h2>')};
 
 /* ================= Animationen und flüssiger Ablauf ================= */
 const motionOK=()=>!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);

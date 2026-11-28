@@ -110,6 +110,8 @@ Außerdem kann er die Sicherheitsfachkraft direkt kontaktieren. Die Daten stecke
 
 - **Alle Daten bleiben auf deinem Gerät** (IndexedDB im Browser). SAFI hat keinen eigenen Server und kein Konto.
 - Datensicherung und Übertragung auf andere Geräte: *Einstellungen → Daten → Datensicherung herunterladen / einspielen*
+- **Synchronisieren über OneDrive oder Google Drive:** Am PC verbindet sich SAFI mit einer Sync-Datei im OneDrive- bzw. Google-Drive-Ordner und speichert jede Änderung automatisch; neuere Stände anderer Geräte werden übernommen. Am Handy wird über das Teilen-Menü in Drive gespeichert und von dort wieder geladen.
+- **ZIP-Export:** Alle Unterlagen eines Kunden oder aller Kunden als ZIP in einer Ordnerstruktur (Evaluierung, Maßnahmen, Begehungen mit Fotos, Unterweisungen, Prüfungen, Arbeitsstoffe, Notfall, Pläne, Rechnungen und mehr)
 - *Einstellungen → Daten → Auf Werkseinstellungen zurücksetzen* löscht alle eigenen Daten. Der mitgelieferte Datenstamm bleibt erhalten.
 - Für automatische E-Mails bei Rückmeldungen ist ein kostenloser Schlüssel von [web3forms.com](https://web3forms.com/) nötig (optional).
 
