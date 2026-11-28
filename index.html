@@ -3994,8 +3994,8 @@ IC.help=ICONS_HELP;NAV.splice(NAV.length-1,0,['hilfe','Hilfe','help']);
 const _moreA=A.more;A.more=()=>{_moreA();const m=$('#layer .menu');if(m)m.insertAdjacentHTML('beforeend',`<button data-act="go" data-v="hilfe">${icHelp()}Hilfe und Anleitungen</button>`)};
 
 /* ================= Kundencode, Portal-Link und QR-Code je Kunde ================= */
-const PORTAL_BASE_DEF='https://ninexlies.github.io/SAFI/portal.html';
-const portalBase=()=>(S.settings.portalBase||PORTAL_BASE_DEF).trim();
+const PORTAL_BASE_DEF='https://clemenspayer.github.io/SAFI/portal.html';
+const portalBase=()=>{const v=(S.settings.portalBase||'').trim();return (!v||/ninexlies\.github\.io/i.test(v))?PORTAL_BASE_DEF:v};
 function newCode(){const used=new Set(S.kunden.map(k=>k.code));let c;do{c=String(Math.floor(1000+Math.random()*9000))}while(used.has(c));return c}
 function ensureCodes(){for(const k of S.kunden)if(!k.code&&!S.ro){k.code=newCode();savK(k)}}
 const b64u=u=>{let s='';const n=0x8000;for(let i=0;i<u.length;i+=n)s+=String.fromCharCode.apply(null,u.subarray(i,i+n));return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')};
