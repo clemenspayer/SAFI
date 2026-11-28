@@ -1,7 +1,130 @@
+<p align="center"><img src="docs/safi-logo.png" alt="SAFI – Sicher arbeiten. Made in Austria." width="520"></p>
+
 # SAFI – Sicher arbeiten
 
-App für Sicherheitsfachkräfte in Österreich: Evaluierung, Begehungen, Maßnahmen, Unterweisung, Prüfungen, Pläne und Abrechnung.
+**SAFI ist die Arbeitsplattform für Sicherheitsfachkräfte (SFK) in Österreich.** Sie bündelt alles, was in der Betreuung nach dem ArbeitnehmerInnenschutzgesetz (ASchG) anfällt: Kundenverwaltung, Arbeitsplatzevaluierung, Begehungen, Maßnahmen, Unterweisungen, Prüfungen, Pläne, Präventionszeit und Abrechnung – in einer App, am Handy wie am PC.
 
-**Installieren (Android):** Diese Seite in Chrome öffnen → Menü ⋮ → „App installieren“.
+👉 **App öffnen:** [clemenspayer.github.io/SAFI](https://clemenspayer.github.io/SAFI/)
 
-Die Daten bleiben auf dem jeweiligen Gerät. Regelmäßig unter *Einstellungen → Datensicherung* sichern.
+---
+
+## Inhalt
+
+- [Installation](#installation)
+- [Erster Start](#erster-start)
+- [Funktionen im Überblick](#funktionen-im-überblick)
+- [Kundenportal](#kundenportal)
+- [Daten und Datenschutz](#daten-und-datenschutz)
+- [Rechtsgrundlagen](#rechtsgrundlagen)
+- [Technik](#technik)
+- [Hinweise](#hinweise)
+
+---
+
+## Installation
+
+SAFI ist eine installierbare Web-App (PWA). Sie ist kostenlos, braucht keinen App-Store und löst keine Warnung „Unbekannte Quellen“ aus.
+
+| Gerät | So geht's |
+|---|---|
+| **Android** | Die Adresse in **Chrome** öffnen → Menü **⋮** → **App installieren** |
+| **iPhone / iPad** | Die Adresse in **Safari** öffnen → **Teilen** → **Zum Home-Bildschirm** |
+| **PC / Mac** | Die Adresse in Chrome oder Edge öffnen → in der Adressleiste auf das **Installieren**-Symbol klicken |
+
+Danach startet SAFI mit eigenem Symbol und im Vollbild, auch offline. Unter *Einstellungen → App und Geräte* gibt es einen QR-Code zum Installieren auf weiteren Geräten.
+
+## Erster Start
+
+1. **Deine Daten als SFK:** Name, Qualifikation, Büro, Kontakt, Stundensatz, Logo und Unterschrift. Diese Angaben erscheinen auf allen Dokumenten.
+2. **Erster Kunde:** Ein Assistent führt in sieben Schritten durch die Kundenanlage: Betrieb und Branche, Kontakt, Beschäftigte, Grundlagen-Check, Honorar, automatische Schritte und Übersicht.
+3. **Loslegen:** Arbeitsplätze, Gefährdungen, Prüfgegenstände und Termine werden aus der Branchenvorlage vorgeschlagen.
+
+Zum Ausprobieren gibt es einen **Beispielbetrieb**. Unter *Neuer Kunde → Testkunde* lässt er sich für jede der 123 Branchen anlegen.
+
+## Funktionen im Überblick
+
+### Kunden und Betreuung
+- Kundenakte mit Stammdaten, Beschäftigten, Verantwortlichen, Arbeitsplatzverantwortlichen (mit Foto) und Organigramm Arbeitsschutz
+- **123 Branchenvorlagen** mit passenden Arbeitsplätzen, Gefährdungen, Arbeitsmitteln und Arbeitsstoffen
+- **Grundlagen-Check** mit Rechnern und Grenzwerten bei der ersten Datenerfassung: Präventionszeit, Ersthelfer:innen, SVP/ASA, Toiletten und Waschplätze, Raumhöhe/Fläche/Luftraum, Raumklima, Beleuchtung, Lärm, Erste-Hilfe-Mittel
+- Präventionszeit nach § 82a ASchG, laufend berechnet und mit dem Soll abgeglichen
+- Kundenfarben, Testkunden und Papierkorb
+
+### Evaluierung
+- Arbeitsplatzevaluierung in fünf Schritten: Beschreibung, Auswahl, Beurteilung, Kennzeichnung, Unterweisung
+- Datenstamm mit Gefahren, Arbeitsmitteln und Arbeitsstoffen, darunter **GKV-Grenzwerte** (Anhang I) sowie H- und P-Sätze
+- Risikobewertung (Wahrscheinlichkeit × Schwere), Maßnahmen nach dem **STOP-Prinzip**, Vorher-nachher-Vergleich
+- Import von Sicherheitsdatenblättern per Foto oder PDF in das Arbeitsstoffverzeichnis
+- Sicherheits- und Gesundheitsschutzdokument (SiGe-Dokument) als PDF und Word
+- Versionierung der Evaluierung
+
+### Begehungen und Maßnahmen
+- Begehungen mit Fotos (Datum und Kunde werden eingestempelt), Sprachnotizen, Mängelvorlagen und Rundgang-Route
+- Maßnahmenliste mit Verantwortlichen, Fristen, Kosten, Wirksamkeitskontrolle und Eskalation
+- Versand der Maßnahmen an die Verantwortlichen per E-Mail; Rückmeldungen kommen über Web3Forms zurück
+
+### Unterweisungen
+- Inhalte werden aus der Evaluierung erzeugt und **nach Themengebieten gegliedert**: Grundlagen, Notfall, Tätigkeiten, Arbeitsmittel, Arbeitsstoffe und Gefährdungsgruppen
+- Jedes Thema ist ausformuliert: **warum** unterwiesen wird, **welche Gefahren** bestehen und **wie wir uns schützen** (STOP-Maßnahmen)
+- Durchführung vor Ort mit digitaler Unterschrift oder **Foto der Unterschrift**, Präsentationsmodus, Wissenstest, Versand per Link
+- Übersicht offener und unterschriebener Unterweisungen je Kunde unter *Dokumente*
+- Nachweise als PDF nach § 14 ASchG
+
+### Prüfungen, Pläne und Notfall
+- Prüfverzeichnis mit Intervallen, Befunden und Sammelprüfung
+- Planeditor: Räume nach Maß, Symbole, Foto- oder PDF-Hintergrund, Maßstab, Export
+- **Alarmplan** als Aushang (eine Seite mit Notrufnummern und QR-Code), dazu ein **Lageplan mit eingezeichneten Sammelplätzen**
+- Erste-Hilfe-Aushang, Brandschutzordnung, Betriebsanweisungen, Checklisten, Unfälle, Mutterschutz, psychische Belastungen, Explosionsschutz, PSA
+
+### Zeit und Finanzen
+- Zeiterfassung mit Timer, Kilometergeld und Präventionszeit-Zuordnung
+- Angebote, Honorarnoten und Pauschalrechnungen, Belegerfassung und BMD-Export
+- Jahresbericht und Tätigkeitsnachweis Präventivdienst
+
+### Komfort
+- Hell- und Dunkelmodus, kompakte Ansicht, Barrierefreiheit
+- Globale Suche, Kurzbefehle, Hilfe mit Schritt-für-Schritt-Tutorials
+- Fristenkalender mit Erinnerungen und Wochenüberblick
+
+## Kundenportal
+
+Jeder Kunde erhält einen **4-stelligen Kundencode** und einen eigenen Link bzw. QR-Code zu seinem Portal. Dort sieht er:
+
+- seinen Betrieb auf einen Blick
+- Termine und Fristen
+- Notfallorganisation und Ansprechpersonen
+- Unterweisungen
+- offene Maßnahmen, die er als erledigt zurückmelden kann
+
+Außerdem kann er die Sicherheitsfachkraft direkt kontaktieren. Die Daten stecken komprimiert im Link selbst und sind auf Wunsch mit dem Kundencode als PIN verschlüsselt (AES-GCM). Es gibt keinen Server, der Kundendaten speichert.
+
+## Daten und Datenschutz
+
+- **Alle Daten bleiben auf deinem Gerät** (IndexedDB im Browser). SAFI hat keinen eigenen Server und kein Konto.
+- Datensicherung und Übertragung auf andere Geräte: *Einstellungen → Daten → Datensicherung herunterladen / einspielen*
+- *Einstellungen → Daten → Auf Werkseinstellungen zurücksetzen* löscht alle eigenen Daten. Der mitgelieferte Datenstamm bleibt erhalten.
+- Für automatische E-Mails bei Rückmeldungen ist ein kostenloser Schlüssel von [web3forms.com](https://web3forms.com/) nötig (optional).
+
+## Rechtsgrundlagen
+
+Die Berechnungen und Vorlagen stützen sich unter anderem auf:
+
+ASchG (insbesondere §§ 4, 14, 15, 33–35, 82a, 88), AStV (§§ 23–28, 33–34, 39–40), SVP-VO, VOLV, GKV, AM-VO, BS-V, KennV, MSchG, KJBG und die ÖNORM EN 12464-1.
+
+## Technik
+
+- Eine einzige HTML-Datei (`index.html`) mit eingebettetem JavaScript, ohne Build-Abhängigkeiten zur Laufzeit
+- Service Worker (`sw.js`) für den Offline-Betrieb, Web-App-Manifest (`manifest.json`)
+- Datenstamm als JSON unter `data/` (Gefahren, Arbeitsmittel, Arbeitsstoffe)
+- Kundenportal: `portal.html`
+- PDF-Erzeugung mit jsPDF, QR-Codes mit qrcode-generator, PDF-Import mit pdf.js; diese Bibliotheken werden bei Bedarf von cdnjs geladen
+
+## Hinweise
+
+- Generierte Beurteilungen, Unterweisungstexte, Übersetzungen und Vorschläge sind **Entwürfe zur fachlichen Prüfung** durch die Sicherheitsfachkraft.
+- Einstufungen der Arbeitsstoffe sind typische Angaben. Maßgeblich sind Etikett und aktuelles Sicherheitsdatenblatt.
+- Grenzwerte und Rechtsstand bitte regelmäßig prüfen (RIS, AUVA, Arbeitsinspektion).
+
+---
+
+<p align="center"><img src="docs/safi-icon.png" alt="" width="64"><br><b>SAFI</b> · Sicher arbeiten. Made in Austria.</p>
