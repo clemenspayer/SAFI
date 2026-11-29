@@ -1,10 +1,22 @@
-<p align="center"><img src="docs/safi-logo.png" alt="SAFI – Sicher arbeiten. Made in Austria." width="520"></p>
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="docs/safi-logo-dark.png">
+<img src="docs/safi-logo.png" alt="SAFI – Sicher arbeiten. Made in Austria." width="520">
+</picture>
+</p>
 
 # SAFI – Sicher arbeiten
 
 **SAFI ist die Arbeitsplattform für Sicherheitsfachkräfte (SFK) in Österreich.** Sie bündelt alles, was in der Betreuung nach dem ArbeitnehmerInnenschutzgesetz (ASchG) anfällt: Kundenverwaltung, Arbeitsplatzevaluierung, Begehungen, Maßnahmen, Unterweisungen, Prüfungen, Pläne, Präventionszeit und Abrechnung – in einer App, am Handy wie am PC.
 
-👉 **App öffnen:** [clemenspayer.github.io/SAFI](https://clemenspayer.github.io/SAFI/)
+👉 **App öffnen:** [clemenspayer.github.io/SAFI](https://clemenspayer.github.io/SAFI/)  
+✨ **Vorstellung:** [clemenspayer.github.io/SAFI/start](https://clemenspayer.github.io/SAFI/start/)
+
+<p align="center">
+<img src="docs/screens/pc-uebersicht.jpg" alt="SAFI Übersicht am Computer" width="74%">
+&nbsp;
+<img src="docs/screens/handy-uebersicht.jpg" alt="SAFI Übersicht am Handy" width="22%">
+</p>
 
 ---
 
@@ -21,7 +33,15 @@
 
 ---
 
-### Neu: Kundenbereiche und Modus
+### Neu: Übersicht, Navigation und Marke
+- Neues Logo „Schild-Puls“, App-Symbol und Wortmarke
+- Ruhige Übersicht: ein Satz zum Stand, dringende Punkte zuerst, Kennzahlen als Leiste, zwei Spalten am Computer, weitere Auswertungen eingeklappt
+- Seitenleiste in Gruppen (Arbeit, Werkzeuge, Büro) mit Suche, zuletzt geöffneten Kunden und Einklappen
+- Kundenbereiche nach Arbeitsablauf: Betrieb, Evaluierung, Umsetzung, Ereignisse, Ablage und Abrechnung – am Handy als wischbare Leiste, mit „Zurück“ und „Weiter“
+- Kontrast aller Texte der Übersicht nach WCAG AA geprüft, hell und dunkel
+- Einführungsvideo und Hilfe mit neuen Bildschirmfotos
+
+### Kundenbereiche und Modus
 - Arbeitsmittel je Kunde mit Betriebsanleitungen (Upload) und branchenüblichen Arbeitsmitteln, Arbeitsmittelverzeichnis (PDF)
 - Unterweisungen je Kunde mit Status, Filtern und Auswertung
 - Standard-PSA je Arbeitsstätte, Sitzungsvorlage mit Verantwortlichen, Fristen, Unterschriften und Übernahme als Maßnahmen
@@ -52,12 +72,19 @@ Zum Ausprobieren gibt es einen **Beispielbetrieb**. Unter *Neuer Kunde → Testk
 ## Funktionen im Überblick
 
 ### Übersicht (Dashboard)
-- **Sicherheitsradar** im Kopfbereich: Fristen als Punkte, rot überfällig, gelb diese Woche, grün im Plan; ein Tipp auf einen Punkt öffnet die Frist
-- Zeitleiste „Heute“ mit Jetzt-Markierung, nächster Termin mit Countdown und Route
-- Kennzahlen mit Hochzähl-Animation, Wochenvergleich mit Verlauf der letzten 8 Wochen
-- Kunden-Ampel als Kacheln, Präventionszeit-Thermometer mit Prognose bis Jahresende
-- Erfolgsmeldungen, wenn bei einem Kunden alle Maßnahmen umgesetzt sind
-- Optional: Wetter zur nächsten Begehung mit Sicherheitshinweisen (Open-Meteo)
+- Kopfbereich mit Gruß, einem Satz zum Stand und den Schnellaktionen Begehung und Zeit
+- **Dringende Punkte** ganz oben: überfällig rot, diese Woche fällig gelb – ein Tipp öffnet den Punkt
+- Kennzahlen als ruhige Leiste: Fristen überfällig und in 7 Tagen, offene Maßnahmen, Stunden, zu verrechnen, Präventionszeit
+- Zeitleiste „Heute“, Fristen und die Maßnahmen mit dem höchsten Risiko
+- Assistent mit Vorschlägen, Kunden-Ampel und nächste Schritte
+- Eingeklappt: Wochenvergleich, Risikoprofil aller Kunden, Unfallgeschehen, Schnellzugriff
+
+### Navigation
+- **Computer:** Seitenleiste mit Arbeit (Übersicht, Kunden, Fristen, Maßnahmen), Werkzeuge (Rechner, Stammdaten) und Büro (Zeit & Finanzen); einklappbar
+- **Handy:** Leiste unten mit Übersicht, Kunden, Neu, Maßnahmen, Fristen und Mehr; Wischen wechselt die Seite
+- **Suche und Befehle** mit Strg+K, Tastenkürzel mit ?
+
+<p align="center"><img src="docs/screens/pc-kunde.jpg" alt="Kundenseite mit Bereichen nach Arbeitsablauf" width="80%"></p>
 
 ### Kunden und Betreuung
 - Kundenakte mit Stammdaten, Beschäftigten, Verantwortlichen, Arbeitsplatzverantwortlichen (mit Foto) und Organigramm Arbeitsschutz
@@ -100,7 +127,7 @@ Zum Ausprobieren gibt es einen **Beispielbetrieb**. Unter *Neuer Kunde → Testk
 - **Auswertung** mit Säulen-, Linien- und Tortendiagrammen und Filtern (Zeitraum, Kunden, Tätigkeit): Stunden, Umsatz, Zahlungseingang, Ausgaben, Ergebnis, Präventionszeit Ist/Soll, Kilometer, Umsatz je Stunde
 
 ### Komfort
-- Einführungsvideo mit 15 Kapiteln (ca. 8 Minuten) unter Hilfe – mit echten Bildschirmfotos der App und animiertem Mauszeiger
+- Einführungsvideo mit 15 Kapiteln (ca. 8 Minuten) unter Hilfe – mit echten Bildschirmfotos im aktuellen Design und animiertem Mauszeiger
 - Auswertungen mit Diagrammen auf den Seiten Fristen und Maßnahmen
 - Hell- und Dunkelmodus, kompakte Ansicht, Barrierefreiheit
 - Globale Suche, Kurzbefehle, Hilfe mit Schritt-für-Schritt-Tutorials

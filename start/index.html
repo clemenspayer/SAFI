@@ -17,6 +17,24 @@ body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:#111827
 a{color:#0B1F33}a:hover{color:#E4002B}
 .bp{stroke-dasharray:420;animation:bp 1.4s .2s ease-out backwards}@keyframes bp{from{stroke-dashoffset:420}}
 @media(prefers-reduced-motion:reduce){.bp{animation:none}}
+
+.eb{max-width:1200px;margin:0 auto;padding:88px 24px 0}
+.eb h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 12px;color:#0B1F33}
+.eb>p{max-width:640px;margin:0 0 36px;font-size:17px;line-height:1.6;color:#4A5568}
+.eb-stage{position:relative;padding-right:150px}
+.eb-pc{border-radius:16px;background:#fff;border:1px solid #E2E7EF;box-shadow:0 30px 80px rgba(11,31,51,.16);overflow:hidden}
+.eb-bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid #E2E7EF;background:#F7F9FC}
+.eb-bar i{width:11px;height:11px;border-radius:50%;background:#D5DCE6}
+.eb-pc img{display:block;width:100%;height:auto}
+.eb-ph{position:absolute;right:0;bottom:-40px;width:260px;border-radius:38px;background:#0B1F33;padding:10px;box-shadow:0 30px 70px rgba(11,31,51,.3)}
+.eb-ph img{display:block;width:100%;height:auto;border-radius:29px}
+.eb-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.eb-tabs button{font:600 15px "Plus Jakarta Sans",system-ui,sans-serif;padding:10px 16px;border-radius:999px;border:1px solid #D5DCE6;background:#fff;color:#0B1F33;cursor:pointer}
+.eb-tabs button[aria-selected="true"]{background:#0B1F33;color:#fff;border-color:#0B1F33}
+.eb-tabs button:focus-visible{outline:3px solid #E4002B;outline-offset:2px}
+.eb-pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:72px 0 0;padding:0;list-style:none}
+.eb-pts li{font-size:15px;line-height:1.55;color:#4A5568}.eb-pts b{display:block;color:#0B1F33;font-size:16px;margin-bottom:4px}
+@media(max-width:760px){.eb-stage{padding-right:0}.eb-ph{position:relative;right:auto;bottom:auto;width:62%;margin:-40px auto 0;width:58%}.eb-pts{grid-template-columns:1fr;margin-top:40px}}
 </style>
 </head>
 <body>
@@ -28,6 +46,7 @@ a{color:#0B1F33}a:hover{color:#E4002B}
 <span style="font-weight:800;font-size:22px;letter-spacing:.16em">SAF<span style="color:#E4002B">I</span></span>
 </a>
 <nav style="display:flex;gap:24px;align-items:center;flex-wrap:wrap;font-size:15px">
+<a href="#einblick" style="color:#C9D6E5;text-decoration:none">Einblick</a>
 <a href="#funktionen" style="color:#C9D6E5;text-decoration:none">Funktionen</a>
 <a href="#ablauf" style="color:#C9D6E5;text-decoration:none">So funktioniert’s</a>
 <a href="#betriebe" style="color:#C9D6E5;text-decoration:none">Für Betriebe</a>
@@ -61,6 +80,26 @@ a{color:#0B1F33}a:hover{color:#E4002B}
 </div>
 </div>
 </header>
+<section id="einblick" class="eb" aria-labelledby="eb-h">
+<h2 id="eb-h">So sieht SAFI aus.</h2>
+<p>Eine ruhige Übersicht, die zuerst zeigt, was dringend ist. Am Computer mit Seitenleiste, am Handy mit Leiste am unteren Rand – mit denselben Daten.</p>
+<div class="eb-tabs" role="tablist" aria-label="Ansicht wählen">
+<button role="tab" aria-selected="true" data-src="img/pc-uebersicht.jpg" data-alt="SAFI Übersicht am Computer mit dringenden Punkten, Kennzahlen und Fristen">Übersicht</button>
+<button role="tab" aria-selected="false" data-src="img/pc-kunde.jpg" data-alt="Kundenseite mit Bereichen nach Arbeitsablauf, Pflichten-Check und Risikoprofil">Kunde</button>
+<button role="tab" aria-selected="false" data-src="img/pc-massnahmen.jpg" data-alt="Maßnahmenliste aller Kunden mit Risiko, Frist und Verantwortlichen">Maßnahmen</button>
+<button role="tab" aria-selected="false" data-src="img/pc-uebersicht-dunkel.jpg" data-alt="Übersicht im Dunkelmodus">Dunkelmodus</button>
+</div>
+<div class="eb-stage">
+<div class="eb-pc"><div class="eb-bar" aria-hidden="true"><i></i><i></i><i></i></div><img id="eb-img" src="img/pc-uebersicht.jpg" width="1600" height="1000" alt="SAFI Übersicht am Computer mit dringenden Punkten, Kennzahlen und Fristen" loading="lazy"></div>
+<div class="eb-ph"><img src="img/handy-uebersicht.jpg" width="640" height="1385" alt="SAFI Übersicht am Handy" loading="lazy"></div>
+</div>
+<ul class="eb-pts">
+<li><b>Dringendes zuerst</b>Überfällige Punkte rot, Fristen dieser Woche gelb – ein Tipp öffnet den Punkt.</li>
+<li><b>Nach Arbeitsablauf gegliedert</b>Betrieb, Evaluierung, Umsetzung, Ereignisse, Ablage – mit „Zurück“ und „Weiter“.</li>
+<li><b>Alles finden mit Strg+K</b>Kunden, Maßnahmen, Seiten und Aktionen in einer Suche.</li>
+</ul>
+</section>
+<script>document.querySelectorAll('.eb-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.eb-tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));const i=document.getElementById('eb-img');i.src=b.dataset.src;i.alt=b.dataset.alt}))</script>
 <section id="funktionen" style="max-width:1200px;margin:0 auto;padding:88px 24px">
 <h2 style="margin:0;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.015em;color:#0B1F33">Alles, was die Sicherheitsfachkraft braucht.</h2>
 <p style="margin:12px 0 40px;font-size:18px;color:#4A5566;max-width:640px">Von der Gefährdungsbeurteilung bis zum Monatsbericht – mit Vorlagen für viele Branchen und einem Datenstamm aus Gefahren, Arbeitsmitteln und Arbeitsstoffen.</p>

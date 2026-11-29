@@ -4639,29 +4639,38 @@ const goK=t=>{const k=ctxKid()||firstK();if(!k){toast('Lege zuerst einen Kunden 
 const goP=t=>{const k=ctxKid()||firstK();const p=k&&plaetzeOf(k)[0];if(!p){toast('Lege zuerst einen Arbeitsplatz an.');goK('ap');return}S.pid=p.id;S.tab.platz=t;go('platz')};
 const HELP=[
  {id:'start',t:'Erste Schritte',i:'gear',d:'Profil, Logo und Unterschrift einrichten – erscheinen auf allen Dokumenten.',s:[
-  ['Einstellungen öffnen','Über „Mehr“ bzw. links im Menü „Einstellungen“ öffnen.',()=>go('einst'),'Einstellungen öffnen'],
+  ['Einstellungen öffnen','Am Computer links unten auf „Einstellungen“, am Handy über „⋯ Mehr“.',()=>go('einst'),'Einstellungen öffnen'],
   ['Deine Daten eintragen','Name, Firma, Qualifikation, Adresse, Telefon und E-Mail ausfüllen. Diese Angaben stehen in Protokollen, Honorarnoten und im Kundenportal.'],
   ['Logo und Unterschrift','Logo hochladen und deine Unterschrift einmal zeichnen – SAFI setzt beides automatisch in PDFs ein.'],
   ['Stundensatz und Steuer','Stundensatz, Kilometergeld, Kleinunternehmerregelung und Zahlungsziel einstellen – für die automatische Honorarnote.'],
   ['Web3Forms-Schlüssel (optional)','Damit Rückmeldungen aus Kundenportal und Unterweisung per Link automatisch per E-Mail zu dir kommen. Kostenlos auf web3forms.com mit deiner E-Mail-Adresse anfordern und in den Einstellungen eintragen.'],
   ['Beispielbetrieb ausprobieren','Mit „Beispielbetrieb laden“ (Übersicht, solange keine Kunden da sind) kannst du alles gefahrlos testen. Testkunden lassen sich später mit einem Klick entfernen.']]},
+ {id:'nav',t:'Übersicht und Navigation',i:'home',d:'Wo du was findest – am Computer und am Handy.',s:[
+  ['Die Übersicht','Oben steht in einem Satz, wie es aussieht. Darunter die dringenden Punkte: rot überfällig, gelb diese Woche fällig. Ein Tipp öffnet den Punkt.',()=>go('dash'),'Übersicht öffnen'],
+  ['Kennzahlen','Die Leiste darunter zeigt überfällige Fristen, Fristen der nächsten 7 Tage, offene Maßnahmen, Stunden, offene Beträge und Präventionszeit. Antippen öffnet die passende Seite.'],
+  ['Zwei Spalten','Am Computer links: Heute, Fristen und die Maßnahmen mit dem höchsten Risiko. Rechts: Assistent, Kunden-Ampel und nächste Schritte. Am Handy steht alles untereinander, das Wichtigste zuerst.'],
+  ['Weitere Auswertungen','Wochenvergleich, Risikoprofil, Unfallgeschehen und Schnellzugriff sind unten eingeklappt. SAFI merkt sich, ob der Bereich offen ist.'],
+  ['Am Computer','Links die Seitenleiste in drei Gruppen: Arbeit, Werkzeuge und Büro. Unter „Kunden“ stehen die zuletzt geöffneten Kunden. „Einklappen“ macht daraus eine schmale Symbolleiste.'],
+  ['Am Handy','Unten: Übersicht, Kunden, Neu, Maßnahmen, Fristen und „⋯ Mehr“. Wischen nach links oder rechts wechselt die Seite.'],
+  ['Beim Kunden','Die Bereiche sind nach Arbeitsablauf gegliedert: Betrieb, Evaluierung, Umsetzung, Ereignisse sowie Ablage und Abrechnung. Am Handy oben als wischbare Leiste; am Ende jeder Seite stehen „Zurück“ und „Weiter“.',()=>{if(S.kunden[0])openKunde(S.kunden[0].id)},'Kunden öffnen'],
+  ['Suchen','Strg+K (am Mac Cmd+K) oder das Suchfeld oben öffnet die Befehlspalette: Kunden, Maßnahmen, Seiten und Aktionen an einem Ort.']]},
  {id:'kunde',t:'Kunden erfassen',i:'users',d:'Neuen Betrieb mit dem geführten Assistenten anlegen.',s:[
-  ['Neuen Kunden starten','Rotes Plus → „Neuer Kunde“ (oder unter Kunden). Wähle „Assistent“ für die geführte Erfassung.',()=>A['kunde-neu'](),'Neuen Kunden anlegen'],
+  ['Neuen Kunden starten','Plus-Knopf → „Neuer Kunde“ (am Handy unten „Neu“, oder auf der Seite Kunden). Wähle „Assistent“ für die geführte Erfassung.',()=>A['kunde-neu'](),'Neuen Kunden anlegen'],
   ['Stammdaten Schritt für Schritt','Name, Adresse, Branche, Beschäftigtenzahl, Ansprechperson und E-Mail eingeben. Die Branche entscheidet, welche Arbeitsplätze und Gefährdungen vorgeschlagen werden.'],
   ['Branche automatisch umsetzen','Am Ende legt SAFI passende Arbeitsplätze an, berechnet die Präventionszeit und plant die ersten Termine.'],
-  ['Verantwortliche erfassen','Kunde → Stammdaten → „Verantwortliche und Arbeitsplatzverantwortliche“: Personen mit Foto, Kontakt und zuständigen Arbeitsplätzen.',()=>goK('daten'),'Stammdaten öffnen'],
-  ['Pflichten-Check ansehen','In der Kundenübersicht zeigt der Pflichten-Check, was laut Beschäftigtenzahl noch fehlt (SVP, Ersthelfer, ASA …).',()=>goK('ueb'),'Kundenübersicht öffnen']]},
+  ['Verantwortliche erfassen','Kunde → Betrieb → Kundendaten → „Verantwortliche und Arbeitsplatzverantwortliche“: Personen mit Foto, Kontakt und zuständigen Arbeitsplätzen.',()=>goK('daten'),'Stammdaten öffnen'],
+  ['Pflichten-Check ansehen','Im Überblick des Kunden zeigt der Pflichten-Check, was laut Beschäftigtenzahl noch fehlt (SVP, Ersthelfer, ASA …).',()=>goK('ueb'),'Kundenübersicht öffnen']]},
  {id:'eval',t:'Evaluierung durchführen',i:'shield',d:'Von der Auswahl der Gefahren bis zum fertigen SiGe-Dokument.',s:[
-  ['Arbeitsplatz anlegen','Kunde → Arbeitsplätze → „Arbeitsplatz“ oder eine Branchenvorlage wählen.',()=>goK('ap'),'Arbeitsplätze öffnen'],
+  ['Arbeitsplatz anlegen','Kunde → Evaluierung → Arbeitsplätze → „Arbeitsplatz“ oder eine Branchenvorlage wählen.',()=>goK('ap'),'Arbeitsplätze öffnen'],
   ['1 Beschreibung','Bezeichnung, Tätigkeiten, Anzahl Beschäftigte und besonders schutzbedürftige Gruppen angeben. Arbeitsplatzverantwortliche zuordnen.',()=>goP('besch'),'Beschreibung öffnen'],
   ['2 Auswahl','Arbeitsmittel, Arbeitsstoffe und Gefahren aus dem Datenstamm anhaken – oder das Sicherheitsdatenblatt fotografieren.',()=>goP('ausw'),'Auswahl öffnen'],
   ['Gefährdungsbeurteilung erstellen','„Gefährdungsbeurteilung erstellen“ tippen: SAFI erzeugt alle Gefährdungen mit Bewertung nach Wahrscheinlichkeit × Schadensausmaß.'],
   ['3 Beurteilung und Maßnahmen','Je Gefährdung passende Maßnahmenvorschläge einzeln markieren und „Markierte übernehmen“ – als offen oder bereits vorhanden. Verantwortliche und Fristen setzen.',()=>goP('beurt'),'Beurteilung öffnen'],
   ['4 Kennzeichnung','Benötigte Sicherheitszeichen werden automatisch vorgeschlagen.',()=>goP('kenn'),'Kennzeichnung öffnen'],
   ['5 Unterweisung','Inhalte entstehen aus der Beurteilung – präsentieren, unterschreiben lassen oder per Link verschicken.',()=>goP('unterw'),'Unterweisung öffnen'],
-  ['SiGe-Dokument ausgeben','Kunde → Dokumente → „Sicherheits- und Gesundheitsschutzdokument (PDF)“ – mit Deckblatt, Methodik, Gefährdungen, Maßnahmen und Unterschriften.',()=>goK('doku'),'Dokumente öffnen']]},
+  ['SiGe-Dokument ausgeben','Kunde → Ablage → Dokumente → „Sicherheits- und Gesundheitsschutzdokument (PDF)“ – mit Deckblatt, Methodik, Gefährdungen, Maßnahmen und Unterschriften.',()=>goK('doku'),'Dokumente öffnen']]},
  {id:'beg',t:'Begehung durchführen',i:'camera',d:'Vor Ort Mängel mit Foto, Sprache oder Vorlage erfassen.',s:[
-  ['Begehung starten','Rotes Plus → „Begehung mit Fotos“. Datum, Anlass und Teilnehmende sind vorausgefüllt.',()=>A['beg-neu'](),'Begehung starten'],
+  ['Begehung starten','Plus-Knopf (am Handy „Neu“) → „Begehung mit Fotos“ – oder oben auf der Übersicht „Begehung“. Datum, Anlass und Teilnehmende sind vorausgefüllt.',()=>A['beg-neu'](),'Begehung starten'],
   ['Rundgang abhaken','Mit einer Rundgang-Route je Kunde hakst du Bereich für Bereich ab.'],
   ['Mängel erfassen','„Mangel mit Foto“ – die KI schlägt Feststellung und Maßnahme vor. Oder „Aus Vorlage“ bzw. „Sprachnotiz“ für mehrere Mängel auf einmal.'],
   ['Risiko und Frist','W × S antippen – die Frist wird nach Risiko automatisch gesetzt, Verantwortliche aus den Stammdaten vorgeschlagen.'],
@@ -4670,7 +4679,7 @@ const HELP=[
  {id:'mass',t:'Maßnahmen verfolgen',i:'list',d:'Offene Punkte bis zur Umsetzung begleiten.',s:[
   ['Maßnahmen öffnen','Alle Kunden und Quellen an einem Ort, sortiert nach Fälligkeit und Risiko.',()=>go('mass'),'Maßnahmen öffnen'],
   ['Liste oder Board','Zwischen Liste und Board wechseln. Am Handy nach rechts wischen = erledigt. Oder „Per Sprache abhaken“.'],
-  ['An Verantwortliche senden','Kunde → Maßnahmen → „An Verantwortliche senden“: jede Person bekommt nur ihre Punkte zum Abhaken und Unterschreiben.'],
+  ['An Verantwortliche senden','Kunde → Umsetzung → Maßnahmen → „An Verantwortliche senden“: jede Person bekommt nur ihre Punkte zum Abhaken und Unterschreiben.'],
   ['Kundenportal','„Kundenportal teilen“: der Betrieb meldet Erledigtes mit Foto und Unterschrift zurück.'],
   ['Rückmeldung importieren','Den Importcode aus der E-Mail (oder die Datei) unter „Rückmeldung importieren“ einfügen – Maßnahmen werden erledigt, das Protokoll steht als PDF bereit.',()=>A['rueck-imp']?.(),'Import öffnen'],
   ['Erinnern und eskalieren','„Nächste Schritte“ schlägt Fristerinnerungen und – nach 30 Tagen – eine Eskalation an die Geschäftsführung vor.']]},
@@ -4681,24 +4690,24 @@ const HELP=[
   ['Per Link verschicken','Beschäftigte lesen am eigenen Handy, machen den Wissenstest und unterschreiben. Bestätigungen importierst du wie Rückmeldungen.'],
   ['Nachweise','Bestätigung als PDF je Person, Unterweisungsnachweise unter Dokumente, fällige Wiederholungen in „Nächste Schritte“.']]},
  {id:'stoffe',t:'Arbeitsstoffe und Sicherheitsdatenblätter',i:'flask',d:'SDB fotografieren – SAFI übernimmt GHS, H- und P-Sätze.',s:[
-  ['Arbeitsstoffe öffnen','Kunde → Arbeitsstoffe.',()=>goK('stoffe'),'Arbeitsstoffe öffnen'],
+  ['Arbeitsstoffe öffnen','Kunde → Evaluierung → Arbeitsstoffe.',()=>goK('stoffe'),'Arbeitsstoffe öffnen'],
   ['SDB importieren','„SDB importieren“ → Fotos oder PDF wählen. Werte prüfen, Arbeitsplätze anhaken, übernehmen (nur in der claude.ai-Version).'],
   ['Automatik','Gefährdungen, Schutzmaßnahmen, Ersatzstoffprüfung (CMR) und Explosionsschutz werden automatisch angelegt.'],
   ['Betriebsanweisung','Direkt nach dem Import oder je Stoff als PDF.'],
   ['Aktualität','Ältere SDB als 3 Jahre werden markiert – Anfrage-Mail an den Lieferanten mit einem Klick.']]},
  {id:'plan',t:'Pläne zeichnen',i:'doc',d:'Raumplan nach Maß oder Brandschutzplan hochladen und darauf zeichnen.',s:[
-  ['Pläne öffnen','Kunde → Pläne → „Neuer Plan“.',()=>goK('plan'),'Pläne öffnen'],
+  ['Pläne öffnen','Kunde → Betrieb → Pläne → „Neuer Plan“.',()=>goK('plan'),'Pläne öffnen'],
   ['Raum nach Maß','Länge und Breite in Metern eingeben – Fenster, Tür und Leuchten werden automatisch platziert.'],
   ['Einrichten','Symbole (Tisch, Feuerlöscher, Notausgang …) antippen und in den Plan tippen bzw. am PC ziehen.'],
   ['Plan hochladen und Maßstab','Foto oder PDF als Hintergrund, Maßstab 1:100 übernehmen oder eine bekannte Strecke nachziehen.'],
   ['Export','Als PDF, Bild oder Raumliste. Feuerlöscher und Erste-Hilfe-Kästen landen automatisch im Prüfverzeichnis.']]},
  {id:'pruef',t:'Prüfungen und Checklisten',i:'check',d:'Wiederkehrende Prüfungen und Checklisten führen.',s:[
-  ['Prüfungen öffnen','Kunde → Prüfungen → „Prüfgegenstand“.',()=>goK('pruef'),'Prüfungen öffnen'],
+  ['Prüfungen öffnen','Kunde → Umsetzung → Prüfungen → „Prüfgegenstand“.',()=>goK('pruef'),'Prüfungen öffnen'],
   ['Prüfung eintragen','Datum und Ergebnis eintragen, Befund fotografieren. Mängel werden automatisch zur Maßnahme.'],
   ['Sammelprüfung und QR-Etiketten','Mehrere Gegenstände auf einmal eintragen; Etiketten mit QR-Code ausdrucken.'],
-  ['Checklisten','Kunde → Dokumente → Checklisten: Homeoffice, Leitern, Regale, Notdusche, Räumungsübung …',()=>goK('doku'),'Dokumente öffnen']]},
+  ['Checklisten','Kunde → Ablage → Dokumente → Checklisten: Homeoffice, Leitern, Regale, Notdusche, Räumungsübung …',()=>goK('doku'),'Dokumente öffnen']]},
  {id:'zeit',t:'Zeit und Abrechnung',i:'euro',d:'Zeiten erfassen, Honorarnote erstellen, Jahresabschluss.',s:[
-  ['Zeit erfassen','Rotes Plus → „Zeit erfassen“ oder Zeitmessung starten.',()=>A['zeit-neu'](),'Zeit erfassen'],
+  ['Zeit erfassen','Plus-Knopf (am Handy „Neu“) → „Zeit erfassen“, oben auf der Übersicht „Zeit“ oder Zeitmessung starten.',()=>A['zeit-neu'](),'Zeit erfassen'],
   ['Honorarnote','Zeit & Finanzen → Rechnungen → Zeitraum wählen. Nachlässe und Pauschalen je Kunde in den Stammdaten.',()=>{S.tab.zeit='rech';go('zeit')},'Rechnungen öffnen'],
   ['Ausgaben','Beleg fotografieren – die KI liest Lieferant, Betrag und Steuer aus.'],
   ['Jahresabschluss','Einnahmen-Ausgaben-Rechnung, UVA-Übersicht, Kundenrentabilität und Buchungsjournal für die Steuerberatung.']]},
@@ -4706,7 +4715,7 @@ const HELP=[
   ['Datensicherung','Einstellungen → „Datensicherung herunterladen“. Regelmäßig machen – SAFI erinnert dich daran.',()=>go('einst'),'Einstellungen öffnen'],
   ['Als App am Handy','Die Web-Adresse in Chrome öffnen → ⋮ → „App installieren“.'],
   ['Daten übertragen','Datensicherung auf dem anderen Gerät unter Einstellungen → „Datensicherung einspielen“ hochladen.'],
-  ['Tastenkürzel am PC','N = Plus, B = Begehung, D/K/F/M/Z = Bereiche, ? = alle Kürzel.']]}];
+  ['Tastenkürzel am PC','Strg+K = Suche und Befehle, N = Neu, B = Begehung, Alt+1 bis 7 = Seiten, [ und ] = voriger/nächster Kundenbereich, ? = alle Kürzel.']]}];
 function vHilfe(){return `${top('Hilfe','Schritt-für-Schritt-Anleitungen für die wichtigsten Abläufe')}
   <div class="hgrid">${HELP.map((h,i)=>`<button class="hcard" data-act="help-open" data-id="${h.id}"><span class="hic">${ic(h.i)}</span><span><b>${esc(h.t)}</b><small>${esc(h.d)}</small><em>${h.s.length} Schritte${(S.settings.helpDone||[]).includes(h.id)?' · ✓ gelesen':''}</em></span></button>`).join('')}</div>
   <section class="card" style="margin-top:16px"><h2 style="margin-top:0">Noch Fragen?</h2><p class="mut" style="margin:0 0 10px">Die Einführungs-Tour zeigt die Grundlagen in einer Minute. Über die Suche oben findest du jede Funktion, jeden Kunden und jede Maßnahme.</p><div class="acts">${B('tour-start','Einführungs-Tour',{c:'sm'})}${B('keys','Tastenkürzel',{c:'sm ghost'})}</div></section>`}
@@ -5128,7 +5137,7 @@ async function wxLoad(k,date){const el=$('#wxc');if(!el)return;const ck='safi-wx
 /* 3 Zahlen zählen hoch (auch Dezimal, € und h) */
 function countUp(root){if(!motionOK())return;(root||document).querySelectorAll('.kpis2 .kpi b,[data-cu]').forEach(b=>{if(b.dataset.cud)return;b.dataset.cud=1;const txt=b.textContent;const m=txt.match(/^(\D*?)(\d{1,3}(?:\.\d{3})*(?:,\d+)?)(.*)$/);if(!m)return;
   const dec=(m[2].split(',')[1]||'').length;const val=parseFloat(m[2].replace(/\./g,'').replace(',','.'));if(!val||val<1)return;const t0=performance.now(),D=900;
-  const f=now=>{const p=Math.min(1,(now-t0)/D);const e=1-Math.pow(1-p,3);b.textContent=m[1]+fN(val*e,dec)+m[3];if(p<1)requestAnimationFrame(f);else b.textContent=txt};requestAnimationFrame(f)})}
+  const f=now=>{const p=Math.max(0,Math.min(1,(now-t0)/D));const e=1-Math.pow(1-p,3);b.textContent=m[1]+fN(val*e,dec)+m[3];if(p<1)requestAnimationFrame(f);else b.textContent=txt};requestAnimationFrame(f)})}
 /* Dashboard zusammensetzen */
 const _vDash3=vDash;vDash=function(){let h=_vDash3();if(!S.kunden.length||h.indexOf('kpis2')<0)return h;
   const ki=h.indexOf('<div class="kpis kpis2">');if(ki>0)h=h.slice(0,ki)+`<div class="d3top">${tlCard()}${nextApptCard()}</div>`+h.slice(ki);
@@ -5432,8 +5441,8 @@ praesOpen=function(p){const sl=praesSlides2(p);let i=0,notes=true;try{notes=loca
 /* ================= Hilfe: Einführungsvideo mit Kapiteln (ohne Ton, animierter Text) ================= */
 const HVC=[
  ['Willkommen',[
-  ['intro','SAFI – Sicher arbeiten','Deine App für Sicherheitsfachkräfte in Österreich.|Kunden, Evaluierung, Begehungen, Unterweisungen und Abrechnung an einem Ort.'],
-  ['nav','So ist SAFI aufgebaut','Unten: Übersicht, Kunden, Neu, Maßnahmen, Fristen.|Hinter „⋯ Mehr“: Rechner, Zeit & Finanzen, Stammdaten, Einstellungen, Hilfe.|Wischen nach links oder rechts wechselt die Seite.']]],
+  ['intro','SAFI – Sicher arbeiten','Deine App für Sicherheitsfachkräfte in Österreich.|Die Übersicht zeigt zuerst, was dringend ist – rot überfällig, gelb diese Woche fällig. Darunter Kennzahlen, Fristen und Vorschläge.'],
+  ['nav','So ist SAFI aufgebaut','Am Handy unten: Übersicht, Kunden, Neu, Maßnahmen, Fristen und „⋯ Mehr“.|Am Computer links die Seitenleiste mit Arbeit, Werkzeuge und Büro.|Strg+K öffnet die Suche nach allem.']]],
  ['App einrichten',[
   ['form:Deine Daten:Vor- und Nachname=Clemens Payer|Qualifikation=Sicherheitsfachkraft|E-Mail=office@beispiel.at|Stundensatz=95:Weiter','Erster Start: deine Daten','Beim ersten Öffnen trägst du deine Daten als Sicherheitsfachkraft ein.|Sie erscheinen auf allen Dokumenten, Honorarnoten und im Kundenportal.'],
   ['logo','Logo und Unterschrift','Lade dein Logo hoch und hinterlege deine Unterschrift.|Du kannst im Feld unterschreiben oder ein Foto der Unterschrift hochladen.'],
@@ -5449,9 +5458,9 @@ const HVC=[
   ['check','Schritt 4: Grundlagen-Check','Die Rechner zeigen die Sollwerte: Ersthelfer:innen, SVP, Toiletten, Raumhöhe, Klima, Licht, Lärm.|Trag die vorgefundenen Werte ein – ✓ oder ✗ erscheint sofort.'],
   ['wiz:4:Stundensatz=95 €|Pauschale=nein','Schritt 5: Honorar','Honorar und Abrechnungsart für diesen Kunden festlegen.'],
   ['wiz:5:Arbeitsplätze=3 vorgeschlagen|Prüfungen=Feuerlöscher, Leitern|Erstbegehung=in 14 Tagen','Schritt 6: Automatische Schritte','SAFI legt Arbeitsplätze, Prüfungen und Termine automatisch an.|Du entscheidest, was übernommen wird.'],
-  ['done','Schritt 7: Fertig','Der Kunde ist angelegt.|Im Kundenkopf findest du Logo, Priorität A/B/C und alle Bereiche des Kunden.']]],
+  ['done','Schritt 7: Fertig','Der Kunde ist angelegt.|Seine Bereiche sind nach Arbeitsablauf gegliedert: Betrieb, Evaluierung, Umsetzung, Ereignisse, Ablage und Abrechnung.']]],
  ['Arbeitsplätze und Evaluierung',[
-  ['list:Kunde:Überblick|Arbeitsplätze|Begehungen|Maßnahmen|Arbeitsstoffe|Pläne|Prüfungen|Unterweisungen:1','Arbeitsplatz öffnen','Beim Kunden auf „Arbeitsplätze“ und den Arbeitsplatz antippen – oder einen neuen anlegen.'],
+  ['list:Kunde:Überblick|Kundendaten|Arbeitsplätze|Arbeitsmittel|Arbeitsstoffe|Maßnahmen|Begehungen|Unterweisungen:2','Arbeitsplatz öffnen','Beim Kunden in der Leiste oben „Arbeitsplätze“ wählen und den Arbeitsplatz antippen – oder einen neuen anlegen.|Am Ende jeder Seite führen „Zurück“ und „Weiter“ durch alle Bereiche.'],
   ['steps:0','1 Beschreibung','Tätigkeiten, Anzahl der Beschäftigten und Besonderheiten beschreiben.|Die Schritte oben zeigen, wo du gerade bist.'],
   ['chips:Auswahl:Formatkreissäge|Hobelmaschine|Lärm|Holzstaub|Lacke|Heben und Tragen|Bildschirmarbeit|Brand','2 Auswahl','Arbeitsmittel, Arbeitsstoffe und Gefahren auswählen.|Zu jeder Auswahl erzeugt SAFI passende Gefährdungen mit Maßnahmenvorschlägen.']]],
  ['Gefahren beurteilen',[
@@ -5484,14 +5493,14 @@ const HVC=[
   ['doc','Nachweis','Der Unterweisungsnachweis nach § 14 ASchG entsteht als PDF.|Unter Dokumente siehst du offene und unterschriebene Unterweisungen.']]],
  ['Prüfungen, Fristen und Notfall',[
   ['form:Prüfgegenstand:Bezeichnung=Feuerlöscher Werkstatt|Art=Tragbarer Feuerlöscher|Letzte Prüfung=28.12.2024:Speichern','Prüfgegenstand anlegen','Prüfgegenstände mit Art, Standort und letzter Prüfung erfassen.|Die nächste Prüfung wird automatisch berechnet.'],
-  ['radar','Fristen im Blick','Der Sicherheitspuls zeigt die Lage: rot überfällig, gelb Fristen diese Woche, grün alles im Plan.|Unten auf „Fristen“ tippen – oben auf der Seite: „Termin anlegen“.'],
+  ['radar','Fristen im Blick','Ganz oben auf der Übersicht stehen überfällige Punkte rot und Fristen dieser Woche gelb.|Unten auf „Fristen“ tippen – dort findest du alle Termine und „Termin anlegen“.'],
   ['map','Alarmplan und Sammelplatz','Notfallorganisation eintragen, Lageplan hochladen und Sammelplätze antippen.|Der Alarmplan entsteht als Aushang mit Lageplan.']]],
  ['Kundenportal',[
   ['qr','Code, Link und QR-Code','Jeder Kunde bekommt einen 4-stelligen Code und einen Link mit QR-Code.'],
   ['portal','Was der Kunde sieht','Maßnahmen für sein Team, Risikobewertung, gefährlichste Tätigkeiten, Unterweisungen, Prüfmatrix, Arbeitsstoffe und Unfälle.|Jeder Bereich als PDF.'],
   ['check2','Rückmeldung','Der Kunde hakt Erledigtes ab, ergänzt Foto oder Notiz und unterschreibt.|Die Rückmeldung kommt per E-Mail und wird in SAFI importiert.']]],
  ['Zeit und Finanzen',[
-  ['timer','Zeit erfassen','Über „Neu“ → „Zeit erfassen“ oder mit der Zeitmessung.|Präventionszeit wird automatisch zugeordnet.'],
+  ['timer','Zeit erfassen','Über „Neu“ → „Zeit erfassen“, auf der Übersicht über „Zeit“ oder mit der Zeitmessung.|Präventionszeit wird automatisch zugeordnet.'],
   ['inv','Honorarnote','Honorarnote aus erfassten Zeiten erstellen – mit IBAN und Zahlungs-QR-Code in der Fußzeile.'],
   ['cnt','Offene Rechnungen','Ein Zähler zeigt offene und überfällige Rechnungen.|Beim Kunden unter Rechnungen: offen, überfällig, bezahlt.']]],
  ['Daten und Export',[
@@ -5558,7 +5567,7 @@ const _vHilfeV=vHilfe;vHilfe=function(){const h=_vHilfeV();const m=h.match(/^\s*
 const _renderHV=render;render=function(){_renderHV();if(S.view==='hilfe'&&$('#hv')&&!$('#hv .hv-txt').innerHTML){HV2.play=false;hvShow2(0);hvBtn2()}else if(S.view!=='hilfe'&&HV2.play){HV2.play=false;clearTimeout(HV2.t)}};
 
 /* Echte Bildschirmfotos für das Einführungsvideo: Schritt → [Zielrechteck x,y,b,h (0–1), Aktion t=tippen/l=zeigen/y=eingeben, Text, Folgebild] */
-const HVSH={"0":[[0.041,0.1043,0.9179,0.3862],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5197,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5004,0.3523,0.0427],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.526,0.7586,0.0427],"l","",0],"6":[[0.0436,-0.3619,0.9128,1.8193],"l","",0],"7":[[0.1179,0.5218,0.544,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6787,0.5742,0.2803,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.1437],"l","",0],"16":[[0.041,0.2901,0.4462,0.0782],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5214,0.5348,0.0521],"t","",1],"20":[[0.0564,0.4614,0.9,0.1729],"t","",1],"21":[[0.2103,0.52,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3149,0.6493,0.4321,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.3708,0.5233,0.5549,0.0474],"y","20 l",1],"26":[[0.3708,0.5233,0.5549,0.0474],"l","",0],"27":[[0.0846,0.5261,0.5855,0.0427],"l","",0],"28":[[0.041,0.3499,0.6602,0.0427],"l","",0],"29":[[0.4626,0.5324,0.0667,0.0308],"l","",0],"30":[[0.3708,0.524,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3361,0.8513,0.4236],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4707,0.0521],"l","",0],"35":[[0.041,0.4866,0.5129,0.0427],"t","",1],"36":[[0.0846,0.5,0.746,0.0427],"l","",0],"37":[[0.0436,0.5184,0.9128,0.0569],"t","",1],"38":[[0.041,0.5217,0.4059,0.0521],"t","",1],"39":[[0.041,0.5181,0.9179,0.0592],"t","",1],"40":[[0.041,0.2397,0.9179,0.6143],"l","",0],"41":[[0.3149,0.6493,0.4321,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4237,0.8308,0.1959],"l","",0],"44":[[0.0846,0.5266,0.4652,0.0427],"l","",0],"45":[[0.0359,0.2933,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2708,0.6496,0.1891,0.0521],"t","",1],"48":[[0.0462,0.6729,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.4953,0.401,0.0521],"l","",0],"51":[[0.1179,0.4947,0.7599,0.0521],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
+const HVSH={"0":[[0.041,0.1043,0.9179,0.1685],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5202,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5241,0.3548,0.0474],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.52,0.7641,0.0536],"l","",0],"6":[[0.0436,-0.3666,0.9128,1.8288],"l","",0],"7":[[0.1179,0.5218,0.5478,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6768,0.5742,0.2822,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.1437],"l","",0],"16":[[0.6503,0.488,0.3458,0.0474],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5214,0.5383,0.0521],"t","",1],"20":[[0.0564,0.4614,0.9,0.1729],"t","",1],"21":[[0.2103,0.52,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3161,0.6495,0.435,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.3708,0.5233,0.5549,0.0474],"y","20 l",1],"26":[[0.3708,0.5233,0.5549,0.0474],"l","",0],"27":[[0.0846,0.5233,0.5901,0.0474],"l","",0],"28":[[0.041,0.4174,0.666,0.0474],"l","",0],"29":[[0.4622,0.5324,0.0667,0.0308],"l","",0],"30":[[0.3708,0.524,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3361,0.8513,0.4236],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4738,0.0521],"l","",0],"35":[[0.041,0.4913,0.5164,0.0474],"t","",1],"36":[[0.0846,0.5237,0.7522,0.0474],"l","",0],"37":[[0.0436,0.5184,0.9128,0.0569],"t","",1],"38":[[0.041,0.5217,0.4084,0.0521],"t","",1],"39":[[0.041,0.5181,0.9179,0.0592],"t","",1],"40":[[0.041,0.2397,0.9179,0.6143],"l","",0],"41":[[0.3161,0.6495,0.435,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4472,0.8308,0.2006],"l","",0],"44":[[0.0846,0.5243,0.4687,0.0474],"l","",0],"45":[[0.0359,0.2933,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2718,0.6496,0.1899,0.0521],"t","",1],"48":[[0.0462,0.6681,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.5214,0.4037,0.0521],"l","",0],"51":[[0.1179,0.5172,0.7641,0.0592],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
 
 /* ================= Einführungsvideo mit echten Bildschirmfotos und Mauszeiger ================= */
 const HV_IMG=(i,s)=>`video/s${String(i).padStart(2,'0')}${s}.jpg`;
@@ -6064,7 +6073,7 @@ HELP.push(
   ['Gut zu wissen','Fotos und Unterschriften im Bildspeicher der Claude-Version werden nicht mitsynchronisiert. Vor der ersten Synchronisierung eine Datensicherung herunterladen. Nicht auf zwei Geräten gleichzeitig denselben Eintrag bearbeiten.']]},
  {id:'export',t:'Export, ZIP und Datensicherung',i:'down',d:'Unterlagen als ZIP mit Ordnerstruktur, Datensicherung und Zurücksetzen.',s:[
   ['ZIP-Export','Einstellungen → „Daten, Sync und Export“ → „Unterlagen exportieren (ZIP)“: einen Kunden oder alle Kunden wählen. Die ZIP-Datei enthält PDFs, CSV-Listen und Pläne in Ordnern je Bereich.',goEG('daten'),'Zum Export'],
-  ['Beim Kunden','Unter Kunde → Dokumente: „Alle Unterlagen als ZIP“ lädt nur die Unterlagen dieses Kunden.'],
+  ['Beim Kunden','Unter Kunde → Ablage → Dokumente: „Alle Unterlagen als ZIP“ lädt nur die Unterlagen dieses Kunden.'],
   ['Datensicherung','„Datensicherung herunterladen“ speichert alle Daten in einer Datei. Regelmäßig machen – SAFI erinnert dich. Am besten zusätzlich in OneDrive oder Google Drive ablegen.'],
   ['Datensicherung einspielen','Auf einem neuen Gerät „Datensicherung einspielen“ wählen und die Datei hochladen.'],
   ['Werkseinstellungen','Setzt eigene Daten zurück. Der Datenstamm und dein Web3Forms-Schlüssel bleiben erhalten. Vorher unbedingt eine Datensicherung machen.']]},
@@ -6084,7 +6093,7 @@ HELP.push(
   ['PC und Mac','In Chrome oder Edge das Installieren-Symbol in der Adressleiste anklicken.'],
   ['Neues App-Symbol','Nach einem Logo-Update das alte Symbol löschen und die App erneut hinzufügen.']]},
  {id:'recht',t:'Rechner, Richtwerte und Rechtsgrundlagen',i:'calc',d:'Berechnungen mit typischen Werten und Links zu Gesetzen und Verordnungen.',s:[
-  ['Rechner öffnen','Über „Mehr“ bzw. das Menü „Rechner“ – z. B. Präventionszeit, Lärm, Vibrationen, Beleuchtung.',()=>go('rechner'),'Rechner öffnen'],
+  ['Rechner öffnen','Am Computer links unter „Werkzeuge“, am Handy über „⋯ Mehr“ → „Rechner“ – z. B. Präventionszeit, Lärm, Vibrationen, Beleuchtung.',()=>go('rechner'),'Rechner öffnen'],
   ['Richtwerte übernehmen','Beim Lärm-Rechner zeigt die Liste typische Schallpegel von Maschinen und Fahrzeugen. „Übernehmen“ setzt den Wert als Zeile ein – Dauer ergänzen. Bei der Beleuchtung wählt ein Antippen den Bereich.'],
   ['Rechtsgrundlagen','Stammdaten → „Rechtsgrundlagen“: ASchG und Verordnungen mit Links ins RIS (geltende Fassung).',()=>{go('stamm');S.tab.stamm='recht';render()},'Rechtsgrundlagen öffnen']]});
 HELP.push({id:'ang',t:'Angestellt oder freiberuflich',i:'gear',d:'Finanzfunktionen ausblenden und Arbeitgeberdaten verwenden.',s:[
@@ -6093,8 +6102,8 @@ HELP.push({id:'ang',t:'Angestellt oder freiberuflich',i:'gear',d:'Finanzfunktion
  ['Arbeitgeber und Logo','Unter „Profil und Dokumente“ Firma und Anschrift des Arbeitgebers sowie dessen Logo hochladen – es erscheint auf allen Dokumenten anstelle deines Logos.']]},
  {id:'kx2',t:'Arbeitsmittel, Unterweisungen, PSA, Sitzungen',i:'wrench',d:'Neue Bereiche beim Kunden.',s:[
  ['Arbeitsmittel','Kunde → Evaluierung → Arbeitsmittel: alle Arbeitsmittel der Arbeitsstätten, Betriebsanleitungen hochladen und branchenübliche Arbeitsmittel zuordnen.',()=>goK('am'),'Arbeitsmittel öffnen'],
- ['Unterweisungen','Kunde → Prüfen und Schützen → Unterweisungen: Status je Arbeitsplatz, Auswertung und alle Unterweisungen mit Filtern.',()=>goK('uwl'),'Unterweisungen öffnen'],
- ['Standard-PSA','Kunde → PSA: erforderliche PSA je Arbeitsstätte festlegen (Vorschlag aus den Gefährdungen), darunter die PSA-Ausgabe.'],
+ ['Unterweisungen','Kunde → Umsetzung → Unterweisungen: Status je Arbeitsplatz, Auswertung und alle Unterweisungen mit Filtern.',()=>goK('uwl'),'Unterweisungen öffnen'],
+ ['Standard-PSA','Kunde → Umsetzung → PSA: erforderliche PSA je Arbeitsstätte festlegen (Vorschlag aus den Gefährdungen), darunter die PSA-Ausgabe.'],
  ['Sitzungen','Neue Sitzungen starten mit einer Tagesordnungsvorlage. Je Thema Verantwortliche und Frist eintragen und mit „→ Maßnahme“ bzw. „Alle Themen als Maßnahmen“ übernehmen. Teilnehmer:innen unterschreiben direkt.'],
  ['Explosionsschutz','„Mit Vorlage erstellen“ öffnet die Gliederung nach VEXAT zum Ausfüllen; ein vorhandenes Dokument lässt sich als PDF anhängen.']]});
 /* Unterweisung: Wissenstest und Unterschriften ergänzen */
@@ -6633,7 +6642,7 @@ const _toastPx=toast;toast=function(m,...r){try{if(/gespeichert|erledigt|angeleg
 /* ---------- Seitenübergang, Zähler, leere Seiten ---------- */
 let pxLastV='';
 function pxCount(root){if(!pxAnim())return;root.querySelectorAll('.kpi b,.km-k b,.cx-k b').forEach(b=>{if(b.dataset.cnt)return;const t=b.textContent.trim();const m=/^(\D*?)(\d{1,3}(?:\.\d{3})*|\d+)([.,]\d+)?(.*)$/.exec(t);if(!m||m[3])return;const v=+m[2].replace(/\./g,'');if(!(v>0)||v>99999)return;b.dataset.cnt='1';
-  const t0=performance.now(),dur=Math.min(900,350+v*12);const f=x=>(v>=1000?x.toLocaleString('de-AT'):String(x));const st=n=>{const p=Math.min(1,(n-t0)/dur);const e=1-Math.pow(1-p,3);b.textContent=m[1]+f(Math.round(v*e))+m[4];if(p<1)requestAnimationFrame(st)};b.textContent=m[1]+'0'+m[4];requestAnimationFrame(st)})}
+  const t0=performance.now(),dur=Math.min(900,350+v*12);const f=x=>(v>=1000?x.toLocaleString('de-AT'):String(x));const st=n=>{const p=Math.max(0,Math.min(1,(n-t0)/dur));const e=1-Math.pow(1-p,3);b.textContent=m[1]+f(Math.round(v*e))+m[4];if(p<1)requestAnimationFrame(st)};b.textContent=m[1]+'0'+m[4];requestAnimationFrame(st)})}
 const EILL={
  kunden:`<svg viewBox="0 0 160 110" aria-hidden="true"><rect x="20" y="40" width="50" height="58" rx="6" fill="#DCE8F7"/><rect x="80" y="22" width="60" height="76" rx="6" fill="#C3D8F2"/><g fill="#fff"><rect x="30" y="52" width="10" height="10" rx="2"/><rect x="48" y="52" width="10" height="10" rx="2"/><rect x="92" y="34" width="12" height="12" rx="2"/><rect x="114" y="34" width="12" height="12" rx="2"/><rect x="92" y="56" width="12" height="12" rx="2"/><rect x="114" y="56" width="12" height="12" rx="2"/></g><rect x="102" y="78" width="16" height="20" fill="#0B1F33"/><circle cx="130" cy="20" r="12" fill="#3ddcab"/><path d="M124 20h12M130 14v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`,
  mass:`<svg viewBox="0 0 160 110" aria-hidden="true"><rect x="36" y="14" width="88" height="90" rx="8" fill="#DCE8F7"/><rect x="60" y="8" width="40" height="14" rx="5" fill="#0B1F33"/>${[0,1,2].map(i=>`<circle cx="56" cy="${44+i*20}" r="7" fill="#3ddcab"/><path d="M52 ${44+i*20}l3 3 5-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><rect x="70" y="${40+i*20}" width="42" height="8" rx="4" fill="#fff"/>`).join('')}</svg>`,
@@ -7058,7 +7067,7 @@ const motionOK=()=>!(window.matchMedia&&matchMedia('(prefers-reduced-motion: red
 let _vkey='';
 const _renderA=render;render=function(){const key=[S.view,S.kid,S.pid,S.tab&&S.tab.kunde,S.tab&&S.tab.platz,S.tab&&S.tab.zeit].join('|');const changed=key!==_vkey;_vkey=key;_renderA();
   if(!changed||!motionOK())return;const m=$('#main');if(!m)return;m.classList.remove('vin');void m.offsetWidth;m.classList.add('vin');clearTimeout(render._t);render._t=setTimeout(()=>m.classList.remove('vin'),900);
-  m.querySelectorAll('.kpi b:not([data-cud])').forEach(b=>{const t=b.textContent.trim();if(t.length>7)b.classList.add('lng');if(!/^\d{1,4}$/.test(t))return;const n=+t;if(n<2)return;const t0=performance.now();const f=now=>{const p=Math.min(1,(now-t0)/600);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})};
+  m.querySelectorAll('.kpi b:not([data-cud])').forEach(b=>{const t=b.textContent.trim();if(t.length>7)b.classList.add('lng');if(!/^\d{1,4}$/.test(t))return;const n=+t;if(n<2)return;const t0=performance.now();const f=now=>{const p=Math.max(0,Math.min(1,(now-t0)/600));b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})};
 /* Ripple-Feedback beim Tippen */
 document.addEventListener('pointerdown',e=>{if(!motionOK())return;const b=e.target.closest('.btn,.ktile,.fabg button,.krow,.kpi,.item');if(!b||b.disabled)return;const r=b.getBoundingClientRect();const s=document.createElement('span');s.className='rip';const d=Math.max(r.width,r.height)*2;
   s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;if(getComputedStyle(b).position==='static')b.style.position='relative';b.style.overflow=b.style.overflow||'hidden';b.appendChild(s);setTimeout(()=>s.remove(),550)},{passive:true});
