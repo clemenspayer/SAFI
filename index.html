@@ -710,6 +710,25 @@ body.ang:not(.finshow) [data-act="tab"][data-c="zeit"]:is([data-v="rech"],[data-
 .kpis2 .kpi:hover .ki{transform:scale(1.08) rotate(-4deg)}
 @media(max-width:760px){.kpis.kpis2{grid-template-columns:1fr 1fr;gap:10px}.kpis2 .kpi{grid-template-columns:40px minmax(0,1fr);column-gap:10px;padding:10px 11px}.kpis2 .kpi .ki{width:40px;height:40px;border-radius:12px}.kpis2 .kpi .ki svg{width:20px;height:20px}.kpis2 .kpi>span:not(.kbar){font-size:.76rem;white-space:normal;overflow:visible;line-height:1.2}}
 @media(max-width:360px){.kpis.kpis2{grid-template-columns:1fr}}
+/* Heute-Kachel: Zeitleiste horizontal */
+.tl2-i{margin:-2px 0 10px;font-size:.86rem;color:var(--mut)}
+.tl2-tr{position:relative;height:38px;border-radius:10px;background:var(--sf2);margin:22px 2px 0}
+.tl2-g{position:absolute;top:6px;bottom:6px;width:1px;background:color-mix(in srgb,var(--mut) 22%,transparent)}
+.tl2-b{position:absolute;top:7px;bottom:7px;border:0;padding:0;border-radius:6px;background:#378ADD;cursor:pointer;transform-origin:left;animation:tl2in .6s cubic-bezier(.2,.8,.2,1) backwards}
+.tl2-b.past{background:color-mix(in srgb,#378ADD 40%,var(--sf2))}.tl2-b.now{background:#1D9E75;animation:tl2in .6s backwards,tl2pu 1.6s ease-in-out infinite}
+.tl2-b:hover,.tl2-b:focus-visible{filter:brightness(1.12);outline:2px solid var(--pri);outline-offset:2px}
+@keyframes tl2in{from{transform:scaleX(0);opacity:0}}@keyframes tl2pu{0%,100%{box-shadow:0 0 0 0 rgba(29,158,117,.45)}50%{box-shadow:0 0 0 5px rgba(29,158,117,0)}}
+.tl2-now{position:absolute;top:-4px;bottom:-4px;width:2px;margin-left:-1px;border-radius:2px;background:#E24B4A;transition:left 1s linear;z-index:2;pointer-events:none}
+.tl2-now:after{content:'';position:absolute;left:50%;bottom:-3px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#E24B4A;animation:tl2dot 2s ease-in-out infinite}
+.tl2-now b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:3px;font:600 .68rem var(--fb);color:#fff;background:#E24B4A;border-radius:6px;padding:1px 5px;white-space:nowrap}
+@keyframes tl2dot{0%,100%{transform:scale(1)}50%{transform:scale(1.5)}}
+.tl2-s{display:flex;justify-content:space-between;margin:9px 2px 0;font-size:.72rem;color:var(--mut)}
+.tl2-l{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tl2-e{display:inline-flex;align-items:center;gap:6px;max-width:100%;border:1px solid var(--line);background:var(--sf);color:inherit;font:inherit;font-size:.82rem;border-radius:99px;padding:5px 11px;cursor:pointer}
+.tl2-e b{color:#378ADD;font-weight:600;display:inline-flex;flex:none;margin-right:2px}.tl2-e b svg{width:14px;height:14px}.tl2-e span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl2-e.now{border-color:#1D9E75}.tl2-e.now b{color:#1D9E75}.tl2-e.past{opacity:.6}.tl2-e.frist b{color:var(--warn)}
+@media(max-width:760px){.tl2-s span:nth-child(2),.tl2-s span:nth-child(4){display:none}}
+@media(prefers-reduced-motion:reduce){.tl2-b,.tl2-b.now,.tl2-now:after{animation:none}}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -6093,6 +6112,29 @@ const _heroPuls=heroCard;heroCard=function(){let h=_heroPuls();const t=today();c
     <span class="pl-sh" aria-hidden="true"><i class="pl-ring"></i><i class="pl-ring b"></i>${brandSvg(96)}</span>
     <span class="pl-tx"><b>Sicherheitspuls · ${lbl}</b><small>${esc(sub)}</small></span></button></div>`;
   return h.replace(/<div class="hvis">[\s\S]*$/,vis+'</section>')};
+
+/* ================= Heute-Kachel: Zeitleiste horizontal (Vorschlag 1) ================= */
+/* Balken 00:00–23:59, Termine als Blöcke nach Dauer, rote Jetzt-Linie läuft live mit, darunter die Einträge des Tages. */
+const tlMin=hm=>{const m=/^(\d{1,2}):(\d{2})/.exec(hm||'');return m?Math.min(1439,+m[1]*60+ +m[2]):null};
+const tlNowMin=()=>{const n=new Date();return n.getHours()*60+n.getMinutes()};
+tlCard=function(){const t=today();const ev=events().filter(e=>e.date===t);const tms=S.docs.filter(d=>d.typ==='termin'&&d.datum===t&&!d.done);
+  const it=[...tms.map(d=>{const a=tlMin(d.zeit||d.von||'');const h=parseFloat(String(d.h||'').replace(',','.'));return {a,e:a==null?null:Math.min(1440,a+Math.round((h>0?h:1)*60)),z:(d.zeit||d.von||'').slice(0,5),l:d.titel||'Termin',k:d.kundeId,go:{a:'termin',id:d.id},kn:(kBy(d.kundeId)||{}).name||''}}),
+    ...ev.filter(e=>e.kind!=='Termin').map(e=>({a:null,e:null,z:'',l:e.kind+': '+e.title,k:e.kid,go:e.go,kn:''}))];
+  const z=it.filter(x=>x.a!=null).sort((p,q)=>p.a-q.a),g=it.filter(x=>x.a==null);const nm=tlNowMin();const P=m=>(m/1440*100).toFixed(2);
+  const st=x=>x.e<=nm?'past':x.a<=nm?'now':'next';
+  const nx=z.find(x=>x.a>nm);const cur=z.find(x=>st(x)==='now');
+  const info=cur?`läuft: ${esc(cur.l)}`:nx?`als Nächstes ${esc(nx.z)} · ${esc(nx.l)}`:z.length?'alle Termine erledigt':'frei für Prävention';
+  const go=x=>`data-act="go-ev" data-g='${esc(JSON.stringify(x.go))}' data-k="${esc(x.k||'')}"`;
+  return `<section class="card tlc tl2"><header><h2>Heute</h2><small>00:00–23:59 · ${it.length?it.length+(it.length===1?' Eintrag':' Einträge'):'keine Einträge'}</small></header>
+   <p class="tl2-i">${info}</p>
+   <div class="tl2-tr" role="group" aria-label="Zeitleiste heute von 00:00 bis 23:59 Uhr">${[3,6,9,12,15,18,21].map(h=>`<i class="tl2-g" style="left:${h/24*100}%"></i>`).join('')}
+    ${z.map((x,i)=>`<button class="tl2-b ${st(x)}" style="left:${P(x.a)}%;width:max(10px,${P(x.e-x.a)}%);animation-delay:${i*90}ms" ${go(x)} title="${esc(x.z+' '+x.l)}" aria-label="${esc(x.z+' Uhr: '+x.l)}"></button>`).join('')}
+    <i class="tl2-now" style="left:${P(nm)}%"><b>${String(Math.floor(nm/60)).padStart(2,'0')}:${String(nm%60).padStart(2,'0')}</b></i></div>
+   <div class="tl2-s"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:59</span></div>
+   ${it.length?`<div class="tl2-l">${z.map(x=>`<button class="tl2-e ${st(x)}" ${go(x)}><b>${esc(x.z)}</b><span>${esc(x.l)}${x.kn?' · '+esc(x.kn):''}</span></button>`).join('')}${g.slice(0,6).map(x=>`<button class="tl2-e frist" ${go(x)}><b>${ic('cal')}</b><span>${esc(x.l)}</span></button>`).join('')}</div>`
+     :`<div class="tl2-l"><button class="btn sm ghost" data-act="termin-neu">${ic('cal')} Termin anlegen</button></div>`}</section>`};
+/* Jetzt-Linie live nachführen (0–24 Uhr) */
+const _cdTickTl=cdTick;cdTick=function(){_cdTickTl();const n=$('.tl2-now');if(!n)return;const m=tlNowMin();n.style.left=(m/1440*100).toFixed(2)+'%';const b=n.querySelector('b');if(b)b.textContent=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
 
 /* ================= Copyright und Entwickler ================= */
 const COPY_Y=Math.max(2026,new Date().getFullYear());
