@@ -1,1 +1,6593 @@
-[{"id": "winkelschleifer", "k": "Elektrowerkzeuge", "n": "Winkelschleifer (Trennschleifer)", "g": [{"r": "mech_wegschl", "n": "Bersten der Scheibe, Funkenflug, Splitter", "s": 4, "m": {"T": ["Schutzhaube immer montiert und richtig eingestellt", "Zusatzhandgriff verwenden"], "O": ["Nur Scheiben mit zulässiger Drehzahl ≥ Maschinendrehzahl, Ablaufdatum beachten", "Kein Seitenschleifen mit Trennscheiben"]}}, {"r": "mech_schneid", "n": "Rückschlag und Kontakt mit der Scheibe", "s": 4, "m": {"T": ["Maschinen mit Rückschlagbremse und Wiederanlaufschutz"], "O": ["Werkstück sicher einspannen, mit beiden Händen führen"]}}, {"r": "laerm"}, {"r": "vib_hand"}, {"r": "brand", "n": "Brand durch Funkenflug", "m": {"O": ["Brennbares aus dem Funkenflugbereich entfernen, Feuerlöscher bereithalten"]}}, {"r": "staub", "n": "Stäube beim Trennen von Stein und Beton", "m": {"T": ["Trennschleifer mit Absaughaube und Industriesauger Klasse M/H"]}}], "u": ["Scheibenwahl und Prüfung vor Montage", "Schutzhaube, Zusatzhandgriff", "Gehör-, Augen- und Handschutz"]}, {"id": "bohrmaschine", "k": "Elektrowerkzeuge", "n": "Bohrmaschine, Schlagbohrmaschine, Akkuschrauber", "g": [{"r": "mech_erfasst", "n": "Erfassen durch Bohrer und Bohrfutter", "m": {"O": ["Bohrfutterschlüssel abziehen", "Lange Haare zusammenbinden"]}}, {"r": "mech_schneid", "n": "Verdrehen der Maschine beim Blockieren", "s": 3, "m": {"T": ["Maschinen mit Rutschkupplung, Zusatzhandgriff"]}}, {"r": "elek_schlag", "n": "Anbohren verdeckter Leitungen", "m": {"O": ["Vor dem Bohren Leitungsverlauf prüfen (Leitungssucher, Pläne)"]}}, {"r": "laerm"}, {"r": "mech_wegschl"}], "u": ["Leitungen orten", "Zusatzhandgriff verwenden", "Keine Handschuhe am rotierenden Bohrer"]}, {"id": "bohrhammer", "k": "Elektrowerkzeuge", "n": "Bohrhammer, Stemmhammer", "g": [{"r": "vib_hand", "s": 3, "w": 4}, {"r": "laerm", "w": 4}, {"r": "staub", "m": {"T": ["Bohrstaubabsaugung bzw. Absaugadapter"]}}, {"r": "staub_quarz", "w": 2}, {"r": "heben", "n": "Gewicht der Maschine, Überkopfarbeit"}], "u": ["Vibrationsexposition begrenzen", "Staubabsaugung", "Gehörschutz"]}, {"id": "handkreissaege", "k": "Elektrowerkzeuge", "n": "Handkreissäge, Tauchsäge", "g": [{"r": "mech_schneid", "n": "Schnittverletzungen am Sägeblatt, Rückschlag", "s": 4, "m": {"T": ["Pendelschutzhaube funktionsfähig, Spaltkeil montiert", "Führungsschiene verwenden"], "O": ["Werkstück sicher auflegen und spannen", "Schnitttiefe max. ca. 5 mm unter Werkstück einstellen"]}}, {"r": "laerm"}, {"r": "staub_holz", "w": 2, "m": {"T": ["Absauganschluss nutzen"]}}, {"r": "mech_wegschl"}], "u": ["Funktion Pendelschutzhaube und Spaltkeil", "Richtige Schnitttiefe"]}, {"id": "stichsaege", "k": "Elektrowerkzeuge", "n": "Stichsäge, Säbelsäge", "g": [{"r": "mech_schneid", "s": 3}, {"r": "laerm"}, {"r": "vib_hand", "w": 2}, {"r": "mech_wegschl"}], "u": ["Werkstück spannen", "Nicht in Sägeblattrichtung greifen"]}, {"id": "kettensaege", "k": "Elektrowerkzeuge", "n": "Motorkettensäge", "g": [{"r": "mech_schneid", "n": "Schnittverletzungen durch die Kette, Rückschlag (Kickback)", "s": 5, "m": {"T": ["Kettenbremse, Kettenfänger, Handschutz funktionsfähig"], "O": ["Nur mit Kettensägenkurs bzw. nachgewiesener Fachkenntnis", "Kettensäge mit beiden Händen führen, nicht über Schulterhöhe sägen"], "P": ["Schnittschutzhose, Schnittschutzschuhe, Helm mit Gesichts- und Gehörschutz, Handschuhe"]}}, {"r": "laerm", "w": 4}, {"r": "vib_hand", "w": 4}, {"r": "mech_herabfall", "n": "Fallende Äste und Bäume"}, {"r": "brand", "n": "Betankung mit Benzin", "m": {"O": ["Nur bei abgestelltem, abgekühltem Motor tanken"]}}, {"r": "allein"}], "u": ["Rückschlag vermeiden", "Persönliche Schutzausrüstung", "Kettenschärfe und Kettenspannung"]}, {"id": "tischkreissaege", "k": "Holzbearbeitung", "n": "Tisch- und Formatkreissäge", "g": [{"r": "mech_schneid", "n": "Kontakt mit dem Sägeblatt", "s": 5, "m": {"T": ["Schutzhaube über dem Sägeblatt, Spaltkeil passend zum Sägeblatt", "Schiebestock und Schiebeholz griffbereit"], "O": ["Nur unterwiesene Personen; Jugendliche nur nach KJBG-VO"]}}, {"r": "mech_wegschl", "n": "Rückschlag von Werkstücken", "s": 4, "m": {"T": ["Rückschlagsicherung, Parallelanschlag richtig einstellen"]}}, {"r": "laerm", "w": 4}, {"r": "staub_holz"}], "u": ["Schutzhaube und Spaltkeil", "Schiebestock für schmale Werkstücke", "Seitliche Arbeitsposition"]}, {"id": "hobelmaschine", "k": "Holzbearbeitung", "n": "Abricht- und Dickenhobelmaschine", "g": [{"r": "mech_schneid", "n": "Kontakt mit der Messerwelle", "s": 5, "m": {"T": ["Messerwellenschutz (Brückenschutz) richtig eingestellt", "Rückschlagsicherung beim Dickenhobel"], "O": ["Kurze Werkstücke nur mit Zuführlade bearbeiten"]}}, {"r": "laerm", "w": 4}, {"r": "staub_holz"}], "u": ["Einstellung Brückenschutz", "Mindestwerkstücklängen"]}, {"id": "bandsaege", "k": "Holzbearbeitung", "n": "Bandsäge", "g": [{"r": "mech_schneid", "s": 4, "m": {"T": ["Sägebandverdeckung bis knapp über Werkstück einstellen"]}}, {"r": "laerm"}, {"r": "staub_holz", "w": 2}], "u": ["Verdeckung einstellen"]}, {"id": "kappsaege", "k": "Holzbearbeitung", "n": "Kapp- und Gehrungssäge", "g": [{"r": "mech_schneid", "s": 4, "m": {"T": ["Pendelschutzhaube, Werkstückspanner"], "O": ["Hand nicht im Schnittbereich, Abstand mind. 10 cm"]}}, {"r": "laerm"}, {"r": "staub_holz", "w": 2}, {"r": "mech_wegschl"}], "u": ["Werkstück spannen", "Sägeblatt auslaufen lassen"]}, {"id": "drehmaschine", "k": "Metallbearbeitung", "n": "Drehmaschine", "g": [{"r": "mech_erfasst", "n": "Erfassen durch Futter und Werkstück", "s": 5, "m": {"T": ["Futterschutz mit Verriegelung", "Spannschlüssel mit Auswerfer"]}}, {"r": "mech_wegschl", "n": "Späne und herausgeschleuderte Werkstücke"}, {"r": "haut_feucht", "n": "Kühlschmierstoffe", "m": {"O": ["Kühlschmierstoffe regelmäßig kontrollieren und pflegen"]}}, {"r": "laerm", "w": 2}], "u": ["Handschuhverbot", "Späne nur mit Spanhaken entfernen"]}, {"id": "standbohrmaschine", "k": "Metallbearbeitung", "n": "Säulen- und Standbohrmaschine", "g": [{"r": "mech_erfasst", "s": 4, "m": {"T": ["Bohrfutterschutz", "Maschinenschraubstock fest montiert"]}}, {"r": "mech_wegschl"}, {"r": "mech_schneid", "n": "Mitreißen nicht gespannter Werkstücke"}], "u": ["Werkstücke immer spannen", "Handschuhverbot"]}, {"id": "schleifbock", "k": "Metallbearbeitung", "n": "Doppelschleifmaschine (Schleifbock)", "g": [{"r": "mech_wegschl", "n": "Bersten der Schleifscheibe", "s": 4, "m": {"T": ["Werkstückauflage max. 3 mm, Schutzhaube mit verstellbarer Schutzzunge", "Funkenschutzschirm"], "O": ["Klangprobe vor Montage, Probelauf"]}}, {"r": "mech_erfasst", "n": "Einziehen der Hand zwischen Scheibe und Auflage"}, {"r": "laerm"}, {"r": "staub"}], "u": ["Auflageabstand", "Schutzbrille"]}, {"id": "schweissgeraet", "k": "Metallbearbeitung", "n": "Lichtbogenschweißgerät (MAG, WIG, E-Hand)", "g": [{"r": "schweissrauch"}, {"r": "strahl_uv", "n": "Optische Strahlung des Lichtbogens", "s": 3, "w": 4}, {"r": "elek_schlag", "n": "Elektrische Gefährdung durch Schweißstrom", "s": 4, "m": {"O": ["Unter erhöhter elektrischer Gefährdung (enge Räume, Nässe) nur Geräte mit entsprechender Kennzeichnung"]}}, {"r": "brand", "n": "Brand durch Funken und Spritzer", "m": {"O": ["Schweißerlaubnis für Arbeiten außerhalb fester Schweißplätze", "Brandwache nach Abschluss der Arbeiten"]}}, {"r": "therm_heiss", "n": "Heiße Werkstücke und Spritzer", "m": {"P": ["Schweißerschutzkleidung (EN ISO 11611), Schweißerhandschuhe"]}}, {"r": "laerm", "w": 2}], "u": ["Absaugung", "Schutzschild, Schweißvorhänge", "Schweißerlaubnis bei Heißarbeiten"]}, {"id": "autogen", "k": "Metallbearbeitung", "n": "Gasschweißen und Brennschneiden (Acetylen/Sauerstoff)", "g": [{"r": "druck", "s": 5}, {"r": "brand", "n": "Flammenrückschlag, Brand", "s": 5, "m": {"T": ["Gebrauchsstellenvorlagen bzw. Flammenrückschlagsicherungen an Druckminderern"], "O": ["Ventile von Sauerstoffflaschen öl- und fettfrei halten"]}}, {"r": "ex_atmos", "n": "Acetylen-Leckagen"}, {"r": "schweissrauch"}, {"r": "strahl_uv", "n": "Blendung"}], "u": ["Flammenrückschlagsicherung", "Flaschen sichern", "Öl- und Fettfreiheit bei Sauerstoff"]}, {"id": "gabelstapler", "k": "Heben und Fördern", "n": "Gabelstapler (Hubstapler)", "g": [{"r": "mech_anfahren", "s": 5, "w": 3}, {"r": "mech_umstuerz", "n": "Kippen des Staplers", "s": 5, "m": {"T": ["Fahrerrückhaltesystem (Gurt bzw. Bügeltür)"], "O": ["Rückhaltesystem benutzen, Tragfähigkeitsdiagramm beachten"]}}, {"r": "mech_herabfall", "n": "Herabfallende Last", "m": {"T": ["Lastschutzgitter"]}}, {"r": "mech_quetsch", "n": "Quetschen am Hubmast", "m": {"O": ["Kein Durchgreifen durch den Hubmast"]}}, {"r": "vib_ganz"}, {"r": "dieselabgas", "w": 1}], "u": ["Nur mit Fachkenntnisnachweis (FK-V) und schriftlicher Fahrbeauftragung", "Tägliche Einsatzprüfung", "Mitfahren und Personenbeförderung verboten"], "pr": "Prüfpflichten nach AM-VO einhalten und dokumentieren"}, {"id": "hubwagen", "k": "Heben und Fördern", "n": "Hand- und Elektrohubwagen", "g": [{"r": "mech_quetsch", "n": "Quetschen der Füße", "s": 3, "m": {"P": ["Sicherheitsschuhe S3"]}}, {"r": "heben", "n": "Ziehen und Schieben schwerer Lasten"}, {"r": "mech_anfahren", "s": 3}], "u": ["Last mittig aufnehmen", "Bremse und Gefälle beachten"]}, {"id": "kran", "k": "Heben und Fördern", "n": "Brücken-, Hallen- und Säulenschwenkkran", "g": [{"r": "mech_pendeln"}, {"r": "mech_herabfall"}, {"r": "mech_quetsch", "n": "Quetschen zwischen Last und festen Teilen"}], "u": ["Kranführer:innen mit Fachkenntnisnachweis (FK-V) bzw. Unterweisung", "Anschlagen von Lasten", "Prüfung der Anschlagmittel"], "pr": "Abnahme- und wiederkehrende Prüfung nach AM-VO; Prüfbuch führen"}, {"id": "kfz_hebebuehne", "k": "Heben und Fördern", "n": "Kfz-Hebebühne", "g": [{"r": "mech_quetsch", "n": "Quetschen beim Absenken", "s": 5, "m": {"T": ["Fußabweiser und Totmannschaltung funktionsfähig"]}}, {"r": "mech_umstuerz", "n": "Abrutschen des Fahrzeugs", "m": {"O": ["Aufnahmepunkte laut Hersteller verwenden"]}}, {"r": "zwangshaltung", "n": "Überkopfarbeit"}], "u": ["Richtiges Aufnehmen des Fahrzeugs", "Kein Aufenthalt beim Absenken"], "pr": "Wiederkehrende Prüfung nach AM-VO"}, {"id": "hubarbeitsbuehne", "k": "Heben und Fördern", "n": "Hubarbeitsbühne (Scheren-, Teleskop-, Gelenkbühne)", "g": [{"r": "sturz_hoehe", "n": "Herausfallen aus dem Arbeitskorb", "m": {"P": ["Auffanggurt mit kurzem Verbindungsmittel bei Teleskop- und Gelenkbühnen"]}}, {"r": "mech_umstuerz", "n": "Umkippen der Bühne", "m": {"O": ["Untergrund prüfen, Abstützungen ausfahren, Windgeschwindigkeit beachten"]}}, {"r": "mech_quetsch", "n": "Einklemmen zwischen Korb und Decke oder Bauteilen"}, {"r": "elek_schlag", "n": "Annäherung an Freileitungen", "w": 1}], "u": ["Bedienung und Notablass", "Rettungsablauf aus der Höhe"], "pr": "Abnahme- und wiederkehrende Prüfung nach AM-VO"}, {"id": "regal", "k": "Heben und Fördern", "n": "Regalanlage, Palettenregal", "g": [{"r": "mech_umstuerz"}, {"r": "mech_herabfall", "n": "Herabfallendes Lagergut", "m": {"T": ["Durchschubsicherung und Fachbodenauflagen"]}}, {"r": "sturz_hoehe", "n": "Hochklettern am Regal", "w": 2, "s": 4, "m": {"O": ["Hochklettern verboten, Leitern oder Tritte benutzen"]}}], "u": ["Belastungsgrenzen", "Schäden durch Anfahren sofort melden"], "pr": "Regelmäßige Regalinspektion durch befähigte Person"}, {"id": "leiter", "k": "Steigen und Höhe", "n": "Leiter (Anlege-, Steh-, Mehrzweckleiter)", "g": [{"r": "sturz_hoehe", "n": "Absturz von der Leiter", "s": 4, "w": 3, "m": {"S": ["Podestleiter, Gerüst oder Hubarbeitsbühne statt Leiter bei längeren Arbeiten"], "T": ["Leitern mit Traverse und rutschhemmenden Füßen"], "O": ["Leitern nur für kurzzeitige Arbeiten geringen Umfangs", "Leitern vor Benutzung auf Mängel prüfen, Leiterkontrollen dokumentieren", "Anlegeleiter im Anstellwinkel von ca. 70° aufstellen, mind. 1 m über Austrittsstelle"], "P": ["Feste Schuhe mit Absatz und rutschhemmender Sohle"]}}, {"r": "mech_herabfall", "n": "Herabfallendes Werkzeug", "s": 3}], "u": ["Leiterprüfung vor Benutzung", "Aufstellen und Besteigen", "Oberste Sprossen nicht betreten"]}, {"id": "rollgeruest", "k": "Steigen und Höhe", "n": "Fahrgerüst, Rollgerüst", "g": [{"r": "sturz_hoehe", "n": "Absturz vom Gerüst", "m": {"T": ["Seitenschutz (Geländer, Mittelstange, Bordbrett) vollständig"], "O": ["Aufbau nur nach Aufbau- und Verwendungsanleitung durch unterwiesene Personen", "Rollen vor Benutzung feststellen, nicht mit Personen verfahren"]}}, {"r": "mech_umstuerz", "n": "Umkippen des Gerüsts", "m": {"T": ["Ballast bzw. Ausleger laut Anleitung"]}}], "u": ["Aufbau nach Anleitung", "Kein Verfahren mit Personen"]}, {"id": "bildschirmarbeitsplatz", "k": "Büro", "n": "Bildschirmarbeitsplatz (PC, Laptop)", "g": [{"r": "bildschirm"}, {"r": "stehen", "n": "Langes Sitzen"}, {"r": "psy_aufgabe"}, {"r": "elek_schlag", "n": "Mehrfachsteckdosen und Kabel", "s": 4, "w": 1}], "u": ["Ergonomische Einstellung", "Pausenregelung", "Augenuntersuchung"]}, {"id": "firmenfahrzeug", "k": "Fahrzeuge", "n": "Firmenfahrzeug (Pkw, Transporter)", "g": [{"r": "verkehr"}, {"r": "heben", "n": "Be- und Entladen"}, {"r": "mech_herabfall", "n": "Ungesicherte Ladung", "m": {"T": ["Zurrpunkte, Trennnetz, Zurrgurte"], "O": ["Ladungssicherung vor jeder Fahrt"]}}], "u": ["Ladungssicherung", "Fahrzeugkontrolle vor Fahrtantritt"]}, {"id": "hochdruckreiniger", "k": "Reinigung", "n": "Hochdruckreiniger", "g": [{"r": "mech_schneid", "n": "Verletzung durch Hochdruckstrahl", "s": 4, "m": {"O": ["Strahl nie auf Personen oder Tiere richten"]}}, {"r": "elek_schlag", "n": "Nässe und elektrische Geräte", "m": {"T": ["Nur über FI-Schutzschalter betreiben"]}}, {"r": "laerm"}, {"r": "sturz_ebene", "n": "Rutschgefahr auf nassen Flächen"}, {"r": "bio_infekt", "n": "Aerosole (Legionellen, Keime)", "w": 1}], "u": ["Strahl nie auf Personen", "Schutzbrille, Gehörschutz, Gummistiefel"]}, {"id": "scheuersaugmaschine", "k": "Reinigung", "n": "Scheuersaugmaschine, Reinigungsmaschine", "g": [{"r": "sturz_ebene", "n": "Rutschen auf nassen Böden"}, {"r": "haut_feucht", "n": "Reinigungsmittel"}, {"r": "elek_schlag", "w": 1}, {"r": "mech_anfahren", "n": "Anfahren von Personen (Aufsitzmaschinen)", "s": 3}], "u": ["Nassbereiche kennzeichnen", "Dosierung der Reinigungsmittel"]}, {"id": "fritteuse", "k": "Gastronomie", "n": "Fritteuse", "g": [{"r": "therm_heiss", "n": "Verbrennung durch heißes Fett", "s": 4, "w": 3, "m": {"T": ["Fritteuse mit Temperaturbegrenzer"], "O": ["Frittiergut abtropfen lassen, Fett nicht mit Wasser in Kontakt bringen"]}}, {"r": "brand", "n": "Fettbrand", "s": 4, "m": {"T": ["Fettbrandlöscher (Klasse F) und Löschdecke in Reichweite"], "O": ["Fettbrand niemals mit Wasser löschen"]}}, {"r": "sturz_ebene", "n": "Rutschgefahr durch Fett am Boden"}], "u": ["Fettbrand: Deckel drauf, Fettbrandlöscher, nie Wasser", "Ölwechsel nur im abgekühlten Zustand"]}, {"id": "aufschnittmaschine", "k": "Gastronomie", "n": "Aufschnittmaschine", "g": [{"r": "mech_schneid", "n": "Schnittverletzungen am Rundmesser", "s": 4, "m": {"T": ["Restehalter, Messerabdeckung"], "O": ["Reinigung nur bei gezogenem Stecker mit Reinigungshilfe"], "P": ["Schnittschutzhandschuh bei der Reinigung"]}}], "u": ["Restehalter verwenden", "Sichere Reinigung"]}, {"id": "kuechengeraete", "k": "Gastronomie", "n": "Herd, Backofen, Kombidämpfer, Kippbratpfanne", "g": [{"r": "therm_heiss", "w": 4}, {"r": "klima_hitze", "n": "Hitze in der Küche"}, {"r": "heben", "n": "Schwere Töpfe und Bleche"}, {"r": "sturz_ebene"}, {"r": "ex_atmos", "n": "Gasaustritt bei Gasgeräten", "w": 1, "m": {"T": ["Zündsicherung und Gasmangelsicherung, Lüftungsverriegelung"]}}], "u": ["Dampf beim Öffnen des Kombidämpfers", "Topflappen und Handschuhe"]}, {"id": "kuechenmesser", "k": "Gastronomie", "n": "Küchenmesser, Schneidwerkzeuge", "g": [{"r": "mech_schneid", "w": 4, "m": {"T": ["Rutschfeste Schneidunterlagen"], "O": ["Messer nicht ins Spülwasser legen"], "P": ["Stechschutzschürze und Schnittschutzhandschuh beim Ausbeinen"]}}], "u": ["Sichere Schneidtechnik", "Messer richtig ablegen und transportieren"]}, {"id": "spuelmaschine", "k": "Gastronomie", "n": "Gewerbespülmaschine", "g": [{"r": "haut_feucht", "n": "Spül- und Klarspülmittel (ätzend)", "m": {"T": ["Automatische Dosieranlage"]}}, {"r": "therm_heiss", "n": "Heißer Dampf beim Öffnen"}, {"r": "klima_hitze", "n": "Feuchtwarmes Klima"}], "u": ["Umgang mit Spülmittelkonzentraten", "Augenspülflasche"]}, {"id": "freischneider", "k": "Garten und Außenanlagen", "n": "Rasenmäher, Freischneider, Motorsense", "g": [{"r": "mech_wegschl", "n": "Hochgeschleuderte Steine", "s": 3, "w": 3, "m": {"P": ["Gesichtsschutz bzw. Schutzbrille, Beinschutz"]}}, {"r": "mech_schneid", "n": "Kontakt mit dem Schneidwerkzeug", "s": 4}, {"r": "laerm", "w": 4}, {"r": "vib_hand"}, {"r": "strahl_uv"}], "u": ["Abstand zu Personen mind. 15 m", "Fläche vorher von Steinen befreien"]}, {"id": "kompressor", "k": "Werkstatt", "n": "Druckluftkompressor und Druckluftwerkzeuge", "g": [{"r": "druck", "n": "Bersten von Behältern und Schläuchen"}, {"r": "mech_wegschl", "n": "Abblasen mit Druckluft", "m": {"O": ["Abblasen von Kleidung und Körper verboten"]}}, {"r": "laerm"}], "u": ["Schlauchkupplungen sichern", "Kein Abblasen von Personen"], "pr": "Druckbehälter: Prüfpflichten nach Druckgeräteüberwachungsverordnung beachten"}, {"id": "ladestation", "k": "Werkstatt", "n": "Ladestation für Akkus und Staplerbatterien", "g": [{"r": "akku"}, {"r": "ex_atmos", "n": "Wasserstoffbildung beim Laden von Bleibatterien", "w": 2, "s": 4, "m": {"T": ["Ausreichende Lüftung im Laderaum"]}}, {"r": "haut_feucht", "n": "Batteriesäure", "s": 4, "m": {"P": ["Säureschutzhandschuhe und Schutzbrille beim Nachfüllen"]}}], "u": ["Lüftung beim Laden", "Umgang mit Batteriesäure"]}, {"id": "verlaengerung", "k": "Werkstatt", "n": "Verlängerungskabel, Kabeltrommel, Mehrfachsteckdose", "g": [{"r": "elek_schlag", "s": 4, "m": {"O": ["Kabeltrommeln bei Belastung vollständig abwickeln", "Keine Mehrfachsteckdosen hintereinander stecken"]}}, {"r": "brand", "n": "Überhitzung"}, {"r": "sturz_ebene", "n": "Stolpern über Kabel"}], "u": ["Kabeltrommel abwickeln", "Sichtprüfung"]}, {"id": "loetstation", "k": "Werkstatt", "n": "Lötstation, Lötkolben", "g": [{"r": "therm_heiss", "s": 2}, {"r": "schweissrauch", "n": "Lötrauch (Kolophonium)", "s": 3, "m": {"T": ["Lötrauchabsaugung"]}}], "u": ["Absaugung verwenden", "Lötkolben in Ablage"]}, {"id": "ruettelplatte", "k": "Bau", "n": "Rüttelplatte, Stampfer", "g": [{"r": "vib_hand"}, {"r": "vib_ganz", "w": 2}, {"r": "laerm"}, {"r": "dieselabgas", "n": "Abgase in Gräben und Räumen"}, {"r": "mech_quetsch", "n": "Fußverletzung durch die Platte", "s": 3}], "u": ["Sicherheitsschuhe und Gehörschutz", "Nicht in geschlossenen Räumen mit Verbrennungsmotor"]}, {"id": "trennschleifer_benzin", "k": "Bau", "n": "Motortrennschleifer (benzinbetrieben)", "g": [{"r": "staub_quarz", "n": "Quarzstaub beim Trennen von Beton und Stein", "s": 4}, {"r": "mech_wegschl", "s": 4}, {"r": "laerm"}, {"r": "vib_hand"}, {"r": "dieselabgas", "n": "Abgase"}], "u": ["Nassschnitt bzw. Absaugung", "FFP3, Gehör- und Augenschutz"]}, {"id": "betonmischer", "k": "Bau", "n": "Betonmischer", "g": [{"r": "mech_erfasst", "n": "Erfassen durch die Trommel", "s": 4}, {"r": "elek_schlag", "n": "Elektrische Anschlussleitung auf der Baustelle"}, {"r": "chem_haut", "n": "Zementhaltige Mischung (alkalisch)"}], "u": ["Nicht in die laufende Trommel greifen", "Hautschutz bei Zementarbeiten"]}, {"id": "fassadengeruest", "k": "Bau", "n": "Fassaden- und Arbeitsgerüst", "g": [{"r": "sturz_hoehe", "s": 5}, {"r": "mech_herabfall"}, {"r": "mech_umstuerz", "n": "Umstürzen bei fehlender Verankerung"}], "u": ["Nur freigegebene, gekennzeichnete Gerüste benutzen", "Keine Veränderungen ohne Gerüstbauer"]}, {"id": "teleskoplader", "k": "Fahrzeuge und Transport", "n": "Teleskoplader", "g": [{"r": "mech_umstuerz", "n": "Kippen bei ausgefahrenem Ausleger", "s": 5}, {"r": "mech_anfahren"}, {"r": "mech_pendeln"}, {"r": "vib_ganz"}], "u": ["Nur mit Fahrausweis und Unterweisung", "Lastdiagramm beachten"]}, {"id": "ueberladebruecke", "k": "Fahrzeuge und Transport", "n": "Laderampe und Überladebrücke", "g": [{"r": "innerbetr_verkehr"}, {"r": "sturz_hoehe", "n": "Absturz an der Rampenkante", "s": 4}, {"r": "mech_quetsch", "n": "Quetschen an der Brückenlippe"}], "u": ["Fahrzeug sichern, Radkeile", "Rampenkante freihalten"]}, {"id": "tor", "k": "Gebäude und Einrichtungen", "n": "Kraftbetriebenes Tor (Rolltor, Sektionaltor)", "g": [{"r": "mech_quetsch", "n": "Quetschen an Schließkanten", "s": 4}, {"r": "mech_herabfall", "n": "Absturz des Torblatts bei Defekt"}], "u": ["Schließkantensicherung prüfen lassen", "Nicht unter dem sich bewegenden Tor durchlaufen"]}, {"id": "kuehlraum", "k": "Gebäude und Einrichtungen", "n": "Kühl- und Tiefkühlraum", "g": [{"r": "klima_kaelte", "s": 3}, {"r": "allein", "n": "Eingeschlossen werden"}, {"r": "sturz_ebene", "n": "Glätte durch Eis"}], "u": ["Notöffnung von innen und Notruf prüfen", "Kälteschutzkleidung, Aufenthaltsdauer begrenzen"]}, {"id": "ballenpresse", "k": "Lager und Logistik", "n": "Ballenpresse, Kartonpresse", "g": [{"r": "mech_quetsch", "s": 5}, {"r": "mech_anlauf"}], "u": ["Nur durch unterwiesene Personen ab 18", "Nie in den Pressraum greifen"]}, {"id": "folienwickler", "k": "Lager und Logistik", "n": "Palettenwickler, Folienstretcher", "g": [{"r": "mech_erfasst", "n": "Erfassen durch Drehteller und Folie"}, {"r": "sturz_ebene", "n": "Stolpern über den Drehteller"}], "u": ["Drehbereich freihalten", "Not-Halt erreichbar"]}, {"id": "industriesauger", "k": "Reinigung", "n": "Industriestaubsauger", "g": [{"r": "staub", "n": "Staubaustritt bei falscher Filterklasse"}, {"r": "elek_schlag"}, {"r": "brand", "n": "Brand bei Aufsaugen heißer bzw. brennbarer Stoffe"}], "u": ["Staubklasse passend wählen (L/M/H)", "Keine glühenden oder brennbaren Stoffe aufsaugen"]}, {"id": "heckenschere", "k": "Garten und Außenbereich", "n": "Heckenschere, Astschere (motorisch)", "g": [{"r": "mech_schneid", "s": 4}, {"r": "laerm"}, {"r": "vib_hand"}, {"r": "sturz_hoehe", "n": "Arbeiten von Leitern"}], "u": ["Beidhändig führen", "Schnittschutz-Handschuhe, Augen- und Gehörschutz"]}, {"id": "spritzpistole", "k": "Oberflächen und Lackierung", "n": "Spritzpistole, Lackierkabine", "g": [{"r": "chem_einatmen", "n": "Lösemitteldämpfe und Lacknebel", "s": 4}, {"r": "ex_atmos", "n": "Explosionsfähige Atmosphäre in der Kabine"}, {"r": "brand"}, {"r": "elek_statisch"}], "u": ["Kabinenabsaugung einschalten", "Atemschutz nach SDB, keine Zündquellen"]}, {"id": "druckbehaelter", "k": "Gebäude und Einrichtungen", "n": "Druckbehälter, Druckluftspeicher", "g": [{"r": "druck", "s": 4}, {"r": "mech_unkontr"}], "u": ["Prüfungen nach Druckgeräteüberwachung einhalten", "Sicherheitsventil nicht verstellen"]}, {"id": "aktenvernichter", "k": "Büro", "n": "Aktenvernichter", "g": [{"r": "mech_erfasst", "n": "Einziehen von Krawatten, Haaren, Schmuck", "s": 3}, {"r": "laerm", "w": 1}], "u": ["Nicht mit losen Haaren oder Kleidungsstücken bedienen"]}, {"id": "papierschneider", "k": "Büro", "n": "Papierschneidemaschine (Stapelschneider)", "g": [{"r": "mech_schneid", "s": 4}, {"r": "mech_anlauf"}], "u": ["Zweihandbedienung und Schutzeinrichtungen nicht überbrücken"]}, {"id": "kopierer", "k": "Büro", "n": "Drucker und Kopierer", "g": [{"r": "chem_einatmen", "n": "Ozon und Tonerstaub", "w": 1, "s": 2}, {"r": "therm_heiss", "n": "Heiße Fixiereinheit"}], "u": ["Geräte in gut belüfteten Räumen aufstellen", "Toner staubarm wechseln"]}, {"id": "wasserkocher", "k": "Büro", "n": "Kaffeemaschine, Wasserkocher, Teeküche", "g": [{"r": "therm_heiss", "n": "Verbrühung"}, {"r": "elek_schlag"}, {"r": "brand", "n": "Brand durch defekte Geräte", "w": 1}], "u": ["Geräte regelmäßig auf Schäden prüfen"]}, {"id": "exzenterschleifer", "k": "Holz- und Metallbearbeitung", "n": "Exzenter- und Bandschleifer", "g": [{"r": "staub_holz", "n": "Schleifstaub"}, {"r": "laerm"}, {"r": "vib_hand"}], "u": ["Mit Absaugung arbeiten", "FFP2 bzw. FFP3 je nach Holzart"]}, {"id": "oberfraese", "k": "Holz- und Metallbearbeitung", "n": "Oberfräse, Tischfräse", "g": [{"r": "mech_schneid", "n": "Kontakt mit dem Fräswerkzeug", "s": 4}, {"r": "mech_wegschl", "n": "Rückschlag"}, {"r": "staub_holz"}, {"r": "laerm"}], "u": ["Anschlag und Andruckvorrichtungen verwenden", "Gehör- und Augenschutz"]}, {"id": "plattensaege", "k": "Holz- und Metallbearbeitung", "n": "Plattenaufteilsäge, Kantenanleimmaschine", "g": [{"r": "mech_schneid", "s": 4}, {"r": "mech_quetsch", "n": "Vorschub und Andruck"}, {"r": "staub_holz"}, {"r": "laerm"}, {"r": "therm_heiss", "n": "Heißleim"}], "u": ["Schutzeinrichtungen und Not-Halt prüfen"]}, {"id": "abkantpresse", "k": "Holz- und Metallbearbeitung", "n": "Abkantpresse, Stanze, Presse", "g": [{"r": "mech_quetsch", "s": 5}, {"r": "mech_anlauf"}], "u": ["Lichtgitter bzw. Zweihandschaltung nie überbrücken", "Werkzeugwechsel nur im Stillstand"]}, {"id": "cnc", "k": "Holz- und Metallbearbeitung", "n": "CNC-Bearbeitungszentrum", "g": [{"r": "mech_erfasst"}, {"r": "mech_wegschl", "n": "Späne, Werkzeugbruch"}, {"r": "chem_haut", "n": "Kühlschmierstoffe"}, {"r": "laerm"}, {"r": "mech_anlauf"}], "u": ["Türverriegelung nicht manipulieren", "Hautschutzplan bei KSS"]}, {"id": "kommissionierer", "k": "Lager und Logistik", "n": "Kommissionierstapler, Hochregalstapler", "g": [{"r": "sturz_hoehe", "n": "Absturz aus dem Fahrerplatz", "s": 5}, {"r": "mech_anfahren"}, {"r": "mech_herabfall"}], "u": ["Auffanggurt bzw. Sicherungen nutzen", "Nur mit Fahrausweis"]}, {"id": "sackkarre", "k": "Lager und Logistik", "n": "Sackkarre, Rollcontainer, Transportwagen", "g": [{"r": "heben", "n": "Ziehen und Schieben"}, {"r": "mech_quetsch", "n": "Quetschen von Händen und Füßen", "s": 2}, {"r": "sturz_ebene"}], "u": ["Lasten sichern, Rollen warten"]}, {"id": "fleischwolf", "k": "Gastronomie und Lebensmittel", "n": "Fleischwolf, Kutter", "g": [{"r": "mech_schneid", "s": 4}, {"r": "mech_erfasst"}, {"r": "elek_schlag"}], "u": ["Stopfer verwenden, nie mit der Hand nachschieben"]}, {"id": "knetmaschine", "k": "Gastronomie und Lebensmittel", "n": "Knet- und Rührmaschine (Bäckerei)", "g": [{"r": "mech_erfasst", "s": 4}, {"r": "chem_einatmen", "n": "Mehlstaub"}, {"r": "heben", "n": "Heben von Mehlsäcken und Kesseln"}], "u": ["Schutzgitter geschlossen halten", "Mehl staubarm einfüllen"]}, {"id": "patientenlifter", "k": "Pflege und Gesundheit", "n": "Patientenlifter, Pflegebett", "g": [{"r": "patiententransfer"}, {"r": "mech_quetsch", "n": "Quetschen beim Verstellen", "s": 2}], "u": ["Gurte und Lifter vor Gebrauch prüfen", "Bett in Arbeitshöhe bringen"]}, {"id": "reifenmontage", "k": "Kfz-Werkstatt", "n": "Reifenmontier- und Wuchtmaschine", "g": [{"r": "mech_quetsch", "s": 3}, {"r": "druck", "n": "Reifenplatzer beim Befüllen"}, {"r": "heben", "n": "Räder heben"}], "u": ["Reifen im Schutzkäfig befüllen", "Radheber verwenden"]}, {"id": "montagegrube", "k": "Kfz-Werkstatt", "n": "Montagegrube", "g": [{"r": "sturz_hoehe", "n": "Absturz in die Grube", "s": 4}, {"r": "chem_einatmen", "n": "Schwere Dämpfe und Abgase"}, {"r": "brand"}], "u": ["Grube abdecken bzw. absichern, wenn nicht benutzt", "Lüftung der Grube"]}, {"id": "hv_arbeitsplatz", "k": "Kfz-Werkstatt", "n": "Hochvolt-Arbeitsplatz (E- und Hybridfahrzeuge)", "g": [{"r": "hv_fahrzeug"}, {"r": "brand", "n": "Brand der Traktionsbatterie"}], "u": ["Nur mit HV-Qualifikation", "Fahrzeug spannungsfrei schalten und sichern"]}, {"id": "minibagger", "k": "Bau", "n": "Minibagger, Radlader", "g": [{"r": "mech_umstuerz", "n": "Umkippen, Überrollen", "s": 5}, {"r": "mech_anfahren", "n": "Personen im Schwenkbereich"}, {"r": "vib_ganz"}, {"r": "laerm"}, {"r": "dieselabgas"}], "u": ["Sicherheitsgurt anlegen", "Schwenkbereich absperren"]}, {"id": "baukreissaege", "k": "Bau", "n": "Baustellenkreissäge", "g": [{"r": "mech_schneid", "s": 5}, {"r": "mech_wegschl", "n": "Rückschlag"}, {"r": "staub_holz"}, {"r": "laerm"}, {"r": "elek_schlag"}], "u": ["Spaltkeil und Schutzhaube", "Schiebestock verwenden"]}, {"id": "laubblaeser", "k": "Garten und Außenbereich", "n": "Laubbläser, Laubsauger", "g": [{"r": "laerm"}, {"r": "vib_hand"}, {"r": "staub", "n": "Aufgewirbelter Staub"}, {"r": "dieselabgas", "n": "Abgase bei Verbrennungsmotor"}], "u": ["Gehörschutz", "Akku-Geräte bevorzugen"]}, {"id": "verladeanlage", "k": "Fahrzeuge und Transport", "n": "Verladeanlage für Tank- und Kesselwagen", "g": [{"r": "ex_atmos", "n": "Dämpfe beim Befüllen und Entleeren"}, {"r": "elek_statisch", "n": "Elektrostatische Aufladung beim Befüllen"}, {"r": "sturz_hoehe", "n": "Absturz vom Fahrzeugdach bzw. von der Verladebühne"}, {"r": "chem_haut", "n": "Spritzer beim An- und Abkuppeln"}], "u": ["Erdung anschließen, bevor befüllt wird", "Absturzsicherung bzw. Klappbühne verwenden", "Totmannschaltung nicht überbrücken"]}, {"id": "prozesspumpe", "k": "Gebäude und Einrichtungen", "n": "Pumpen und Verdichter für Kohlenwasserstoffe", "g": [{"r": "druck", "n": "Leckage an Dichtungen und Flanschen"}, {"r": "mech_erfasst", "n": "Rotierende Wellen und Kupplungen"}, {"r": "laerm"}, {"r": "brand", "n": "Brand bei Austritt brennbarer Medien"}], "u": ["Kupplungsschutz nie entfernen", "Leckagen sofort melden"]}, {"id": "rohrleitung", "k": "Gebäude und Einrichtungen", "n": "Rohrleitungen und Armaturen unter Druck", "g": [{"r": "druck", "s": 4}, {"r": "therm_heiss", "n": "Heiße Leitungen und Dampf"}, {"r": "petro_freigabe"}], "u": ["Armaturen nur nach Anweisung betätigen", "Vor dem Öffnen: Freigabe und Druckentlastung"]}, {"id": "gaswarngeraet", "k": "Gebäude und Einrichtungen", "n": "Gaswarngerät (persönlich bzw. Mehrgasmessgerät)", "g": [], "u": ["Vor Schichtbeginn Funktionstest (Bump-Test) durchführen", "Kalibrierintervalle des Herstellers einhalten", "Gerät in Atemnähe tragen"]}]
+[
+{
+"id": "winkelschleifer",
+"k": "Elektrowerkzeuge",
+"n": "Winkelschleifer (Trennschleifer)",
+"g": [
+{
+"r": "mech_wegschl",
+"n": "Bersten der Scheibe, Funkenflug, Splitter",
+"s": 4,
+"m": {
+"T": [
+"Schutzhaube immer montiert und richtig eingestellt",
+"Zusatzhandgriff verwenden"
+],
+"O": [
+"Nur Scheiben mit zulässiger Drehzahl ≥ Maschinendrehzahl, Ablaufdatum beachten",
+"Kein Seitenschleifen mit Trennscheiben"
+]
+}
+},
+{
+"r": "mech_schneid",
+"n": "Rückschlag und Kontakt mit der Scheibe",
+"s": 4,
+"m": {
+"T": [
+"Maschinen mit Rückschlagbremse und Wiederanlaufschutz"
+],
+"O": [
+"Werkstück sicher einspannen, mit beiden Händen führen"
+]
+}
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "brand",
+"n": "Brand durch Funkenflug",
+"m": {
+"O": [
+"Brennbares aus dem Funkenflugbereich entfernen, Feuerlöscher bereithalten"
+]
+}
+},
+{
+"r": "staub",
+"n": "Stäube beim Trennen von Stein und Beton",
+"m": {
+"T": [
+"Trennschleifer mit Absaughaube und Industriesauger Klasse M/H"
+]
+}
+}
+],
+"u": [
+"Scheibenwahl und Prüfung vor Montage",
+"Schutzhaube, Zusatzhandgriff",
+"Gehör-, Augen- und Handschutz"
+]
+},
+{
+"id": "bohrmaschine",
+"k": "Elektrowerkzeuge",
+"n": "Bohrmaschine, Schlagbohrmaschine, Akkuschrauber",
+"g": [
+{
+"r": "mech_erfasst",
+"n": "Erfassen durch Bohrer und Bohrfutter",
+"m": {
+"O": [
+"Bohrfutterschlüssel abziehen",
+"Lange Haare zusammenbinden"
+]
+}
+},
+{
+"r": "mech_schneid",
+"n": "Verdrehen der Maschine beim Blockieren",
+"s": 3,
+"m": {
+"T": [
+"Maschinen mit Rutschkupplung, Zusatzhandgriff"
+]
+}
+},
+{
+"r": "elek_schlag",
+"n": "Anbohren verdeckter Leitungen",
+"m": {
+"O": [
+"Vor dem Bohren Leitungsverlauf prüfen (Leitungssucher, Pläne)"
+]
+}
+},
+{
+"r": "laerm"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Leitungen orten",
+"Zusatzhandgriff verwenden",
+"Keine Handschuhe am rotierenden Bohrer"
+]
+},
+{
+"id": "bohrhammer",
+"k": "Elektrowerkzeuge",
+"n": "Bohrhammer, Stemmhammer",
+"g": [
+{
+"r": "vib_hand",
+"s": 3,
+"w": 4
+},
+{
+"r": "laerm",
+"w": 4
+},
+{
+"r": "staub",
+"m": {
+"T": [
+"Bohrstaubabsaugung bzw. Absaugadapter"
+]
+}
+},
+{
+"r": "staub_quarz",
+"w": 2
+},
+{
+"r": "heben",
+"n": "Gewicht der Maschine, Überkopfarbeit"
+}
+],
+"u": [
+"Vibrationsexposition begrenzen",
+"Staubabsaugung",
+"Gehörschutz"
+]
+},
+{
+"id": "handkreissaege",
+"k": "Elektrowerkzeuge",
+"n": "Handkreissäge, Tauchsäge",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Schnittverletzungen am Sägeblatt, Rückschlag",
+"s": 4,
+"m": {
+"T": [
+"Pendelschutzhaube funktionsfähig, Spaltkeil montiert",
+"Führungsschiene verwenden"
+],
+"O": [
+"Werkstück sicher auflegen und spannen",
+"Schnitttiefe max. ca. 5 mm unter Werkstück einstellen"
+]
+}
+},
+{
+"r": "laerm"
+},
+{
+"r": "staub_holz",
+"w": 2,
+"m": {
+"T": [
+"Absauganschluss nutzen"
+]
+}
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Funktion Pendelschutzhaube und Spaltkeil",
+"Richtige Schnitttiefe"
+]
+},
+{
+"id": "stichsaege",
+"k": "Elektrowerkzeuge",
+"n": "Stichsäge, Säbelsäge",
+"g": [
+{
+"r": "mech_schneid",
+"s": 3
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand",
+"w": 2
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Werkstück spannen",
+"Nicht in Sägeblattrichtung greifen"
+]
+},
+{
+"id": "kettensaege",
+"k": "Elektrowerkzeuge",
+"n": "Motorkettensäge",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Schnittverletzungen durch die Kette, Rückschlag (Kickback)",
+"s": 5,
+"m": {
+"T": [
+"Kettenbremse, Kettenfänger, Handschutz funktionsfähig"
+],
+"O": [
+"Nur mit Kettensägenkurs bzw. nachgewiesener Fachkenntnis",
+"Kettensäge mit beiden Händen führen, nicht über Schulterhöhe sägen"
+],
+"P": [
+"Schnittschutzhose, Schnittschutzschuhe, Helm mit Gesichts- und Gehörschutz, Handschuhe"
+]
+}
+},
+{
+"r": "laerm",
+"w": 4
+},
+{
+"r": "vib_hand",
+"w": 4
+},
+{
+"r": "mech_herabfall",
+"n": "Fallende Äste und Bäume"
+},
+{
+"r": "brand",
+"n": "Betankung mit Benzin",
+"m": {
+"O": [
+"Nur bei abgestelltem, abgekühltem Motor tanken"
+]
+}
+},
+{
+"r": "allein"
+}
+],
+"u": [
+"Rückschlag vermeiden",
+"Persönliche Schutzausrüstung",
+"Kettenschärfe und Kettenspannung"
+]
+},
+{
+"id": "tischkreissaege",
+"k": "Holzbearbeitung",
+"n": "Tisch- und Formatkreissäge",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Kontakt mit dem Sägeblatt",
+"s": 5,
+"m": {
+"T": [
+"Schutzhaube über dem Sägeblatt, Spaltkeil passend zum Sägeblatt",
+"Schiebestock und Schiebeholz griffbereit"
+],
+"O": [
+"Nur unterwiesene Personen; Jugendliche nur nach KJBG-VO"
+]
+}
+},
+{
+"r": "mech_wegschl",
+"n": "Rückschlag von Werkstücken",
+"s": 4,
+"m": {
+"T": [
+"Rückschlagsicherung, Parallelanschlag richtig einstellen"
+]
+}
+},
+{
+"r": "laerm",
+"w": 4
+},
+{
+"r": "staub_holz"
+}
+],
+"u": [
+"Schutzhaube und Spaltkeil",
+"Schiebestock für schmale Werkstücke",
+"Seitliche Arbeitsposition"
+]
+},
+{
+"id": "hobelmaschine",
+"k": "Holzbearbeitung",
+"n": "Abricht- und Dickenhobelmaschine",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Kontakt mit der Messerwelle",
+"s": 5,
+"m": {
+"T": [
+"Messerwellenschutz (Brückenschutz) richtig eingestellt",
+"Rückschlagsicherung beim Dickenhobel"
+],
+"O": [
+"Kurze Werkstücke nur mit Zuführlade bearbeiten"
+]
+}
+},
+{
+"r": "laerm",
+"w": 4
+},
+{
+"r": "staub_holz"
+}
+],
+"u": [
+"Einstellung Brückenschutz",
+"Mindestwerkstücklängen"
+]
+},
+{
+"id": "bandsaege",
+"k": "Holzbearbeitung",
+"n": "Bandsäge",
+"g": [
+{
+"r": "mech_schneid",
+"s": 4,
+"m": {
+"T": [
+"Sägebandverdeckung bis knapp über Werkstück einstellen"
+]
+}
+},
+{
+"r": "laerm"
+},
+{
+"r": "staub_holz",
+"w": 2
+}
+],
+"u": [
+"Verdeckung einstellen"
+]
+},
+{
+"id": "kappsaege",
+"k": "Holzbearbeitung",
+"n": "Kapp- und Gehrungssäge",
+"g": [
+{
+"r": "mech_schneid",
+"s": 4,
+"m": {
+"T": [
+"Pendelschutzhaube, Werkstückspanner"
+],
+"O": [
+"Hand nicht im Schnittbereich, Abstand mind. 10 cm"
+]
+}
+},
+{
+"r": "laerm"
+},
+{
+"r": "staub_holz",
+"w": 2
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Werkstück spannen",
+"Sägeblatt auslaufen lassen"
+]
+},
+{
+"id": "drehmaschine",
+"k": "Metallbearbeitung",
+"n": "Drehmaschine",
+"g": [
+{
+"r": "mech_erfasst",
+"n": "Erfassen durch Futter und Werkstück",
+"s": 5,
+"m": {
+"T": [
+"Futterschutz mit Verriegelung",
+"Spannschlüssel mit Auswerfer"
+]
+}
+},
+{
+"r": "mech_wegschl",
+"n": "Späne und herausgeschleuderte Werkstücke"
+},
+{
+"r": "haut_feucht",
+"n": "Kühlschmierstoffe",
+"m": {
+"O": [
+"Kühlschmierstoffe regelmäßig kontrollieren und pflegen"
+]
+}
+},
+{
+"r": "laerm",
+"w": 2
+}
+],
+"u": [
+"Handschuhverbot",
+"Späne nur mit Spanhaken entfernen"
+]
+},
+{
+"id": "standbohrmaschine",
+"k": "Metallbearbeitung",
+"n": "Säulen- und Standbohrmaschine",
+"g": [
+{
+"r": "mech_erfasst",
+"s": 4,
+"m": {
+"T": [
+"Bohrfutterschutz",
+"Maschinenschraubstock fest montiert"
+]
+}
+},
+{
+"r": "mech_wegschl"
+},
+{
+"r": "mech_schneid",
+"n": "Mitreißen nicht gespannter Werkstücke"
+}
+],
+"u": [
+"Werkstücke immer spannen",
+"Handschuhverbot"
+]
+},
+{
+"id": "schleifbock",
+"k": "Metallbearbeitung",
+"n": "Doppelschleifmaschine (Schleifbock)",
+"g": [
+{
+"r": "mech_wegschl",
+"n": "Bersten der Schleifscheibe",
+"s": 4,
+"m": {
+"T": [
+"Werkstückauflage max. 3 mm, Schutzhaube mit verstellbarer Schutzzunge",
+"Funkenschutzschirm"
+],
+"O": [
+"Klangprobe vor Montage, Probelauf"
+]
+}
+},
+{
+"r": "mech_erfasst",
+"n": "Einziehen der Hand zwischen Scheibe und Auflage"
+},
+{
+"r": "laerm"
+},
+{
+"r": "staub"
+}
+],
+"u": [
+"Auflageabstand",
+"Schutzbrille"
+]
+},
+{
+"id": "schweissgeraet",
+"k": "Metallbearbeitung",
+"n": "Lichtbogenschweißgerät (MAG, WIG, E-Hand)",
+"g": [
+{
+"r": "schweissrauch"
+},
+{
+"r": "strahl_uv",
+"n": "Optische Strahlung des Lichtbogens",
+"s": 3,
+"w": 4
+},
+{
+"r": "elek_schlag",
+"n": "Elektrische Gefährdung durch Schweißstrom",
+"s": 4,
+"m": {
+"O": [
+"Unter erhöhter elektrischer Gefährdung (enge Räume, Nässe) nur Geräte mit entsprechender Kennzeichnung"
+]
+}
+},
+{
+"r": "brand",
+"n": "Brand durch Funken und Spritzer",
+"m": {
+"O": [
+"Schweißerlaubnis für Arbeiten außerhalb fester Schweißplätze",
+"Brandwache nach Abschluss der Arbeiten"
+]
+}
+},
+{
+"r": "therm_heiss",
+"n": "Heiße Werkstücke und Spritzer",
+"m": {
+"P": [
+"Schweißerschutzkleidung (EN ISO 11611), Schweißerhandschuhe"
+]
+}
+},
+{
+"r": "laerm",
+"w": 2
+}
+],
+"u": [
+"Absaugung",
+"Schutzschild, Schweißvorhänge",
+"Schweißerlaubnis bei Heißarbeiten"
+]
+},
+{
+"id": "autogen",
+"k": "Metallbearbeitung",
+"n": "Gasschweißen und Brennschneiden (Acetylen/Sauerstoff)",
+"g": [
+{
+"r": "druck",
+"s": 5
+},
+{
+"r": "brand",
+"n": "Flammenrückschlag, Brand",
+"s": 5,
+"m": {
+"T": [
+"Gebrauchsstellenvorlagen bzw. Flammenrückschlagsicherungen an Druckminderern"
+],
+"O": [
+"Ventile von Sauerstoffflaschen öl- und fettfrei halten"
+]
+}
+},
+{
+"r": "ex_atmos",
+"n": "Acetylen-Leckagen"
+},
+{
+"r": "schweissrauch"
+},
+{
+"r": "strahl_uv",
+"n": "Blendung"
+}
+],
+"u": [
+"Flammenrückschlagsicherung",
+"Flaschen sichern",
+"Öl- und Fettfreiheit bei Sauerstoff"
+]
+},
+{
+"id": "gabelstapler",
+"k": "Heben und Fördern",
+"n": "Gabelstapler (Hubstapler)",
+"g": [
+{
+"r": "mech_anfahren",
+"s": 5,
+"w": 3
+},
+{
+"r": "mech_umstuerz",
+"n": "Kippen des Staplers",
+"s": 5,
+"m": {
+"T": [
+"Fahrerrückhaltesystem (Gurt bzw. Bügeltür)"
+],
+"O": [
+"Rückhaltesystem benutzen, Tragfähigkeitsdiagramm beachten"
+]
+}
+},
+{
+"r": "mech_herabfall",
+"n": "Herabfallende Last",
+"m": {
+"T": [
+"Lastschutzgitter"
+]
+}
+},
+{
+"r": "mech_quetsch",
+"n": "Quetschen am Hubmast",
+"m": {
+"O": [
+"Kein Durchgreifen durch den Hubmast"
+]
+}
+},
+{
+"r": "vib_ganz"
+},
+{
+"r": "dieselabgas",
+"w": 1
+}
+],
+"u": [
+"Nur mit Fachkenntnisnachweis (FK-V) und schriftlicher Fahrbeauftragung",
+"Tägliche Einsatzprüfung",
+"Mitfahren und Personenbeförderung verboten"
+],
+"pr": "Prüfpflichten nach AM-VO einhalten und dokumentieren"
+},
+{
+"id": "hubwagen",
+"k": "Heben und Fördern",
+"n": "Hand- und Elektrohubwagen",
+"g": [
+{
+"r": "mech_quetsch",
+"n": "Quetschen der Füße",
+"s": 3,
+"m": {
+"P": [
+"Sicherheitsschuhe S3"
+]
+}
+},
+{
+"r": "heben",
+"n": "Ziehen und Schieben schwerer Lasten"
+},
+{
+"r": "mech_anfahren",
+"s": 3
+}
+],
+"u": [
+"Last mittig aufnehmen",
+"Bremse und Gefälle beachten"
+]
+},
+{
+"id": "kran",
+"k": "Heben und Fördern",
+"n": "Brücken-, Hallen- und Säulenschwenkkran",
+"g": [
+{
+"r": "mech_pendeln"
+},
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_quetsch",
+"n": "Quetschen zwischen Last und festen Teilen"
+}
+],
+"u": [
+"Kranführer:innen mit Fachkenntnisnachweis (FK-V) bzw. Unterweisung",
+"Anschlagen von Lasten",
+"Prüfung der Anschlagmittel"
+],
+"pr": "Abnahme- und wiederkehrende Prüfung nach AM-VO; Prüfbuch führen"
+},
+{
+"id": "kfz_hebebuehne",
+"k": "Heben und Fördern",
+"n": "Kfz-Hebebühne",
+"g": [
+{
+"r": "mech_quetsch",
+"n": "Quetschen beim Absenken",
+"s": 5,
+"m": {
+"T": [
+"Fußabweiser und Totmannschaltung funktionsfähig"
+]
+}
+},
+{
+"r": "mech_umstuerz",
+"n": "Abrutschen des Fahrzeugs",
+"m": {
+"O": [
+"Aufnahmepunkte laut Hersteller verwenden"
+]
+}
+},
+{
+"r": "zwangshaltung",
+"n": "Überkopfarbeit"
+}
+],
+"u": [
+"Richtiges Aufnehmen des Fahrzeugs",
+"Kein Aufenthalt beim Absenken"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO"
+},
+{
+"id": "hubarbeitsbuehne",
+"k": "Heben und Fördern",
+"n": "Hubarbeitsbühne (Scheren-, Teleskop-, Gelenkbühne)",
+"g": [
+{
+"r": "sturz_hoehe",
+"n": "Herausfallen aus dem Arbeitskorb",
+"m": {
+"P": [
+"Auffanggurt mit kurzem Verbindungsmittel bei Teleskop- und Gelenkbühnen"
+]
+}
+},
+{
+"r": "mech_umstuerz",
+"n": "Umkippen der Bühne",
+"m": {
+"O": [
+"Untergrund prüfen, Abstützungen ausfahren, Windgeschwindigkeit beachten"
+]
+}
+},
+{
+"r": "mech_quetsch",
+"n": "Einklemmen zwischen Korb und Decke oder Bauteilen"
+},
+{
+"r": "elek_schlag",
+"n": "Annäherung an Freileitungen",
+"w": 1
+}
+],
+"u": [
+"Bedienung und Notablass",
+"Rettungsablauf aus der Höhe"
+],
+"pr": "Abnahme- und wiederkehrende Prüfung nach AM-VO"
+},
+{
+"id": "regal",
+"k": "Heben und Fördern",
+"n": "Regalanlage, Palettenregal",
+"g": [
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "mech_herabfall",
+"n": "Herabfallendes Lagergut",
+"m": {
+"T": [
+"Durchschubsicherung und Fachbodenauflagen"
+]
+}
+},
+{
+"r": "sturz_hoehe",
+"n": "Hochklettern am Regal",
+"w": 2,
+"s": 4,
+"m": {
+"O": [
+"Hochklettern verboten, Leitern oder Tritte benutzen"
+]
+}
+}
+],
+"u": [
+"Belastungsgrenzen",
+"Schäden durch Anfahren sofort melden"
+],
+"pr": "Regelmäßige Regalinspektion durch befähigte Person"
+},
+{
+"id": "leiter",
+"k": "Steigen und Höhe",
+"n": "Leiter (Anlege-, Steh-, Mehrzweckleiter)",
+"g": [
+{
+"r": "sturz_hoehe",
+"n": "Absturz von der Leiter",
+"s": 4,
+"w": 3,
+"m": {
+"S": [
+"Podestleiter, Gerüst oder Hubarbeitsbühne statt Leiter bei längeren Arbeiten"
+],
+"T": [
+"Leitern mit Traverse und rutschhemmenden Füßen"
+],
+"O": [
+"Leitern nur für kurzzeitige Arbeiten geringen Umfangs",
+"Leitern vor Benutzung auf Mängel prüfen, Leiterkontrollen dokumentieren",
+"Anlegeleiter im Anstellwinkel von ca. 70° aufstellen, mind. 1 m über Austrittsstelle"
+],
+"P": [
+"Feste Schuhe mit Absatz und rutschhemmender Sohle"
+]
+}
+},
+{
+"r": "mech_herabfall",
+"n": "Herabfallendes Werkzeug",
+"s": 3
+}
+],
+"u": [
+"Leiterprüfung vor Benutzung",
+"Aufstellen und Besteigen",
+"Oberste Sprossen nicht betreten"
+]
+},
+{
+"id": "rollgeruest",
+"k": "Steigen und Höhe",
+"n": "Fahrgerüst, Rollgerüst",
+"g": [
+{
+"r": "sturz_hoehe",
+"n": "Absturz vom Gerüst",
+"m": {
+"T": [
+"Seitenschutz (Geländer, Mittelstange, Bordbrett) vollständig"
+],
+"O": [
+"Aufbau nur nach Aufbau- und Verwendungsanleitung durch unterwiesene Personen",
+"Rollen vor Benutzung feststellen, nicht mit Personen verfahren"
+]
+}
+},
+{
+"r": "mech_umstuerz",
+"n": "Umkippen des Gerüsts",
+"m": {
+"T": [
+"Ballast bzw. Ausleger laut Anleitung"
+]
+}
+}
+],
+"u": [
+"Aufbau nach Anleitung",
+"Kein Verfahren mit Personen"
+]
+},
+{
+"id": "bildschirmarbeitsplatz",
+"k": "Büro",
+"n": "Bildschirmarbeitsplatz (PC, Laptop)",
+"g": [
+{
+"r": "bildschirm"
+},
+{
+"r": "stehen",
+"n": "Langes Sitzen"
+},
+{
+"r": "psy_aufgabe"
+},
+{
+"r": "elek_schlag",
+"n": "Mehrfachsteckdosen und Kabel",
+"s": 4,
+"w": 1
+}
+],
+"u": [
+"Ergonomische Einstellung",
+"Pausenregelung",
+"Augenuntersuchung"
+]
+},
+{
+"id": "firmenfahrzeug",
+"k": "Fahrzeuge",
+"n": "Firmenfahrzeug (Pkw, Transporter)",
+"g": [
+{
+"r": "verkehr"
+},
+{
+"r": "heben",
+"n": "Be- und Entladen"
+},
+{
+"r": "mech_herabfall",
+"n": "Ungesicherte Ladung",
+"m": {
+"T": [
+"Zurrpunkte, Trennnetz, Zurrgurte"
+],
+"O": [
+"Ladungssicherung vor jeder Fahrt"
+]
+}
+}
+],
+"u": [
+"Ladungssicherung",
+"Fahrzeugkontrolle vor Fahrtantritt"
+]
+},
+{
+"id": "hochdruckreiniger",
+"k": "Reinigung",
+"n": "Hochdruckreiniger",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Verletzung durch Hochdruckstrahl",
+"s": 4,
+"m": {
+"O": [
+"Strahl nie auf Personen oder Tiere richten"
+]
+}
+},
+{
+"r": "elek_schlag",
+"n": "Nässe und elektrische Geräte",
+"m": {
+"T": [
+"Nur über FI-Schutzschalter betreiben"
+]
+}
+},
+{
+"r": "laerm"
+},
+{
+"r": "sturz_ebene",
+"n": "Rutschgefahr auf nassen Flächen"
+},
+{
+"r": "bio_infekt",
+"n": "Aerosole (Legionellen, Keime)",
+"w": 1
+}
+],
+"u": [
+"Strahl nie auf Personen",
+"Schutzbrille, Gehörschutz, Gummistiefel"
+]
+},
+{
+"id": "scheuersaugmaschine",
+"k": "Reinigung",
+"n": "Scheuersaugmaschine, Reinigungsmaschine",
+"g": [
+{
+"r": "sturz_ebene",
+"n": "Rutschen auf nassen Böden"
+},
+{
+"r": "haut_feucht",
+"n": "Reinigungsmittel"
+},
+{
+"r": "elek_schlag",
+"w": 1
+},
+{
+"r": "mech_anfahren",
+"n": "Anfahren von Personen (Aufsitzmaschinen)",
+"s": 3
+}
+],
+"u": [
+"Nassbereiche kennzeichnen",
+"Dosierung der Reinigungsmittel"
+]
+},
+{
+"id": "fritteuse",
+"k": "Gastronomie",
+"n": "Fritteuse",
+"g": [
+{
+"r": "therm_heiss",
+"n": "Verbrennung durch heißes Fett",
+"s": 4,
+"w": 3,
+"m": {
+"T": [
+"Fritteuse mit Temperaturbegrenzer"
+],
+"O": [
+"Frittiergut abtropfen lassen, Fett nicht mit Wasser in Kontakt bringen"
+]
+}
+},
+{
+"r": "brand",
+"n": "Fettbrand",
+"s": 4,
+"m": {
+"T": [
+"Fettbrandlöscher (Klasse F) und Löschdecke in Reichweite"
+],
+"O": [
+"Fettbrand niemals mit Wasser löschen"
+]
+}
+},
+{
+"r": "sturz_ebene",
+"n": "Rutschgefahr durch Fett am Boden"
+}
+],
+"u": [
+"Fettbrand: Deckel drauf, Fettbrandlöscher, nie Wasser",
+"Ölwechsel nur im abgekühlten Zustand"
+]
+},
+{
+"id": "aufschnittmaschine",
+"k": "Gastronomie",
+"n": "Aufschnittmaschine",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Schnittverletzungen am Rundmesser",
+"s": 4,
+"m": {
+"T": [
+"Restehalter, Messerabdeckung"
+],
+"O": [
+"Reinigung nur bei gezogenem Stecker mit Reinigungshilfe"
+],
+"P": [
+"Schnittschutzhandschuh bei der Reinigung"
+]
+}
+}
+],
+"u": [
+"Restehalter verwenden",
+"Sichere Reinigung"
+]
+},
+{
+"id": "kuechengeraete",
+"k": "Gastronomie",
+"n": "Herd, Backofen, Kombidämpfer, Kippbratpfanne",
+"g": [
+{
+"r": "therm_heiss",
+"w": 4
+},
+{
+"r": "klima_hitze",
+"n": "Hitze in der Küche"
+},
+{
+"r": "heben",
+"n": "Schwere Töpfe und Bleche"
+},
+{
+"r": "sturz_ebene"
+},
+{
+"r": "ex_atmos",
+"n": "Gasaustritt bei Gasgeräten",
+"w": 1,
+"m": {
+"T": [
+"Zündsicherung und Gasmangelsicherung, Lüftungsverriegelung"
+]
+}
+}
+],
+"u": [
+"Dampf beim Öffnen des Kombidämpfers",
+"Topflappen und Handschuhe"
+]
+},
+{
+"id": "kuechenmesser",
+"k": "Gastronomie",
+"n": "Küchenmesser, Schneidwerkzeuge",
+"g": [
+{
+"r": "mech_schneid",
+"w": 4,
+"m": {
+"T": [
+"Rutschfeste Schneidunterlagen"
+],
+"O": [
+"Messer nicht ins Spülwasser legen"
+],
+"P": [
+"Stechschutzschürze und Schnittschutzhandschuh beim Ausbeinen"
+]
+}
+}
+],
+"u": [
+"Sichere Schneidtechnik",
+"Messer richtig ablegen und transportieren"
+]
+},
+{
+"id": "spuelmaschine",
+"k": "Gastronomie",
+"n": "Gewerbespülmaschine",
+"g": [
+{
+"r": "haut_feucht",
+"n": "Spül- und Klarspülmittel (ätzend)",
+"m": {
+"T": [
+"Automatische Dosieranlage"
+]
+}
+},
+{
+"r": "therm_heiss",
+"n": "Heißer Dampf beim Öffnen"
+},
+{
+"r": "klima_hitze",
+"n": "Feuchtwarmes Klima"
+}
+],
+"u": [
+"Umgang mit Spülmittelkonzentraten",
+"Augenspülflasche"
+]
+},
+{
+"id": "freischneider",
+"k": "Garten und Außenanlagen",
+"n": "Rasenmäher, Freischneider, Motorsense",
+"g": [
+{
+"r": "mech_wegschl",
+"n": "Hochgeschleuderte Steine",
+"s": 3,
+"w": 3,
+"m": {
+"P": [
+"Gesichtsschutz bzw. Schutzbrille, Beinschutz"
+]
+}
+},
+{
+"r": "mech_schneid",
+"n": "Kontakt mit dem Schneidwerkzeug",
+"s": 4
+},
+{
+"r": "laerm",
+"w": 4
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "strahl_uv"
+}
+],
+"u": [
+"Abstand zu Personen mind. 15 m",
+"Fläche vorher von Steinen befreien"
+]
+},
+{
+"id": "kompressor",
+"k": "Werkstatt",
+"n": "Druckluftkompressor und Druckluftwerkzeuge",
+"g": [
+{
+"r": "druck",
+"n": "Bersten von Behältern und Schläuchen"
+},
+{
+"r": "mech_wegschl",
+"n": "Abblasen mit Druckluft",
+"m": {
+"O": [
+"Abblasen von Kleidung und Körper verboten"
+]
+}
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Schlauchkupplungen sichern",
+"Kein Abblasen von Personen"
+],
+"pr": "Druckbehälter: Prüfpflichten nach Druckgeräteüberwachungsverordnung beachten"
+},
+{
+"id": "ladestation",
+"k": "Werkstatt",
+"n": "Ladestation für Akkus und Staplerbatterien",
+"g": [
+{
+"r": "akku"
+},
+{
+"r": "ex_atmos",
+"n": "Wasserstoffbildung beim Laden von Bleibatterien",
+"w": 2,
+"s": 4,
+"m": {
+"T": [
+"Ausreichende Lüftung im Laderaum"
+]
+}
+},
+{
+"r": "haut_feucht",
+"n": "Batteriesäure",
+"s": 4,
+"m": {
+"P": [
+"Säureschutzhandschuhe und Schutzbrille beim Nachfüllen"
+]
+}
+}
+],
+"u": [
+"Lüftung beim Laden",
+"Umgang mit Batteriesäure"
+]
+},
+{
+"id": "verlaengerung",
+"k": "Werkstatt",
+"n": "Verlängerungskabel, Kabeltrommel, Mehrfachsteckdose",
+"g": [
+{
+"r": "elek_schlag",
+"s": 4,
+"m": {
+"O": [
+"Kabeltrommeln bei Belastung vollständig abwickeln",
+"Keine Mehrfachsteckdosen hintereinander stecken"
+]
+}
+},
+{
+"r": "brand",
+"n": "Überhitzung"
+},
+{
+"r": "sturz_ebene",
+"n": "Stolpern über Kabel"
+}
+],
+"u": [
+"Kabeltrommel abwickeln",
+"Sichtprüfung"
+]
+},
+{
+"id": "loetstation",
+"k": "Werkstatt",
+"n": "Lötstation, Lötkolben",
+"g": [
+{
+"r": "therm_heiss",
+"s": 2
+},
+{
+"r": "schweissrauch",
+"n": "Lötrauch (Kolophonium)",
+"s": 3,
+"m": {
+"T": [
+"Lötrauchabsaugung"
+]
+}
+}
+],
+"u": [
+"Absaugung verwenden",
+"Lötkolben in Ablage"
+]
+},
+{
+"id": "ruettelplatte",
+"k": "Bau",
+"n": "Rüttelplatte, Stampfer",
+"g": [
+{
+"r": "vib_hand"
+},
+{
+"r": "vib_ganz",
+"w": 2
+},
+{
+"r": "laerm"
+},
+{
+"r": "dieselabgas",
+"n": "Abgase in Gräben und Räumen"
+},
+{
+"r": "mech_quetsch",
+"n": "Fußverletzung durch die Platte",
+"s": 3
+}
+],
+"u": [
+"Sicherheitsschuhe und Gehörschutz",
+"Nicht in geschlossenen Räumen mit Verbrennungsmotor"
+]
+},
+{
+"id": "trennschleifer_benzin",
+"k": "Bau",
+"n": "Motortrennschleifer (benzinbetrieben)",
+"g": [
+{
+"r": "staub_quarz",
+"n": "Quarzstaub beim Trennen von Beton und Stein",
+"s": 4
+},
+{
+"r": "mech_wegschl",
+"s": 4
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "dieselabgas",
+"n": "Abgase"
+}
+],
+"u": [
+"Nassschnitt bzw. Absaugung",
+"FFP3, Gehör- und Augenschutz"
+]
+},
+{
+"id": "betonmischer",
+"k": "Bau",
+"n": "Betonmischer",
+"g": [
+{
+"r": "mech_erfasst",
+"n": "Erfassen durch die Trommel",
+"s": 4
+},
+{
+"r": "elek_schlag",
+"n": "Elektrische Anschlussleitung auf der Baustelle"
+},
+{
+"r": "chem_haut",
+"n": "Zementhaltige Mischung (alkalisch)"
+}
+],
+"u": [
+"Nicht in die laufende Trommel greifen",
+"Hautschutz bei Zementarbeiten"
+]
+},
+{
+"id": "fassadengeruest",
+"k": "Bau",
+"n": "Fassaden- und Arbeitsgerüst",
+"g": [
+{
+"r": "sturz_hoehe",
+"s": 5
+},
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_umstuerz",
+"n": "Umstürzen bei fehlender Verankerung"
+}
+],
+"u": [
+"Nur freigegebene, gekennzeichnete Gerüste benutzen",
+"Keine Veränderungen ohne Gerüstbauer"
+]
+},
+{
+"id": "teleskoplader",
+"k": "Fahrzeuge und Transport",
+"n": "Teleskoplader",
+"g": [
+{
+"r": "mech_umstuerz",
+"n": "Kippen bei ausgefahrenem Ausleger",
+"s": 5
+},
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_pendeln"
+},
+{
+"r": "vib_ganz"
+}
+],
+"u": [
+"Nur mit Fahrausweis und Unterweisung",
+"Lastdiagramm beachten"
+]
+},
+{
+"id": "ueberladebruecke",
+"k": "Fahrzeuge und Transport",
+"n": "Laderampe und Überladebrücke",
+"g": [
+{
+"r": "innerbetr_verkehr"
+},
+{
+"r": "sturz_hoehe",
+"n": "Absturz an der Rampenkante",
+"s": 4
+},
+{
+"r": "mech_quetsch",
+"n": "Quetschen an der Brückenlippe"
+}
+],
+"u": [
+"Fahrzeug sichern, Radkeile",
+"Rampenkante freihalten"
+]
+},
+{
+"id": "tor",
+"k": "Gebäude und Einrichtungen",
+"n": "Kraftbetriebenes Tor (Rolltor, Sektionaltor)",
+"g": [
+{
+"r": "mech_quetsch",
+"n": "Quetschen an Schließkanten",
+"s": 4
+},
+{
+"r": "mech_herabfall",
+"n": "Absturz des Torblatts bei Defekt"
+}
+],
+"u": [
+"Schließkantensicherung prüfen lassen",
+"Nicht unter dem sich bewegenden Tor durchlaufen"
+]
+},
+{
+"id": "kuehlraum",
+"k": "Gebäude und Einrichtungen",
+"n": "Kühl- und Tiefkühlraum",
+"g": [
+{
+"r": "klima_kaelte",
+"s": 3
+},
+{
+"r": "allein",
+"n": "Eingeschlossen werden"
+},
+{
+"r": "sturz_ebene",
+"n": "Glätte durch Eis"
+}
+],
+"u": [
+"Notöffnung von innen und Notruf prüfen",
+"Kälteschutzkleidung, Aufenthaltsdauer begrenzen"
+]
+},
+{
+"id": "ballenpresse",
+"k": "Lager und Logistik",
+"n": "Ballenpresse, Kartonpresse",
+"g": [
+{
+"r": "mech_quetsch",
+"s": 5
+},
+{
+"r": "mech_anlauf"
+}
+],
+"u": [
+"Nur durch unterwiesene Personen ab 18",
+"Nie in den Pressraum greifen"
+]
+},
+{
+"id": "folienwickler",
+"k": "Lager und Logistik",
+"n": "Palettenwickler, Folienstretcher",
+"g": [
+{
+"r": "mech_erfasst",
+"n": "Erfassen durch Drehteller und Folie"
+},
+{
+"r": "sturz_ebene",
+"n": "Stolpern über den Drehteller"
+}
+],
+"u": [
+"Drehbereich freihalten",
+"Not-Halt erreichbar"
+]
+},
+{
+"id": "industriesauger",
+"k": "Reinigung",
+"n": "Industriestaubsauger",
+"g": [
+{
+"r": "staub",
+"n": "Staubaustritt bei falscher Filterklasse"
+},
+{
+"r": "elek_schlag"
+},
+{
+"r": "brand",
+"n": "Brand bei Aufsaugen heißer bzw. brennbarer Stoffe"
+}
+],
+"u": [
+"Staubklasse passend wählen (L/M/H)",
+"Keine glühenden oder brennbaren Stoffe aufsaugen"
+]
+},
+{
+"id": "heckenschere",
+"k": "Garten und Außenbereich",
+"n": "Heckenschere, Astschere (motorisch)",
+"g": [
+{
+"r": "mech_schneid",
+"s": 4
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "sturz_hoehe",
+"n": "Arbeiten von Leitern"
+}
+],
+"u": [
+"Beidhändig führen",
+"Schnittschutz-Handschuhe, Augen- und Gehörschutz"
+]
+},
+{
+"id": "spritzpistole",
+"k": "Oberflächen und Lackierung",
+"n": "Spritzpistole, Lackierkabine",
+"g": [
+{
+"r": "chem_einatmen",
+"n": "Lösemitteldämpfe und Lacknebel",
+"s": 4
+},
+{
+"r": "ex_atmos",
+"n": "Explosionsfähige Atmosphäre in der Kabine"
+},
+{
+"r": "brand"
+},
+{
+"r": "elek_statisch"
+}
+],
+"u": [
+"Kabinenabsaugung einschalten",
+"Atemschutz nach SDB, keine Zündquellen"
+]
+},
+{
+"id": "druckbehaelter",
+"k": "Gebäude und Einrichtungen",
+"n": "Druckbehälter, Druckluftspeicher",
+"g": [
+{
+"r": "druck",
+"s": 4
+},
+{
+"r": "mech_unkontr"
+}
+],
+"u": [
+"Prüfungen nach Druckgeräteüberwachung einhalten",
+"Sicherheitsventil nicht verstellen"
+]
+},
+{
+"id": "aktenvernichter",
+"k": "Büro",
+"n": "Aktenvernichter",
+"g": [
+{
+"r": "mech_erfasst",
+"n": "Einziehen von Krawatten, Haaren, Schmuck",
+"s": 3
+},
+{
+"r": "laerm",
+"w": 1
+}
+],
+"u": [
+"Nicht mit losen Haaren oder Kleidungsstücken bedienen"
+]
+},
+{
+"id": "papierschneider",
+"k": "Büro",
+"n": "Papierschneidemaschine (Stapelschneider)",
+"g": [
+{
+"r": "mech_schneid",
+"s": 4
+},
+{
+"r": "mech_anlauf"
+}
+],
+"u": [
+"Zweihandbedienung und Schutzeinrichtungen nicht überbrücken"
+]
+},
+{
+"id": "kopierer",
+"k": "Büro",
+"n": "Drucker und Kopierer",
+"g": [
+{
+"r": "chem_einatmen",
+"n": "Ozon und Tonerstaub",
+"w": 1,
+"s": 2
+},
+{
+"r": "therm_heiss",
+"n": "Heiße Fixiereinheit"
+}
+],
+"u": [
+"Geräte in gut belüfteten Räumen aufstellen",
+"Toner staubarm wechseln"
+]
+},
+{
+"id": "wasserkocher",
+"k": "Büro",
+"n": "Kaffeemaschine, Wasserkocher, Teeküche",
+"g": [
+{
+"r": "therm_heiss",
+"n": "Verbrühung"
+},
+{
+"r": "elek_schlag"
+},
+{
+"r": "brand",
+"n": "Brand durch defekte Geräte",
+"w": 1
+}
+],
+"u": [
+"Geräte regelmäßig auf Schäden prüfen"
+]
+},
+{
+"id": "exzenterschleifer",
+"k": "Holz- und Metallbearbeitung",
+"n": "Exzenter- und Bandschleifer",
+"g": [
+{
+"r": "staub_holz",
+"n": "Schleifstaub"
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+}
+],
+"u": [
+"Mit Absaugung arbeiten",
+"FFP2 bzw. FFP3 je nach Holzart"
+]
+},
+{
+"id": "oberfraese",
+"k": "Holz- und Metallbearbeitung",
+"n": "Oberfräse, Tischfräse",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Kontakt mit dem Fräswerkzeug",
+"s": 4
+},
+{
+"r": "mech_wegschl",
+"n": "Rückschlag"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Anschlag und Andruckvorrichtungen verwenden",
+"Gehör- und Augenschutz"
+]
+},
+{
+"id": "plattensaege",
+"k": "Holz- und Metallbearbeitung",
+"n": "Plattenaufteilsäge, Kantenanleimmaschine",
+"g": [
+{
+"r": "mech_schneid",
+"s": 4
+},
+{
+"r": "mech_quetsch",
+"n": "Vorschub und Andruck"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "laerm"
+},
+{
+"r": "therm_heiss",
+"n": "Heißleim"
+}
+],
+"u": [
+"Schutzeinrichtungen und Not-Halt prüfen"
+]
+},
+{
+"id": "abkantpresse",
+"k": "Holz- und Metallbearbeitung",
+"n": "Abkantpresse, Stanze, Presse",
+"g": [
+{
+"r": "mech_quetsch",
+"s": 5
+},
+{
+"r": "mech_anlauf"
+}
+],
+"u": [
+"Lichtgitter bzw. Zweihandschaltung nie überbrücken",
+"Werkzeugwechsel nur im Stillstand"
+]
+},
+{
+"id": "cnc",
+"k": "Holz- und Metallbearbeitung",
+"n": "CNC-Bearbeitungszentrum",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_wegschl",
+"n": "Späne, Werkzeugbruch"
+},
+{
+"r": "chem_haut",
+"n": "Kühlschmierstoffe"
+},
+{
+"r": "laerm"
+},
+{
+"r": "mech_anlauf"
+}
+],
+"u": [
+"Türverriegelung nicht manipulieren",
+"Hautschutzplan bei KSS"
+]
+},
+{
+"id": "kommissionierer",
+"k": "Lager und Logistik",
+"n": "Kommissionierstapler, Hochregalstapler",
+"g": [
+{
+"r": "sturz_hoehe",
+"n": "Absturz aus dem Fahrerplatz",
+"s": 5
+},
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_herabfall"
+}
+],
+"u": [
+"Auffanggurt bzw. Sicherungen nutzen",
+"Nur mit Fahrausweis"
+]
+},
+{
+"id": "sackkarre",
+"k": "Lager und Logistik",
+"n": "Sackkarre, Rollcontainer, Transportwagen",
+"g": [
+{
+"r": "heben",
+"n": "Ziehen und Schieben"
+},
+{
+"r": "mech_quetsch",
+"n": "Quetschen von Händen und Füßen",
+"s": 2
+},
+{
+"r": "sturz_ebene"
+}
+],
+"u": [
+"Lasten sichern, Rollen warten"
+]
+},
+{
+"id": "fleischwolf",
+"k": "Gastronomie und Lebensmittel",
+"n": "Fleischwolf, Kutter",
+"g": [
+{
+"r": "mech_schneid",
+"s": 4
+},
+{
+"r": "mech_erfasst"
+},
+{
+"r": "elek_schlag"
+}
+],
+"u": [
+"Stopfer verwenden, nie mit der Hand nachschieben"
+]
+},
+{
+"id": "knetmaschine",
+"k": "Gastronomie und Lebensmittel",
+"n": "Knet- und Rührmaschine (Bäckerei)",
+"g": [
+{
+"r": "mech_erfasst",
+"s": 4
+},
+{
+"r": "chem_einatmen",
+"n": "Mehlstaub"
+},
+{
+"r": "heben",
+"n": "Heben von Mehlsäcken und Kesseln"
+}
+],
+"u": [
+"Schutzgitter geschlossen halten",
+"Mehl staubarm einfüllen"
+]
+},
+{
+"id": "patientenlifter",
+"k": "Pflege und Gesundheit",
+"n": "Patientenlifter, Pflegebett",
+"g": [
+{
+"r": "patiententransfer"
+},
+{
+"r": "mech_quetsch",
+"n": "Quetschen beim Verstellen",
+"s": 2
+}
+],
+"u": [
+"Gurte und Lifter vor Gebrauch prüfen",
+"Bett in Arbeitshöhe bringen"
+]
+},
+{
+"id": "reifenmontage",
+"k": "Kfz-Werkstatt",
+"n": "Reifenmontier- und Wuchtmaschine",
+"g": [
+{
+"r": "mech_quetsch",
+"s": 3
+},
+{
+"r": "druck",
+"n": "Reifenplatzer beim Befüllen"
+},
+{
+"r": "heben",
+"n": "Räder heben"
+}
+],
+"u": [
+"Reifen im Schutzkäfig befüllen",
+"Radheber verwenden"
+]
+},
+{
+"id": "montagegrube",
+"k": "Kfz-Werkstatt",
+"n": "Montagegrube",
+"g": [
+{
+"r": "sturz_hoehe",
+"n": "Absturz in die Grube",
+"s": 4
+},
+{
+"r": "chem_einatmen",
+"n": "Schwere Dämpfe und Abgase"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Grube abdecken bzw. absichern, wenn nicht benutzt",
+"Lüftung der Grube"
+]
+},
+{
+"id": "hv_arbeitsplatz",
+"k": "Kfz-Werkstatt",
+"n": "Hochvolt-Arbeitsplatz (E- und Hybridfahrzeuge)",
+"g": [
+{
+"r": "hv_fahrzeug"
+},
+{
+"r": "brand",
+"n": "Brand der Traktionsbatterie"
+}
+],
+"u": [
+"Nur mit HV-Qualifikation",
+"Fahrzeug spannungsfrei schalten und sichern"
+]
+},
+{
+"id": "minibagger",
+"k": "Bau",
+"n": "Minibagger, Radlader",
+"g": [
+{
+"r": "mech_umstuerz",
+"n": "Umkippen, Überrollen",
+"s": 5
+},
+{
+"r": "mech_anfahren",
+"n": "Personen im Schwenkbereich"
+},
+{
+"r": "vib_ganz"
+},
+{
+"r": "laerm"
+},
+{
+"r": "dieselabgas"
+}
+],
+"u": [
+"Sicherheitsgurt anlegen",
+"Schwenkbereich absperren"
+]
+},
+{
+"id": "baukreissaege",
+"k": "Bau",
+"n": "Baustellenkreissäge",
+"g": [
+{
+"r": "mech_schneid",
+"s": 5
+},
+{
+"r": "mech_wegschl",
+"n": "Rückschlag"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "laerm"
+},
+{
+"r": "elek_schlag"
+}
+],
+"u": [
+"Spaltkeil und Schutzhaube",
+"Schiebestock verwenden"
+]
+},
+{
+"id": "laubblaeser",
+"k": "Garten und Außenbereich",
+"n": "Laubbläser, Laubsauger",
+"g": [
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "staub",
+"n": "Aufgewirbelter Staub"
+},
+{
+"r": "dieselabgas",
+"n": "Abgase bei Verbrennungsmotor"
+}
+],
+"u": [
+"Gehörschutz",
+"Akku-Geräte bevorzugen"
+]
+},
+{
+"id": "verladeanlage",
+"k": "Fahrzeuge und Transport",
+"n": "Verladeanlage für Tank- und Kesselwagen",
+"g": [
+{
+"r": "ex_atmos",
+"n": "Dämpfe beim Befüllen und Entleeren"
+},
+{
+"r": "elek_statisch",
+"n": "Elektrostatische Aufladung beim Befüllen"
+},
+{
+"r": "sturz_hoehe",
+"n": "Absturz vom Fahrzeugdach bzw. von der Verladebühne"
+},
+{
+"r": "chem_haut",
+"n": "Spritzer beim An- und Abkuppeln"
+}
+],
+"u": [
+"Erdung anschließen, bevor befüllt wird",
+"Absturzsicherung bzw. Klappbühne verwenden",
+"Totmannschaltung nicht überbrücken"
+]
+},
+{
+"id": "prozesspumpe",
+"k": "Gebäude und Einrichtungen",
+"n": "Pumpen und Verdichter für Kohlenwasserstoffe",
+"g": [
+{
+"r": "druck",
+"n": "Leckage an Dichtungen und Flanschen"
+},
+{
+"r": "mech_erfasst",
+"n": "Rotierende Wellen und Kupplungen"
+},
+{
+"r": "laerm"
+},
+{
+"r": "brand",
+"n": "Brand bei Austritt brennbarer Medien"
+}
+],
+"u": [
+"Kupplungsschutz nie entfernen",
+"Leckagen sofort melden"
+]
+},
+{
+"id": "rohrleitung",
+"k": "Gebäude und Einrichtungen",
+"n": "Rohrleitungen und Armaturen unter Druck",
+"g": [
+{
+"r": "druck",
+"s": 4
+},
+{
+"r": "therm_heiss",
+"n": "Heiße Leitungen und Dampf"
+},
+{
+"r": "petro_freigabe"
+}
+],
+"u": [
+"Armaturen nur nach Anweisung betätigen",
+"Vor dem Öffnen: Freigabe und Druckentlastung"
+]
+},
+{
+"id": "gaswarngeraet",
+"k": "Gebäude und Einrichtungen",
+"n": "Gaswarngerät (persönlich bzw. Mehrgasmessgerät)",
+"g": [],
+"u": [
+"Vor Schichtbeginn Funktionstest (Bump-Test) durchführen",
+"Kalibrierintervalle des Herstellers einhalten",
+"Gerät in Atemnähe tragen"
+]
+},
+{
+"id": "akkuschrauber",
+"k": "Elektrowerkzeuge",
+"n": "Akkuschrauber",
+"g": [
+{
+"r": "mech_erfasst",
+"n": "Erfassen von Haaren und Kleidung"
+},
+{
+"r": "brand_akku"
+},
+{
+"r": "vib_hand"
+}
+],
+"u": [
+"Akku richtig laden",
+"Bit sicher einsetzen"
+]
+},
+{
+"id": "schlagschrauber",
+"k": "Elektrowerkzeuge",
+"n": "Schlagschrauber",
+"g": [
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "mech_erfasst"
+}
+],
+"u": [
+"Gehörschutz",
+"Passende Steckschlüssel (Kraftnüsse)"
+]
+},
+{
+"id": "bandschleifer",
+"k": "Elektrowerkzeuge",
+"n": "Bandschleifer",
+"g": [
+{
+"r": "staub"
+},
+{
+"r": "mech_erfasst"
+},
+{
+"r": "laerm"
+},
+{
+"r": "brand_staub"
+}
+],
+"u": [
+"Absaugung anschließen",
+"Beidhändig führen"
+]
+},
+{
+"id": "multitool",
+"k": "Elektrowerkzeuge",
+"n": "Multifunktionswerkzeug (oszillierend)",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "staub"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Werkzeugwechsel nur mit Akku entnommen"
+]
+},
+{
+"id": "heissluftfoehn",
+"k": "Elektrowerkzeuge",
+"n": "Heißluftgebläse",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "brand"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Nicht auf Personen richten",
+"Abkühlen auf nicht brennbarer Unterlage"
+]
+},
+{
+"id": "heissklebe",
+"k": "Elektrowerkzeuge",
+"n": "Heißklebepistole",
+"g": [
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Verbrennungen vermeiden"
+]
+},
+{
+"id": "elektrohobel",
+"k": "Elektrowerkzeuge",
+"n": "Elektrohandhobel",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "staub"
+},
+{
+"r": "laerm"
+},
+{
+"r": "mech_rueckschlag"
+}
+],
+"u": [
+"Spanauswurf nicht auf Personen richten"
+]
+},
+{
+"id": "mauernutfraese",
+"k": "Elektrowerkzeuge",
+"n": "Mauernutfräse",
+"g": [
+{
+"r": "staub_quarz"
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "mech_rueckschlag"
+}
+],
+"u": [
+"Absaugung mit Klasse-M/H-Sauger",
+"Atemschutz FFP3"
+]
+},
+{
+"id": "kernbohr",
+"k": "Elektrowerkzeuge",
+"n": "Kernbohrgerät",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "elek_beruehrung"
+},
+{
+"r": "laerm"
+},
+{
+"r": "mech_rueckschlag"
+}
+],
+"u": [
+"Rutschkupplung prüfen",
+"Nassbohren: Fehlerstromschutz"
+]
+},
+{
+"id": "nagler",
+"k": "Elektrowerkzeuge",
+"n": "Druckluftnagler und Tacker",
+"g": [
+{
+"r": "mech_stich"
+},
+{
+"r": "laerm_impuls"
+},
+{
+"r": "druckluft"
+}
+],
+"u": [
+"Kontaktauslösung beachten",
+"Nie auf Personen richten"
+]
+},
+{
+"id": "bolzensetz",
+"k": "Elektrowerkzeuge",
+"n": "Bolzensetzgerät (Kartusche)",
+"g": [
+{
+"r": "laerm_impuls"
+},
+{
+"r": "mech_bersten"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Nur mit Sachkunde",
+"Gehör- und Augenschutz"
+]
+},
+{
+"id": "gewindeschneid",
+"k": "Elektrowerkzeuge",
+"n": "Gewindeschneidmaschine",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "chem_kss"
+}
+],
+"u": [
+"Keine Handschuhe bei drehenden Teilen"
+]
+},
+{
+"id": "fliesenschneider",
+"k": "Elektrowerkzeuge",
+"n": "Fliesenschneidmaschine (nass)",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "elek_beruehrung"
+},
+{
+"r": "staub_quarz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Wasserzufuhr nutzen",
+"Fehlerstromschutz"
+]
+},
+{
+"id": "ruehrwerk",
+"k": "Elektrowerkzeuge",
+"n": "Rührwerk (Farbe, Mörtel)",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "staub"
+},
+{
+"r": "vib_hand"
+}
+],
+"u": [
+"Erst im Gebinde einschalten"
+]
+},
+{
+"id": "abbruchhammer",
+"k": "Elektrowerkzeuge",
+"n": "Abbruchhammer",
+"g": [
+{
+"r": "vib_hand"
+},
+{
+"r": "laerm"
+},
+{
+"r": "staub_quarz"
+},
+{
+"r": "heben"
+}
+],
+"u": [
+"Vibrationsdämpfung",
+"Pausen einplanen"
+]
+},
+{
+"id": "trockenbauschrauber",
+"k": "Elektrowerkzeuge",
+"n": "Trockenbauschrauber",
+"g": [
+{
+"r": "repetitiv"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Tiefenanschlag einstellen"
+]
+},
+{
+"id": "saebelsaege",
+"k": "Elektrowerkzeuge",
+"n": "Säbelsäge",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "vib_hand"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Werkstück sichern"
+]
+},
+{
+"id": "gehrungssaege_alu",
+"k": "Metallbearbeitung",
+"n": "Alu-Kappsäge",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "laerm"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Schutzhaube",
+"Werkstück spannen"
+]
+},
+{
+"id": "fraesmaschine",
+"k": "Metallbearbeitung",
+"n": "Fräsmaschine (konventionell)",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_wegschl"
+},
+{
+"r": "chem_kss"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Spannmittel prüfen",
+"Keine Handschuhe an drehenden Teilen"
+]
+},
+{
+"id": "saeulenbohr",
+"k": "Metallbearbeitung",
+"n": "Säulenbohrmaschine",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Werkstück spannen",
+"Lange Haare zusammenbinden"
+]
+},
+{
+"id": "metallbandsaege",
+"k": "Metallbearbeitung",
+"n": "Metallbandsäge",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "chem_kss"
+}
+],
+"u": [
+"Blattführung nahe am Werkstück"
+]
+},
+{
+"id": "tafelschere",
+"k": "Metallbearbeitung",
+"n": "Tafelschere",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Niederhalter-Schutz",
+"Zweihandbedienung nicht umgehen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "stanze",
+"k": "Metallbearbeitung",
+"n": "Stanze / Exzenterpresse",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "laerm_impuls"
+}
+],
+"u": [
+"Schutzeinrichtungen nicht überbrücken"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "rohrbiege",
+"k": "Metallbearbeitung",
+"n": "Rohrbiegemaschine",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_spannung"
+}
+],
+"u": [
+"Quetschstellen beachten"
+]
+},
+{
+"id": "entgrat",
+"k": "Metallbearbeitung",
+"n": "Entgratmaschine",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "staub"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Absaugung nutzen"
+]
+},
+{
+"id": "strahlkabine",
+"k": "Metallbearbeitung",
+"n": "Sandstrahlkabine",
+"g": [
+{
+"r": "staub_quarz"
+},
+{
+"r": "laerm"
+},
+{
+"r": "druckluft"
+}
+],
+"u": [
+"Strahlmittel ohne Quarz",
+"Handschuhe der Kabine prüfen"
+]
+},
+{
+"id": "laserschneid",
+"k": "Metallbearbeitung",
+"n": "Laserschneidanlage",
+"g": [
+{
+"r": "strahl_laser"
+},
+{
+"r": "brand"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Schutzgehäuse geschlossen",
+"Absaugung"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "plasmaschneid",
+"k": "Metallbearbeitung",
+"n": "Plasmaschneidgerät",
+"g": [
+{
+"r": "strahl_uv"
+},
+{
+"r": "schweissrauch"
+},
+{
+"r": "elek_schlag"
+},
+{
+"r": "laerm"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Schweißschutzschild",
+"Absaugung"
+]
+},
+{
+"id": "wasserstrahl",
+"k": "Metallbearbeitung",
+"n": "Wasserstrahlschneidanlage",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "laerm"
+},
+{
+"r": "druck"
+}
+],
+"u": [
+"Nie in den Strahl greifen"
+]
+},
+{
+"id": "schmiedeesse",
+"k": "Metallbearbeitung",
+"n": "Schmiedeesse und Amboss",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "klima_hitze"
+},
+{
+"r": "laerm_impuls"
+},
+{
+"r": "dieselabgas",
+"n": "Verbrennungsgase"
+}
+],
+"u": [
+"Hitzeschutz",
+"Lüftung"
+]
+},
+{
+"id": "haertofen",
+"k": "Metallbearbeitung",
+"n": "Härteofen / Industrieofen",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "klima_hitze"
+},
+{
+"r": "brand"
+},
+{
+"r": "strahl_infrarot"
+}
+],
+"u": [
+"Hitzeschutzkleidung"
+]
+},
+{
+"id": "galvanik",
+"k": "Metallbearbeitung",
+"n": "Galvanikanlage",
+"g": [
+{
+"r": "chem_haut"
+},
+{
+"r": "chem_einatmen"
+},
+{
+"r": "chem_cmr"
+},
+{
+"r": "chem_reaktion"
+}
+],
+"u": [
+"Schutzbrille und Handschuhe",
+"Absaugung"
+]
+},
+{
+"id": "pulverbeschicht",
+"k": "Oberflächen und Lackierung",
+"n": "Pulverbeschichtungsanlage",
+"g": [
+{
+"r": "brand_staub"
+},
+{
+"r": "staub"
+},
+{
+"r": "elek_statisch"
+},
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Erdung",
+"Kabine sauber halten"
+]
+},
+{
+"id": "lackierkabine",
+"k": "Oberflächen und Lackierung",
+"n": "Lackierkabine (Spritzstand)",
+"g": [
+{
+"r": "chem_aerosol"
+},
+{
+"r": "ex_atmos"
+},
+{
+"r": "chem_einatmen"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Absaugung vor Arbeitsbeginn einschalten",
+"Atemschutz"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "tauchbad",
+"k": "Oberflächen und Lackierung",
+"n": "Tauchbad / Entfettungsanlage",
+"g": [
+{
+"r": "chem_haut"
+},
+{
+"r": "chem_einatmen"
+},
+{
+"r": "ex_atmos"
+}
+],
+"u": [
+"Deckel geschlossen halten"
+]
+},
+{
+"id": "trockenofen",
+"k": "Oberflächen und Lackierung",
+"n": "Trocknungsofen",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "ex_atmos"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Lüftung beachten"
+]
+},
+{
+"id": "dickenhobel",
+"k": "Holzbearbeitung",
+"n": "Dickenhobelmaschine",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "mech_rueckschlag"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Rückschlagsicherung prüfen"
+]
+},
+{
+"id": "formatkreis",
+"k": "Holzbearbeitung",
+"n": "Formatkreissäge",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "mech_rueckschlag"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Schutzhaube, Spaltkeil, Schiebestock"
+]
+},
+{
+"id": "tischfraese",
+"k": "Holzbearbeitung",
+"n": "Tischfräsmaschine",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "mech_rueckschlag"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Anschlag und Niederhalter",
+"Zuführapparat"
+]
+},
+{
+"id": "kantenleim",
+"k": "Holzbearbeitung",
+"n": "Kantenanleimmaschine",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "staub_holz"
+}
+],
+"u": [
+"Heiße Leimteile nicht berühren"
+]
+},
+{
+"id": "drechselbank",
+"k": "Holzbearbeitung",
+"n": "Drechselbank",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_wegschl"
+},
+{
+"r": "staub_holz"
+}
+],
+"u": [
+"Keine weite Kleidung",
+"Gesichtsschutz"
+]
+},
+{
+"id": "cnc_holz",
+"k": "Holzbearbeitung",
+"n": "CNC-Bearbeitungszentrum Holz",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_wegschl"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Schutzbereich nicht betreten"
+]
+},
+{
+"id": "breitband",
+"k": "Holzbearbeitung",
+"n": "Breitbandschleifmaschine",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "staub_holz"
+},
+{
+"r": "brand_staub"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Absaugung",
+"Not-Halt"
+]
+},
+{
+"id": "absauganlage",
+"k": "Holzbearbeitung",
+"n": "Absauganlage / Silo für Späne",
+"g": [
+{
+"r": "brand_staub"
+},
+{
+"r": "mech_versinken"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Funkenlöschanlage prüfen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "spaltmaschine",
+"k": "Garten und Außenbereich",
+"n": "Holzspalter",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_spannung"
+}
+],
+"u": [
+"Zweihandbedienung"
+]
+},
+{
+"id": "brennholzsaege",
+"k": "Garten und Außenbereich",
+"n": "Wippkreissäge (Brennholz)",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "mech_rueckschlag"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Wippe nicht blockieren"
+]
+},
+{
+"id": "furnierpresse",
+"k": "Holzbearbeitung",
+"n": "Furnier- und Plattenpresse",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Schließbereich frei"
+]
+},
+{
+"id": "kettenzug",
+"k": "Heben und Fördern",
+"n": "Elektrokettenzug",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_pendeln"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Last nie über Personen",
+"Anschlagmittel prüfen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "hallenkran",
+"k": "Heben und Fördern",
+"n": "Brückenkran / Hallenkran",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_pendeln"
+},
+{
+"r": "mech_anfahren"
+}
+],
+"u": [
+"Kranführerschein bzw. Einweisung",
+"Lastaufnahmemittel prüfen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "ladekran",
+"k": "Heben und Fördern",
+"n": "Ladekran (Lkw)",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "elek_freileitung"
+}
+],
+"u": [
+"Abstützung",
+"Abstand zu Freileitungen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "mobilkran",
+"k": "Heben und Fördern",
+"n": "Mobilkran / Autokran",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "elek_freileitung"
+}
+],
+"u": [
+"Tragfähigkeit des Untergrunds",
+"Absperren des Schwenkbereichs"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "turmdrehkran",
+"k": "Bau",
+"n": "Turmdrehkran",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_pendeln"
+},
+{
+"r": "unwetter"
+},
+{
+"r": "elek_blitz"
+}
+],
+"u": [
+"Windgrenzen einhalten",
+"Einweiser:in"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "anschlagmittel",
+"k": "Heben und Fördern",
+"n": "Anschlagmittel (Ketten, Seile, Hebebänder)",
+"g": [
+{
+"r": "mech_herabfall"
+}
+],
+"u": [
+"Ablegereife erkennen",
+"Tragfähigkeit beachten"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "vakuumheber",
+"k": "Heben und Fördern",
+"n": "Vakuumheber",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "heben"
+}
+],
+"u": [
+"Warneinrichtung beachten"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "hubtisch",
+"k": "Heben und Fördern",
+"n": "Hubtisch / Scherenhubtisch",
+"g": [
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Quetschstellen absichern"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "aufzug",
+"k": "Heben und Fördern",
+"n": "Lastenaufzug",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_herabfall"
+}
+],
+"u": [
+"Keine Personenbeförderung"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "foerderband",
+"k": "Heben und Fördern",
+"n": "Förderband / Rollenbahn",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Not-Halt-Reißleine",
+"Nicht hinübersteigen"
+]
+},
+{
+"id": "schwerlastregal",
+"k": "Lager und Logistik",
+"n": "Palettenregal",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "mech_anfahren"
+}
+],
+"u": [
+"Anfahrschutz",
+"Fachlasten beachten"
+],
+"pr": "Regalinspektion jährlich durch befähigte Person (ÖNORM EN 15635)"
+},
+{
+"id": "kragarmregal",
+"k": "Lager und Logistik",
+"n": "Kragarmregal",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_umstuerz"
+}
+],
+"u": [
+"Gleichmäßig beladen"
+]
+},
+{
+"id": "elektrohubwagen",
+"k": "Lager und Logistik",
+"n": "Elektro-Hubwagen / Mitgängerstapler",
+"g": [
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Fußschutz",
+"Langsam in Kurven"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "schmalgang",
+"k": "Lager und Logistik",
+"n": "Schmalgangstapler",
+"g": [
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Personenschutzanlage"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "fahrerlosesystem",
+"k": "Lager und Logistik",
+"n": "Fahrerloses Transportsystem (FTS)",
+"g": [
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Schutzfelder nicht betreten"
+]
+},
+{
+"id": "paletten",
+"k": "Lager und Logistik",
+"n": "Paletten und Gitterboxen",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "heben"
+},
+{
+"r": "mech_stich"
+}
+],
+"u": [
+"Beschädigte Paletten aussondern"
+]
+},
+{
+"id": "rollcontainer",
+"k": "Lager und Logistik",
+"n": "Rollcontainer",
+"g": [
+{
+"r": "pb_ziehen"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Schieben statt ziehen"
+]
+},
+{
+"id": "umreifung",
+"k": "Lager und Logistik",
+"n": "Umreifungsgerät",
+"g": [
+{
+"r": "mech_spannung"
+},
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Band beim Schneiden festhalten"
+]
+},
+{
+"id": "kartonmesser",
+"k": "Lager und Logistik",
+"n": "Cutter / Sicherheitsmesser",
+"g": [
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Vom Körper weg schneiden",
+"Sicherheitsmesser verwenden"
+]
+},
+{
+"id": "radlader",
+"k": "Bau",
+"n": "Radlader",
+"g": [
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "vib_ganz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Sicherheitsgurt",
+"Einweiser:in"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "dumper",
+"k": "Bau",
+"n": "Dumper",
+"g": [
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "mech_anfahren"
+},
+{
+"r": "vib_ganz"
+}
+],
+"u": [
+"Gurt, Überrollschutz"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "walze",
+"k": "Bau",
+"n": "Walzenzug / Vibrationswalze",
+"g": [
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "vib_ganz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Böschungskanten meiden"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "bagger_gross",
+"k": "Bau",
+"n": "Hydraulikbagger",
+"g": [
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "mech_quetsch"
+},
+{
+"r": "elek_freileitung"
+}
+],
+"u": [
+"Schwenkbereich absperren",
+"Leitungspläne"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "baggerlader",
+"k": "Bau",
+"n": "Baggerlader",
+"g": [
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_umstuerz"
+}
+],
+"u": [
+"Abstützung"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "betonpumpe",
+"k": "Bau",
+"n": "Autobetonpumpe",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "elek_freileitung"
+},
+{
+"r": "druck"
+}
+],
+"u": [
+"Endschlauch nicht abknicken"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "innenruettler",
+"k": "Bau",
+"n": "Innenrüttler (Beton)",
+"g": [
+{
+"r": "vib_hand"
+},
+{
+"r": "elek_beruehrung"
+}
+],
+"u": [
+"Schutzkleinspannung"
+]
+},
+{
+"id": "estrich",
+"k": "Bau",
+"n": "Estrichpumpe / Mischpumpe",
+"g": [
+{
+"r": "druck"
+},
+{
+"r": "staub"
+},
+{
+"r": "chem_haut"
+}
+],
+"u": [
+"Druck vor Öffnen ablassen"
+]
+},
+{
+"id": "bauaufzug",
+"k": "Bau",
+"n": "Bauaufzug / Schrägaufzug",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Personenbeförderungsverbot beachten"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "schalung",
+"k": "Bau",
+"n": "Schalungssystem",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "sturz_hoehe"
+},
+{
+"r": "heben"
+}
+],
+"u": [
+"Montageanleitung beachten"
+]
+},
+{
+"id": "grabenverbau",
+"k": "Bau",
+"n": "Grabenverbau",
+"g": [
+{
+"r": "verschuetten"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Ab 1,25 m Tiefe sichern"
+]
+},
+{
+"id": "kompaktlader",
+"k": "Bau",
+"n": "Kompaktlader",
+"g": [
+{
+"r": "mech_anfahren"
+},
+{
+"r": "mech_umstuerz"
+}
+],
+"u": [
+"Nicht unter angehobener Schaufel arbeiten"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "stromaggregat",
+"k": "Bau",
+"n": "Stromerzeuger (Aggregat)",
+"g": [
+{
+"r": "elek_beruehrung"
+},
+{
+"r": "dieselabgas"
+},
+{
+"r": "laerm"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Nicht in geschlossenen Räumen betreiben"
+]
+},
+{
+"id": "baustromverteiler",
+"k": "Bau",
+"n": "Baustromverteiler",
+"g": [
+{
+"r": "elek_beruehrung"
+}
+],
+"u": [
+"Fehlerstromschutz prüfen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "bauheizung",
+"k": "Bau",
+"n": "Bauheizer (Gas/Öl)",
+"g": [
+{
+"r": "erstickung"
+},
+{
+"r": "brand"
+},
+{
+"r": "dieselabgas"
+}
+],
+"u": [
+"CO-Gefahr: Lüftung"
+]
+},
+{
+"id": "dachdeckerlift",
+"k": "Bau",
+"n": "Dachdeckeraufzug",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Absperren unter Last"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "kabelzug",
+"k": "Bau",
+"n": "Seilwinde / Kabelzuggerät",
+"g": [
+{
+"r": "mech_spannung"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Gefahrenbereich frei"
+]
+},
+{
+"id": "bitumenkocher",
+"k": "Bau",
+"n": "Bitumenkocher / Gasbrenner",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "brand"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Feuerlöscher bereitstellen"
+]
+},
+{
+"id": "fugenschneider",
+"k": "Bau",
+"n": "Fugenschneider (Asphalt/Beton)",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "staub_quarz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Nassschnitt"
+]
+},
+{
+"id": "presslufthammer",
+"k": "Bau",
+"n": "Drucklufthammer",
+"g": [
+{
+"r": "vib_hand"
+},
+{
+"r": "laerm"
+},
+{
+"r": "staub_quarz"
+},
+{
+"r": "druckluft"
+}
+],
+"u": [
+"Gehörschutz"
+]
+},
+{
+"id": "mobiltoilette",
+"k": "Bau",
+"n": "Baustelleneinrichtung (Container, Sanitär)",
+"g": [
+{
+"r": "ao_wasser_san"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Ordnung"
+]
+},
+{
+"id": "anlegeleiter",
+"k": "Steigen und Höhe",
+"n": "Anlegeleiter",
+"g": [
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Anstellwinkel ca. 70°",
+"1 m überstehen"
+],
+"pr": "Regelmäßige Sichtprüfung durch befähigte Person"
+},
+{
+"id": "stehleiter",
+"k": "Steigen und Höhe",
+"n": "Stehleiter",
+"g": [
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Nicht von der obersten Stufe arbeiten"
+],
+"pr": "Regelmäßige Sichtprüfung durch befähigte Person"
+},
+{
+"id": "podestleiter",
+"k": "Steigen und Höhe",
+"n": "Podestleiter / Arbeitspodest",
+"g": [
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Bremsen feststellen"
+]
+},
+{
+"id": "scherenbuehne",
+"k": "Steigen und Höhe",
+"n": "Scherenarbeitsbühne",
+"g": [
+{
+"r": "sturz_hoehe"
+},
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_umstuerz"
+}
+],
+"u": [
+"Geländer schließen",
+"Untergrund prüfen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "anhaengerbuehne",
+"k": "Steigen und Höhe",
+"n": "Anhängerarbeitsbühne",
+"g": [
+{
+"r": "sturz_hoehe"
+},
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "elek_freileitung"
+}
+],
+"u": [
+"Auffanggurt im Korb"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "psaga",
+"k": "Steigen und Höhe",
+"n": "Persönliche Schutzausrüstung gegen Absturz (Gurt, Seil)",
+"g": [
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Anschlagpunkt prüfen",
+"Rettungskonzept"
+],
+"pr": "Jährliche Prüfung durch sachkundige Person"
+},
+{
+"id": "dachhaken",
+"k": "Steigen und Höhe",
+"n": "Anschlageinrichtungen auf Dächern",
+"g": [
+{
+"r": "sturz_hoehe"
+},
+{
+"r": "st_dach"
+}
+],
+"u": [
+"Prüfplakette beachten"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "lkw",
+"k": "Fahrzeuge und Transport",
+"n": "Lkw",
+"g": [
+{
+"r": "tr_ladung"
+},
+{
+"r": "tr_rangieren"
+},
+{
+"r": "mobil"
+},
+{
+"r": "vib_ganz"
+}
+],
+"u": [
+"Ladungssicherung",
+"Abfahrtskontrolle"
+],
+"pr": "§ 57a KFG-Begutachtung"
+},
+{
+"id": "transporter",
+"k": "Fahrzeuge und Transport",
+"n": "Transporter / Kleinbus",
+"g": [
+{
+"r": "tr_ladung"
+},
+{
+"r": "mobil"
+}
+],
+"u": [
+"Ladung sichern"
+],
+"pr": "§ 57a KFG-Begutachtung"
+},
+{
+"id": "sattelzug",
+"k": "Fahrzeuge und Transport",
+"n": "Sattelzugmaschine",
+"g": [
+{
+"r": "tr_ladung"
+},
+{
+"r": "tr_rangieren"
+},
+{
+"r": "mobil"
+},
+{
+"r": "ermuedung"
+}
+],
+"u": [
+"Lenk- und Ruhezeiten"
+],
+"pr": "§ 57a KFG-Begutachtung"
+},
+{
+"id": "ladebordwand",
+"k": "Fahrzeuge und Transport",
+"n": "Ladebordwand",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Füße frei halten"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "kipper",
+"k": "Fahrzeuge und Transport",
+"n": "Kipper",
+"g": [
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "mech_herabfall"
+},
+{
+"r": "elek_freileitung"
+}
+],
+"u": [
+"Nur auf festem Untergrund kippen"
+]
+},
+{
+"id": "anhaenger",
+"k": "Fahrzeuge und Transport",
+"n": "Anhänger",
+"g": [
+{
+"r": "tr_ladung"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Ankuppeln: nicht zwischen Fahrzeuge treten"
+]
+},
+{
+"id": "ekfz",
+"k": "Fahrzeuge und Transport",
+"n": "Elektrofahrzeug (Pkw, Transporter)",
+"g": [
+{
+"r": "hv_fahrzeug"
+},
+{
+"r": "mobil"
+},
+{
+"r": "brand_akku"
+}
+],
+"u": [
+"Ladekabel prüfen"
+]
+},
+{
+"id": "lastenrad",
+"k": "Fahrzeuge und Transport",
+"n": "Lastenrad / Dienstrad",
+"g": [
+{
+"r": "mobil"
+},
+{
+"r": "sturz_ebene"
+}
+],
+"u": [
+"Helm tragen"
+]
+},
+{
+"id": "escooter",
+"k": "Fahrzeuge und Transport",
+"n": "E-Scooter / E-Roller (dienstlich)",
+"g": [
+{
+"r": "mobil"
+},
+{
+"r": "sturz_ebene"
+},
+{
+"r": "brand_akku"
+}
+],
+"u": [
+"Helm",
+"Laden auf sicherem Platz"
+]
+},
+{
+"id": "bus",
+"k": "Fahrzeuge und Transport",
+"n": "Bus (Personenbeförderung)",
+"g": [
+{
+"r": "mobil"
+},
+{
+"r": "gewalt"
+},
+{
+"r": "pb_sitzen"
+}
+],
+"u": [
+"Deeskalation"
+],
+"pr": "§ 57a KFG-Begutachtung"
+},
+{
+"id": "traktor",
+"k": "Land- und Forstwirtschaft",
+"n": "Traktor / Zugmaschine",
+"g": [
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "mech_erfasst",
+"n": "Gelenkwelle"
+},
+{
+"r": "vib_ganz"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Gelenkwellenschutz",
+"Überrollbügel"
+],
+"pr": "§ 57a KFG-Begutachtung"
+},
+{
+"id": "gelenkwelle",
+"k": "Land- und Forstwirtschaft",
+"n": "Gelenkwelle und Anbaugeräte",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Schutz vollständig"
+]
+},
+{
+"id": "maehdrescher",
+"k": "Land- und Forstwirtschaft",
+"n": "Mähdrescher",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_schneid"
+},
+{
+"r": "staub"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Motor aus bei Störungsbeseitigung"
+]
+},
+{
+"id": "kreiselmaeher",
+"k": "Land- und Forstwirtschaft",
+"n": "Kreiselmäher / Mähwerk",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Nachlaufzeit abwarten"
+]
+},
+{
+"id": "heuballen",
+"k": "Land- und Forstwirtschaft",
+"n": "Ballenpresse (Landwirtschaft)",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Verstopfung nur im Stillstand beseitigen"
+]
+},
+{
+"id": "guellefass",
+"k": "Land- und Forstwirtschaft",
+"n": "Güllefass und Güllegrube",
+"g": [
+{
+"r": "erstickung"
+},
+{
+"r": "petro_h2s",
+"n": "Schwefelwasserstoff aus Gülle"
+},
+{
+"r": "enge_raeume"
+},
+{
+"r": "ertrinken"
+}
+],
+"u": [
+"Nie allein in Grube",
+"Gaswarngerät"
+]
+},
+{
+"id": "melkstand",
+"k": "Land- und Forstwirtschaft",
+"n": "Melkstand",
+"g": [
+{
+"r": "bio_zoonose"
+},
+{
+"r": "repetitiv"
+},
+{
+"r": "nass"
+}
+],
+"u": [
+"Handschuhe"
+]
+},
+{
+"id": "fuetterung",
+"k": "Land- und Forstwirtschaft",
+"n": "Futtermischwagen",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_anfahren"
+}
+],
+"u": [
+"Nicht in den Behälter steigen"
+]
+},
+{
+"id": "silo_lw",
+"k": "Land- und Forstwirtschaft",
+"n": "Futtersilo / Getreidesilo",
+"g": [
+{
+"r": "mech_versinken"
+},
+{
+"r": "brand_staub"
+},
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Befahren nur gesichert"
+]
+},
+{
+"id": "forstseilwinde",
+"k": "Land- und Forstwirtschaft",
+"n": "Forstseilwinde",
+"g": [
+{
+"r": "mech_spannung"
+},
+{
+"r": "mech_herabfall"
+}
+],
+"u": [
+"Seilbereich meiden"
+]
+},
+{
+"id": "pflanzenschutz",
+"k": "Land- und Forstwirtschaft",
+"n": "Pflanzenschutzspritze",
+"g": [
+{
+"r": "chem_aerosol"
+},
+{
+"r": "chem_haut"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Schutzanzug, Handschuhe, Atemschutz laut Produkt"
+]
+},
+{
+"id": "motorsense",
+"k": "Garten und Außenbereich",
+"n": "Motorsense",
+"g": [
+{
+"r": "mech_wegschl"
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_hand"
+}
+],
+"u": [
+"Gesichtsschutz, Abstand 15 m"
+]
+},
+{
+"id": "rasenmaeher",
+"k": "Garten und Außenbereich",
+"n": "Rasenmäher",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "mech_wegschl"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Nur bei Stillstand reinigen"
+]
+},
+{
+"id": "aufsitzmaeher",
+"k": "Garten und Außenbereich",
+"n": "Aufsitzmäher",
+"g": [
+{
+"r": "mech_umstuerz"
+},
+{
+"r": "mech_schneid"
+},
+{
+"r": "laerm"
+},
+{
+"r": "vib_ganz"
+}
+],
+"u": [
+"Keine Mitfahrer, Hänge beachten"
+]
+},
+{
+"id": "vertikutierer",
+"k": "Garten und Außenbereich",
+"n": "Vertikutierer",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Fußschutz"
+]
+},
+{
+"id": "haecksler",
+"k": "Garten und Außenbereich",
+"n": "Gartenhäcksler",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "laerm"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Nachschieben mit Stopfer"
+]
+},
+{
+"id": "motorhacke",
+"k": "Garten und Außenbereich",
+"n": "Motorhacke / Bodenfräse",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "vib_hand"
+}
+],
+"u": [
+"Abstand zu Messern"
+]
+},
+{
+"id": "erdbohrer",
+"k": "Garten und Außenbereich",
+"n": "Erdbohrgerät",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_rueckschlag"
+},
+{
+"r": "vib_hand"
+}
+],
+"u": [
+"Zu zweit bei großen Geräten"
+]
+},
+{
+"id": "streuer",
+"k": "Garten und Außenbereich",
+"n": "Streugerät (Winterdienst)",
+"g": [
+{
+"r": "chem_haut"
+},
+{
+"r": "klima_kaelte"
+}
+],
+"u": [
+"Handschuhe"
+]
+},
+{
+"id": "schneefraese",
+"k": "Garten und Außenbereich",
+"n": "Schneefräse",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "laerm"
+},
+{
+"r": "klima_kaelte"
+}
+],
+"u": [
+"Verstopfung nur mit Räumwerkzeug beseitigen"
+]
+},
+{
+"id": "poolchemie",
+"k": "Garten und Außenbereich",
+"n": "Schwimmbadtechnik (Chlorung)",
+"g": [
+{
+"r": "chem_reaktion"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Chemikalien getrennt lagern"
+]
+},
+{
+"id": "kombidaempfer",
+"k": "Gastronomie und Lebensmittel",
+"n": "Kombidämpfer / Heißluftdämpfer",
+"g": [
+{
+"r": "th_dampf"
+},
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Tür langsam öffnen"
+]
+},
+{
+"id": "kippbratpfanne",
+"k": "Gastronomie und Lebensmittel",
+"n": "Kippbratpfanne / Kochkessel",
+"g": [
+{
+"r": "th_dampf"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Beim Kippen Abstand"
+]
+},
+{
+"id": "gasherd",
+"k": "Gastronomie und Lebensmittel",
+"n": "Gasherd",
+"g": [
+{
+"r": "brand"
+},
+{
+"r": "erstickung"
+},
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Gasgeruch: Hauptventil schließen"
+]
+},
+{
+"id": "salamander",
+"k": "Gastronomie und Lebensmittel",
+"n": "Salamander / Grill",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Fettablagerungen entfernen"
+]
+},
+{
+"id": "pizzaofen",
+"k": "Gastronomie und Lebensmittel",
+"n": "Pizzaofen / Holzofen",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "dieselabgas",
+"n": "Rauchgase"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Hitzeschutzhandschuhe"
+]
+},
+{
+"id": "mikrowelle",
+"k": "Gastronomie und Lebensmittel",
+"n": "Mikrowelle",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "th_dampf"
+}
+],
+"u": [
+"Keine Metallgegenstände"
+]
+},
+{
+"id": "kaffeemaschine",
+"k": "Gastronomie und Lebensmittel",
+"n": "Siebträger- und Kaffeemaschine",
+"g": [
+{
+"r": "th_dampf"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "chem_haut",
+"n": "Entkalker"
+}
+],
+"u": [
+"Dampflanze vorsichtig"
+]
+},
+{
+"id": "gemueseschneider",
+"k": "Gastronomie und Lebensmittel",
+"n": "Gemüseschneidemaschine",
+"g": [
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Stopfer verwenden"
+]
+},
+{
+"id": "kutter",
+"k": "Gastronomie und Lebensmittel",
+"n": "Kutter / Cutter",
+"g": [
+{
+"r": "mech_schneid"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Deckel geschlossen"
+]
+},
+{
+"id": "stabmixer",
+"k": "Gastronomie und Lebensmittel",
+"n": "Stabmixer",
+"g": [
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Nur im Gefäß einschalten"
+]
+},
+{
+"id": "teigausroll",
+"k": "Gastronomie und Lebensmittel",
+"n": "Teigausrollmaschine",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Schutzgitter"
+]
+},
+{
+"id": "brotschneid",
+"k": "Gastronomie und Lebensmittel",
+"n": "Brotschneidemaschine",
+"g": [
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Restehalter"
+]
+},
+{
+"id": "vakuumierer",
+"k": "Gastronomie und Lebensmittel",
+"n": "Vakuumiermaschine",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Deckel nicht mit Hand bremsen"
+]
+},
+{
+"id": "eiswuerfel",
+"k": "Gastronomie und Lebensmittel",
+"n": "Eiswürfelbereiter",
+"g": [
+{
+"r": "bio_legionellen"
+},
+{
+"r": "haut_feucht"
+}
+],
+"u": [
+"Hygiene"
+]
+},
+{
+"id": "schockfroster",
+"k": "Gastronomie und Lebensmittel",
+"n": "Schockfroster / Tiefkühlzelle",
+"g": [
+{
+"r": "klima_kaelte"
+},
+{
+"r": "therm_kalt"
+}
+],
+"u": [
+"Tür von innen öffenbar"
+]
+},
+{
+"id": "getraenkeanlage",
+"k": "Gastronomie und Lebensmittel",
+"n": "Schankanlage / CO₂-Flaschen",
+"g": [
+{
+"r": "erstickung"
+},
+{
+"r": "druck"
+}
+],
+"u": [
+"CO₂-Warnanlage",
+"Flaschen sichern"
+]
+},
+{
+"id": "fleischsaege",
+"k": "Gastronomie und Lebensmittel",
+"n": "Knochensäge / Bandsäge Fleisch",
+"g": [
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Schiebeplatte nutzen"
+]
+},
+{
+"id": "wurstfuell",
+"k": "Gastronomie und Lebensmittel",
+"n": "Wurstfüllmaschine",
+"g": [
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Deckel verriegelt"
+]
+},
+{
+"id": "raeucherofen",
+"k": "Gastronomie und Lebensmittel",
+"n": "Räucherofen",
+"g": [
+{
+"r": "dieselabgas",
+"n": "Rauchgase"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Lüftung"
+]
+},
+{
+"id": "speiseaufzug",
+"k": "Gastronomie und Lebensmittel",
+"n": "Speiseaufzug",
+"g": [
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Nicht hineingreifen"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "geschirrwagen",
+"k": "Gastronomie und Lebensmittel",
+"n": "Geschirr- und Servierwagen",
+"g": [
+{
+"r": "pb_ziehen"
+},
+{
+"r": "sturz_ebene"
+}
+],
+"u": [
+"Nicht überladen"
+]
+},
+{
+"id": "fettabscheider",
+"k": "Gastronomie und Lebensmittel",
+"n": "Fettabscheider",
+"g": [
+{
+"r": "petro_h2s",
+"n": "Faulgase"
+},
+{
+"r": "bio_abfall"
+},
+{
+"r": "enge_raeume"
+}
+],
+"u": [
+"Entleerung durch Fachfirma"
+]
+},
+{
+"id": "kehrmaschine",
+"k": "Reinigung",
+"n": "Kehrmaschine (Aufsitz)",
+"g": [
+{
+"r": "staub"
+},
+{
+"r": "mech_anfahren"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Staubfilter prüfen"
+]
+},
+{
+"id": "dampfreiniger",
+"k": "Reinigung",
+"n": "Dampfreiniger",
+"g": [
+{
+"r": "th_dampf"
+}
+],
+"u": [
+"Nicht auf Personen richten"
+]
+},
+{
+"id": "fensterreinigung",
+"k": "Reinigung",
+"n": "Teleskopstangen und Fensterreinigung",
+"g": [
+{
+"r": "sturz_hoehe"
+},
+{
+"r": "pb_ueberkopf"
+}
+],
+"u": [
+"Vom Boden aus arbeiten"
+]
+},
+{
+"id": "reinigungswagen",
+"k": "Reinigung",
+"n": "Reinigungswagen und Dosiergeräte",
+"g": [
+{
+"r": "chem_haut"
+},
+{
+"r": "chem_reaktion"
+}
+],
+"u": [
+"Dosieranlage nutzen"
+]
+},
+{
+"id": "teppichreiniger",
+"k": "Reinigung",
+"n": "Sprühextraktionsgerät",
+"g": [
+{
+"r": "haut_feucht"
+},
+{
+"r": "elek_beruehrung"
+}
+],
+"u": [
+"Kabel nicht durch Wasser ziehen"
+]
+},
+{
+"id": "trockeneis",
+"k": "Reinigung",
+"n": "Trockeneisstrahlgerät",
+"g": [
+{
+"r": "th_tiefkalt"
+},
+{
+"r": "erstickung"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"CO₂-Überwachung"
+]
+},
+{
+"id": "kanalreinigung",
+"k": "Reinigung",
+"n": "Kanalreinigungsfahrzeug",
+"g": [
+{
+"r": "druck"
+},
+{
+"r": "bio_abfall"
+},
+{
+"r": "enge_raeume"
+},
+{
+"r": "petro_h2s",
+"n": "Kanalgase"
+}
+],
+"u": [
+"Gaswarngerät"
+]
+},
+{
+"id": "laptop",
+"k": "Büro",
+"n": "Laptop / Notebook",
+"g": [
+{
+"r": "bildschirm"
+},
+{
+"r": "zwangshaltung"
+}
+],
+"u": [
+"Externe Tastatur und Bildschirm verwenden"
+]
+},
+{
+"id": "tablet",
+"k": "Büro",
+"n": "Tablet / Smartphone (dienstlich)",
+"g": [
+{
+"r": "zwangshaltung"
+},
+{
+"r": "psy_erreichbar"
+}
+],
+"u": [
+"Pausen, Erreichbarkeitsregeln"
+]
+},
+{
+"id": "stehtisch",
+"k": "Büro",
+"n": "Höhenverstellbarer Schreibtisch",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "bildschirm"
+}
+],
+"u": [
+"Quetschstellen beim Verfahren"
+]
+},
+{
+"id": "drucker",
+"k": "Büro",
+"n": "Drucker / Multifunktionsgerät",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "chem_einatmen",
+"n": "Tonerstaub"
+}
+],
+"u": [
+"Toner vorsichtig wechseln"
+]
+},
+{
+"id": "laminier",
+"k": "Büro",
+"n": "Laminiergerät",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "mech_erfasst"
+}
+],
+"u": [
+"Abkühlen lassen"
+]
+},
+{
+"id": "beamer",
+"k": "Büro",
+"n": "Beamer / Präsentationstechnik",
+"g": [
+{
+"r": "strahl_laser",
+"n": "Blendung"
+},
+{
+"r": "blendung"
+}
+],
+"u": [
+"Nicht in den Strahl blicken"
+]
+},
+{
+"id": "headset",
+"k": "Büro",
+"n": "Headset / Callcenter-Arbeitsplatz",
+"g": [
+{
+"r": "laerm"
+},
+{
+"r": "psy_kunden"
+}
+],
+"u": [
+"Lautstärke begrenzen"
+]
+},
+{
+"id": "serverraum",
+"k": "Büro",
+"n": "Serverraum / IT-Technik",
+"g": [
+{
+"r": "elek_beruehrung"
+},
+{
+"r": "erstickung",
+"n": "Löschgas"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Löschanlage beachten"
+]
+},
+{
+"id": "archivregal",
+"k": "Büro",
+"n": "Rollregalanlage / Archiv",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "heben"
+}
+],
+"u": [
+"Feststellen vor Betreten"
+]
+},
+{
+"id": "buerostuhl",
+"k": "Büro",
+"n": "Bürodrehstuhl",
+"g": [
+{
+"r": "bildschirm"
+}
+],
+"u": [
+"Richtig einstellen"
+]
+},
+{
+"id": "pflegebett",
+"k": "Pflege und Gesundheit",
+"n": "Pflegebett",
+"g": [
+{
+"r": "patiententransfer"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Arbeitshöhe einstellen"
+],
+"pr": "Prüfung nach Medizinproduktebetreiberverordnung"
+},
+{
+"id": "rollstuhl",
+"k": "Pflege und Gesundheit",
+"n": "Rollstuhl",
+"g": [
+{
+"r": "pb_ziehen"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Bremsen"
+]
+},
+{
+"id": "gleitbrett",
+"k": "Pflege und Gesundheit",
+"n": "Gleitbrett / Rutschmatte",
+"g": [
+{
+"r": "patiententransfer"
+}
+],
+"u": [
+"Hilfsmittel immer nutzen"
+]
+},
+{
+"id": "injektion",
+"k": "Pflege und Gesundheit",
+"n": "Spritzen und Kanülen",
+"g": [
+{
+"r": "bio_blut"
+},
+{
+"r": "mech_stich"
+}
+],
+"u": [
+"Kein Recapping"
+]
+},
+{
+"id": "sterilisator",
+"k": "Pflege und Gesundheit",
+"n": "Autoklav / Sterilisator",
+"g": [
+{
+"r": "th_dampf"
+},
+{
+"r": "druck"
+},
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Nach Zyklusende abkühlen"
+],
+"pr": "Wiederkehrende Prüfung laut Druckgeräteverordnung"
+},
+{
+"id": "roentgen",
+"k": "Pflege und Gesundheit",
+"n": "Röntgengerät",
+"g": [
+{
+"r": "strahl_ionis"
+}
+],
+"u": [
+"Strahlenschutzbereich beachten",
+"Dosimeter"
+],
+"pr": "Prüfung laut Strahlenschutzgesetz"
+},
+{
+"id": "dentalbohr",
+"k": "Pflege und Gesundheit",
+"n": "Dentaleinheit",
+"g": [
+{
+"r": "bio_aerosol"
+},
+{
+"r": "bio_blut"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Absaugung",
+"Mund-Nasen-Schutz"
+]
+},
+{
+"id": "laborabzug",
+"k": "Labor",
+"n": "Laborabzug",
+"g": [
+{
+"r": "chem_einatmen"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Frontschieber geschlossen"
+],
+"pr": "Jährliche Prüfung (ÖNORM EN 14175)"
+},
+{
+"id": "zentrifuge",
+"k": "Labor",
+"n": "Zentrifuge",
+"g": [
+{
+"r": "mech_bersten"
+},
+{
+"r": "bio_aerosol"
+}
+],
+"u": [
+"Ausgleich der Rotorlast"
+]
+},
+{
+"id": "sicherheitswerkbank",
+"k": "Labor",
+"n": "Mikrobiologische Sicherheitswerkbank",
+"g": [
+{
+"r": "bio_aerosol"
+},
+{
+"r": "strahl_uv"
+}
+],
+"u": [
+"Luftstrom nicht stören"
+],
+"pr": "Jährliche Prüfung (ÖNORM EN 12469)"
+},
+{
+"id": "kuehlschrank_labor",
+"k": "Labor",
+"n": "Labor-Kühlschrank (ex-geschützt)",
+"g": [
+{
+"r": "ex_atmos"
+},
+{
+"r": "therm_kalt"
+}
+],
+"u": [
+"Nur ex-geschützte Geräte für Lösemittel"
+]
+},
+{
+"id": "gaschromatograph",
+"k": "Labor",
+"n": "Laborgeräte mit Gasen (GC, Brenner)",
+"g": [
+{
+"r": "druck"
+},
+{
+"r": "ex_atmos"
+},
+{
+"r": "erstickung"
+}
+],
+"u": [
+"Flaschen sichern"
+]
+},
+{
+"id": "fluessigstickstoff",
+"k": "Labor",
+"n": "Dewargefäß / Flüssigstickstoff",
+"g": [
+{
+"r": "th_tiefkalt"
+},
+{
+"r": "erstickung"
+}
+],
+"u": [
+"Sauerstoffwarner"
+]
+},
+{
+"id": "waschmaschine_gew",
+"k": "Reinigung",
+"n": "Industriewaschmaschine / Mangel",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "th_dampf"
+}
+],
+"u": [
+"Einzugsschutz der Mangel"
+]
+},
+{
+"id": "friseurstuhl",
+"k": "Friseur und Kosmetik",
+"n": "Friseurarbeitsplatz",
+"g": [
+{
+"r": "haut_feucht"
+},
+{
+"r": "allergene"
+},
+{
+"r": "stehen"
+}
+],
+"u": [
+"Handschuhe beim Färben"
+]
+},
+{
+"id": "nagelstudio",
+"k": "Friseur und Kosmetik",
+"n": "Nagelstudio-Arbeitsplatz (UV, Acryl)",
+"g": [
+{
+"r": "chem_einatmen"
+},
+{
+"r": "strahl_uv"
+},
+{
+"r": "allergene"
+}
+],
+"u": [
+"Absaugung"
+]
+},
+{
+"id": "solarium",
+"k": "Friseur und Kosmetik",
+"n": "Solarium",
+"g": [
+{
+"r": "strahl_uv"
+}
+],
+"u": [
+"Schutzbrille"
+]
+},
+{
+"id": "waschbecken_fris",
+"k": "Friseur und Kosmetik",
+"n": "Haarwaschbecken",
+"g": [
+{
+"r": "zwangshaltung"
+},
+{
+"r": "haut_feucht"
+}
+],
+"u": [
+"Arbeitshöhe"
+]
+},
+{
+"id": "reifenwucht",
+"k": "Kfz-Werkstatt",
+"n": "Reifenwuchtmaschine",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_wegschl"
+}
+],
+"u": [
+"Schutzhaube"
+]
+},
+{
+"id": "klimaservice",
+"k": "Kfz-Werkstatt",
+"n": "Klimaservicegerät",
+"g": [
+{
+"r": "th_tiefkalt"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Schutzbrille und Handschuhe"
+]
+},
+{
+"id": "batterielader",
+"k": "Kfz-Werkstatt",
+"n": "Batterieladegerät (Starterbatterie)",
+"g": [
+{
+"r": "ex_atmos"
+},
+{
+"r": "chem_haut",
+"n": "Batteriesäure"
+}
+],
+"u": [
+"Lüftung, keine Funken"
+]
+},
+{
+"id": "abgasabsaugung",
+"k": "Kfz-Werkstatt",
+"n": "Abgasabsaugung",
+"g": [
+{
+"r": "dieselabgas"
+}
+],
+"u": [
+"Immer anschließen"
+]
+},
+{
+"id": "teilewascher",
+"k": "Kfz-Werkstatt",
+"n": "Teilewaschgerät",
+"g": [
+{
+"r": "chem_haut"
+},
+{
+"r": "chem_einatmen"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Deckel schließen"
+]
+},
+{
+"id": "getriebeheber",
+"k": "Kfz-Werkstatt",
+"n": "Getriebeheber",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_umstuerz"
+}
+],
+"u": [
+"Last sichern"
+]
+},
+{
+"id": "wagenheber",
+"k": "Kfz-Werkstatt",
+"n": "Rangierwagenheber und Unterstellböcke",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Nie unter nur gehobenem Fahrzeug"
+]
+},
+{
+"id": "bremsenpruef",
+"k": "Kfz-Werkstatt",
+"n": "Bremsenprüfstand",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_anfahren"
+}
+],
+"u": [
+"Gefahrenbereich frei"
+]
+},
+{
+"id": "lackieranlage_kfz",
+"k": "Kfz-Werkstatt",
+"n": "Lackierkabine Kfz",
+"g": [
+{
+"r": "chem_aerosol"
+},
+{
+"r": "ex_atmos"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Atemschutz"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "richtbank",
+"k": "Kfz-Werkstatt",
+"n": "Richtbank",
+"g": [
+{
+"r": "mech_spannung"
+},
+{
+"r": "mech_bersten"
+}
+],
+"u": [
+"Ketten sichern"
+]
+},
+{
+"id": "hvwerkzeug",
+"k": "Kfz-Werkstatt",
+"n": "Hochvolt-Werkzeug und -Arbeitsplatz",
+"g": [
+{
+"r": "hv_fahrzeug"
+},
+{
+"r": "elek_lichtbogen"
+}
+],
+"u": [
+"Nur mit HV-Qualifikation"
+]
+},
+{
+"id": "druckluftnetz",
+"k": "Werkstatt",
+"n": "Druckluftnetz und Schläuche",
+"g": [
+{
+"r": "druckluft"
+},
+{
+"r": "mech_bersten"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Schlauchkupplungen sichern"
+]
+},
+{
+"id": "werkbank",
+"k": "Werkstatt",
+"n": "Werkbank mit Schraubstock",
+"g": [
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Werkstück fest einspannen"
+]
+},
+{
+"id": "handwerkzeug",
+"k": "Werkstatt",
+"n": "Handwerkzeuge (Hammer, Schraubendreher, Zangen)",
+"g": [
+{
+"r": "mech_stich"
+},
+{
+"r": "mech_aufprall"
+}
+],
+"u": [
+"Nur einwandfreie Werkzeuge"
+]
+},
+{
+"id": "gasflaschen",
+"k": "Werkstatt",
+"n": "Gasflaschen und Flaschenlager",
+"g": [
+{
+"r": "druck"
+},
+{
+"r": "brand"
+},
+{
+"r": "ex_atmos"
+}
+],
+"u": [
+"Gegen Umfallen sichern",
+"Ventilschutzkappe"
+]
+},
+{
+"id": "gefahrstoffschrank",
+"k": "Werkstatt",
+"n": "Gefahrstoffschrank",
+"g": [
+{
+"r": "brand"
+},
+{
+"r": "ex_atmos"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Lüftung angeschlossen"
+],
+"pr": "Jährliche Prüfung laut Herstellerangabe"
+},
+{
+"id": "loetbad",
+"k": "Werkstatt",
+"n": "Lötbad / Wellenlöten",
+"g": [
+{
+"r": "therm_heiss"
+},
+{
+"r": "chem_blei"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Absaugung"
+]
+},
+{
+"id": "3ddrucker",
+"k": "Werkstatt",
+"n": "3D-Drucker",
+"g": [
+{
+"r": "chem_nanopart"
+},
+{
+"r": "therm_heiss"
+}
+],
+"u": [
+"Lüftung, Gehäuse"
+]
+},
+{
+"id": "lasergravur",
+"k": "Werkstatt",
+"n": "Lasergravurgerät",
+"g": [
+{
+"r": "strahl_laser"
+},
+{
+"r": "brand"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Gehäuse geschlossen, Absaugung"
+]
+},
+{
+"id": "ultraschallbad",
+"k": "Werkstatt",
+"n": "Ultraschallreinigungsbad",
+"g": [
+{
+"r": "ultraschall"
+},
+{
+"r": "chem_haut"
+}
+],
+"u": [
+"Deckel"
+]
+},
+{
+"id": "akkuladeschrank",
+"k": "Werkstatt",
+"n": "Akku-Ladeschrank",
+"g": [
+{
+"r": "brand_akku"
+}
+],
+"u": [
+"Nur intakte Akkus laden"
+]
+},
+{
+"id": "industrieroboter",
+"k": "Produktion",
+"n": "Industrieroboter / Roboterzelle",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_anlauf"
+}
+],
+"u": [
+"Schutzzaun, Lichtvorhänge nicht umgehen"
+]
+},
+{
+"id": "spritzguss",
+"k": "Produktion",
+"n": "Spritzgießmaschine",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Schutztür, Werkzeugwechsel sichern"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "extruder",
+"k": "Produktion",
+"n": "Extruder",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "chem_einatmen"
+}
+],
+"u": [
+"Heiße Schmelze"
+]
+},
+{
+"id": "verpackungsmaschine",
+"k": "Produktion",
+"n": "Verpackungsmaschine",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_anlauf"
+}
+],
+"u": [
+"Störung nur im Stillstand"
+]
+},
+{
+"id": "etikettierer",
+"k": "Produktion",
+"n": "Etikettiermaschine",
+"g": [
+{
+"r": "mech_erfasst"
+}
+],
+"u": [
+"Schutzhauben"
+]
+},
+{
+"id": "abfuellanlage",
+"k": "Produktion",
+"n": "Abfüllanlage",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "mech_bersten",
+"n": "Glasbruch"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Splitterschutz"
+]
+},
+{
+"id": "mischer",
+"k": "Produktion",
+"n": "Mischer / Rührwerkskessel",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "chem_einatmen"
+},
+{
+"r": "enge_raeume"
+}
+],
+"u": [
+"Freischalten vor Reinigung"
+]
+},
+{
+"id": "muehle",
+"k": "Produktion",
+"n": "Mühle / Zerkleinerer",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "brand_staub"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Nachlauf abwarten"
+]
+},
+{
+"id": "schredder",
+"k": "Produktion",
+"n": "Schredder / Shredder",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "laerm"
+},
+{
+"r": "staub"
+}
+],
+"u": [
+"Nicht nachstopfen"
+]
+},
+{
+"id": "kaltwasser",
+"k": "Produktion",
+"n": "Kältemaschine (Ammoniak)",
+"g": [
+{
+"r": "chem_einatmen"
+},
+{
+"r": "th_tiefkalt"
+},
+{
+"r": "druck"
+}
+],
+"u": [
+"Gaswarnanlage"
+]
+},
+{
+"id": "dampfkessel",
+"k": "Produktion",
+"n": "Dampfkessel",
+"g": [
+{
+"r": "druck"
+},
+{
+"r": "th_dampf"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"Kesselwärter:in"
+],
+"pr": "Wiederkehrende Prüfung laut Kesselgesetz bzw. DGVO"
+},
+{
+"id": "trafostation",
+"k": "Produktion",
+"n": "Trafostation / Mittelspannungsanlage",
+"g": [
+{
+"r": "elek_lichtbogen"
+},
+{
+"r": "elek_schlag"
+}
+],
+"u": [
+"Nur Elektrofachkräfte"
+]
+},
+{
+"id": "photovoltaik",
+"k": "Gebäude und Einrichtungen",
+"n": "Photovoltaikanlage",
+"g": [
+{
+"r": "elek_lichtbogen"
+},
+{
+"r": "st_dach"
+},
+{
+"r": "brand"
+}
+],
+"u": [
+"DC-Seite nicht trennbar unter Licht"
+]
+},
+{
+"id": "heizanlage",
+"k": "Gebäude und Einrichtungen",
+"n": "Heizraum / Gasheizung",
+"g": [
+{
+"r": "brand"
+},
+{
+"r": "erstickung"
+}
+],
+"u": [
+"Zuluft nicht verstellen"
+]
+},
+{
+"id": "rolltor",
+"k": "Gebäude und Einrichtungen",
+"n": "Rolltor / Sektionaltor (kraftbetätigt)",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "mech_herabfall"
+}
+],
+"u": [
+"Sicherheitsleiste prüfen"
+],
+"pr": "Jährliche Prüfung kraftbetätigter Tore"
+},
+{
+"id": "drehtuer",
+"k": "Gebäude und Einrichtungen",
+"n": "Automatische Türen",
+"g": [
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Sensorik prüfen"
+]
+},
+{
+"id": "notstrom",
+"k": "Gebäude und Einrichtungen",
+"n": "Notstromaggregat",
+"g": [
+{
+"r": "dieselabgas"
+},
+{
+"r": "laerm"
+},
+{
+"r": "elek_schlag"
+}
+],
+"u": [
+"Probeläufe"
+]
+},
+{
+"id": "sprinkler",
+"k": "Gebäude und Einrichtungen",
+"n": "Brandmelde- und Löschanlage",
+"g": [
+{
+"r": "erstickung",
+"n": "Löschgas"
+}
+],
+"u": [
+"Löschbereich räumen bei Alarm"
+],
+"pr": "Prüfung laut TRVB"
+},
+{
+"id": "feuerloescher",
+"k": "Gebäude und Einrichtungen",
+"n": "Feuerlöscher",
+"g": [
+{
+"r": "brand"
+}
+],
+"u": [
+"Standorte kennen"
+],
+"pr": "Überprüfung alle 2 Jahre (ÖNORM F 1053)"
+},
+{
+"id": "erstehilfe_kasten",
+"k": "Gebäude und Einrichtungen",
+"n": "Erste-Hilfe-Kasten und Augenspülstation",
+"g": [
+{
+"r": "erste_hilfe"
+}
+],
+"u": [
+"Inhalt kontrollieren"
+]
+},
+{
+"id": "aed",
+"k": "Gebäude und Einrichtungen",
+"n": "Defibrillator (AED)",
+"g": [
+{
+"r": "erste_hilfe"
+}
+],
+"u": [
+"Standort bekannt machen"
+]
+},
+{
+"id": "notdusche",
+"k": "Gebäude und Einrichtungen",
+"n": "Notdusche / Augendusche",
+"g": [
+{
+"r": "erste_hilfe"
+},
+{
+"r": "chem_haut"
+}
+],
+"u": [
+"Monatlich spülen"
+]
+},
+{
+"id": "mullpresse",
+"k": "Gebäude und Einrichtungen",
+"n": "Müllpresse / Abfallcontainer",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "bio_abfall"
+}
+],
+"u": [
+"Nur befugte Personen"
+]
+},
+{
+"id": "kuehltheke",
+"k": "Handel",
+"n": "Kühltheke / Kühlregal",
+"g": [
+{
+"r": "klima_zug"
+},
+{
+"r": "therm_kalt"
+}
+],
+"u": [
+"Kälteschutzkleidung"
+]
+},
+{
+"id": "kasse",
+"k": "Handel",
+"n": "Kassenarbeitsplatz",
+"g": [
+{
+"r": "repetitiv"
+},
+{
+"r": "gewalt"
+},
+{
+"r": "pb_sitzen"
+}
+],
+"u": [
+"Notfallknopf"
+]
+},
+{
+"id": "preisauszeichner",
+"k": "Handel",
+"n": "Etikettier- und Scannergerät",
+"g": [
+{
+"r": "repetitiv"
+}
+],
+"u": [
+"Wechsel der Hand"
+]
+},
+{
+"id": "verkaufsleiter",
+"k": "Handel",
+"n": "Regalleiter / Tritt im Verkauf",
+"g": [
+{
+"r": "sturz_hoehe"
+}
+],
+"u": [
+"Tritt statt Kiste"
+]
+},
+{
+"id": "ballenpresse_handel",
+"k": "Handel",
+"n": "Kartonpresse",
+"g": [
+{
+"r": "mech_quetsch"
+}
+],
+"u": [
+"Klappe geschlossen"
+]
+},
+{
+"id": "einkaufswagen",
+"k": "Handel",
+"n": "Einkaufswagen-Schlange",
+"g": [
+{
+"r": "pb_ziehen"
+}
+],
+"u": [
+"Schieben mit Hilfsgerät"
+]
+},
+{
+"id": "glasschaber",
+"k": "Handel",
+"n": "Glas- und Ceranschaber",
+"g": [
+{
+"r": "mech_schneid"
+}
+],
+"u": [
+"Klinge einziehen"
+]
+},
+{
+"id": "buehnentechnik",
+"k": "Veranstaltung",
+"n": "Bühnentechnik / Traversen",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "sturz_hoehe"
+},
+{
+"r": "elek_beruehrung"
+}
+],
+"u": [
+"Lastaufnahme prüfen"
+],
+"pr": "Prüfung laut Veranstaltungsrecht und AM-VO"
+},
+{
+"id": "nebelmaschine",
+"k": "Veranstaltung",
+"n": "Nebelmaschine",
+"g": [
+{
+"r": "chem_einatmen"
+},
+{
+"r": "sturz_ebene"
+}
+],
+"u": [
+"Rutschgefahr durch Niederschlag"
+]
+},
+{
+"id": "pyrotechnik",
+"k": "Veranstaltung",
+"n": "Pyrotechnik",
+"g": [
+{
+"r": "brand"
+},
+{
+"r": "laerm_impuls"
+}
+],
+"u": [
+"Nur mit Bewilligung"
+]
+},
+{
+"id": "scheinwerfer",
+"k": "Veranstaltung",
+"n": "Scheinwerfer und Laser-Showtechnik",
+"g": [
+{
+"r": "strahl_laser"
+},
+{
+"r": "therm_heiss"
+},
+{
+"r": "mech_herabfall"
+}
+],
+"u": [
+"Sicherungsseile"
+]
+},
+{
+"id": "tanzflaeche",
+"k": "Veranstaltung",
+"n": "Lautsprecheranlage",
+"g": [
+{
+"r": "laerm"
+}
+],
+"u": [
+"Pegel begrenzen"
+]
+},
+{
+"id": "muellfahrzeug",
+"k": "Entsorgung",
+"n": "Müllsammelfahrzeug",
+"g": [
+{
+"r": "mech_quetsch"
+},
+{
+"r": "tr_rangieren"
+},
+{
+"r": "bio_abfall"
+}
+],
+"u": [
+"Nicht auf Trittbrett bei Rückwärtsfahrt"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "containerwechsel",
+"k": "Entsorgung",
+"n": "Abrollkipper / Absetzkipper",
+"g": [
+{
+"r": "mech_herabfall"
+},
+{
+"r": "tr_rangieren"
+}
+],
+"u": [
+"Gefahrenbereich frei"
+],
+"pr": "Wiederkehrende Prüfung nach AM-VO (Fristen laut § 8 bzw. Herstellerangabe)"
+},
+{
+"id": "sortierband",
+"k": "Entsorgung",
+"n": "Sortieranlage / Sortierband",
+"g": [
+{
+"r": "mech_erfasst"
+},
+{
+"r": "bio_abfall"
+},
+{
+"r": "staub"
+},
+{
+"r": "laerm"
+}
+],
+"u": [
+"Handschuhe"
+]
+},
+{
+"id": "schachtzugang",
+"k": "Entsorgung",
+"n": "Schacht- und Kanalzugang",
+"g": [
+{
+"r": "enge_raeume"
+},
+{
+"r": "erstickung"
+},
+{
+"r": "petro_h2s"
+},
+{
+"r": "bio_abfall"
+}
+],
+"u": [
+"Freimessen, Sicherungsposten"
+]
+},
+{
+"id": "gaswarn_mobil",
+"k": "Messtechnik",
+"n": "Mehrgaswarngerät (mobil)",
+"g": [
+{
+"r": "erstickung"
+},
+{
+"r": "petro_h2s"
+}
+],
+"u": [
+"Funktionstest vor Gebrauch"
+],
+"pr": "Bump-Test vor Gebrauch, Kalibrierung laut Hersteller"
+},
+{
+"id": "schallpegel",
+"k": "Messtechnik",
+"n": "Schallpegelmesser",
+"g": [
+{
+"r": "laerm"
+}
+],
+"u": [
+"Kalibrieren"
+]
+},
+{
+"id": "waermebild",
+"k": "Messtechnik",
+"n": "Wärmebildkamera",
+"g": [
+{
+"r": "elek_schlag"
+}
+],
+"u": [
+"Abstand zu spannungsführenden Teilen"
+]
+},
+{
+"id": "drohne",
+"k": "Messtechnik",
+"n": "Drohne (Inspektion)",
+"g": [
+{
+"r": "mech_schneid",
+"n": "Rotoren"
+},
+{
+"r": "mech_herabfall"
+}
+],
+"u": [
+"Drohnenführerschein"
+]
+}
+]

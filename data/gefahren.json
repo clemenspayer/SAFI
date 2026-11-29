@@ -1,1 +1,3477 @@
-[{"id": "mech_quetsch", "k": "Mechanische Gefährdungen", "n": "Quetschen und Scheren durch bewegte Maschinenteile", "f": "Quetschungen, Knochenbrüche, Amputationen", "s": 4, "w": 3, "r": "ASchG §§ 33–35, AM-VO", "m": {"S": ["Gefahrstellen konstruktiv vermeiden bzw. Arbeitsverfahren ohne Eingriff in den Gefahrenbereich wählen"], "T": ["Trennende Schutzeinrichtungen (fest oder verriegelt) an allen Quetsch- und Scherstellen", "Not-Halt-Befehlsgeräte gut erreichbar anbringen", "Sicherheitsabstände nach EN ISO 13857 einhalten"], "O": ["Verbot, Schutzeinrichtungen zu entfernen oder zu überbrücken", "Instandhaltung und Störungsbeseitigung nur im Stillstand mit Sicherung gegen Wiedereinschalten (Lockout/Tagout)", "Schutzeinrichtungen regelmäßig auf Wirksamkeit prüfen und dokumentieren"], "P": ["Eng anliegende Arbeitskleidung, keinen Schmuck tragen, lange Haare zusammenbinden"]}, "u": ["Lage der Gefahrstellen und Schutzeinrichtungen", "Not-Halt: Position und Funktion", "Störungsbeseitigung nur im gesicherten Stillstand"]}, {"id": "mech_schneid", "k": "Mechanische Gefährdungen", "n": "Schneiden und Stechen an Werkzeugen, Kanten, Klingen", "f": "Schnitt- und Stichverletzungen", "s": 3, "w": 3, "r": "ASchG § 33", "m": {"S": ["Werkzeuge mit verdeckter oder selbsteinziehender Klinge verwenden"], "T": ["Schneidwerkzeuge mit Klingenschutz, scharfe Kanten entgraten oder abdecken", "Sichere Ablage für Messer und Klingen vorsehen"], "O": ["Nur scharfe, unbeschädigte Werkzeuge verwenden; stumpfe Klingen tauschen", "Schnittrichtung immer vom Körper weg"], "P": ["Schnittschutzhandschuhe (EN 388, Schnittschutzstufe nach Tätigkeit)"]}, "u": ["Sichere Handhabung und Ablage von Schneidwerkzeugen", "Verhalten bei Schnittverletzungen, Erste Hilfe"]}, {"id": "mech_erfasst", "k": "Mechanische Gefährdungen", "n": "Erfasst- und Aufgewickeltwerden durch rotierende Teile", "f": "Schwere Verletzungen an Händen, Armen, Kopfhaut", "s": 4, "w": 2, "r": "ASchG § 35, AM-VO", "m": {"S": [], "T": ["Rotierende Teile verkleiden, Futterschutz bzw. Bohrfutterschutz verwenden", "Spannmittel statt Halten mit der Hand (Schraubstock, Spannpratzen)"], "O": ["Handschuhverbot an rotierenden Werkzeugen festlegen und kennzeichnen", "Spannschlüssel nach Gebrauch sofort abziehen"], "P": ["Eng anliegende Kleidung, Haarnetz bzw. Mütze bei langen Haaren, kein Schmuck"]}, "u": ["Keine Handschuhe an rotierenden Werkzeugen", "Werkstücke immer einspannen"]}, {"id": "mech_wegschl", "k": "Mechanische Gefährdungen", "n": "Wegfliegende Teile, Splitter und Späne", "f": "Augenverletzungen, Prellungen, Schnittverletzungen", "s": 3, "w": 3, "r": "ASchG § 33, PSA-V", "m": {"S": [], "T": ["Schutzhauben und Spanschutz verwenden, Schutzhauben richtig einstellen", "Abschirmungen zu benachbarten Arbeitsplätzen"], "O": ["Nur zugelassene Werkzeuge und Scheiben für die angegebene Drehzahl verwenden", "Probelauf nach Werkzeugwechsel"], "P": ["Schutzbrille mit Seitenschutz (EN 166), bei Bedarf Gesichtsschutzschirm"]}, "u": ["Schutzbrille ist verpflichtend", "Schutzhaube nicht entfernen"]}, {"id": "mech_herabfall", "k": "Mechanische Gefährdungen", "n": "Herabfallende Gegenstände und Lasten", "f": "Kopf- und Fußverletzungen", "s": 4, "w": 2, "r": "ASchG § 33, AStV", "m": {"S": [], "T": ["Lasten und Material gegen Herabfallen sichern (Bordbretter, Netze, Durchrutschsicherungen)", "Gefahrenbereiche absperren"], "O": ["Kein Aufenthalt unter schwebenden Lasten", "Schwere Gegenstände unten lagern"], "P": ["Schutzhelm (EN 397)", "Sicherheitsschuhe S3 (EN ISO 20345)"]}, "u": ["Gefahrenbereiche und Absperrungen", "Helm- und Sicherheitsschuhpflicht"]}, {"id": "mech_umstuerz", "k": "Mechanische Gefährdungen", "n": "Umstürzende oder kippende Teile, Regale, Stapel", "f": "Quetschungen, Knochenbrüche", "s": 4, "w": 2, "r": "AStV, AM-VO", "m": {"S": [], "T": ["Regale und Schränke standsicher befestigen, Anfahrschutz anbringen", "Belastungsangaben (Fach- und Feldlast) gut sichtbar anbringen"], "O": ["Stapelhöhen festlegen, Stapel standsicher bilden", "Regale regelmäßig durch befähigte Person prüfen"], "P": ["Sicherheitsschuhe"]}, "u": ["Zulässige Belastungen beachten", "Beschädigungen sofort melden"]}, {"id": "mech_anfahren", "k": "Mechanische Gefährdungen", "n": "Angefahren werden durch Fahrzeuge und Flurförderzeuge", "f": "Schwere bis tödliche Verletzungen", "s": 5, "w": 2, "r": "AStV, AM-VO", "m": {"S": ["Fußgänger- und Fahrverkehr räumlich trennen"], "T": ["Verkehrswege kennzeichnen, Fußgängerwege mit Geländer abtrennen", "Spiegel an unübersichtlichen Stellen, Warnleuchten (Blue-Spot) an Staplern"], "O": ["Geschwindigkeitsbegrenzung festlegen", "Verkehrsregeln im Betrieb festlegen und unterweisen"], "P": ["Warnkleidung (EN ISO 20471) in Verkehrsbereichen"]}, "u": ["Innerbetriebliche Verkehrsregeln", "Fußgängerwege benutzen, Blickkontakt mit Fahrern"]}, {"id": "mech_pendeln", "k": "Mechanische Gefährdungen", "n": "Pendelnde, schwebende oder abstürzende Lasten beim Heben", "f": "Schwere bis tödliche Verletzungen", "s": 5, "w": 2, "r": "AM-VO, FK-V", "m": {"S": [], "T": ["Geprüfte und gekennzeichnete Lastaufnahme- und Anschlagmittel verwenden", "Endschalter und Überlastsicherung funktionsfähig halten"], "O": ["Lasten nur durch unterwiesene, befugte Personen anschlagen", "Anschlagmittel vor jeder Verwendung auf Beschädigung prüfen", "Kein Aufenthalt unter der Last, Lasten nicht über Personen führen"], "P": ["Schutzhelm, Sicherheitsschuhe, Arbeitshandschuhe"]}, "u": ["Richtiges Anschlagen, Neigungswinkel und Tragfähigkeit", "Ablegereife von Anschlagmitteln erkennen"]}, {"id": "sturz_ebene", "k": "Sturz und Absturz", "n": "Stolpern, Rutschen, Stürzen auf gleicher Ebene", "f": "Prellungen, Verstauchungen, Knochenbrüche", "s": 3, "w": 3, "r": "AStV", "m": {"S": [], "T": ["Rutschhemmende Bodenbeläge, Stolperstellen beseitigen bzw. kennzeichnen", "Ausreichende Beleuchtung der Verkehrswege", "Kabel in Kabelbrücken oder Kanälen führen"], "O": ["Ordnung und Sauberkeit, Verschmutzungen sofort beseitigen", "Verkehrswege freihalten"], "P": ["Geschlossene Schuhe mit rutschhemmender Sohle"]}, "u": ["Verkehrswege freihalten", "Verschüttete Flüssigkeiten sofort aufwischen"]}, {"id": "sturz_hoehe", "k": "Sturz und Absturz", "n": "Absturz von hochgelegenen Arbeitsplätzen, Leitern, Gerüsten, Dächern", "f": "Schwere bis tödliche Verletzungen", "s": 5, "w": 2, "r": "AStV, BauV, AM-VO", "m": {"S": ["Arbeiten vom Boden aus durchführen (Teleskopwerkzeuge) oder Bauteile am Boden vormontieren"], "T": ["Kollektive Absturzsicherung (Geländer, Brüstungen, Netze) vor individueller Sicherung", "Geeignete Aufstiegshilfen (Podestleiter, Gerüst, Hubarbeitsbühne) statt Leiter"], "O": ["Arbeiten mit Absturzgefahr planen, Rettungskonzept festlegen", "Alleinarbeit vermeiden"], "P": ["Persönliche Schutzausrüstung gegen Absturz (Auffanggurt EN 361, Verbindungsmittel) mit geprüftem Anschlagpunkt", "Unterweisung mit praktischer Übung bei PSA gegen Absturz"]}, "u": ["Absturzsicherungen und Anschlagpunkte", "Rettung aus der Höhe", "Prüfung der PSA vor Benutzung"]}, {"id": "elek_schlag", "k": "Elektrische Gefährdungen", "n": "Elektrischer Schlag durch Körperdurchströmung", "f": "Herzkammerflimmern, Verbrennungen, Tod", "s": 5, "w": 2, "r": "ESV 2012, ASchG § 33", "m": {"S": ["Akku- oder Schutzkleinspannungsgeräte verwenden"], "T": ["Fehlerstromschutzschalter (FI, 30 mA) für Steckdosenstromkreise", "Geräte mit Schutzisolierung, Kabel mechanisch schützen"], "O": ["Regelmäßige Prüfung ortsveränderlicher Geräte und Anlagen, Prüfintervalle festlegen", "Arbeiten an elektrischen Anlagen nur durch Elektrofachkräfte", "Sichtprüfung vor jeder Benutzung, beschädigte Geräte sofort aussortieren"], "P": []}, "u": ["Sichtprüfung von Kabeln und Steckern", "Keine Reparaturen durch Laien", "Verhalten bei Stromunfällen, Notruf"]}, {"id": "elek_lichtbogen", "k": "Elektrische Gefährdungen", "n": "Störlichtbogen bei Arbeiten an elektrischen Anlagen", "f": "Schwere Verbrennungen, Augenschäden", "s": 5, "w": 1, "r": "ESV 2012", "m": {"S": ["Arbeiten nur im spannungsfreien Zustand (5 Sicherheitsregeln)"], "T": ["Berührungsschutz und Abdeckungen an aktiven Teilen"], "O": ["Arbeiten unter Spannung nur in begründeten Ausnahmefällen mit Arbeitsanweisung", "Nur Elektrofachkräfte mit entsprechender Qualifikation"], "P": ["Störlichtbogenschutzkleidung, Gesichtsschutz, isolierende Handschuhe"]}, "u": ["Die 5 Sicherheitsregeln", "Freigabeverfahren"]}, {"id": "brand", "k": "Brand und Explosion", "n": "Brandgefahr", "f": "Verbrennungen, Rauchgasvergiftung, Sachschäden", "s": 4, "w": 2, "r": "ASchG § 25, AStV", "m": {"S": ["Brennbare Materialien durch nicht brennbare ersetzen bzw. Mengen reduzieren"], "T": ["Geeignete Feuerlöscher in ausreichender Zahl, gekennzeichnet und geprüft", "Brandmelde- bzw. Alarmeinrichtungen"], "O": ["Brandschutzbeauftragte bzw. Brandschutzwarte bestellen", "Brandschutzordnung, Rauchverbot, Heißarbeiten nur mit Freigabe", "Personen für Brandbekämpfung benennen und unterweisen (ASchG § 25)"], "P": []}, "u": ["Standorte und Bedienung der Feuerlöscher", "Alarmierung und Verhalten im Brandfall", "Sammelplatz"]}, {"id": "ex_atmos", "k": "Brand und Explosion", "n": "Explosionsfähige Atmosphäre durch Gase, Dämpfe oder Stäube", "f": "Schwere bis tödliche Verletzungen, Gebäudeschäden", "s": 5, "w": 2, "r": "VEXAT", "m": {"S": ["Nicht oder schwer entzündbare Stoffe verwenden"], "T": ["Technische Lüftung bzw. Absaugung zur Vermeidung explosionsfähiger Atmosphäre", "Explosionsgeschützte Geräte in Ex-Zonen", "Erdung und Potentialausgleich gegen elektrostatische Aufladung"], "O": ["Explosionsschutzdokument nach VEXAT erstellen, Zonen festlegen und kennzeichnen", "Arbeitsfreigabe für Arbeiten mit Zündquellen in Ex-Bereichen"], "P": ["Antistatische Schuhe und Kleidung in Ex-Bereichen"]}, "u": ["Ex-Zonen und deren Kennzeichnung", "Zündquellen vermeiden, Handyverbot in Ex-Zonen"]}, {"id": "druck", "k": "Brand und Explosion", "n": "Gase und Behälter unter Druck", "f": "Verletzungen durch Bersten, wegfliegende Teile, Gasaustritt", "s": 4, "w": 2, "r": "AM-VO", "m": {"S": [], "T": ["Gasflaschen gegen Umfallen sichern, Schutzkappe bei Transport", "Druckminderer und Schläuche in einwandfreiem Zustand"], "O": ["Gasflaschen kühl, belüftet und vor Sonneneinstrahlung geschützt lagern", "Flaschenwechsel nur durch unterwiesene Personen"], "P": ["Schutzbrille und Handschuhe beim Flaschenwechsel"]}, "u": ["Sicherer Umgang mit Druckgasflaschen", "Dichtheitsprüfung mit Lecksuchspray"]}, {"id": "therm_heiss", "k": "Thermische Gefährdungen", "n": "Heiße Oberflächen, Flüssigkeiten und Dämpfe", "f": "Verbrennungen, Verbrühungen", "s": 3, "w": 3, "r": "ASchG § 33", "m": {"S": [], "T": ["Heiße Oberflächen isolieren oder abschirmen", "Geräte mit Temperaturbegrenzung verwenden"], "O": ["Heiße Bereiche kennzeichnen, Abkühlzeiten einhalten"], "P": ["Hitzeschutzhandschuhe (EN 407), bei Spritzgefahr Gesichtsschutz"]}, "u": ["Kennzeichnung heißer Bereiche", "Erste Hilfe bei Verbrennungen (Kühlen mit Wasser)"]}, {"id": "therm_kalt", "k": "Thermische Gefährdungen", "n": "Kalte Oberflächen und tiefkalte Medien", "f": "Kälteverbrennungen, Erfrierungen", "s": 3, "w": 2, "r": "ASchG § 33", "m": {"S": [], "T": ["Isolierte Griffe und Abschirmungen"], "O": ["Umgang nur durch unterwiesene Personen"], "P": ["Kälteschutzhandschuhe (EN 511), Gesichtsschutz bei tiefkalten Flüssigkeiten"]}, "u": ["Gefahren tiefkalter Medien", "Erste Hilfe bei Kälteverletzungen"]}, {"id": "haut_feucht", "k": "Gefahrstoffe und Stäube", "n": "Hautbelastung durch Feuchtarbeit und Reinigungsmittel", "f": "Hautreizungen, Kontaktekzeme, Berufsdermatosen", "s": 3, "w": 3, "r": "ASchG § 41 ff., GKV", "m": {"S": ["Hautschonendere Produkte und Verfahren wählen"], "T": ["Dosiersysteme statt manuellem Umfüllen"], "O": ["Hautschutzplan erstellen und aushängen (Schutz, Reinigung, Pflege)", "Feuchtarbeit zeitlich begrenzen, Tätigkeiten wechseln"], "P": ["Geeignete Schutzhandschuhe, bei langer Tragedauer Baumwollunterziehhandschuhe", "Hautschutz- und Hautpflegemittel bereitstellen"]}, "u": ["Hautschutzplan", "Richtiges An- und Ausziehen von Handschuhen"]}, {"id": "staub", "k": "Gefahrstoffe und Stäube", "n": "Einatembare und alveolengängige Stäube", "f": "Atemwegserkrankungen, Lungenschäden", "s": 3, "w": 3, "r": "GKV, ASchG § 43", "m": {"S": ["Staubarme Produkte (Granulat, Pasten) und Nassverfahren verwenden"], "T": ["Absaugung an der Entstehungsstelle, Geräte mit integrierter Absaugung", "Industriesauger der Staubklasse M oder H statt Kehren"], "O": ["Kein trockenes Kehren oder Abblasen mit Druckluft", "Grenzwerte nach GKV beachten, Messungen bei Bedarf"], "P": ["Atemschutz (mind. FFP2) bei staubintensiven Tätigkeiten"]}, "u": ["Staubvermeidung, richtige Reinigung", "Richtiger Sitz der Atemschutzmaske (Dichtsitz)"]}, {"id": "staub_quarz", "k": "Gefahrstoffe und Stäube", "n": "Quarzfeinstaub (alveolengängig, krebserzeugend)", "f": "Silikose, Lungenkrebs", "s": 5, "w": 3, "r": "GKV, VGÜ", "m": {"S": ["Quarzfreie bzw. quarzarme Materialien einsetzen, Verfahren ohne Staubentwicklung wählen"], "T": ["Nassbearbeitung oder Absaugung an der Quelle (Staubklasse H)", "Abgetrennte Arbeitsbereiche mit Unterdruck"], "O": ["Arbeitsbereich abgrenzen, Expositionszeit minimieren", "Erfordernis von Untersuchungen nach VGÜ prüfen", "Verzeichnis der Arbeitnehmer:innen mit Exposition gegenüber krebserzeugenden Arbeitsstoffen führen"], "P": ["Atemschutz FFP3 oder Gebläsefiltergerät"]}, "u": ["Gesundheitsgefahren von Quarzstaub", "Nass arbeiten, absaugen, kein Kehren"]}, {"id": "staub_holz", "k": "Gefahrstoffe und Stäube", "n": "Hartholzstaub (Buche, Eiche – krebserzeugend)", "f": "Nasen- und Nasennebenhöhlenkrebs, Atemwegsallergien", "s": 5, "w": 3, "r": "GKV, VGÜ", "m": {"S": [], "T": ["Absaugung an allen Holzbearbeitungsmaschinen, Absaugleistung regelmäßig prüfen", "Handmaschinen mit Absauganschluss bzw. Absaugmobil"], "O": ["Reinigung durch Absaugen, nicht durch Kehren oder Abblasen", "Verzeichnis exponierter Personen führen, Untersuchungen nach VGÜ prüfen"], "P": ["Atemschutz FFP2 bei Schleifarbeiten ohne ausreichende Absaugung"]}, "u": ["Krebsgefahr durch Hartholzstaub", "Absaugung immer einschalten"]}, {"id": "schweissrauch", "k": "Gefahrstoffe und Stäube", "n": "Schweißrauche und -gase", "f": "Atemwegserkrankungen, Metallrauchfieber, Krebs (z. B. Chrom-Nickel)", "s": 4, "w": 3, "r": "GKV, VGÜ", "m": {"S": ["Raucharme Schweißverfahren und Zusatzwerkstoffe wählen"], "T": ["Absaugung im Entstehungsbereich (Brennerabsaugung, Absaugarm)", "Ausreichende Raumlüftung"], "O": ["Schweißarbeitsplätze festlegen, Untersuchungen nach VGÜ prüfen"], "P": ["Gebläseunterstützter Schweißhelm bzw. Atemschutz bei unzureichender Absaugung"]}, "u": ["Gefahren von Schweißrauch", "Richtige Positionierung der Absaugung"]}, {"id": "dieselabgas", "k": "Gefahrstoffe und Stäube", "n": "Dieselmotoremissionen in Hallen und Werkstätten", "f": "Atemwegserkrankungen, Lungenkrebs", "s": 4, "w": 2, "r": "GKV", "m": {"S": ["Elektro- oder Gasantrieb statt Dieselfahrzeugen in Hallen"], "T": ["Abgasabsaugung am Auspuff, Partikelfilter", "Ausreichende Hallenlüftung"], "O": ["Motoren in Hallen nicht unnötig laufen lassen"], "P": []}, "u": ["Motoren nicht im Leerlauf in Hallen betreiben"]}, {"id": "erstickung", "k": "Gefahrstoffe und Stäube", "n": "Sauerstoffmangel und Erstickung (Inertgase, Gärgase)", "f": "Bewusstlosigkeit, Tod", "s": 5, "w": 2, "r": "ASchG § 43", "m": {"S": [], "T": ["Sauerstoff- bzw. Gaswarngeräte fest installiert oder mobil", "Technische Lüftung in Lager- und Arbeitsräumen"], "O": ["Gasflaschen nicht in engen, unbelüfteten Räumen lagern", "Rettungskonzept, Sicherungsposten"], "P": ["Tragbares Gaswarngerät bei Tätigkeiten mit Gefährdung"]}, "u": ["Inertgase sind geruchlos und nicht wahrnehmbar", "Keine Rettung ohne Eigenschutz"]}, {"id": "enge_raeume", "k": "Gefahrstoffe und Stäube", "n": "Arbeiten in Behältern, Schächten und engen Räumen", "f": "Ersticken, Vergiftung, Explosion", "s": 5, "w": 2, "r": "ASchG § 43, AM-VO", "m": {"S": ["Arbeiten von außen durchführen (z. B. Kamera, Hochdruckreinigung)"], "T": ["Freimessen vor dem Einstieg, kontinuierliche Messung", "Zwangsbelüftung"], "O": ["Schriftliche Arbeitsfreigabe (Befahrerlaubnis)", "Sicherungsposten außerhalb, Rettungsausrüstung bereithalten"], "P": ["Auffanggurt mit Rettungsseil, gegebenenfalls umluftunabhängiger Atemschutz"]}, "u": ["Freigabeverfahren für enge Räume", "Rettungsablauf"]}, {"id": "bio_infekt", "k": "Biologische Gefährdungen", "n": "Infektion durch biologische Arbeitsstoffe", "f": "Infektionskrankheiten (z. B. Hepatitis, Influenza, Leptospirose)", "s": 4, "w": 2, "r": "VbA", "m": {"S": [], "T": ["Handwaschgelegenheit mit Desinfektionsmittelspender", "Getrennte Aufbewahrung von Straßen- und Arbeitskleidung"], "O": ["Hygieneplan erstellen", "Impfungen nach Gefährdung anbieten (z. B. Hepatitis A/B, Tetanus)", "Biologische Arbeitsstoffe einstufen (Risikogruppen nach VbA)"], "P": ["Schutzhandschuhe, bei Spritzgefahr Schutzbrille und Mund-Nasen-Schutz"]}, "u": ["Hygieneregeln, Händedesinfektion", "Impfangebot"]}, {"id": "bio_stich", "k": "Biologische Gefährdungen", "n": "Stich- und Schnittverletzungen mit kontaminierten Gegenständen", "f": "Infektion (Hepatitis B/C, HIV)", "s": 4, "w": 2, "r": "VbA", "m": {"S": ["Sichere Instrumente mit Schutzmechanismus verwenden"], "T": ["Durchstichsichere Abwurfbehälter nahe am Arbeitsplatz"], "O": ["Kein Recapping von Kanülen", "Ablauf bei Nadelstichverletzung festlegen (Sofortmaßnahmen, Meldung, Arzt)"], "P": ["Schutzhandschuhe"]}, "u": ["Sofortmaßnahmen nach Stichverletzung", "Kein Zurückstecken der Schutzkappe"]}, {"id": "laerm", "k": "Physikalische Einwirkungen", "n": "Lärm", "f": "Lärmschwerhörigkeit, Tinnitus, Stress", "s": 3, "w": 3, "r": "VOLV, VGÜ", "m": {"S": ["Lärmarme Maschinen und Verfahren beschaffen"], "T": ["Schallschutzkapselung, Schalldämpfer, schallabsorbierende Raumgestaltung"], "O": ["Lärmmessung bzw. -beurteilung durchführen, Lärmbereiche kennzeichnen", "Aufenthaltsdauer in Lärmbereichen begrenzen", "Hörtests nach VGÜ bei Überschreitung der Auslösewerte"], "P": ["Gehörschutz (EN 352) bei Überschreitung des unteren Auslösewerts zur Verfügung stellen, ab oberem Auslösewert verpflichtend"]}, "u": ["Gefahren durch Lärm", "Richtiges Einsetzen von Gehörschutzstöpseln"]}, {"id": "vib_hand", "k": "Physikalische Einwirkungen", "n": "Hand-Arm-Vibrationen", "f": "Durchblutungsstörungen (Weißfingerkrankheit), Gelenkschäden", "s": 3, "w": 3, "r": "VOLV", "m": {"S": ["Vibrationsarme Verfahren wählen"], "T": ["Vibrationsgedämpfte Geräte beschaffen, Werkzeuge gut warten"], "O": ["Expositionszeit begrenzen, Tätigkeiten wechseln, Auslösewerte nach VOLV beurteilen"], "P": ["Hände warm und trocken halten, Handschuhe bei Kälte"]}, "u": ["Gefahren durch Vibrationen", "Pausen und Tätigkeitswechsel"]}, {"id": "vib_ganz", "k": "Physikalische Einwirkungen", "n": "Ganzkörpervibrationen", "f": "Wirbelsäulenschäden", "s": 3, "w": 2, "r": "VOLV", "m": {"S": [], "T": ["Schwingungsgedämpfte Fahrersitze, Fahrwege eben halten"], "O": ["Sitz auf Körpergewicht einstellen, Fahrgeschwindigkeit anpassen"], "P": []}, "u": ["Richtige Sitzeinstellung"]}, {"id": "strahl_uv", "k": "Physikalische Einwirkungen", "n": "UV-Strahlung und optische Strahlung (Sonne, Schweißen)", "f": "Sonnenbrand, Hautkrebs, Augenschäden (Verblitzen)", "s": 3, "w": 3, "r": "VOPST", "m": {"S": [], "T": ["Beschattung im Freien, Schweißvorhänge bzw. Stellwände"], "O": ["Arbeiten im Freien in die Morgen- und Abendstunden verlegen"], "P": ["Kopfbedeckung mit Nackenschutz, lange Kleidung, Sonnenschutzmittel", "Schweißerschutzschild mit passender Schutzstufe"]}, "u": ["UV-Schutz", "Augenschutz beim Schweißen, auch für Helfer"]}, {"id": "strahl_laser", "k": "Physikalische Einwirkungen", "n": "Laserstrahlung", "f": "Augenschäden, Hautverbrennungen", "s": 4, "w": 1, "r": "VOPST", "m": {"S": ["Laser niedrigerer Klasse verwenden, wo möglich"], "T": ["Abschirmung, Strahlfallen, Verriegelung"], "O": ["Laserschutzbeauftragte bestellen (Klasse 3B und 4), Laserbereich kennzeichnen"], "P": ["Laserschutzbrille passend zu Wellenlänge und Leistung"]}, "u": ["Nie in den Strahl blicken", "Kennzeichnung des Laserbereichs"]}, {"id": "klima_hitze", "k": "Physikalische Einwirkungen", "n": "Hitze (Sommerhitze, Hitzearbeitsplätze)", "f": "Hitzschlag, Kreislaufprobleme, Konzentrationsmangel", "s": 3, "w": 3, "r": "AStV", "m": {"S": [], "T": ["Sonnenschutz an Fenstern, Lüftung, Klimatisierung"], "O": ["Arbeitszeiten anpassen, zusätzliche Pausen", "Getränke kostenlos zur Verfügung stellen"], "P": ["Leichte, luftdurchlässige Kleidung"]}, "u": ["Anzeichen von Hitzeerkrankungen", "Ausreichend trinken"]}, {"id": "klima_kaelte", "k": "Physikalische Einwirkungen", "n": "Kälte, Nässe und Witterung (Arbeiten im Freien, Kühlräume)", "f": "Erkältungen, Unterkühlung, Erfrierungen", "s": 3, "w": 3, "r": "AStV", "m": {"S": [], "T": ["Aufwärmräume, Wetterschutz"], "O": ["Aufenthaltsdauer in Kühlräumen begrenzen, Aufwärmpausen", "Kühlraumtüren von innen zu öffnen, Notruf im Kühlraum"], "P": ["Wetter- bzw. Kälteschutzkleidung"]}, "u": ["Verhalten bei Kälte", "Notöffnung der Kühlraumtür"]}, {"id": "beleuchtung", "k": "Physikalische Einwirkungen", "n": "Unzureichende Beleuchtung", "f": "Ermüdung, Augenbeschwerden, Unfälle", "s": 2, "w": 3, "r": "AStV", "m": {"S": [], "T": ["Beleuchtungsstärke nach Sehaufgabe (EN 12464-1), blendfreie Leuchten, Sicherheitsbeleuchtung"], "O": ["Defekte Leuchten rasch tauschen, Leuchten reinigen"], "P": []}, "u": ["Mängel an der Beleuchtung melden"]}, {"id": "heben", "k": "Physische Belastungen", "n": "Manuelle Handhabung von Lasten (Heben, Tragen, Ziehen, Schieben)", "f": "Rückenschmerzen, Bandscheibenschäden, Muskel-Skelett-Erkrankungen", "s": 3, "w": 4, "r": "ASchG § 64", "m": {"S": ["Lastentransport mechanisieren"], "T": ["Hebehilfen, Transportwagen, Vakuumheber, höhenverstellbare Arbeitstische", "Lastgewichte reduzieren (kleinere Gebinde)"], "O": ["Lastenhandhabung beurteilen (z. B. Leitmerkmalmethode)", "Schweres zu zweit heben, Tätigkeiten wechseln", "Beschäftigungsbeschränkungen für Jugendliche und werdende Mütter beachten"], "P": ["Sicherheitsschuhe, Handschuhe mit Griffschutz"]}, "u": ["Rückengerechtes Heben und Tragen", "Hilfsmittel benutzen"]}, {"id": "zwangshaltung", "k": "Physische Belastungen", "n": "Zwangshaltungen und ungünstige Körperhaltungen", "f": "Muskel-Skelett-Erkrankungen", "s": 3, "w": 3, "r": "ASchG § 60", "m": {"S": [], "T": ["Arbeitshöhen anpassen, Hilfsmittel (Kniepolster, Rollhocker, Montageständer)"], "O": ["Haltungswechsel und Pausen einplanen"], "P": ["Knieschoner bei knienden Tätigkeiten"]}, "u": ["Ergonomische Arbeitshaltung"]}, {"id": "repetitiv", "k": "Physische Belastungen", "n": "Repetitive Tätigkeiten mit hoher Wiederholrate", "f": "Sehnenscheidenentzündung, Karpaltunnelsyndrom", "s": 3, "w": 3, "r": "ASchG § 60", "m": {"S": ["Arbeitsschritte automatisieren"], "T": ["Ergonomische Werkzeuge, Unterstützung durch Vorrichtungen"], "O": ["Jobrotation, Kurzpausen, Arbeitsinhalte erweitern"], "P": []}, "u": ["Ausgleichsübungen"]}, {"id": "bildschirm", "k": "Physische Belastungen", "n": "Bildschirmarbeit", "f": "Augenbelastung, Nacken- und Rückenbeschwerden", "s": 2, "w": 4, "r": "BS-V", "m": {"S": [], "T": ["Ergonomischer Arbeitsplatz: verstellbarer Stuhl, Tisch, Bildschirm, Fußstütze bei Bedarf", "Blendfreie Anordnung zum Fenster, Beschattung"], "O": ["Nach je 50 Minuten ununterbrochener Bildschirmarbeit Pause oder Tätigkeitswechsel von mindestens 10 Minuten", "Untersuchung der Augen anbieten, Bildschirmbrille bei Bedarf zur Verfügung stellen"], "P": []}, "u": ["Richtige Einstellung von Stuhl, Tisch und Bildschirm", "Pausen und Augenentspannung"]}, {"id": "stehen", "k": "Physische Belastungen", "n": "Langes Stehen oder Sitzen", "f": "Venenleiden, Rücken- und Fußbeschwerden", "s": 2, "w": 3, "r": "ASchG § 61, AStV", "m": {"S": [], "T": ["Steh-Sitz-Hilfen, Anti-Ermüdungsmatten"], "O": ["Wechsel zwischen Stehen, Gehen und Sitzen ermöglichen"], "P": ["Bequeme Arbeitsschuhe"]}, "u": ["Bewegungspausen"]}, {"id": "psy_aufgabe", "k": "Psychische Belastungen", "n": "Arbeitsaufgaben und Tätigkeiten (Zeitdruck, Über- oder Unterforderung)", "f": "Stress, Erschöpfung, Fehler", "s": 3, "w": 3, "r": "ASchG § 4 (psychische Belastungen)", "m": {"S": [], "T": ["Arbeitsmittel und Software benutzerfreundlich gestalten"], "O": ["Realistische Zielvorgaben und Personalplanung", "Handlungsspielraum erweitern, Qualifizierung", "Psychische Belastungen mit geeignetem Verfahren erheben und regelmäßig überprüfen"], "P": []}, "u": ["Ansprechpersonen bei Überlastung"]}, {"id": "psy_sozial", "k": "Psychische Belastungen", "n": "Sozial- und Organisationsklima (Konflikte, fehlende Unterstützung)", "f": "Stress, Konflikte, Krankenstände", "s": 3, "w": 3, "r": "ASchG § 4", "m": {"S": [], "T": [], "O": ["Regelmäßige Teambesprechungen und Mitarbeitergespräche", "Konfliktlösungsverfahren und Anlaufstellen festlegen", "Führungskräfte zu gesundheitsförderlicher Führung schulen"], "P": []}, "u": ["Anlaufstellen bei Konflikten"]}, {"id": "psy_umgebung", "k": "Psychische Belastungen", "n": "Arbeitsumgebung (Lärm, Raum, Klima als psychische Belastung)", "f": "Konzentrationsstörungen, Stress", "s": 2, "w": 3, "r": "ASchG § 4", "m": {"S": [], "T": ["Ruhezonen, Akustikmaßnahmen, ausreichende Raumgröße"], "O": ["Störungen und Unterbrechungen reduzieren"], "P": []}, "u": []}, {"id": "psy_ablauf", "k": "Psychische Belastungen", "n": "Arbeitsabläufe und Arbeitsorganisation (Unterbrechungen, Informationsmangel)", "f": "Stress, Fehler, Unfälle", "s": 3, "w": 3, "r": "ASchG § 4", "m": {"S": [], "T": [], "O": ["Klare Zuständigkeiten und Abläufe festlegen", "Informationsfluss sicherstellen", "Arbeitszeiten planbar gestalten"], "P": []}, "u": ["Zuständigkeiten und Informationswege"]}, {"id": "gewalt", "k": "Psychische Belastungen", "n": "Übergriffe und Gewalt durch Dritte (Kundenkontakt, Kassa)", "f": "Verletzungen, psychische Traumatisierung", "s": 4, "w": 2, "r": "ASchG § 4", "m": {"S": [], "T": ["Notrufsysteme, Fluchtmöglichkeiten, Videoüberwachung, Kassenbestand begrenzen"], "O": ["Deeskalationstraining", "Nachsorge nach Vorfällen (Krisenintervention)", "Alleinarbeit in kritischen Bereichen vermeiden"], "P": []}, "u": ["Verhalten bei Bedrohung und Überfall", "Notruf auslösen"]}, {"id": "allein", "k": "Psychische Belastungen", "n": "Alleinarbeit", "f": "Fehlende Hilfe bei Unfällen oder Notfällen", "s": 4, "w": 2, "r": "ASchG § 4", "m": {"S": ["Gefährliche Arbeiten nicht allein durchführen"], "T": ["Personen-Notsignal-Anlage bzw. Alleinarbeiter-Notruf"], "O": ["Regelmäßige Kontrollanrufe, Meldesystem festlegen"], "P": []}, "u": ["Meldesystem bei Alleinarbeit"]}, {"id": "nachtarbeit", "k": "Psychische Belastungen", "n": "Nacht- und Schichtarbeit", "f": "Schlafstörungen, Herz-Kreislauf- und Magen-Darm-Beschwerden", "s": 3, "w": 3, "r": "AZG, NSchG", "m": {"S": [], "T": [], "O": ["Vorwärts rotierende Schichtpläne, wenige Nachtschichten in Folge", "Untersuchungen für Nachtarbeitnehmer:innen anbieten", "Warme Verpflegung auch in der Nacht ermöglichen"], "P": []}, "u": ["Schlafhygiene und Ernährung bei Schichtarbeit"]}, {"id": "flucht", "k": "Arbeitsstätte und Organisation", "n": "Flucht- und Rettungswege, Notfallorganisation", "f": "Gefährdung bei Brand und Notfällen", "s": 4, "w": 2, "r": "AStV, ASchG § 25", "m": {"S": [], "T": ["Fluchtwege kennzeichnen und mit Sicherheitsbeleuchtung ausstatten", "Notausgänge von innen jederzeit ohne Hilfsmittel öffenbar"], "O": ["Fluchtwege freihalten und regelmäßig kontrollieren", "Fluchtwegpläne aushängen, Räumungsübungen durchführen"], "P": []}, "u": ["Fluchtwege und Sammelplatz", "Verhalten bei Alarm"]}, {"id": "erste_hilfe", "k": "Arbeitsstätte und Organisation", "n": "Erste-Hilfe-Organisation", "f": "Verzögerte Hilfe bei Unfällen", "s": 4, "w": 2, "r": "ASchG § 26, AStV", "m": {"S": [], "T": ["Erste-Hilfe-Kästen in ausreichender Zahl, gekennzeichnet", "Augenspülflaschen bzw. Notdusche bei ätzenden Stoffen"], "O": ["Ersthelfer:innen in ausreichender Zahl ausbilden und Auffrischung sicherstellen", "Notrufnummern und Ersthelfer:innen aushängen", "Erste-Hilfe-Material regelmäßig kontrollieren"], "P": []}, "u": ["Ersthelfer:innen, Standort Erste-Hilfe-Kasten", "Notruf 144 (Rettung), 122 (Feuerwehr), 112 (Euro-Notruf)"]}, {"id": "verkehr", "k": "Arbeitsstätte und Organisation", "n": "Straßenverkehr (Dienstfahrten)", "f": "Verkehrsunfälle", "s": 5, "w": 2, "r": "ASchG § 4", "m": {"S": ["Fahrten reduzieren (Videokonferenz, öffentliche Verkehrsmittel)"], "T": ["Fahrzeuge mit Assistenzsystemen, Ladungssicherung"], "O": ["Fahrzeuge regelmäßig warten, realistische Terminplanung", "Handyverbot am Steuer, Freisprecheinrichtung", "Fahrsicherheitstraining anbieten"], "P": ["Warnweste im Fahrzeug"]}, "u": ["Verhalten im Straßenverkehr, Pausen", "Ladungssicherung"]}, {"id": "lagerung", "k": "Arbeitsstätte und Organisation", "n": "Lagerung, Ordnung und Sauberkeit", "f": "Stolpern, herabfallende Gegenstände", "s": 3, "w": 3, "r": "AStV", "m": {"S": [], "T": ["Geeignete Regale und Lagereinrichtungen, Tritte für höher gelegene Fächer"], "O": ["Lagerordnung festlegen, schwere Teile unten", "Regelmäßige Aufräumaktionen"], "P": []}, "u": ["Lagerordnung"]}, {"id": "akku", "k": "Arbeitsstätte und Organisation", "n": "Lithium-Ionen-Akkus (Brand beim Laden oder bei Beschädigung)", "f": "Brand, Verbrennungen, giftige Brandgase", "s": 4, "w": 2, "r": "ASchG § 25", "m": {"S": [], "T": ["Laden auf nicht brennbarer Unterlage, Ladeschrank für größere Akkumengen", "Rauchmelder im Ladebereich"], "O": ["Nur Original-Ladegeräte, beschädigte Akkus sofort aussortieren und sicher lagern", "Nicht unbeaufsichtigt über Nacht laden"], "P": []}, "u": ["Erkennen beschädigter Akkus", "Verhalten bei Akkubrand"]}, {"id": "jugend_mutter", "k": "Arbeitsstätte und Organisation", "n": "Besonders schutzbedürftige Personen (Jugendliche, werdende und stillende Mütter)", "f": "Erhöhte Gefährdung", "s": 4, "w": 2, "r": "KJBG, KJBG-VO, MSchG", "m": {"S": [], "T": [], "O": ["Beschäftigungsverbote und -beschränkungen nach KJBG-VO prüfen", "Mutterschutzevaluierung durchführen, Meldung an das Arbeitsinspektorat", "Aufsicht und Ausbildung Jugendlicher regeln"], "P": []}, "u": []}, {"id": "mech_anlauf", "k": "Mechanische Gefährdungen", "n": "Unerwarteter Anlauf bei Instandhaltung, Reinigung und Störungsbeseitigung", "f": "Quetschungen, Amputationen, Tod", "s": 5, "w": 2, "r": "AM-VO §§ 17, 18", "m": {"S": [], "T": ["Hauptschalter abschließbar, Sicherheitsschlösser je Person (Lockout)", "Energiefreiheit prüfen: Restdruck, Restspannung, gespeicherte Energie ableiten"], "O": ["Freischaltverfahren (LOTO) schriftlich festlegen und unterweisen", "Arbeiten nur durch beauftragte, unterwiesene Personen"], "P": []}, "u": ["Vor Eingriff abschalten, sichern, Stillstand prüfen", "Nie in laufende Maschinen greifen"]}, {"id": "mech_unkontr", "k": "Mechanische Gefährdungen", "n": "Unkontrolliert bewegte Teile (Schläuche, Federn, Spannmittel)", "f": "Prellungen, Augenverletzungen", "s": 3, "w": 3, "r": "AM-VO", "m": {"S": [], "T": ["Schlauchsicherungen und Schlauchbruchventile", "Federn und Spannmittel gegen Wegschnellen sichern"], "O": ["Druck vor dem Lösen von Verbindungen abbauen"], "P": ["Schutzbrille"]}, "u": ["Druckleitungen nie unter Druck öffnen"]}, {"id": "elek_statisch", "k": "Elektrische Gefährdungen", "n": "Elektrostatische Aufladung", "f": "Zündung explosionsfähiger Atmosphäre, Schreckreaktionen", "s": 3, "w": 2, "r": "VEXAT, TRGS 727 (Orientierung)", "m": {"S": [], "T": ["Erdung und Potenzialausgleich von Behältern beim Umfüllen", "Ableitfähige Böden und Schuhe in Ex-Bereichen"], "O": ["Umfüllgeschwindigkeit begrenzen, keine Kunststoffbehälter für brennbare Flüssigkeiten"], "P": ["Ableitfähiges Schuhwerk"]}, "u": ["Beim Umfüllen immer erden"]}, {"id": "chem_haut", "k": "Gefahrstoffe", "n": "Hautkontakt mit ätzenden, reizenden oder sensibilisierenden Arbeitsstoffen", "f": "Verätzungen, Kontaktekzem, Allergien", "s": 3, "w": 3, "r": "ASchG §§ 40–48, GKV", "m": {"S": ["Weniger gefährliche Produkte bzw. Darreichungsformen (Gel, Granulat, Dosiersysteme)"], "T": ["Geschlossene Dosier- und Umfüllsysteme"], "O": ["Hautschutzplan erstellen (Schutz, Reinigung, Pflege)", "Betriebsanweisung und Unterweisung"], "P": ["Schutzhandschuhe nach SDB (Material, Durchbruchzeit)", "Schutzbrille bzw. Gesichtsschutz bei Spritzgefahr"]}, "u": ["Handschuhe nach SDB auswählen", "Augenspülung im Notfall"]}, {"id": "chem_einatmen", "k": "Gefahrstoffe", "n": "Einatmen von Gasen, Dämpfen, Nebeln und Aerosolen", "f": "Reizung der Atemwege, Vergiftung, chronische Schäden", "s": 3, "w": 3, "r": "ASchG §§ 40–48, GKV", "m": {"S": ["Lösemittelfreie bzw. emissionsarme Produkte"], "T": ["Absaugung an der Entstehungsstelle", "Technische Lüftung, Raumluftwechsel"], "O": ["Arbeitsplatzmessung bzw. Bewertung nach GKV", "Gebinde geschlossen halten"], "P": ["Atemschutz nach SDB, wenn Grenzwerte nicht sicher eingehalten werden"]}, "u": ["Gebinde schließen", "Absaugung einschalten"]}, {"id": "strahl_ionis", "k": "Strahlung", "n": "Ionisierende Strahlung (Röntgen, radioaktive Stoffe)", "f": "Strahlenschäden, Krebs", "s": 4, "w": 1, "r": "Strahlenschutzgesetz 2020, AllgStrSchV", "m": {"S": [], "T": ["Abschirmung, Abstand, Zutrittsbeschränkung (Kontroll- bzw. Überwachungsbereich)"], "O": ["Strahlenschutzbeauftragte:r bestellen", "Dosimetrie und ärztliche Untersuchung nach Vorschrift"], "P": ["Strahlenschutzschürze, Dosimeter"]}, "u": ["Zutrittsregeln, Dosimeter tragen"]}, {"id": "strahl_emf", "k": "Strahlung", "n": "Elektromagnetische Felder (Induktion, Schweißen, Sender)", "f": "Erwärmung, Reizwirkungen, Gefahr für Implantatträger:innen", "s": 3, "w": 2, "r": "VEMF", "m": {"S": [], "T": ["Abstand zu Quellen, Abschirmung, Kennzeichnung"], "O": ["Bewertung nach VEMF", "Personen mit aktiven Implantaten besonders berücksichtigen"], "P": []}, "u": ["Kennzeichnung beachten", "Implantate melden"]}, {"id": "bio_tier", "k": "Biologische Arbeitsstoffe", "n": "Tierkontakt und Zoonosen (Bisse, Kratzer, Allergene)", "f": "Infektionen, Allergien, Verletzungen", "s": 3, "w": 2, "r": "VbA", "m": {"S": [], "T": ["Fang- und Fixiereinrichtungen"], "O": ["Impfangebot (z. B. Tetanus, FSME)", "Hygieneplan"], "P": ["Schutzhandschuhe, Schutzkleidung"]}, "u": ["Verletzungen sofort versorgen und melden"]}, {"id": "bio_schimmel", "k": "Biologische Arbeitsstoffe", "n": "Schimmelpilze und Staub aus Sanierung, Archiv, Abfall", "f": "Atemwegserkrankungen, Allergien", "s": 3, "w": 2, "r": "VbA", "m": {"S": [], "T": ["Staubarme Verfahren, Absaugung, Befeuchten"], "O": ["Arbeitsbereich abschotten, Reinigung mit H-Sauger"], "P": ["Atemschutz FFP2/FFP3, Einwegoverall"]}, "u": ["Atemschutz tragen"]}, {"id": "ertrinken", "k": "Absturz und Ertrinken", "n": "Arbeiten am und über Wasser", "f": "Ertrinken, Unterkühlung", "s": 5, "w": 1, "r": "BauV, AM-VO", "m": {"S": [], "T": ["Absturzsicherungen, Geländer"], "O": ["Rettungsmittel bereitstellen, nicht allein arbeiten"], "P": ["Rettungsweste"]}, "u": ["Rettungsweste tragen"]}, {"id": "verschuetten", "k": "Absturz und Ertrinken", "n": "Verschüttung (Baugruben, Gräben, Schüttgut, Silos)", "f": "Ersticken, Tod", "s": 5, "w": 2, "r": "BauV §§ 46 ff.", "m": {"S": [], "T": ["Verbau bzw. Böschung nach BauV", "Siloaustragung von außen"], "O": ["Freigabe vor Betreten, Sicherungsposten"], "P": ["Auffanggurt mit Rettungsleine (Silo)"]}, "u": ["Graben nur mit Verbau betreten"]}, {"id": "ermuedung", "k": "Arbeitsorganisation", "n": "Übermüdung, lange Arbeitszeiten, fehlende Erholung", "f": "Unfälle, Erschöpfung, Gesundheitsschäden", "s": 3, "w": 3, "r": "AZG, ARG, ASchG § 4", "m": {"S": [], "T": [], "O": ["Arbeitszeit und Ruhezeiten planen und einhalten", "Pausen und Erholung organisieren, Überstunden begrenzen"], "P": []}, "u": ["Ruhezeiten einhalten", "Bei Müdigkeit nicht fahren"]}, {"id": "mobil", "k": "Arbeitsorganisation", "n": "Mobiles Arbeiten und Homeoffice", "f": "Ergonomische Belastung, Isolation, Entgrenzung", "s": 2, "w": 3, "r": "ASchG § 2 Abs. 3, Telearbeitsgesetz", "m": {"S": [], "T": ["Geeignete Arbeitsmittel (externer Bildschirm, Tastatur, Stuhl)"], "O": ["Erreichbarkeit und Arbeitszeiten regeln", "Selbstcheck Bildschirmarbeitsplatz", "Regelmäßiger Austausch im Team"], "P": []}, "u": ["Arbeitsplatz ergonomisch einrichten", "Pausen einhalten"]}, {"id": "psy_trauma", "k": "Psychische Belastungen", "n": "Belastende und traumatische Ereignisse (Unfälle, Gewalt, Todesfälle)", "f": "Akute Belastungsreaktion, PTBS", "s": 4, "w": 1, "r": "ASchG § 4", "m": {"S": [], "T": [], "O": ["Notfallplan für psychische Erste Hilfe", "Externe Anlaufstellen (Kriseninterventionsteam) bekannt machen"], "P": []}, "u": ["Nach belastenden Ereignissen Unterstützung anbieten"]}, {"id": "innerbetr_verkehr", "k": "Mechanische Gefährdungen", "n": "Innerbetrieblicher Verkehr an Laderampen und Toren", "f": "Quetschen, Absturz von der Rampe", "s": 4, "w": 2, "r": "AStV, AM-VO", "m": {"S": [], "T": ["Radkeile bzw. Rampenverriegelung", "Anfahrschutz, Kennzeichnung der Rampenkante"], "O": ["Verkehrswege trennen, Einweisungsregeln"], "P": ["Warnweste, Sicherheitsschuhe"]}, "u": ["Fahrzeuge vor dem Beladen sichern"]}, {"id": "hv_fahrzeug", "k": "Elektrische Gefährdungen", "n": "Arbeiten an Hochvolt-Systemen (Elektro- und Hybridfahrzeuge)", "f": "Elektrischer Schlag, Störlichtbogen, Akkubrand", "s": 5, "w": 2, "r": "ESV 2012, ÖVE/ÖNORM EN 50110", "m": {"S": [], "T": ["Isoliertes Werkzeug, Spannungsfreiheit mit geeignetem Prüfgerät feststellen", "Abgesperrter, gekennzeichneter HV-Arbeitsplatz"], "O": ["Qualifizierung nach Stufen (HV-Unterweisung, Fachkundige:r für HV-Systeme)", "Freischalten nach Herstellerangaben dokumentieren"], "P": ["Elektrisch isolierende Handschuhe, Gesichtsschutz"]}, "u": ["Nur mit HV-Qualifikation arbeiten", "Fünf Sicherheitsregeln"]}, {"id": "allergene", "k": "Gefahrstoffe", "n": "Atemwegs- und Hautallergene (Mehl, Latex, Haarfarben, Isocyanate)", "f": "Asthma, allergisches Kontaktekzem", "s": 3, "w": 3, "r": "ASchG §§ 40 ff., GKV (Sa, Sh)", "m": {"S": ["Allergenarme Produkte (puderfreie Nitrilhandschuhe, staubarme Mehle)"], "T": ["Absaugung, staubarme Dosierung"], "O": ["Hautschutzplan, arbeitsmedizinische Beratung", "Beschwerden früh melden"], "P": ["Geeignete Schutzhandschuhe, ggf. Atemschutz"]}, "u": ["Bei Hautveränderungen oder Atembeschwerden melden"]}, {"id": "zytostatika", "k": "Gefahrstoffe", "n": "Umgang mit CMR-Arzneimitteln (Zytostatika)", "f": "Krebserzeugende und fortpflanzungsgefährdende Wirkung", "s": 4, "w": 2, "r": "ASchG §§ 40 ff., MSchG", "m": {"S": [], "T": ["Zubereitung in Sicherheitswerkbank bzw. zentral in der Apotheke", "Geschlossene Systeme (Spike-Systeme)"], "O": ["Verzeichnis exponierter Beschäftigter", "Beschäftigungsverbot für werdende und stillende Mütter"], "P": ["Zytostatika-Schutzhandschuhe, Schutzkittel, Atemschutz bei Verschütten"]}, "u": ["Verschüttungsset kennen", "Handschuhe regelmäßig wechseln"]}, {"id": "patiententransfer", "k": "Ergonomische Belastungen", "n": "Bewegen und Lagern von Patient:innen bzw. Bewohner:innen", "f": "Rückenbeschwerden, Bandscheibenschäden", "s": 3, "w": 4, "r": "ASchG § 64", "m": {"S": [], "T": ["Lifter, Gleitmatten, höhenverstellbare Pflegebetten"], "O": ["Kinästhetik bzw. rückengerechte Arbeitsweise schulen", "Transfers zu zweit planen"], "P": []}, "u": ["Hilfsmittel immer verwenden"]}, {"id": "gefahrgut", "k": "Transport", "n": "Transport und Verladung von Gefahrgut (ADR)", "f": "Brand, Freisetzung, Verätzung", "s": 4, "w": 2, "r": "GGBG, ADR", "m": {"S": [], "T": ["Ladungssicherung, geeignete Behälter"], "O": ["Gefahrgutbeauftragte:r bzw. ADR-Schulung", "Begleitpapiere und Kennzeichnung"], "P": ["Persönliche Schutzausrüstung laut schriftlicher Weisung"]}, "u": ["Kennzeichnung und Ladungssicherung prüfen"]}, {"id": "unwetter", "k": "Arbeiten im Freien", "n": "Unwetter, Blitzschlag und Sturm bei Arbeiten im Freien", "f": "Verletzungen, Tod", "s": 5, "w": 1, "r": "ASchG § 4", "m": {"S": [], "T": [], "O": ["Wetterwarnungen beobachten, Abbruchkriterien festlegen (Gewitter, Wind)", "Kranarbeiten bei Sturm einstellen"], "P": []}, "u": ["Bei Gewitter Arbeiten im Freien unterbrechen"]}, {"id": "zecken", "k": "Biologische Arbeitsstoffe", "n": "Zecken und Insektenstiche (FSME, Borreliose, Allergie)", "f": "Infektionen, allergischer Schock", "s": 3, "w": 3, "r": "VbA", "m": {"S": [], "T": [], "O": ["FSME-Impfung anbieten", "Körper nach Arbeiten im Freien absuchen", "Notfallset für Allergiker:innen"], "P": ["Lange Kleidung, Repellent"]}, "u": ["Zecken rasch entfernen und melden"]}, {"id": "blendung", "k": "Arbeitsumgebung", "n": "Blendung und Reflexionen (Sonne, Leuchten, Bildschirme)", "f": "Augenbelastung, Kopfschmerzen, Fehler", "s": 2, "w": 3, "r": "AStV, BS-V", "m": {"S": [], "T": ["Blendschutz an Fenstern, entblendete Leuchten", "Bildschirme seitlich zum Fenster"], "O": ["Arbeitsplätze ergonomisch anordnen"], "P": []}, "u": ["Bildschirm blendfrei aufstellen"]}, {"id": "strassenarbeit", "k": "Transport", "n": "Arbeiten im Bereich des öffentlichen Straßenverkehrs", "f": "Angefahren werden", "s": 5, "w": 2, "r": "StVO, RVS 05.05.44", "m": {"S": [], "T": ["Absicherung nach RVS (Leitbaken, Warneinrichtungen)"], "O": ["Verkehrsrechtliche Bewilligung, Einweisung"], "P": ["Warnkleidung Klasse 2 bzw. 3"]}, "u": ["Warnkleidung tragen", "Nie ohne Absicherung arbeiten"]}, {"id": "feuerarbeiten", "k": "Brand und Explosion", "n": "Heißarbeiten außerhalb von Werkstätten (Schweißen, Schneiden, Löten)", "f": "Brand, Explosion", "s": 4, "w": 2, "r": "AStV, TRVB O 104", "m": {"S": [], "T": ["Brennbares entfernen bzw. abdecken, Löschmittel bereitstellen"], "O": ["Freigabeschein für Heißarbeiten", "Brandwache während und nach den Arbeiten"], "P": ["Flammhemmende Schutzkleidung"]}, "u": ["Nur mit Freigabe", "Brandwache einhalten"]}, {"id": "petro_h2s", "k": "Gefahrstoffe", "n": "Schwefelwasserstoff (H₂S) – Freisetzung aus Rohöl, Sauerwasser und Anlagenteilen", "f": "Bewusstlosigkeit, Atemlähmung, Tod – bei hohen Konzentrationen wird der Geruch nicht mehr wahrgenommen", "s": 4, "w": 2, "r": "ASchG §§ 40 ff., GKV", "m": {"S": ["Geschlossene Systeme, Gaspendelung bei Umfüllvorgängen"], "T": ["Ortsfeste Gaswarnanlage mit optischem und akustischem Alarm", "Persönliche H₂S-Warngeräte für alle Personen im Anlagenbereich", "Absaugung bzw. Lüftung an Probenahmestellen"], "O": ["Windrichtungsanzeiger beachten, Flucht quer zur Windrichtung", "Probenahme und Arbeiten an H₂S-führenden Anlagen nur mit Sicherungsposten bzw. Sichtkontakt", "Rettungskonzept festlegen und regelmäßig üben"], "P": ["Fluchtgerät (Selbstretter) mitführen", "Umluftunabhängiger Atemschutz bei Freisetzung und Rettung"]}, "u": ["H₂S-Warngerät immer eingeschaltet am Körper tragen", "Bei Alarm sofort quer zur Windrichtung flüchten", "Niemals ohne Atemschutz retten"]}, {"id": "petro_benzol", "k": "Gefahrstoffe", "n": "Benzol und aromatenhaltige Kohlenwasserstoffe (krebserzeugend)", "f": "Leukämie, Schädigung des blutbildenden Systems, Haut- und Augenreizungen", "s": 4, "w": 2, "r": "ASchG §§ 40 ff., GKV", "m": {"S": ["Benzolarme Produkte und geschlossene Verfahren einsetzen"], "T": ["Geschlossene Probenahmesysteme", "Absaugung an offenen Entnahme- und Umfüllstellen"], "O": ["Arbeitsplatzmessungen durchführen und dokumentieren", "Verzeichnis der gegenüber krebserzeugenden Arbeitsstoffen exponierten Personen führen", "Arbeitsmedizinische Betreuung und Unterweisung"], "P": ["Chemikalienschutzhandschuhe laut Sicherheitsdatenblatt", "Atemschutz mit Filter A bzw. umluftunabhängig je nach Konzentration"]}, "u": ["Nicht essen, trinken oder rauchen im Anlagenbereich", "Verschmutzte Kleidung sofort wechseln"]}, {"id": "petro_freigabe", "k": "Arbeitsorganisation", "n": "Öffnen und Instandhalten von Anlagen und Rohrleitungen ohne sichere Trennung", "f": "Austritt heißer, giftiger oder brennbarer Medien, Verbrühungen, Vergiftung, Brand und Explosion", "s": 4, "w": 2, "r": "ASchG § 33, AM-VO", "m": {"S": [], "T": ["Absperren, Entleeren, Entspannen, Spülen und Steckscheiben bzw. Blindflansche setzen"], "O": ["Schriftlicher Arbeitserlaubnisschein mit Freigabe durch die anlagenverantwortliche Person", "Freimessung vor Arbeitsbeginn und bei Unterbrechungen", "Sicherung gegen Wiederinbetriebnahme (Verriegeln, Kennzeichnen)"], "P": ["Chemikalien- bzw. Hitzeschutzkleidung je nach Medium"]}, "u": ["Ohne gültigen Erlaubnisschein keine Arbeiten an Anlagen", "Freigabe vor Ort gemeinsam prüfen"]}, {"id": "petro_inert", "k": "Gefahrstoffe", "n": "Inertgase (Stickstoff) beim Spülen und Inertisieren von Anlagen", "f": "Erstickung ohne Vorwarnung durch Sauerstoffmangel", "s": 4, "w": 2, "r": "ASchG, AStV", "m": {"S": [], "T": ["Sauerstoffmessung mit Mehrgaswarngerät vor und während der Arbeit", "Technische Lüftung bzw. Absaugung"], "O": ["Einstieg in inertisierte Behälter nur mit Erlaubnisschein und Sicherungsposten", "Inertisierte Anlagenteile deutlich kennzeichnen"], "P": ["Umluftunabhängiger Atemschutz bei Arbeiten in inerter Atmosphäre"]}, "u": ["Nie in Behälter einsteigen, ohne dass freigemessen wurde", "Stickstoff riecht nicht – auf das Warngerät verlassen"]}]
+[
+{
+"id": "mech_quetsch",
+"k": "Mechanische Gefährdungen",
+"n": "Quetschen und Scheren durch bewegte Maschinenteile",
+"f": "Quetschungen, Knochenbrüche, Amputationen",
+"s": 4,
+"w": 3,
+"r": "ASchG §§ 33–35, AM-VO",
+"m": {
+"S": [
+"Gefahrstellen konstruktiv vermeiden bzw. Arbeitsverfahren ohne Eingriff in den Gefahrenbereich wählen"
+],
+"T": [
+"Trennende Schutzeinrichtungen (fest oder verriegelt) an allen Quetsch- und Scherstellen",
+"Not-Halt-Befehlsgeräte gut erreichbar anbringen",
+"Sicherheitsabstände nach EN ISO 13857 einhalten"
+],
+"O": [
+"Verbot, Schutzeinrichtungen zu entfernen oder zu überbrücken",
+"Instandhaltung und Störungsbeseitigung nur im Stillstand mit Sicherung gegen Wiedereinschalten (Lockout/Tagout)",
+"Schutzeinrichtungen regelmäßig auf Wirksamkeit prüfen und dokumentieren"
+],
+"P": [
+"Eng anliegende Arbeitskleidung, keinen Schmuck tragen, lange Haare zusammenbinden"
+]
+},
+"u": [
+"Lage der Gefahrstellen und Schutzeinrichtungen",
+"Not-Halt: Position und Funktion",
+"Störungsbeseitigung nur im gesicherten Stillstand"
+]
+},
+{
+"id": "mech_schneid",
+"k": "Mechanische Gefährdungen",
+"n": "Schneiden und Stechen an Werkzeugen, Kanten, Klingen",
+"f": "Schnitt- und Stichverletzungen",
+"s": 3,
+"w": 3,
+"r": "ASchG § 33",
+"m": {
+"S": [
+"Werkzeuge mit verdeckter oder selbsteinziehender Klinge verwenden"
+],
+"T": [
+"Schneidwerkzeuge mit Klingenschutz, scharfe Kanten entgraten oder abdecken",
+"Sichere Ablage für Messer und Klingen vorsehen"
+],
+"O": [
+"Nur scharfe, unbeschädigte Werkzeuge verwenden; stumpfe Klingen tauschen",
+"Schnittrichtung immer vom Körper weg"
+],
+"P": [
+"Schnittschutzhandschuhe (EN 388, Schnittschutzstufe nach Tätigkeit)"
+]
+},
+"u": [
+"Sichere Handhabung und Ablage von Schneidwerkzeugen",
+"Verhalten bei Schnittverletzungen, Erste Hilfe"
+]
+},
+{
+"id": "mech_erfasst",
+"k": "Mechanische Gefährdungen",
+"n": "Erfasst- und Aufgewickeltwerden durch rotierende Teile",
+"f": "Schwere Verletzungen an Händen, Armen, Kopfhaut",
+"s": 4,
+"w": 2,
+"r": "ASchG § 35, AM-VO",
+"m": {
+"S": [],
+"T": [
+"Rotierende Teile verkleiden, Futterschutz bzw. Bohrfutterschutz verwenden",
+"Spannmittel statt Halten mit der Hand (Schraubstock, Spannpratzen)"
+],
+"O": [
+"Handschuhverbot an rotierenden Werkzeugen festlegen und kennzeichnen",
+"Spannschlüssel nach Gebrauch sofort abziehen"
+],
+"P": [
+"Eng anliegende Kleidung, Haarnetz bzw. Mütze bei langen Haaren, kein Schmuck"
+]
+},
+"u": [
+"Keine Handschuhe an rotierenden Werkzeugen",
+"Werkstücke immer einspannen"
+]
+},
+{
+"id": "mech_wegschl",
+"k": "Mechanische Gefährdungen",
+"n": "Wegfliegende Teile, Splitter und Späne",
+"f": "Augenverletzungen, Prellungen, Schnittverletzungen",
+"s": 3,
+"w": 3,
+"r": "ASchG § 33, PSA-V",
+"m": {
+"S": [],
+"T": [
+"Schutzhauben und Spanschutz verwenden, Schutzhauben richtig einstellen",
+"Abschirmungen zu benachbarten Arbeitsplätzen"
+],
+"O": [
+"Nur zugelassene Werkzeuge und Scheiben für die angegebene Drehzahl verwenden",
+"Probelauf nach Werkzeugwechsel"
+],
+"P": [
+"Schutzbrille mit Seitenschutz (EN 166), bei Bedarf Gesichtsschutzschirm"
+]
+},
+"u": [
+"Schutzbrille ist verpflichtend",
+"Schutzhaube nicht entfernen"
+]
+},
+{
+"id": "mech_herabfall",
+"k": "Mechanische Gefährdungen",
+"n": "Herabfallende Gegenstände und Lasten",
+"f": "Kopf- und Fußverletzungen",
+"s": 4,
+"w": 2,
+"r": "ASchG § 33, AStV",
+"m": {
+"S": [],
+"T": [
+"Lasten und Material gegen Herabfallen sichern (Bordbretter, Netze, Durchrutschsicherungen)",
+"Gefahrenbereiche absperren"
+],
+"O": [
+"Kein Aufenthalt unter schwebenden Lasten",
+"Schwere Gegenstände unten lagern"
+],
+"P": [
+"Schutzhelm (EN 397)",
+"Sicherheitsschuhe S3 (EN ISO 20345)"
+]
+},
+"u": [
+"Gefahrenbereiche und Absperrungen",
+"Helm- und Sicherheitsschuhpflicht"
+]
+},
+{
+"id": "mech_umstuerz",
+"k": "Mechanische Gefährdungen",
+"n": "Umstürzende oder kippende Teile, Regale, Stapel",
+"f": "Quetschungen, Knochenbrüche",
+"s": 4,
+"w": 2,
+"r": "AStV, AM-VO",
+"m": {
+"S": [],
+"T": [
+"Regale und Schränke standsicher befestigen, Anfahrschutz anbringen",
+"Belastungsangaben (Fach- und Feldlast) gut sichtbar anbringen"
+],
+"O": [
+"Stapelhöhen festlegen, Stapel standsicher bilden",
+"Regale regelmäßig durch befähigte Person prüfen"
+],
+"P": [
+"Sicherheitsschuhe"
+]
+},
+"u": [
+"Zulässige Belastungen beachten",
+"Beschädigungen sofort melden"
+]
+},
+{
+"id": "mech_anfahren",
+"k": "Mechanische Gefährdungen",
+"n": "Angefahren werden durch Fahrzeuge und Flurförderzeuge",
+"f": "Schwere bis tödliche Verletzungen",
+"s": 5,
+"w": 2,
+"r": "AStV, AM-VO",
+"m": {
+"S": [
+"Fußgänger- und Fahrverkehr räumlich trennen"
+],
+"T": [
+"Verkehrswege kennzeichnen, Fußgängerwege mit Geländer abtrennen",
+"Spiegel an unübersichtlichen Stellen, Warnleuchten (Blue-Spot) an Staplern"
+],
+"O": [
+"Geschwindigkeitsbegrenzung festlegen",
+"Verkehrsregeln im Betrieb festlegen und unterweisen"
+],
+"P": [
+"Warnkleidung (EN ISO 20471) in Verkehrsbereichen"
+]
+},
+"u": [
+"Innerbetriebliche Verkehrsregeln",
+"Fußgängerwege benutzen, Blickkontakt mit Fahrern"
+]
+},
+{
+"id": "mech_pendeln",
+"k": "Mechanische Gefährdungen",
+"n": "Pendelnde, schwebende oder abstürzende Lasten beim Heben",
+"f": "Schwere bis tödliche Verletzungen",
+"s": 5,
+"w": 2,
+"r": "AM-VO, FK-V",
+"m": {
+"S": [],
+"T": [
+"Geprüfte und gekennzeichnete Lastaufnahme- und Anschlagmittel verwenden",
+"Endschalter und Überlastsicherung funktionsfähig halten"
+],
+"O": [
+"Lasten nur durch unterwiesene, befugte Personen anschlagen",
+"Anschlagmittel vor jeder Verwendung auf Beschädigung prüfen",
+"Kein Aufenthalt unter der Last, Lasten nicht über Personen führen"
+],
+"P": [
+"Schutzhelm, Sicherheitsschuhe, Arbeitshandschuhe"
+]
+},
+"u": [
+"Richtiges Anschlagen, Neigungswinkel und Tragfähigkeit",
+"Ablegereife von Anschlagmitteln erkennen"
+]
+},
+{
+"id": "sturz_ebene",
+"k": "Sturz und Absturz",
+"n": "Stolpern, Rutschen, Stürzen auf gleicher Ebene",
+"f": "Prellungen, Verstauchungen, Knochenbrüche",
+"s": 3,
+"w": 3,
+"r": "AStV",
+"m": {
+"S": [],
+"T": [
+"Rutschhemmende Bodenbeläge, Stolperstellen beseitigen bzw. kennzeichnen",
+"Ausreichende Beleuchtung der Verkehrswege",
+"Kabel in Kabelbrücken oder Kanälen führen"
+],
+"O": [
+"Ordnung und Sauberkeit, Verschmutzungen sofort beseitigen",
+"Verkehrswege freihalten"
+],
+"P": [
+"Geschlossene Schuhe mit rutschhemmender Sohle"
+]
+},
+"u": [
+"Verkehrswege freihalten",
+"Verschüttete Flüssigkeiten sofort aufwischen"
+]
+},
+{
+"id": "sturz_hoehe",
+"k": "Sturz und Absturz",
+"n": "Absturz von hochgelegenen Arbeitsplätzen, Leitern, Gerüsten, Dächern",
+"f": "Schwere bis tödliche Verletzungen",
+"s": 5,
+"w": 2,
+"r": "AStV, BauV, AM-VO",
+"m": {
+"S": [
+"Arbeiten vom Boden aus durchführen (Teleskopwerkzeuge) oder Bauteile am Boden vormontieren"
+],
+"T": [
+"Kollektive Absturzsicherung (Geländer, Brüstungen, Netze) vor individueller Sicherung",
+"Geeignete Aufstiegshilfen (Podestleiter, Gerüst, Hubarbeitsbühne) statt Leiter"
+],
+"O": [
+"Arbeiten mit Absturzgefahr planen, Rettungskonzept festlegen",
+"Alleinarbeit vermeiden"
+],
+"P": [
+"Persönliche Schutzausrüstung gegen Absturz (Auffanggurt EN 361, Verbindungsmittel) mit geprüftem Anschlagpunkt",
+"Unterweisung mit praktischer Übung bei PSA gegen Absturz"
+]
+},
+"u": [
+"Absturzsicherungen und Anschlagpunkte",
+"Rettung aus der Höhe",
+"Prüfung der PSA vor Benutzung"
+]
+},
+{
+"id": "elek_schlag",
+"k": "Elektrische Gefährdungen",
+"n": "Elektrischer Schlag durch Körperdurchströmung",
+"f": "Herzkammerflimmern, Verbrennungen, Tod",
+"s": 5,
+"w": 2,
+"r": "ESV 2012, ASchG § 33",
+"m": {
+"S": [
+"Akku- oder Schutzkleinspannungsgeräte verwenden"
+],
+"T": [
+"Fehlerstromschutzschalter (FI, 30 mA) für Steckdosenstromkreise",
+"Geräte mit Schutzisolierung, Kabel mechanisch schützen"
+],
+"O": [
+"Regelmäßige Prüfung ortsveränderlicher Geräte und Anlagen, Prüfintervalle festlegen",
+"Arbeiten an elektrischen Anlagen nur durch Elektrofachkräfte",
+"Sichtprüfung vor jeder Benutzung, beschädigte Geräte sofort aussortieren"
+],
+"P": []
+},
+"u": [
+"Sichtprüfung von Kabeln und Steckern",
+"Keine Reparaturen durch Laien",
+"Verhalten bei Stromunfällen, Notruf"
+]
+},
+{
+"id": "elek_lichtbogen",
+"k": "Elektrische Gefährdungen",
+"n": "Störlichtbogen bei Arbeiten an elektrischen Anlagen",
+"f": "Schwere Verbrennungen, Augenschäden",
+"s": 5,
+"w": 1,
+"r": "ESV 2012",
+"m": {
+"S": [
+"Arbeiten nur im spannungsfreien Zustand (5 Sicherheitsregeln)"
+],
+"T": [
+"Berührungsschutz und Abdeckungen an aktiven Teilen"
+],
+"O": [
+"Arbeiten unter Spannung nur in begründeten Ausnahmefällen mit Arbeitsanweisung",
+"Nur Elektrofachkräfte mit entsprechender Qualifikation"
+],
+"P": [
+"Störlichtbogenschutzkleidung, Gesichtsschutz, isolierende Handschuhe"
+]
+},
+"u": [
+"Die 5 Sicherheitsregeln",
+"Freigabeverfahren"
+]
+},
+{
+"id": "brand",
+"k": "Brand und Explosion",
+"n": "Brandgefahr",
+"f": "Verbrennungen, Rauchgasvergiftung, Sachschäden",
+"s": 4,
+"w": 2,
+"r": "ASchG § 25, AStV",
+"m": {
+"S": [
+"Brennbare Materialien durch nicht brennbare ersetzen bzw. Mengen reduzieren"
+],
+"T": [
+"Geeignete Feuerlöscher in ausreichender Zahl, gekennzeichnet und geprüft",
+"Brandmelde- bzw. Alarmeinrichtungen"
+],
+"O": [
+"Brandschutzbeauftragte bzw. Brandschutzwarte bestellen",
+"Brandschutzordnung, Rauchverbot, Heißarbeiten nur mit Freigabe",
+"Personen für Brandbekämpfung benennen und unterweisen (ASchG § 25)"
+],
+"P": []
+},
+"u": [
+"Standorte und Bedienung der Feuerlöscher",
+"Alarmierung und Verhalten im Brandfall",
+"Sammelplatz"
+]
+},
+{
+"id": "ex_atmos",
+"k": "Brand und Explosion",
+"n": "Explosionsfähige Atmosphäre durch Gase, Dämpfe oder Stäube",
+"f": "Schwere bis tödliche Verletzungen, Gebäudeschäden",
+"s": 5,
+"w": 2,
+"r": "VEXAT",
+"m": {
+"S": [
+"Nicht oder schwer entzündbare Stoffe verwenden"
+],
+"T": [
+"Technische Lüftung bzw. Absaugung zur Vermeidung explosionsfähiger Atmosphäre",
+"Explosionsgeschützte Geräte in Ex-Zonen",
+"Erdung und Potentialausgleich gegen elektrostatische Aufladung"
+],
+"O": [
+"Explosionsschutzdokument nach VEXAT erstellen, Zonen festlegen und kennzeichnen",
+"Arbeitsfreigabe für Arbeiten mit Zündquellen in Ex-Bereichen"
+],
+"P": [
+"Antistatische Schuhe und Kleidung in Ex-Bereichen"
+]
+},
+"u": [
+"Ex-Zonen und deren Kennzeichnung",
+"Zündquellen vermeiden, Handyverbot in Ex-Zonen"
+]
+},
+{
+"id": "druck",
+"k": "Brand und Explosion",
+"n": "Gase und Behälter unter Druck",
+"f": "Verletzungen durch Bersten, wegfliegende Teile, Gasaustritt",
+"s": 4,
+"w": 2,
+"r": "AM-VO",
+"m": {
+"S": [],
+"T": [
+"Gasflaschen gegen Umfallen sichern, Schutzkappe bei Transport",
+"Druckminderer und Schläuche in einwandfreiem Zustand"
+],
+"O": [
+"Gasflaschen kühl, belüftet und vor Sonneneinstrahlung geschützt lagern",
+"Flaschenwechsel nur durch unterwiesene Personen"
+],
+"P": [
+"Schutzbrille und Handschuhe beim Flaschenwechsel"
+]
+},
+"u": [
+"Sicherer Umgang mit Druckgasflaschen",
+"Dichtheitsprüfung mit Lecksuchspray"
+]
+},
+{
+"id": "therm_heiss",
+"k": "Thermische Gefährdungen",
+"n": "Heiße Oberflächen, Flüssigkeiten und Dämpfe",
+"f": "Verbrennungen, Verbrühungen",
+"s": 3,
+"w": 3,
+"r": "ASchG § 33",
+"m": {
+"S": [],
+"T": [
+"Heiße Oberflächen isolieren oder abschirmen",
+"Geräte mit Temperaturbegrenzung verwenden"
+],
+"O": [
+"Heiße Bereiche kennzeichnen, Abkühlzeiten einhalten"
+],
+"P": [
+"Hitzeschutzhandschuhe (EN 407), bei Spritzgefahr Gesichtsschutz"
+]
+},
+"u": [
+"Kennzeichnung heißer Bereiche",
+"Erste Hilfe bei Verbrennungen (Kühlen mit Wasser)"
+]
+},
+{
+"id": "therm_kalt",
+"k": "Thermische Gefährdungen",
+"n": "Kalte Oberflächen und tiefkalte Medien",
+"f": "Kälteverbrennungen, Erfrierungen",
+"s": 3,
+"w": 2,
+"r": "ASchG § 33",
+"m": {
+"S": [],
+"T": [
+"Isolierte Griffe und Abschirmungen"
+],
+"O": [
+"Umgang nur durch unterwiesene Personen"
+],
+"P": [
+"Kälteschutzhandschuhe (EN 511), Gesichtsschutz bei tiefkalten Flüssigkeiten"
+]
+},
+"u": [
+"Gefahren tiefkalter Medien",
+"Erste Hilfe bei Kälteverletzungen"
+]
+},
+{
+"id": "haut_feucht",
+"k": "Gefahrstoffe und Stäube",
+"n": "Hautbelastung durch Feuchtarbeit und Reinigungsmittel",
+"f": "Hautreizungen, Kontaktekzeme, Berufsdermatosen",
+"s": 3,
+"w": 3,
+"r": "ASchG § 41 ff., GKV",
+"m": {
+"S": [
+"Hautschonendere Produkte und Verfahren wählen"
+],
+"T": [
+"Dosiersysteme statt manuellem Umfüllen"
+],
+"O": [
+"Hautschutzplan erstellen und aushängen (Schutz, Reinigung, Pflege)",
+"Feuchtarbeit zeitlich begrenzen, Tätigkeiten wechseln"
+],
+"P": [
+"Geeignete Schutzhandschuhe, bei langer Tragedauer Baumwollunterziehhandschuhe",
+"Hautschutz- und Hautpflegemittel bereitstellen"
+]
+},
+"u": [
+"Hautschutzplan",
+"Richtiges An- und Ausziehen von Handschuhen"
+]
+},
+{
+"id": "staub",
+"k": "Gefahrstoffe und Stäube",
+"n": "Einatembare und alveolengängige Stäube",
+"f": "Atemwegserkrankungen, Lungenschäden",
+"s": 3,
+"w": 3,
+"r": "GKV, ASchG § 43",
+"m": {
+"S": [
+"Staubarme Produkte (Granulat, Pasten) und Nassverfahren verwenden"
+],
+"T": [
+"Absaugung an der Entstehungsstelle, Geräte mit integrierter Absaugung",
+"Industriesauger der Staubklasse M oder H statt Kehren"
+],
+"O": [
+"Kein trockenes Kehren oder Abblasen mit Druckluft",
+"Grenzwerte nach GKV beachten, Messungen bei Bedarf"
+],
+"P": [
+"Atemschutz (mind. FFP2) bei staubintensiven Tätigkeiten"
+]
+},
+"u": [
+"Staubvermeidung, richtige Reinigung",
+"Richtiger Sitz der Atemschutzmaske (Dichtsitz)"
+]
+},
+{
+"id": "staub_quarz",
+"k": "Gefahrstoffe und Stäube",
+"n": "Quarzfeinstaub (alveolengängig, krebserzeugend)",
+"f": "Silikose, Lungenkrebs",
+"s": 5,
+"w": 3,
+"r": "GKV, VGÜ",
+"m": {
+"S": [
+"Quarzfreie bzw. quarzarme Materialien einsetzen, Verfahren ohne Staubentwicklung wählen"
+],
+"T": [
+"Nassbearbeitung oder Absaugung an der Quelle (Staubklasse H)",
+"Abgetrennte Arbeitsbereiche mit Unterdruck"
+],
+"O": [
+"Arbeitsbereich abgrenzen, Expositionszeit minimieren",
+"Erfordernis von Untersuchungen nach VGÜ prüfen",
+"Verzeichnis der Arbeitnehmer:innen mit Exposition gegenüber krebserzeugenden Arbeitsstoffen führen"
+],
+"P": [
+"Atemschutz FFP3 oder Gebläsefiltergerät"
+]
+},
+"u": [
+"Gesundheitsgefahren von Quarzstaub",
+"Nass arbeiten, absaugen, kein Kehren"
+]
+},
+{
+"id": "staub_holz",
+"k": "Gefahrstoffe und Stäube",
+"n": "Hartholzstaub (Buche, Eiche – krebserzeugend)",
+"f": "Nasen- und Nasennebenhöhlenkrebs, Atemwegsallergien",
+"s": 5,
+"w": 3,
+"r": "GKV, VGÜ",
+"m": {
+"S": [],
+"T": [
+"Absaugung an allen Holzbearbeitungsmaschinen, Absaugleistung regelmäßig prüfen",
+"Handmaschinen mit Absauganschluss bzw. Absaugmobil"
+],
+"O": [
+"Reinigung durch Absaugen, nicht durch Kehren oder Abblasen",
+"Verzeichnis exponierter Personen führen, Untersuchungen nach VGÜ prüfen"
+],
+"P": [
+"Atemschutz FFP2 bei Schleifarbeiten ohne ausreichende Absaugung"
+]
+},
+"u": [
+"Krebsgefahr durch Hartholzstaub",
+"Absaugung immer einschalten"
+]
+},
+{
+"id": "schweissrauch",
+"k": "Gefahrstoffe und Stäube",
+"n": "Schweißrauche und -gase",
+"f": "Atemwegserkrankungen, Metallrauchfieber, Krebs (z. B. Chrom-Nickel)",
+"s": 4,
+"w": 3,
+"r": "GKV, VGÜ",
+"m": {
+"S": [
+"Raucharme Schweißverfahren und Zusatzwerkstoffe wählen"
+],
+"T": [
+"Absaugung im Entstehungsbereich (Brennerabsaugung, Absaugarm)",
+"Ausreichende Raumlüftung"
+],
+"O": [
+"Schweißarbeitsplätze festlegen, Untersuchungen nach VGÜ prüfen"
+],
+"P": [
+"Gebläseunterstützter Schweißhelm bzw. Atemschutz bei unzureichender Absaugung"
+]
+},
+"u": [
+"Gefahren von Schweißrauch",
+"Richtige Positionierung der Absaugung"
+]
+},
+{
+"id": "dieselabgas",
+"k": "Gefahrstoffe und Stäube",
+"n": "Dieselmotoremissionen in Hallen und Werkstätten",
+"f": "Atemwegserkrankungen, Lungenkrebs",
+"s": 4,
+"w": 2,
+"r": "GKV",
+"m": {
+"S": [
+"Elektro- oder Gasantrieb statt Dieselfahrzeugen in Hallen"
+],
+"T": [
+"Abgasabsaugung am Auspuff, Partikelfilter",
+"Ausreichende Hallenlüftung"
+],
+"O": [
+"Motoren in Hallen nicht unnötig laufen lassen"
+],
+"P": []
+},
+"u": [
+"Motoren nicht im Leerlauf in Hallen betreiben"
+]
+},
+{
+"id": "erstickung",
+"k": "Gefahrstoffe und Stäube",
+"n": "Sauerstoffmangel und Erstickung (Inertgase, Gärgase)",
+"f": "Bewusstlosigkeit, Tod",
+"s": 5,
+"w": 2,
+"r": "ASchG § 43",
+"m": {
+"S": [],
+"T": [
+"Sauerstoff- bzw. Gaswarngeräte fest installiert oder mobil",
+"Technische Lüftung in Lager- und Arbeitsräumen"
+],
+"O": [
+"Gasflaschen nicht in engen, unbelüfteten Räumen lagern",
+"Rettungskonzept, Sicherungsposten"
+],
+"P": [
+"Tragbares Gaswarngerät bei Tätigkeiten mit Gefährdung"
+]
+},
+"u": [
+"Inertgase sind geruchlos und nicht wahrnehmbar",
+"Keine Rettung ohne Eigenschutz"
+]
+},
+{
+"id": "enge_raeume",
+"k": "Gefahrstoffe und Stäube",
+"n": "Arbeiten in Behältern, Schächten und engen Räumen",
+"f": "Ersticken, Vergiftung, Explosion",
+"s": 5,
+"w": 2,
+"r": "ASchG § 43, AM-VO",
+"m": {
+"S": [
+"Arbeiten von außen durchführen (z. B. Kamera, Hochdruckreinigung)"
+],
+"T": [
+"Freimessen vor dem Einstieg, kontinuierliche Messung",
+"Zwangsbelüftung"
+],
+"O": [
+"Schriftliche Arbeitsfreigabe (Befahrerlaubnis)",
+"Sicherungsposten außerhalb, Rettungsausrüstung bereithalten"
+],
+"P": [
+"Auffanggurt mit Rettungsseil, gegebenenfalls umluftunabhängiger Atemschutz"
+]
+},
+"u": [
+"Freigabeverfahren für enge Räume",
+"Rettungsablauf"
+]
+},
+{
+"id": "bio_infekt",
+"k": "Biologische Gefährdungen",
+"n": "Infektion durch biologische Arbeitsstoffe",
+"f": "Infektionskrankheiten (z. B. Hepatitis, Influenza, Leptospirose)",
+"s": 4,
+"w": 2,
+"r": "VbA",
+"m": {
+"S": [],
+"T": [
+"Handwaschgelegenheit mit Desinfektionsmittelspender",
+"Getrennte Aufbewahrung von Straßen- und Arbeitskleidung"
+],
+"O": [
+"Hygieneplan erstellen",
+"Impfungen nach Gefährdung anbieten (z. B. Hepatitis A/B, Tetanus)",
+"Biologische Arbeitsstoffe einstufen (Risikogruppen nach VbA)"
+],
+"P": [
+"Schutzhandschuhe, bei Spritzgefahr Schutzbrille und Mund-Nasen-Schutz"
+]
+},
+"u": [
+"Hygieneregeln, Händedesinfektion",
+"Impfangebot"
+]
+},
+{
+"id": "bio_stich",
+"k": "Biologische Gefährdungen",
+"n": "Stich- und Schnittverletzungen mit kontaminierten Gegenständen",
+"f": "Infektion (Hepatitis B/C, HIV)",
+"s": 4,
+"w": 2,
+"r": "VbA",
+"m": {
+"S": [
+"Sichere Instrumente mit Schutzmechanismus verwenden"
+],
+"T": [
+"Durchstichsichere Abwurfbehälter nahe am Arbeitsplatz"
+],
+"O": [
+"Kein Recapping von Kanülen",
+"Ablauf bei Nadelstichverletzung festlegen (Sofortmaßnahmen, Meldung, Arzt)"
+],
+"P": [
+"Schutzhandschuhe"
+]
+},
+"u": [
+"Sofortmaßnahmen nach Stichverletzung",
+"Kein Zurückstecken der Schutzkappe"
+]
+},
+{
+"id": "laerm",
+"k": "Physikalische Einwirkungen",
+"n": "Lärm",
+"f": "Lärmschwerhörigkeit, Tinnitus, Stress",
+"s": 3,
+"w": 3,
+"r": "VOLV, VGÜ",
+"m": {
+"S": [
+"Lärmarme Maschinen und Verfahren beschaffen"
+],
+"T": [
+"Schallschutzkapselung, Schalldämpfer, schallabsorbierende Raumgestaltung"
+],
+"O": [
+"Lärmmessung bzw. -beurteilung durchführen, Lärmbereiche kennzeichnen",
+"Aufenthaltsdauer in Lärmbereichen begrenzen",
+"Hörtests nach VGÜ bei Überschreitung der Auslösewerte"
+],
+"P": [
+"Gehörschutz (EN 352) bei Überschreitung des unteren Auslösewerts zur Verfügung stellen, ab oberem Auslösewert verpflichtend"
+]
+},
+"u": [
+"Gefahren durch Lärm",
+"Richtiges Einsetzen von Gehörschutzstöpseln"
+]
+},
+{
+"id": "vib_hand",
+"k": "Physikalische Einwirkungen",
+"n": "Hand-Arm-Vibrationen",
+"f": "Durchblutungsstörungen (Weißfingerkrankheit), Gelenkschäden",
+"s": 3,
+"w": 3,
+"r": "VOLV",
+"m": {
+"S": [
+"Vibrationsarme Verfahren wählen"
+],
+"T": [
+"Vibrationsgedämpfte Geräte beschaffen, Werkzeuge gut warten"
+],
+"O": [
+"Expositionszeit begrenzen, Tätigkeiten wechseln, Auslösewerte nach VOLV beurteilen"
+],
+"P": [
+"Hände warm und trocken halten, Handschuhe bei Kälte"
+]
+},
+"u": [
+"Gefahren durch Vibrationen",
+"Pausen und Tätigkeitswechsel"
+]
+},
+{
+"id": "vib_ganz",
+"k": "Physikalische Einwirkungen",
+"n": "Ganzkörpervibrationen",
+"f": "Wirbelsäulenschäden",
+"s": 3,
+"w": 2,
+"r": "VOLV",
+"m": {
+"S": [],
+"T": [
+"Schwingungsgedämpfte Fahrersitze, Fahrwege eben halten"
+],
+"O": [
+"Sitz auf Körpergewicht einstellen, Fahrgeschwindigkeit anpassen"
+],
+"P": []
+},
+"u": [
+"Richtige Sitzeinstellung"
+]
+},
+{
+"id": "strahl_uv",
+"k": "Physikalische Einwirkungen",
+"n": "UV-Strahlung und optische Strahlung (Sonne, Schweißen)",
+"f": "Sonnenbrand, Hautkrebs, Augenschäden (Verblitzen)",
+"s": 3,
+"w": 3,
+"r": "VOPST",
+"m": {
+"S": [],
+"T": [
+"Beschattung im Freien, Schweißvorhänge bzw. Stellwände"
+],
+"O": [
+"Arbeiten im Freien in die Morgen- und Abendstunden verlegen"
+],
+"P": [
+"Kopfbedeckung mit Nackenschutz, lange Kleidung, Sonnenschutzmittel",
+"Schweißerschutzschild mit passender Schutzstufe"
+]
+},
+"u": [
+"UV-Schutz",
+"Augenschutz beim Schweißen, auch für Helfer"
+]
+},
+{
+"id": "strahl_laser",
+"k": "Physikalische Einwirkungen",
+"n": "Laserstrahlung",
+"f": "Augenschäden, Hautverbrennungen",
+"s": 4,
+"w": 1,
+"r": "VOPST",
+"m": {
+"S": [
+"Laser niedrigerer Klasse verwenden, wo möglich"
+],
+"T": [
+"Abschirmung, Strahlfallen, Verriegelung"
+],
+"O": [
+"Laserschutzbeauftragte bestellen (Klasse 3B und 4), Laserbereich kennzeichnen"
+],
+"P": [
+"Laserschutzbrille passend zu Wellenlänge und Leistung"
+]
+},
+"u": [
+"Nie in den Strahl blicken",
+"Kennzeichnung des Laserbereichs"
+]
+},
+{
+"id": "klima_hitze",
+"k": "Physikalische Einwirkungen",
+"n": "Hitze (Sommerhitze, Hitzearbeitsplätze)",
+"f": "Hitzschlag, Kreislaufprobleme, Konzentrationsmangel",
+"s": 3,
+"w": 3,
+"r": "AStV",
+"m": {
+"S": [],
+"T": [
+"Sonnenschutz an Fenstern, Lüftung, Klimatisierung"
+],
+"O": [
+"Arbeitszeiten anpassen, zusätzliche Pausen",
+"Getränke kostenlos zur Verfügung stellen"
+],
+"P": [
+"Leichte, luftdurchlässige Kleidung"
+]
+},
+"u": [
+"Anzeichen von Hitzeerkrankungen",
+"Ausreichend trinken"
+]
+},
+{
+"id": "klima_kaelte",
+"k": "Physikalische Einwirkungen",
+"n": "Kälte, Nässe und Witterung (Arbeiten im Freien, Kühlräume)",
+"f": "Erkältungen, Unterkühlung, Erfrierungen",
+"s": 3,
+"w": 3,
+"r": "AStV",
+"m": {
+"S": [],
+"T": [
+"Aufwärmräume, Wetterschutz"
+],
+"O": [
+"Aufenthaltsdauer in Kühlräumen begrenzen, Aufwärmpausen",
+"Kühlraumtüren von innen zu öffnen, Notruf im Kühlraum"
+],
+"P": [
+"Wetter- bzw. Kälteschutzkleidung"
+]
+},
+"u": [
+"Verhalten bei Kälte",
+"Notöffnung der Kühlraumtür"
+]
+},
+{
+"id": "beleuchtung",
+"k": "Physikalische Einwirkungen",
+"n": "Unzureichende Beleuchtung",
+"f": "Ermüdung, Augenbeschwerden, Unfälle",
+"s": 2,
+"w": 3,
+"r": "AStV",
+"m": {
+"S": [],
+"T": [
+"Beleuchtungsstärke nach Sehaufgabe (EN 12464-1), blendfreie Leuchten, Sicherheitsbeleuchtung"
+],
+"O": [
+"Defekte Leuchten rasch tauschen, Leuchten reinigen"
+],
+"P": []
+},
+"u": [
+"Mängel an der Beleuchtung melden"
+]
+},
+{
+"id": "heben",
+"k": "Physische Belastungen",
+"n": "Manuelle Handhabung von Lasten (Heben, Tragen, Ziehen, Schieben)",
+"f": "Rückenschmerzen, Bandscheibenschäden, Muskel-Skelett-Erkrankungen",
+"s": 3,
+"w": 4,
+"r": "ASchG § 64",
+"m": {
+"S": [
+"Lastentransport mechanisieren"
+],
+"T": [
+"Hebehilfen, Transportwagen, Vakuumheber, höhenverstellbare Arbeitstische",
+"Lastgewichte reduzieren (kleinere Gebinde)"
+],
+"O": [
+"Lastenhandhabung beurteilen (z. B. Leitmerkmalmethode)",
+"Schweres zu zweit heben, Tätigkeiten wechseln",
+"Beschäftigungsbeschränkungen für Jugendliche und werdende Mütter beachten"
+],
+"P": [
+"Sicherheitsschuhe, Handschuhe mit Griffschutz"
+]
+},
+"u": [
+"Rückengerechtes Heben und Tragen",
+"Hilfsmittel benutzen"
+]
+},
+{
+"id": "zwangshaltung",
+"k": "Physische Belastungen",
+"n": "Zwangshaltungen und ungünstige Körperhaltungen",
+"f": "Muskel-Skelett-Erkrankungen",
+"s": 3,
+"w": 3,
+"r": "ASchG § 60",
+"m": {
+"S": [],
+"T": [
+"Arbeitshöhen anpassen, Hilfsmittel (Kniepolster, Rollhocker, Montageständer)"
+],
+"O": [
+"Haltungswechsel und Pausen einplanen"
+],
+"P": [
+"Knieschoner bei knienden Tätigkeiten"
+]
+},
+"u": [
+"Ergonomische Arbeitshaltung"
+]
+},
+{
+"id": "repetitiv",
+"k": "Physische Belastungen",
+"n": "Repetitive Tätigkeiten mit hoher Wiederholrate",
+"f": "Sehnenscheidenentzündung, Karpaltunnelsyndrom",
+"s": 3,
+"w": 3,
+"r": "ASchG § 60",
+"m": {
+"S": [
+"Arbeitsschritte automatisieren"
+],
+"T": [
+"Ergonomische Werkzeuge, Unterstützung durch Vorrichtungen"
+],
+"O": [
+"Jobrotation, Kurzpausen, Arbeitsinhalte erweitern"
+],
+"P": []
+},
+"u": [
+"Ausgleichsübungen"
+]
+},
+{
+"id": "bildschirm",
+"k": "Physische Belastungen",
+"n": "Bildschirmarbeit",
+"f": "Augenbelastung, Nacken- und Rückenbeschwerden",
+"s": 2,
+"w": 4,
+"r": "BS-V",
+"m": {
+"S": [],
+"T": [
+"Ergonomischer Arbeitsplatz: verstellbarer Stuhl, Tisch, Bildschirm, Fußstütze bei Bedarf",
+"Blendfreie Anordnung zum Fenster, Beschattung"
+],
+"O": [
+"Nach je 50 Minuten ununterbrochener Bildschirmarbeit Pause oder Tätigkeitswechsel von mindestens 10 Minuten",
+"Untersuchung der Augen anbieten, Bildschirmbrille bei Bedarf zur Verfügung stellen"
+],
+"P": []
+},
+"u": [
+"Richtige Einstellung von Stuhl, Tisch und Bildschirm",
+"Pausen und Augenentspannung"
+]
+},
+{
+"id": "stehen",
+"k": "Physische Belastungen",
+"n": "Langes Stehen oder Sitzen",
+"f": "Venenleiden, Rücken- und Fußbeschwerden",
+"s": 2,
+"w": 3,
+"r": "ASchG § 61, AStV",
+"m": {
+"S": [],
+"T": [
+"Steh-Sitz-Hilfen, Anti-Ermüdungsmatten"
+],
+"O": [
+"Wechsel zwischen Stehen, Gehen und Sitzen ermöglichen"
+],
+"P": [
+"Bequeme Arbeitsschuhe"
+]
+},
+"u": [
+"Bewegungspausen"
+]
+},
+{
+"id": "psy_aufgabe",
+"k": "Psychische Belastungen",
+"n": "Arbeitsaufgaben und Tätigkeiten (Zeitdruck, Über- oder Unterforderung)",
+"f": "Stress, Erschöpfung, Fehler",
+"s": 3,
+"w": 3,
+"r": "ASchG § 4 (psychische Belastungen)",
+"m": {
+"S": [],
+"T": [
+"Arbeitsmittel und Software benutzerfreundlich gestalten"
+],
+"O": [
+"Realistische Zielvorgaben und Personalplanung",
+"Handlungsspielraum erweitern, Qualifizierung",
+"Psychische Belastungen mit geeignetem Verfahren erheben und regelmäßig überprüfen"
+],
+"P": []
+},
+"u": [
+"Ansprechpersonen bei Überlastung"
+]
+},
+{
+"id": "psy_sozial",
+"k": "Psychische Belastungen",
+"n": "Sozial- und Organisationsklima (Konflikte, fehlende Unterstützung)",
+"f": "Stress, Konflikte, Krankenstände",
+"s": 3,
+"w": 3,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Regelmäßige Teambesprechungen und Mitarbeitergespräche",
+"Konfliktlösungsverfahren und Anlaufstellen festlegen",
+"Führungskräfte zu gesundheitsförderlicher Führung schulen"
+],
+"P": []
+},
+"u": [
+"Anlaufstellen bei Konflikten"
+]
+},
+{
+"id": "psy_umgebung",
+"k": "Psychische Belastungen",
+"n": "Arbeitsumgebung (Lärm, Raum, Klima als psychische Belastung)",
+"f": "Konzentrationsstörungen, Stress",
+"s": 2,
+"w": 3,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [
+"Ruhezonen, Akustikmaßnahmen, ausreichende Raumgröße"
+],
+"O": [
+"Störungen und Unterbrechungen reduzieren"
+],
+"P": []
+},
+"u": []
+},
+{
+"id": "psy_ablauf",
+"k": "Psychische Belastungen",
+"n": "Arbeitsabläufe und Arbeitsorganisation (Unterbrechungen, Informationsmangel)",
+"f": "Stress, Fehler, Unfälle",
+"s": 3,
+"w": 3,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Klare Zuständigkeiten und Abläufe festlegen",
+"Informationsfluss sicherstellen",
+"Arbeitszeiten planbar gestalten"
+],
+"P": []
+},
+"u": [
+"Zuständigkeiten und Informationswege"
+]
+},
+{
+"id": "gewalt",
+"k": "Psychische Belastungen",
+"n": "Übergriffe und Gewalt durch Dritte (Kundenkontakt, Kassa)",
+"f": "Verletzungen, psychische Traumatisierung",
+"s": 4,
+"w": 2,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [
+"Notrufsysteme, Fluchtmöglichkeiten, Videoüberwachung, Kassenbestand begrenzen"
+],
+"O": [
+"Deeskalationstraining",
+"Nachsorge nach Vorfällen (Krisenintervention)",
+"Alleinarbeit in kritischen Bereichen vermeiden"
+],
+"P": []
+},
+"u": [
+"Verhalten bei Bedrohung und Überfall",
+"Notruf auslösen"
+]
+},
+{
+"id": "allein",
+"k": "Psychische Belastungen",
+"n": "Alleinarbeit",
+"f": "Fehlende Hilfe bei Unfällen oder Notfällen",
+"s": 4,
+"w": 2,
+"r": "ASchG § 4",
+"m": {
+"S": [
+"Gefährliche Arbeiten nicht allein durchführen"
+],
+"T": [
+"Personen-Notsignal-Anlage bzw. Alleinarbeiter-Notruf"
+],
+"O": [
+"Regelmäßige Kontrollanrufe, Meldesystem festlegen"
+],
+"P": []
+},
+"u": [
+"Meldesystem bei Alleinarbeit"
+]
+},
+{
+"id": "nachtarbeit",
+"k": "Psychische Belastungen",
+"n": "Nacht- und Schichtarbeit",
+"f": "Schlafstörungen, Herz-Kreislauf- und Magen-Darm-Beschwerden",
+"s": 3,
+"w": 3,
+"r": "AZG, NSchG",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Vorwärts rotierende Schichtpläne, wenige Nachtschichten in Folge",
+"Untersuchungen für Nachtarbeitnehmer:innen anbieten",
+"Warme Verpflegung auch in der Nacht ermöglichen"
+],
+"P": []
+},
+"u": [
+"Schlafhygiene und Ernährung bei Schichtarbeit"
+]
+},
+{
+"id": "flucht",
+"k": "Arbeitsstätte und Organisation",
+"n": "Flucht- und Rettungswege, Notfallorganisation",
+"f": "Gefährdung bei Brand und Notfällen",
+"s": 4,
+"w": 2,
+"r": "AStV, ASchG § 25",
+"m": {
+"S": [],
+"T": [
+"Fluchtwege kennzeichnen und mit Sicherheitsbeleuchtung ausstatten",
+"Notausgänge von innen jederzeit ohne Hilfsmittel öffenbar"
+],
+"O": [
+"Fluchtwege freihalten und regelmäßig kontrollieren",
+"Fluchtwegpläne aushängen, Räumungsübungen durchführen"
+],
+"P": []
+},
+"u": [
+"Fluchtwege und Sammelplatz",
+"Verhalten bei Alarm"
+]
+},
+{
+"id": "erste_hilfe",
+"k": "Arbeitsstätte und Organisation",
+"n": "Erste-Hilfe-Organisation",
+"f": "Verzögerte Hilfe bei Unfällen",
+"s": 4,
+"w": 2,
+"r": "ASchG § 26, AStV",
+"m": {
+"S": [],
+"T": [
+"Erste-Hilfe-Kästen in ausreichender Zahl, gekennzeichnet",
+"Augenspülflaschen bzw. Notdusche bei ätzenden Stoffen"
+],
+"O": [
+"Ersthelfer:innen in ausreichender Zahl ausbilden und Auffrischung sicherstellen",
+"Notrufnummern und Ersthelfer:innen aushängen",
+"Erste-Hilfe-Material regelmäßig kontrollieren"
+],
+"P": []
+},
+"u": [
+"Ersthelfer:innen, Standort Erste-Hilfe-Kasten",
+"Notruf 144 (Rettung), 122 (Feuerwehr), 112 (Euro-Notruf)"
+]
+},
+{
+"id": "verkehr",
+"k": "Arbeitsstätte und Organisation",
+"n": "Straßenverkehr (Dienstfahrten)",
+"f": "Verkehrsunfälle",
+"s": 5,
+"w": 2,
+"r": "ASchG § 4",
+"m": {
+"S": [
+"Fahrten reduzieren (Videokonferenz, öffentliche Verkehrsmittel)"
+],
+"T": [
+"Fahrzeuge mit Assistenzsystemen, Ladungssicherung"
+],
+"O": [
+"Fahrzeuge regelmäßig warten, realistische Terminplanung",
+"Handyverbot am Steuer, Freisprecheinrichtung",
+"Fahrsicherheitstraining anbieten"
+],
+"P": [
+"Warnweste im Fahrzeug"
+]
+},
+"u": [
+"Verhalten im Straßenverkehr, Pausen",
+"Ladungssicherung"
+]
+},
+{
+"id": "lagerung",
+"k": "Arbeitsstätte und Organisation",
+"n": "Lagerung, Ordnung und Sauberkeit",
+"f": "Stolpern, herabfallende Gegenstände",
+"s": 3,
+"w": 3,
+"r": "AStV",
+"m": {
+"S": [],
+"T": [
+"Geeignete Regale und Lagereinrichtungen, Tritte für höher gelegene Fächer"
+],
+"O": [
+"Lagerordnung festlegen, schwere Teile unten",
+"Regelmäßige Aufräumaktionen"
+],
+"P": []
+},
+"u": [
+"Lagerordnung"
+]
+},
+{
+"id": "akku",
+"k": "Arbeitsstätte und Organisation",
+"n": "Lithium-Ionen-Akkus (Brand beim Laden oder bei Beschädigung)",
+"f": "Brand, Verbrennungen, giftige Brandgase",
+"s": 4,
+"w": 2,
+"r": "ASchG § 25",
+"m": {
+"S": [],
+"T": [
+"Laden auf nicht brennbarer Unterlage, Ladeschrank für größere Akkumengen",
+"Rauchmelder im Ladebereich"
+],
+"O": [
+"Nur Original-Ladegeräte, beschädigte Akkus sofort aussortieren und sicher lagern",
+"Nicht unbeaufsichtigt über Nacht laden"
+],
+"P": []
+},
+"u": [
+"Erkennen beschädigter Akkus",
+"Verhalten bei Akkubrand"
+]
+},
+{
+"id": "jugend_mutter",
+"k": "Arbeitsstätte und Organisation",
+"n": "Besonders schutzbedürftige Personen (Jugendliche, werdende und stillende Mütter)",
+"f": "Erhöhte Gefährdung",
+"s": 4,
+"w": 2,
+"r": "KJBG, KJBG-VO, MSchG",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Beschäftigungsverbote und -beschränkungen nach KJBG-VO prüfen",
+"Mutterschutzevaluierung durchführen, Meldung an das Arbeitsinspektorat",
+"Aufsicht und Ausbildung Jugendlicher regeln"
+],
+"P": []
+},
+"u": []
+},
+{
+"id": "mech_anlauf",
+"k": "Mechanische Gefährdungen",
+"n": "Unerwarteter Anlauf bei Instandhaltung, Reinigung und Störungsbeseitigung",
+"f": "Quetschungen, Amputationen, Tod",
+"s": 5,
+"w": 2,
+"r": "AM-VO §§ 17, 18",
+"m": {
+"S": [],
+"T": [
+"Hauptschalter abschließbar, Sicherheitsschlösser je Person (Lockout)",
+"Energiefreiheit prüfen: Restdruck, Restspannung, gespeicherte Energie ableiten"
+],
+"O": [
+"Freischaltverfahren (LOTO) schriftlich festlegen und unterweisen",
+"Arbeiten nur durch beauftragte, unterwiesene Personen"
+],
+"P": []
+},
+"u": [
+"Vor Eingriff abschalten, sichern, Stillstand prüfen",
+"Nie in laufende Maschinen greifen"
+]
+},
+{
+"id": "mech_unkontr",
+"k": "Mechanische Gefährdungen",
+"n": "Unkontrolliert bewegte Teile (Schläuche, Federn, Spannmittel)",
+"f": "Prellungen, Augenverletzungen",
+"s": 3,
+"w": 3,
+"r": "AM-VO",
+"m": {
+"S": [],
+"T": [
+"Schlauchsicherungen und Schlauchbruchventile",
+"Federn und Spannmittel gegen Wegschnellen sichern"
+],
+"O": [
+"Druck vor dem Lösen von Verbindungen abbauen"
+],
+"P": [
+"Schutzbrille"
+]
+},
+"u": [
+"Druckleitungen nie unter Druck öffnen"
+]
+},
+{
+"id": "elek_statisch",
+"k": "Elektrische Gefährdungen",
+"n": "Elektrostatische Aufladung",
+"f": "Zündung explosionsfähiger Atmosphäre, Schreckreaktionen",
+"s": 3,
+"w": 2,
+"r": "VEXAT, TRGS 727 (Orientierung)",
+"m": {
+"S": [],
+"T": [
+"Erdung und Potenzialausgleich von Behältern beim Umfüllen",
+"Ableitfähige Böden und Schuhe in Ex-Bereichen"
+],
+"O": [
+"Umfüllgeschwindigkeit begrenzen, keine Kunststoffbehälter für brennbare Flüssigkeiten"
+],
+"P": [
+"Ableitfähiges Schuhwerk"
+]
+},
+"u": [
+"Beim Umfüllen immer erden"
+]
+},
+{
+"id": "chem_haut",
+"k": "Gefahrstoffe",
+"n": "Hautkontakt mit ätzenden, reizenden oder sensibilisierenden Arbeitsstoffen",
+"f": "Verätzungen, Kontaktekzem, Allergien",
+"s": 3,
+"w": 3,
+"r": "ASchG §§ 40–48, GKV",
+"m": {
+"S": [
+"Weniger gefährliche Produkte bzw. Darreichungsformen (Gel, Granulat, Dosiersysteme)"
+],
+"T": [
+"Geschlossene Dosier- und Umfüllsysteme"
+],
+"O": [
+"Hautschutzplan erstellen (Schutz, Reinigung, Pflege)",
+"Betriebsanweisung und Unterweisung"
+],
+"P": [
+"Schutzhandschuhe nach SDB (Material, Durchbruchzeit)",
+"Schutzbrille bzw. Gesichtsschutz bei Spritzgefahr"
+]
+},
+"u": [
+"Handschuhe nach SDB auswählen",
+"Augenspülung im Notfall"
+]
+},
+{
+"id": "chem_einatmen",
+"k": "Gefahrstoffe",
+"n": "Einatmen von Gasen, Dämpfen, Nebeln und Aerosolen",
+"f": "Reizung der Atemwege, Vergiftung, chronische Schäden",
+"s": 3,
+"w": 3,
+"r": "ASchG §§ 40–48, GKV",
+"m": {
+"S": [
+"Lösemittelfreie bzw. emissionsarme Produkte"
+],
+"T": [
+"Absaugung an der Entstehungsstelle",
+"Technische Lüftung, Raumluftwechsel"
+],
+"O": [
+"Arbeitsplatzmessung bzw. Bewertung nach GKV",
+"Gebinde geschlossen halten"
+],
+"P": [
+"Atemschutz nach SDB, wenn Grenzwerte nicht sicher eingehalten werden"
+]
+},
+"u": [
+"Gebinde schließen",
+"Absaugung einschalten"
+]
+},
+{
+"id": "strahl_ionis",
+"k": "Strahlung",
+"n": "Ionisierende Strahlung (Röntgen, radioaktive Stoffe)",
+"f": "Strahlenschäden, Krebs",
+"s": 4,
+"w": 1,
+"r": "Strahlenschutzgesetz 2020, AllgStrSchV",
+"m": {
+"S": [],
+"T": [
+"Abschirmung, Abstand, Zutrittsbeschränkung (Kontroll- bzw. Überwachungsbereich)"
+],
+"O": [
+"Strahlenschutzbeauftragte:r bestellen",
+"Dosimetrie und ärztliche Untersuchung nach Vorschrift"
+],
+"P": [
+"Strahlenschutzschürze, Dosimeter"
+]
+},
+"u": [
+"Zutrittsregeln, Dosimeter tragen"
+]
+},
+{
+"id": "strahl_emf",
+"k": "Strahlung",
+"n": "Elektromagnetische Felder (Induktion, Schweißen, Sender)",
+"f": "Erwärmung, Reizwirkungen, Gefahr für Implantatträger:innen",
+"s": 3,
+"w": 2,
+"r": "VEMF",
+"m": {
+"S": [],
+"T": [
+"Abstand zu Quellen, Abschirmung, Kennzeichnung"
+],
+"O": [
+"Bewertung nach VEMF",
+"Personen mit aktiven Implantaten besonders berücksichtigen"
+],
+"P": []
+},
+"u": [
+"Kennzeichnung beachten",
+"Implantate melden"
+]
+},
+{
+"id": "bio_tier",
+"k": "Biologische Arbeitsstoffe",
+"n": "Tierkontakt und Zoonosen (Bisse, Kratzer, Allergene)",
+"f": "Infektionen, Allergien, Verletzungen",
+"s": 3,
+"w": 2,
+"r": "VbA",
+"m": {
+"S": [],
+"T": [
+"Fang- und Fixiereinrichtungen"
+],
+"O": [
+"Impfangebot (z. B. Tetanus, FSME)",
+"Hygieneplan"
+],
+"P": [
+"Schutzhandschuhe, Schutzkleidung"
+]
+},
+"u": [
+"Verletzungen sofort versorgen und melden"
+]
+},
+{
+"id": "bio_schimmel",
+"k": "Biologische Arbeitsstoffe",
+"n": "Schimmelpilze und Staub aus Sanierung, Archiv, Abfall",
+"f": "Atemwegserkrankungen, Allergien",
+"s": 3,
+"w": 2,
+"r": "VbA",
+"m": {
+"S": [],
+"T": [
+"Staubarme Verfahren, Absaugung, Befeuchten"
+],
+"O": [
+"Arbeitsbereich abschotten, Reinigung mit H-Sauger"
+],
+"P": [
+"Atemschutz FFP2/FFP3, Einwegoverall"
+]
+},
+"u": [
+"Atemschutz tragen"
+]
+},
+{
+"id": "ertrinken",
+"k": "Absturz und Ertrinken",
+"n": "Arbeiten am und über Wasser",
+"f": "Ertrinken, Unterkühlung",
+"s": 5,
+"w": 1,
+"r": "BauV, AM-VO",
+"m": {
+"S": [],
+"T": [
+"Absturzsicherungen, Geländer"
+],
+"O": [
+"Rettungsmittel bereitstellen, nicht allein arbeiten"
+],
+"P": [
+"Rettungsweste"
+]
+},
+"u": [
+"Rettungsweste tragen"
+]
+},
+{
+"id": "verschuetten",
+"k": "Absturz und Ertrinken",
+"n": "Verschüttung (Baugruben, Gräben, Schüttgut, Silos)",
+"f": "Ersticken, Tod",
+"s": 5,
+"w": 2,
+"r": "BauV §§ 46 ff.",
+"m": {
+"S": [],
+"T": [
+"Verbau bzw. Böschung nach BauV",
+"Siloaustragung von außen"
+],
+"O": [
+"Freigabe vor Betreten, Sicherungsposten"
+],
+"P": [
+"Auffanggurt mit Rettungsleine (Silo)"
+]
+},
+"u": [
+"Graben nur mit Verbau betreten"
+]
+},
+{
+"id": "ermuedung",
+"k": "Arbeitsorganisation",
+"n": "Übermüdung, lange Arbeitszeiten, fehlende Erholung",
+"f": "Unfälle, Erschöpfung, Gesundheitsschäden",
+"s": 3,
+"w": 3,
+"r": "AZG, ARG, ASchG § 4",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Arbeitszeit und Ruhezeiten planen und einhalten",
+"Pausen und Erholung organisieren, Überstunden begrenzen"
+],
+"P": []
+},
+"u": [
+"Ruhezeiten einhalten",
+"Bei Müdigkeit nicht fahren"
+]
+},
+{
+"id": "mobil",
+"k": "Arbeitsorganisation",
+"n": "Mobiles Arbeiten und Homeoffice",
+"f": "Ergonomische Belastung, Isolation, Entgrenzung",
+"s": 2,
+"w": 3,
+"r": "ASchG § 2 Abs. 3, Telearbeitsgesetz",
+"m": {
+"S": [],
+"T": [
+"Geeignete Arbeitsmittel (externer Bildschirm, Tastatur, Stuhl)"
+],
+"O": [
+"Erreichbarkeit und Arbeitszeiten regeln",
+"Selbstcheck Bildschirmarbeitsplatz",
+"Regelmäßiger Austausch im Team"
+],
+"P": []
+},
+"u": [
+"Arbeitsplatz ergonomisch einrichten",
+"Pausen einhalten"
+]
+},
+{
+"id": "psy_trauma",
+"k": "Psychische Belastungen",
+"n": "Belastende und traumatische Ereignisse (Unfälle, Gewalt, Todesfälle)",
+"f": "Akute Belastungsreaktion, PTBS",
+"s": 4,
+"w": 1,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Notfallplan für psychische Erste Hilfe",
+"Externe Anlaufstellen (Kriseninterventionsteam) bekannt machen"
+],
+"P": []
+},
+"u": [
+"Nach belastenden Ereignissen Unterstützung anbieten"
+]
+},
+{
+"id": "innerbetr_verkehr",
+"k": "Mechanische Gefährdungen",
+"n": "Innerbetrieblicher Verkehr an Laderampen und Toren",
+"f": "Quetschen, Absturz von der Rampe",
+"s": 4,
+"w": 2,
+"r": "AStV, AM-VO",
+"m": {
+"S": [],
+"T": [
+"Radkeile bzw. Rampenverriegelung",
+"Anfahrschutz, Kennzeichnung der Rampenkante"
+],
+"O": [
+"Verkehrswege trennen, Einweisungsregeln"
+],
+"P": [
+"Warnweste, Sicherheitsschuhe"
+]
+},
+"u": [
+"Fahrzeuge vor dem Beladen sichern"
+]
+},
+{
+"id": "hv_fahrzeug",
+"k": "Elektrische Gefährdungen",
+"n": "Arbeiten an Hochvolt-Systemen (Elektro- und Hybridfahrzeuge)",
+"f": "Elektrischer Schlag, Störlichtbogen, Akkubrand",
+"s": 5,
+"w": 2,
+"r": "ESV 2012, ÖVE/ÖNORM EN 50110",
+"m": {
+"S": [],
+"T": [
+"Isoliertes Werkzeug, Spannungsfreiheit mit geeignetem Prüfgerät feststellen",
+"Abgesperrter, gekennzeichneter HV-Arbeitsplatz"
+],
+"O": [
+"Qualifizierung nach Stufen (HV-Unterweisung, Fachkundige:r für HV-Systeme)",
+"Freischalten nach Herstellerangaben dokumentieren"
+],
+"P": [
+"Elektrisch isolierende Handschuhe, Gesichtsschutz"
+]
+},
+"u": [
+"Nur mit HV-Qualifikation arbeiten",
+"Fünf Sicherheitsregeln"
+]
+},
+{
+"id": "allergene",
+"k": "Gefahrstoffe",
+"n": "Atemwegs- und Hautallergene (Mehl, Latex, Haarfarben, Isocyanate)",
+"f": "Asthma, allergisches Kontaktekzem",
+"s": 3,
+"w": 3,
+"r": "ASchG §§ 40 ff., GKV (Sa, Sh)",
+"m": {
+"S": [
+"Allergenarme Produkte (puderfreie Nitrilhandschuhe, staubarme Mehle)"
+],
+"T": [
+"Absaugung, staubarme Dosierung"
+],
+"O": [
+"Hautschutzplan, arbeitsmedizinische Beratung",
+"Beschwerden früh melden"
+],
+"P": [
+"Geeignete Schutzhandschuhe, ggf. Atemschutz"
+]
+},
+"u": [
+"Bei Hautveränderungen oder Atembeschwerden melden"
+]
+},
+{
+"id": "zytostatika",
+"k": "Gefahrstoffe",
+"n": "Umgang mit CMR-Arzneimitteln (Zytostatika)",
+"f": "Krebserzeugende und fortpflanzungsgefährdende Wirkung",
+"s": 4,
+"w": 2,
+"r": "ASchG §§ 40 ff., MSchG",
+"m": {
+"S": [],
+"T": [
+"Zubereitung in Sicherheitswerkbank bzw. zentral in der Apotheke",
+"Geschlossene Systeme (Spike-Systeme)"
+],
+"O": [
+"Verzeichnis exponierter Beschäftigter",
+"Beschäftigungsverbot für werdende und stillende Mütter"
+],
+"P": [
+"Zytostatika-Schutzhandschuhe, Schutzkittel, Atemschutz bei Verschütten"
+]
+},
+"u": [
+"Verschüttungsset kennen",
+"Handschuhe regelmäßig wechseln"
+]
+},
+{
+"id": "patiententransfer",
+"k": "Ergonomische Belastungen",
+"n": "Bewegen und Lagern von Patient:innen bzw. Bewohner:innen",
+"f": "Rückenbeschwerden, Bandscheibenschäden",
+"s": 3,
+"w": 4,
+"r": "ASchG § 64",
+"m": {
+"S": [],
+"T": [
+"Lifter, Gleitmatten, höhenverstellbare Pflegebetten"
+],
+"O": [
+"Kinästhetik bzw. rückengerechte Arbeitsweise schulen",
+"Transfers zu zweit planen"
+],
+"P": []
+},
+"u": [
+"Hilfsmittel immer verwenden"
+]
+},
+{
+"id": "gefahrgut",
+"k": "Transport",
+"n": "Transport und Verladung von Gefahrgut (ADR)",
+"f": "Brand, Freisetzung, Verätzung",
+"s": 4,
+"w": 2,
+"r": "GGBG, ADR",
+"m": {
+"S": [],
+"T": [
+"Ladungssicherung, geeignete Behälter"
+],
+"O": [
+"Gefahrgutbeauftragte:r bzw. ADR-Schulung",
+"Begleitpapiere und Kennzeichnung"
+],
+"P": [
+"Persönliche Schutzausrüstung laut schriftlicher Weisung"
+]
+},
+"u": [
+"Kennzeichnung und Ladungssicherung prüfen"
+]
+},
+{
+"id": "unwetter",
+"k": "Arbeiten im Freien",
+"n": "Unwetter, Blitzschlag und Sturm bei Arbeiten im Freien",
+"f": "Verletzungen, Tod",
+"s": 5,
+"w": 1,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Wetterwarnungen beobachten, Abbruchkriterien festlegen (Gewitter, Wind)",
+"Kranarbeiten bei Sturm einstellen"
+],
+"P": []
+},
+"u": [
+"Bei Gewitter Arbeiten im Freien unterbrechen"
+]
+},
+{
+"id": "zecken",
+"k": "Biologische Arbeitsstoffe",
+"n": "Zecken und Insektenstiche (FSME, Borreliose, Allergie)",
+"f": "Infektionen, allergischer Schock",
+"s": 3,
+"w": 3,
+"r": "VbA",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"FSME-Impfung anbieten",
+"Körper nach Arbeiten im Freien absuchen",
+"Notfallset für Allergiker:innen"
+],
+"P": [
+"Lange Kleidung, Repellent"
+]
+},
+"u": [
+"Zecken rasch entfernen und melden"
+]
+},
+{
+"id": "blendung",
+"k": "Arbeitsumgebung",
+"n": "Blendung und Reflexionen (Sonne, Leuchten, Bildschirme)",
+"f": "Augenbelastung, Kopfschmerzen, Fehler",
+"s": 2,
+"w": 3,
+"r": "AStV, BS-V",
+"m": {
+"S": [],
+"T": [
+"Blendschutz an Fenstern, entblendete Leuchten",
+"Bildschirme seitlich zum Fenster"
+],
+"O": [
+"Arbeitsplätze ergonomisch anordnen"
+],
+"P": []
+},
+"u": [
+"Bildschirm blendfrei aufstellen"
+]
+},
+{
+"id": "strassenarbeit",
+"k": "Transport",
+"n": "Arbeiten im Bereich des öffentlichen Straßenverkehrs",
+"f": "Angefahren werden",
+"s": 5,
+"w": 2,
+"r": "StVO, RVS 05.05.44",
+"m": {
+"S": [],
+"T": [
+"Absicherung nach RVS (Leitbaken, Warneinrichtungen)"
+],
+"O": [
+"Verkehrsrechtliche Bewilligung, Einweisung"
+],
+"P": [
+"Warnkleidung Klasse 2 bzw. 3"
+]
+},
+"u": [
+"Warnkleidung tragen",
+"Nie ohne Absicherung arbeiten"
+]
+},
+{
+"id": "feuerarbeiten",
+"k": "Brand und Explosion",
+"n": "Heißarbeiten außerhalb von Werkstätten (Schweißen, Schneiden, Löten)",
+"f": "Brand, Explosion",
+"s": 4,
+"w": 2,
+"r": "AStV, TRVB O 104",
+"m": {
+"S": [],
+"T": [
+"Brennbares entfernen bzw. abdecken, Löschmittel bereitstellen"
+],
+"O": [
+"Freigabeschein für Heißarbeiten",
+"Brandwache während und nach den Arbeiten"
+],
+"P": [
+"Flammhemmende Schutzkleidung"
+]
+},
+"u": [
+"Nur mit Freigabe",
+"Brandwache einhalten"
+]
+},
+{
+"id": "petro_h2s",
+"k": "Gefahrstoffe",
+"n": "Schwefelwasserstoff (H₂S) – Freisetzung aus Rohöl, Sauerwasser und Anlagenteilen",
+"f": "Bewusstlosigkeit, Atemlähmung, Tod – bei hohen Konzentrationen wird der Geruch nicht mehr wahrgenommen",
+"s": 4,
+"w": 2,
+"r": "ASchG §§ 40 ff., GKV",
+"m": {
+"S": [
+"Geschlossene Systeme, Gaspendelung bei Umfüllvorgängen"
+],
+"T": [
+"Ortsfeste Gaswarnanlage mit optischem und akustischem Alarm",
+"Persönliche H₂S-Warngeräte für alle Personen im Anlagenbereich",
+"Absaugung bzw. Lüftung an Probenahmestellen"
+],
+"O": [
+"Windrichtungsanzeiger beachten, Flucht quer zur Windrichtung",
+"Probenahme und Arbeiten an H₂S-führenden Anlagen nur mit Sicherungsposten bzw. Sichtkontakt",
+"Rettungskonzept festlegen und regelmäßig üben"
+],
+"P": [
+"Fluchtgerät (Selbstretter) mitführen",
+"Umluftunabhängiger Atemschutz bei Freisetzung und Rettung"
+]
+},
+"u": [
+"H₂S-Warngerät immer eingeschaltet am Körper tragen",
+"Bei Alarm sofort quer zur Windrichtung flüchten",
+"Niemals ohne Atemschutz retten"
+]
+},
+{
+"id": "petro_benzol",
+"k": "Gefahrstoffe",
+"n": "Benzol und aromatenhaltige Kohlenwasserstoffe (krebserzeugend)",
+"f": "Leukämie, Schädigung des blutbildenden Systems, Haut- und Augenreizungen",
+"s": 4,
+"w": 2,
+"r": "ASchG §§ 40 ff., GKV",
+"m": {
+"S": [
+"Benzolarme Produkte und geschlossene Verfahren einsetzen"
+],
+"T": [
+"Geschlossene Probenahmesysteme",
+"Absaugung an offenen Entnahme- und Umfüllstellen"
+],
+"O": [
+"Arbeitsplatzmessungen durchführen und dokumentieren",
+"Verzeichnis der gegenüber krebserzeugenden Arbeitsstoffen exponierten Personen führen",
+"Arbeitsmedizinische Betreuung und Unterweisung"
+],
+"P": [
+"Chemikalienschutzhandschuhe laut Sicherheitsdatenblatt",
+"Atemschutz mit Filter A bzw. umluftunabhängig je nach Konzentration"
+]
+},
+"u": [
+"Nicht essen, trinken oder rauchen im Anlagenbereich",
+"Verschmutzte Kleidung sofort wechseln"
+]
+},
+{
+"id": "petro_freigabe",
+"k": "Arbeitsorganisation",
+"n": "Öffnen und Instandhalten von Anlagen und Rohrleitungen ohne sichere Trennung",
+"f": "Austritt heißer, giftiger oder brennbarer Medien, Verbrühungen, Vergiftung, Brand und Explosion",
+"s": 4,
+"w": 2,
+"r": "ASchG § 33, AM-VO",
+"m": {
+"S": [],
+"T": [
+"Absperren, Entleeren, Entspannen, Spülen und Steckscheiben bzw. Blindflansche setzen"
+],
+"O": [
+"Schriftlicher Arbeitserlaubnisschein mit Freigabe durch die anlagenverantwortliche Person",
+"Freimessung vor Arbeitsbeginn und bei Unterbrechungen",
+"Sicherung gegen Wiederinbetriebnahme (Verriegeln, Kennzeichnen)"
+],
+"P": [
+"Chemikalien- bzw. Hitzeschutzkleidung je nach Medium"
+]
+},
+"u": [
+"Ohne gültigen Erlaubnisschein keine Arbeiten an Anlagen",
+"Freigabe vor Ort gemeinsam prüfen"
+]
+},
+{
+"id": "petro_inert",
+"k": "Gefahrstoffe",
+"n": "Inertgase (Stickstoff) beim Spülen und Inertisieren von Anlagen",
+"f": "Erstickung ohne Vorwarnung durch Sauerstoffmangel",
+"s": 4,
+"w": 2,
+"r": "ASchG, AStV",
+"m": {
+"S": [],
+"T": [
+"Sauerstoffmessung mit Mehrgaswarngerät vor und während der Arbeit",
+"Technische Lüftung bzw. Absaugung"
+],
+"O": [
+"Einstieg in inertisierte Behälter nur mit Erlaubnisschein und Sicherungsposten",
+"Inertisierte Anlagenteile deutlich kennzeichnen"
+],
+"P": [
+"Umluftunabhängiger Atemschutz bei Arbeiten in inerter Atmosphäre"
+]
+},
+"u": [
+"Nie in Behälter einsteigen, ohne dass freigemessen wurde",
+"Stickstoff riecht nicht – auf das Warngerät verlassen"
+]
+},
+{
+"id": "mech_stich",
+"k": "Mechanische Gefährdungen",
+"n": "Stich- und Schnittverletzungen durch spitze Gegenstände (Nadeln, Späne, Glas)",
+"f": "Stich- und Schnittwunden, Infektionen",
+"s": 3,
+"w": 3,
+"r": "ASchG § 33, AM-VO",
+"m": {
+"S": [
+"Spitze und scharfe Gegenstände konstruktiv vermeiden (z. B. Sicherheitsprodukte)"
+],
+"T": [
+"Durchstichsichere Abwurfbehälter",
+"Geeignete Werkzeuge zum Aufnehmen von Scherben und Spänen"
+],
+"O": [
+"Kein Zurückstecken von Kanülen (Recapping)",
+"Späne nicht mit der Hand entfernen"
+],
+"P": [
+"Schnittschutz- bzw. stichhemmende Handschuhe"
+]
+},
+"u": [
+"Sicherer Umgang mit spitzen und scharfen Gegenständen",
+"Vorgehen nach einer Stich- oder Schnittverletzung"
+]
+},
+{
+"id": "mech_rueckschlag",
+"k": "Mechanische Gefährdungen",
+"n": "Rückschlag von Werkstücken oder Werkzeugen",
+"f": "Prellungen, Knochenbrüche, Schnittverletzungen",
+"s": 4,
+"w": 3,
+"r": "AM-VO, ASchG § 35",
+"m": {
+"S": [],
+"T": [
+"Spaltkeil, Rückschlagsicherung, Anschläge und Zuführhilfen",
+"Maschinen mit Rückschlagbremse"
+],
+"O": [
+"Werkstücke sicher führen und spannen, nicht seitlich hinter Werkzeug stehen"
+],
+"P": [
+"Schutzbrille bzw. Gesichtsschutz"
+]
+},
+"u": [
+"Ursachen für Rückschlag erkennen",
+"Richtige Standposition"
+]
+},
+{
+"id": "mech_spannung",
+"k": "Mechanische Gefährdungen",
+"n": "Gespeicherte Energie (Federn, Hydraulik, Pneumatik, Spannbänder)",
+"f": "Schwere Verletzungen durch plötzlich freiwerdende Energie",
+"s": 4,
+"w": 2,
+"r": "AM-VO, ASchG § 35",
+"m": {
+"S": [],
+"T": [
+"Entlastungsventile, Druckanzeigen, mechanische Sicherungen (Stützen, Bolzen)"
+],
+"O": [
+"Vor Arbeiten Energie abbauen und sichern (Lockout/Tagout)",
+"Schläuche und Federn vor Demontage entspannen"
+],
+"P": []
+},
+"u": [
+"Gefahr gespeicherter Energie",
+"Sicherer Abbau von Druck und Spannung"
+]
+},
+{
+"id": "mech_bersten",
+"k": "Mechanische Gefährdungen",
+"n": "Bersten und Wegfliegen von Teilen (Schleifscheiben, Behälter, Schläuche)",
+"f": "Schwere Verletzungen durch umherfliegende Teile",
+"s": 4,
+"w": 2,
+"r": "AM-VO, DGVO",
+"m": {
+"S": [],
+"T": [
+"Schutzhauben und Schlauchsicherungen (Fangseile)",
+"Nur zugelassene Druckgeräte und Schleifmittel"
+],
+"O": [
+"Zulässige Drehzahlen bzw. Drücke einhalten, regelmäßig prüfen"
+],
+"P": [
+"Schutzbrille bzw. Gesichtsschild"
+]
+},
+"u": [
+"Zulässige Drehzahl und Druck",
+"Sichtprüfung vor Gebrauch"
+]
+},
+{
+"id": "mech_aufprall",
+"k": "Mechanische Gefährdungen",
+"n": "Anstoßen an Gegenständen, niedrige Durchgänge, vorstehende Teile",
+"f": "Kopfverletzungen, Prellungen",
+"s": 2,
+"w": 3,
+"r": "AStV §§ 2–4",
+"m": {
+"S": [],
+"T": [
+"Vorstehende Teile entschärfen, polstern und gelb-schwarz kennzeichnen"
+],
+"O": [
+"Verkehrswege frei und ausreichend beleuchtet halten"
+],
+"P": [
+"Anstoßkappe bzw. Schutzhelm in niedrigen Bereichen"
+]
+},
+"u": [
+"Gekennzeichnete Anstoßstellen beachten"
+]
+},
+{
+"id": "mech_versinken",
+"k": "Mechanische Gefährdungen",
+"n": "Versinken oder Verschüttetwerden in Schüttgut (Silos, Bunker)",
+"f": "Ersticken, Tod",
+"s": 5,
+"w": 2,
+"r": "ASchG §§ 33, 61; AM-VO",
+"m": {
+"S": [
+"Befahren von Silos vermeiden, Austragshilfen von außen"
+],
+"T": [
+"Absturzsicherung, Auffanggurt mit Rettungshubgerät"
+],
+"O": [
+"Befahren nur mit Erlaubnisschein und Sicherungsposten",
+"Austrag stilllegen und sichern"
+],
+"P": [
+"Auffanggurt, Atemschutz falls nötig"
+]
+},
+"u": [
+"Gefahr in Silos und Bunkern",
+"Rettung nur mit Ausrüstung"
+]
+},
+{
+"id": "elek_beruehrung",
+"k": "Elektrische Gefährdungen",
+"n": "Indirektes Berühren (defekte Geräte, fehlender Schutzleiter, Feuchtigkeit)",
+"f": "Elektrischer Schlag, Herzkammerflimmern",
+"s": 5,
+"w": 2,
+"r": "ESV 2012, ETG, ÖVE/ÖNORM E 8001",
+"m": {
+"S": [],
+"T": [
+"Fehlerstrom-Schutzschalter (RCD 30 mA)",
+"Schutzkleinspannung in feuchten Bereichen"
+],
+"O": [
+"Regelmäßige Prüfung ortsveränderlicher Geräte",
+"Defekte Geräte sofort aus dem Verkehr ziehen"
+],
+"P": []
+},
+"u": [
+"Sichtprüfung vor Gebrauch",
+"Defekte Geräte melden"
+]
+},
+{
+"id": "elek_freileitung",
+"k": "Elektrische Gefährdungen",
+"n": "Arbeiten in der Nähe von Freileitungen und Erdkabeln",
+"f": "Stromschlag, Lichtbogen, Tod",
+"s": 5,
+"w": 2,
+"r": "ESV 2012, BauV, ÖVE/ÖNORM EN 50110",
+"m": {
+"S": [],
+"T": [
+"Abschrankungen, Höhenbegrenzungen, Kabelsuchgerät"
+],
+"O": [
+"Sicherheitsabstände einhalten bzw. Abschaltung beim Netzbetreiber beantragen",
+"Leitungspläne vor Grabarbeiten einholen"
+],
+"P": []
+},
+"u": [
+"Sicherheitsabstände zu Freileitungen",
+"Verhalten bei Leitungsberührung (im Fahrzeug bleiben)"
+]
+},
+{
+"id": "elek_blitz",
+"k": "Elektrische Gefährdungen",
+"n": "Blitzschlag bei Arbeiten im Freien",
+"f": "Verbrennungen, Herzstillstand",
+"s": 5,
+"w": 1,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Wetterwarnungen beobachten, Arbeiten bei Gewitter einstellen",
+"Schutz in Gebäuden oder Fahrzeugen suchen"
+],
+"P": []
+},
+"u": [
+"Verhalten bei Gewitter"
+]
+},
+{
+"id": "brand_staub",
+"k": "Brand und Explosion",
+"n": "Staubexplosion (Holz-, Mehl-, Metall-, Kunststoffstaub)",
+"f": "Explosion, Brand, schwere Verbrennungen",
+"s": 5,
+"w": 2,
+"r": "VEXAT, ASchG § 44",
+"m": {
+"S": [
+"Staubablagerungen vermeiden, geschlossene Systeme"
+],
+"T": [
+"Absaugung mit Funkenerkennung, explosionsgeschützte Geräte",
+"Druckentlastung bzw. Explosionsunterdrückung"
+],
+"O": [
+"Regelmäßige Reinigung (nicht abblasen)",
+"Zündquellen fernhalten, Explosionsschutzdokument"
+],
+"P": []
+},
+"u": [
+"Gefahr aufgewirbelter Stäube",
+"Reinigen durch Absaugen statt Abblasen"
+]
+},
+{
+"id": "brand_akku",
+"k": "Brand und Explosion",
+"n": "Brand von Lithium-Ionen-Akkus (Laden, Beschädigung, Lagerung)",
+"f": "Brand, giftige Gase, Verbrennungen",
+"s": 4,
+"w": 2,
+"r": "ASchG § 25, VEXAT, TRVB",
+"m": {
+"S": [],
+"T": [
+"Ladeplätze auf nicht brennbarem Untergrund mit Rauchmelder",
+"Brandschutzbehälter für beschädigte Akkus"
+],
+"O": [
+"Nur Original-Ladegeräte, nicht unbeaufsichtigt über Nacht laden",
+"Beschädigte Akkus sofort aussondern"
+],
+"P": []
+},
+"u": [
+"Sicheres Laden",
+"Erkennen beschädigter Akkus"
+]
+},
+{
+"id": "brand_selbstentz",
+"k": "Brand und Explosion",
+"n": "Selbstentzündung (ölgetränkte Lappen, Leinöl, Heu)",
+"f": "Brand",
+"s": 4,
+"w": 2,
+"r": "ASchG § 25",
+"m": {
+"S": [],
+"T": [
+"Selbstschließende, nicht brennbare Abfallbehälter"
+],
+"O": [
+"Lappen mit trocknenden Ölen sofort in Metallbehälter entsorgen bzw. ausgebreitet trocknen"
+],
+"P": []
+},
+"u": [
+"Gefahr ölgetränkter Lappen"
+]
+},
+{
+"id": "brand_oxid",
+"k": "Brand und Explosion",
+"n": "Brandfördernde Stoffe (Sauerstoff, Peroxide, Nitrate)",
+"f": "Heftige Brände, Explosion",
+"s": 4,
+"w": 2,
+"r": "GKV, VbF, ASchG § 44",
+"m": {
+"S": [],
+"T": [
+"Getrennte Lagerung von brennbaren Stoffen"
+],
+"O": [
+"Sauerstoffarmaturen öl- und fettfrei halten",
+"Kein Sauerstoff zum Belüften verwenden"
+],
+"P": []
+},
+"u": [
+"Brandfördernde Stoffe richtig lagern"
+]
+},
+{
+"id": "chem_reaktion",
+"k": "Gefahrstoffe",
+"n": "Gefährliche Reaktionen beim Mischen (z. B. sauer + chlorhaltig)",
+"f": "Freisetzung giftiger Gase, Verätzungen",
+"s": 4,
+"w": 2,
+"r": "ASchG §§ 40–43, GKV",
+"m": {
+"S": [
+"Ungefährlichere Produkte verwenden"
+],
+"T": [
+"Getrennte Lagerung unverträglicher Stoffe"
+],
+"O": [
+"Reinigungsmittel nie mischen",
+"Betriebsanweisungen aushängen"
+],
+"P": [
+"Schutzbrille, Chemikalienschutzhandschuhe"
+]
+},
+"u": [
+"Unverträgliche Stoffe",
+"Nie Reiniger mischen"
+]
+},
+{
+"id": "chem_cmr",
+"k": "Gefahrstoffe",
+"n": "Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe (CMR)",
+"f": "Krebs, Erbgutschäden, Fruchtschädigung",
+"s": 5,
+"w": 2,
+"r": "ASchG § 42, GKV, MSchG",
+"m": {
+"S": [
+"Ersatz durch ungefährlichere Stoffe oder Verfahren (Substitutionsprüfung)"
+],
+"T": [
+"Geschlossene Systeme, Absaugung an der Quelle"
+],
+"O": [
+"Verzeichnis exponierter Personen",
+"Beschäftigungsbeschränkungen für Schwangere und Jugendliche"
+],
+"P": [
+"Geeigneter Atemschutz und Handschuhe"
+]
+},
+"u": [
+"Was CMR-Stoffe bedeuten",
+"Hygiene und Schutzausrüstung"
+]
+},
+{
+"id": "chem_aerosol",
+"k": "Gefahrstoffe",
+"n": "Sprühnebel und Aerosole (Spritzen, Sprühdosen)",
+"f": "Atemwegsreizung, Vergiftung, Brand",
+"s": 3,
+"w": 3,
+"r": "GKV, VEXAT",
+"m": {
+"S": [
+"Streichen bzw. Rollen statt Sprühen"
+],
+"T": [
+"Spritzstand mit Absaugung"
+],
+"O": [
+"Nicht gegen Personen oder Zündquellen sprühen"
+],
+"P": [
+"Atemschutz (z. B. A2/P2)"
+]
+},
+"u": [
+"Gefahr von Sprühnebel"
+]
+},
+{
+"id": "chem_nanopart",
+"k": "Gefahrstoffe",
+"n": "Ultrafeine Partikel und Nanomaterialien",
+"f": "Atemwegs- und Lungenerkrankungen (noch nicht ausreichend erforscht)",
+"s": 3,
+"w": 2,
+"r": "ASchG § 40, GKV",
+"m": {
+"S": [],
+"T": [
+"Geschlossene Verfahren, Absaugung mit HEPA-Filter"
+],
+"O": [
+"Expositionsminimierung, Reinigung nass bzw. mit H-Sauger"
+],
+"P": [
+"Atemschutz FFP3"
+]
+},
+"u": [
+"Vorsorge bei unbekannten Risiken"
+]
+},
+{
+"id": "chem_asbest",
+"k": "Gefahrstoffe",
+"n": "Asbest (Abbruch, Sanierung, alte Baustoffe)",
+"f": "Asbestose, Lungen- und Rippenfellkrebs",
+"s": 5,
+"w": 2,
+"r": "GKV, ASchG § 42, BauV",
+"m": {
+"S": [
+"Vor Arbeiten Erkundung auf Schadstoffe"
+],
+"T": [
+"Abschottung, Unterdruckhaltung, Nassverfahren"
+],
+"O": [
+"Nur durch fachkundige Firmen, Meldung an das Arbeitsinspektorat",
+"Bei Verdacht Arbeiten sofort einstellen"
+],
+"P": [
+"Atemschutz FFP3 bzw. gebläseunterstützt, Einweg-Schutzanzug"
+]
+},
+"u": [
+"Asbestverdacht erkennen",
+"Arbeiten stoppen und melden"
+]
+},
+{
+"id": "chem_blei",
+"k": "Gefahrstoffe",
+"n": "Blei und Schwermetalle (Altanstriche, Löten, Batterien)",
+"f": "Vergiftung, Nerven- und Fruchtschäden",
+"s": 4,
+"w": 2,
+"r": "GKV, VGÜ, MSchG",
+"m": {
+"S": [],
+"T": [
+"Absaugung, nasse Bearbeitung"
+],
+"O": [
+"Nicht essen, trinken oder rauchen im Arbeitsbereich",
+"Arbeitsmedizinische Untersuchung (Blei) beachten"
+],
+"P": [
+"Atemschutz P3, Handschuhe, Arbeitskleidung getrennt"
+]
+},
+"u": [
+"Hygieneregeln bei Schwermetallen"
+]
+},
+{
+"id": "chem_kss",
+"k": "Gefahrstoffe",
+"n": "Kühlschmierstoffe (Hautkontakt, Nebel)",
+"f": "Hautekzeme, Atemwegserkrankungen",
+"s": 3,
+"w": 3,
+"r": "GKV, ASchG § 40",
+"m": {
+"S": [],
+"T": [
+"Absaugung an Maschinen, Spritzschutz"
+],
+"O": [
+"KSS-Pflege und Konzentrationskontrolle",
+"Hautschutzplan"
+],
+"P": [
+"Schutzhandschuhe bei Kontakt, Hautschutz- und Pflegemittel"
+]
+},
+"u": [
+"Hautschutzplan",
+"KSS richtig handhaben"
+]
+},
+{
+"id": "bio_blut",
+"k": "Biologische Arbeitsstoffe",
+"n": "Blut und Körperflüssigkeiten (Hepatitis B/C, HIV)",
+"f": "Infektion",
+"s": 5,
+"w": 2,
+"r": "VbA, ASchG §§ 40 ff.",
+"m": {
+"S": [],
+"T": [
+"Sicherheitskanülen, Abwurfbehälter"
+],
+"O": [
+"Impfung gegen Hepatitis B anbieten",
+"Postexpositionsprophylaxe regeln"
+],
+"P": [
+"Einmalhandschuhe, Schutzbrille bei Spritzgefahr"
+]
+},
+"u": [
+"Vorgehen nach Nadelstich",
+"Hygieneplan"
+]
+},
+{
+"id": "bio_aerosol",
+"k": "Biologische Arbeitsstoffe",
+"n": "Luftübertragene Krankheitserreger (Atemwegsinfekte)",
+"f": "Atemwegsinfektionen",
+"s": 3,
+"w": 3,
+"r": "VbA",
+"m": {
+"S": [],
+"T": [
+"Lüftung, Trennwände"
+],
+"O": [
+"Hygienekonzept, Impfangebote, Abstand"
+],
+"P": [
+"FFP2-Maske bei engem Kontakt mit Erkrankten"
+]
+},
+"u": [
+"Hygiene- und Hustenregeln"
+]
+},
+{
+"id": "bio_legionellen",
+"k": "Biologische Arbeitsstoffe",
+"n": "Legionellen (Duschen, Kühltürme, Hochdruckreinigung)",
+"f": "Legionärskrankheit, Pontiac-Fieber",
+"s": 4,
+"w": 2,
+"r": "VbA, Trinkwasserverordnung",
+"m": {
+"S": [],
+"T": [
+"Warmwasser ≥ 60 °C, Totleitungen entfernen"
+],
+"O": [
+"Regelmäßige Beprobung, Spülpläne"
+],
+"P": [
+"Atemschutz FFP3 bei Aerosolbildung aus belastetem Wasser"
+]
+},
+"u": [
+"Legionellenrisiko erkennen"
+]
+},
+{
+"id": "bio_abfall",
+"k": "Biologische Arbeitsstoffe",
+"n": "Abfall, Abwasser und Kanal (Keime, Endotoxine)",
+"f": "Infektionen, Atemwegserkrankungen",
+"s": 3,
+"w": 3,
+"r": "VbA",
+"m": {
+"S": [],
+"T": [
+"Geschlossene Fahrzeuge und Behälter"
+],
+"O": [
+"Hygienebereiche mit Waschmöglichkeit, Impfangebote (z. B. Tetanus, Hepatitis A)"
+],
+"P": [
+"Handschuhe, ggf. Atemschutz FFP2"
+]
+},
+"u": [
+"Hygiene nach Kontakt mit Abfall und Abwasser"
+]
+},
+{
+"id": "bio_zoonose",
+"k": "Biologische Arbeitsstoffe",
+"n": "Zoonosen (Tierkontakt, Landwirtschaft, Schlachthof)",
+"f": "Infektionen wie Q-Fieber, Brucellose, Leptospirose",
+"s": 4,
+"w": 2,
+"r": "VbA",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Tiergesundheit überwachen, Hygieneschleusen"
+],
+"P": [
+"Handschuhe, Schutzkleidung, ggf. Atemschutz"
+]
+},
+"u": [
+"Übertragungswege von Tierkrankheiten"
+]
+},
+{
+"id": "laerm_impuls",
+"k": "Physikalische Einwirkungen",
+"n": "Impulslärm (Schläge, Nagler, Schießen)",
+"f": "Akutes Lärmtrauma, Hörverlust",
+"s": 4,
+"w": 2,
+"r": "VOLV",
+"m": {
+"S": [],
+"T": [
+"Lärmarme Verfahren, Dämpfung"
+],
+"O": [
+"Kennzeichnung Lärmbereiche"
+],
+"P": [
+"Gehörschutz mit ausreichender Dämmung"
+]
+},
+"u": [
+"Gehörschutz auch bei kurzen lauten Ereignissen"
+]
+},
+{
+"id": "ultraschall",
+"k": "Physikalische Einwirkungen",
+"n": "Ultraschall und Infraschall (Reinigungsbäder, Schweißen)",
+"f": "Hörschäden, Unwohlsein",
+"s": 2,
+"w": 2,
+"r": "VOLV",
+"m": {
+"S": [],
+"T": [
+"Kapselung, Deckel an Ultraschallbädern"
+],
+"O": [
+"Nicht in das Bad greifen während Betrieb"
+],
+"P": []
+},
+"u": [
+"Umgang mit Ultraschallgeräten"
+]
+},
+{
+"id": "druckluft",
+"k": "Physikalische Einwirkungen",
+"n": "Druckluft (Abblasen, Schläuche)",
+"f": "Augenverletzungen, Eindringen von Luft in Gewebe",
+"s": 3,
+"w": 3,
+"r": "AM-VO",
+"m": {
+"S": [],
+"T": [
+"Sicherheitsblaspistolen, Schlauchsicherungen"
+],
+"O": [
+"Nie gegen Personen oder Körper blasen, keine Kleidung abblasen"
+],
+"P": [
+"Schutzbrille"
+]
+},
+"u": [
+"Gefahren von Druckluft"
+]
+},
+{
+"id": "strahl_infrarot",
+"k": "Physikalische Einwirkungen",
+"n": "Infrarotstrahlung (Schmelzöfen, Glasbearbeitung)",
+"f": "Augenschäden (Glasbläserstar), Verbrennungen",
+"s": 3,
+"w": 2,
+"r": "VOPST",
+"m": {
+"S": [],
+"T": [
+"Abschirmungen, Wärmeschutzscheiben"
+],
+"O": [],
+"P": [
+"IR-Schutzbrille, Hitzeschutzkleidung"
+]
+},
+"u": [
+"Schutz vor Wärmestrahlung"
+]
+},
+{
+"id": "klima_zug",
+"k": "Physikalische Einwirkungen",
+"n": "Zugluft und ungünstiges Raumklima",
+"f": "Muskelverspannungen, Erkältungen, Unwohlsein",
+"s": 2,
+"w": 3,
+"r": "AStV §§ 27–28",
+"m": {
+"S": [],
+"T": [
+"Lüftung ohne Zugluft, Luftschleier an Toren"
+],
+"O": [
+"Arbeitsplätze nicht im Luftstrom anordnen"
+],
+"P": []
+},
+"u": [
+"Richtig lüften"
+]
+},
+{
+"id": "nass",
+"k": "Physikalische Einwirkungen",
+"n": "Arbeiten in Nässe und Feuchtigkeit",
+"f": "Unterkühlung, Hauterkrankungen, Rutschgefahr",
+"s": 2,
+"w": 3,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [
+"Witterungsschutz, Trockenräume"
+],
+"O": [],
+"P": [
+"Wetterschutzkleidung, wasserdichte Schuhe"
+]
+},
+"u": [
+"Schutz vor Nässe"
+]
+},
+{
+"id": "pb_knien",
+"k": "Physische Belastungen",
+"n": "Kniende und hockende Tätigkeiten (Fliesenlegen, Bodenarbeiten)",
+"f": "Kniegelenks- und Meniskusschäden",
+"s": 3,
+"w": 3,
+"r": "ASchG § 60",
+"m": {
+"S": [],
+"T": [
+"Kniestühle, Rollbretter, Arbeitshöhe anpassen"
+],
+"O": [
+"Wechsel der Arbeitshaltung, Pausen"
+],
+"P": [
+"Knieschoner bzw. Kniepolster"
+]
+},
+"u": [
+"Gelenkschonendes Arbeiten"
+]
+},
+{
+"id": "pb_ueberkopf",
+"k": "Physische Belastungen",
+"n": "Überkopfarbeit",
+"f": "Schulter- und Nackenbeschwerden",
+"s": 3,
+"w": 3,
+"r": "ASchG § 60",
+"m": {
+"S": [],
+"T": [
+"Hubbühnen bzw. Podeste, Exoskelette prüfen",
+"Werkzeugaufhängung, leichte Werkzeuge"
+],
+"O": [
+"Tätigkeitswechsel, Pausen"
+],
+"P": []
+},
+"u": [
+"Ergonomie bei Überkopfarbeit"
+]
+},
+{
+"id": "pb_ziehen",
+"k": "Physische Belastungen",
+"n": "Ziehen und Schieben von Lasten (Wagen, Rollcontainer)",
+"f": "Rücken- und Schulterbeschwerden",
+"s": 3,
+"w": 3,
+"r": "ASchG § 64",
+"m": {
+"S": [],
+"T": [
+"Leichtgängige Räder, ebene Böden, Motorunterstützung"
+],
+"O": [
+"Lastgewichte begrenzen, Wege ohne Schwellen"
+],
+"P": []
+},
+"u": [
+"Richtig schieben statt ziehen"
+]
+},
+{
+"id": "pb_feinmotorik",
+"k": "Physische Belastungen",
+"n": "Feinmotorische Tätigkeiten und Sehaufgaben (Montage, Labor)",
+"f": "Augenbelastung, Verspannungen",
+"s": 2,
+"w": 3,
+"r": "AStV, BS-V",
+"m": {
+"S": [],
+"T": [
+"Lupenleuchten, gute Beleuchtung, ergonomische Arbeitsmittel"
+],
+"O": [
+"Kurze Pausen, Wechsel der Tätigkeit"
+],
+"P": []
+},
+"u": [
+"Pausen für Augen und Hände"
+]
+},
+{
+"id": "pb_sitzen",
+"k": "Physische Belastungen",
+"n": "Langes Sitzen (Fahrtätigkeit, Leitstand)",
+"f": "Rücken- und Kreislaufbeschwerden",
+"s": 2,
+"w": 3,
+"r": "ASchG § 60",
+"m": {
+"S": [],
+"T": [
+"Ergonomische Sitze, verstellbar"
+],
+"O": [
+"Bewegungspausen, Steh-Sitz-Wechsel"
+],
+"P": []
+},
+"u": [
+"Bewegung im Arbeitsalltag"
+]
+},
+{
+"id": "psy_kunden",
+"k": "Psychische Belastungen",
+"n": "Belastender Kundenkontakt und Emotionsarbeit",
+"f": "Stress, Erschöpfung",
+"s": 3,
+"w": 3,
+"r": "ASchG §§ 4, 7",
+"m": {
+"S": [],
+"T": [
+"Rückzugsräume, Alarmierungsmöglichkeiten"
+],
+"O": [
+"Deeskalationsschulungen, Supervision, Rückendeckung durch Vorgesetzte"
+],
+"P": []
+},
+"u": [
+"Umgang mit schwierigen Situationen"
+]
+},
+{
+"id": "psy_erreichbar",
+"k": "Psychische Belastungen",
+"n": "Ständige Erreichbarkeit und Entgrenzung (Homeoffice, Smartphone)",
+"f": "Erschöpfung, Schlafstörungen",
+"s": 3,
+"w": 3,
+"r": "ASchG §§ 4, 7, AZG",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Klare Regeln zur Erreichbarkeit, Ruhezeiten einhalten",
+"Arbeitszeiterfassung auch im Homeoffice"
+],
+"P": []
+},
+"u": [
+"Abschalten und Ruhezeiten"
+]
+},
+{
+"id": "psy_monoton",
+"k": "Psychische Belastungen",
+"n": "Monotone Tätigkeiten und Unterforderung",
+"f": "Ermüdung, Konzentrationsfehler",
+"s": 2,
+"w": 3,
+"r": "ASchG §§ 4, 7",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Tätigkeitswechsel (Job-Rotation), Aufgabenerweiterung"
+],
+"P": []
+},
+"u": [
+"Abwechslung einplanen"
+]
+},
+{
+"id": "psy_mobbing",
+"k": "Psychische Belastungen",
+"n": "Konflikte, Mobbing und sexuelle Belästigung",
+"f": "Psychische Erkrankungen",
+"s": 4,
+"w": 2,
+"r": "ASchG, GlBG",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Klare Regeln und Ansprechpersonen, Beschwerdeverfahren",
+"Führungskräfte schulen"
+],
+"P": []
+},
+"u": [
+"Wo man Unterstützung bekommt"
+]
+},
+{
+"id": "ao_fremdfirmen",
+"k": "Arbeitsstätte und Organisation",
+"n": "Fremdfirmen und gleichzeitige Arbeiten mehrerer Firmen",
+"f": "Unfälle durch fehlende Abstimmung",
+"s": 4,
+"w": 3,
+"r": "ASchG § 8, BauKG",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Koordination, Sicherheits- und Gesundheitsschutzplan",
+"Einweisung von Fremdpersonal, Arbeitsfreigaben"
+],
+"P": []
+},
+"u": [
+"Abstimmung mit Fremdfirmen"
+]
+},
+{
+"id": "ao_einweisung",
+"k": "Arbeitsstätte und Organisation",
+"n": "Fehlende Einweisung neuer Beschäftigter, Leiharbeitskräfte, Sprachbarrieren",
+"f": "Unfälle durch Unkenntnis",
+"s": 4,
+"w": 3,
+"r": "ASchG §§ 9, 12, 14",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Unterweisung vor Arbeitsbeginn in verständlicher Sprache",
+"Pat:innen-System für neue Beschäftigte"
+],
+"P": []
+},
+"u": [
+"Wen ich bei Fragen frage"
+]
+},
+{
+"id": "ao_pruefung",
+"k": "Arbeitsstätte und Organisation",
+"n": "Fehlende Prüfungen von Arbeitsmitteln und Anlagen",
+"f": "Versagen von Arbeitsmitteln, Unfälle",
+"s": 4,
+"w": 2,
+"r": "AM-VO §§ 7–11",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Prüfplan führen, Fristen überwachen",
+"Prüfbefunde aufbewahren"
+],
+"P": []
+},
+"u": [
+"Prüfplaketten beachten"
+]
+},
+{
+"id": "ao_alkohol",
+"k": "Arbeitsstätte und Organisation",
+"n": "Alkohol, Drogen und Medikamente",
+"f": "Unfälle durch eingeschränkte Wahrnehmung",
+"s": 4,
+"w": 2,
+"r": "ASchG § 15",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Betriebsvereinbarung, Hilfsangebote",
+"Bei Beeinträchtigung Arbeit untersagen"
+],
+"P": []
+},
+"u": [
+"Null Promille bei gefährlichen Tätigkeiten"
+]
+},
+{
+"id": "ao_ordnung",
+"k": "Arbeitsstätte und Organisation",
+"n": "Unordnung und mangelnde Sauberkeit",
+"f": "Stolpern, Brand, Verletzungen",
+"s": 2,
+"w": 3,
+"r": "AStV",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"5S-Methode, Reinigungsplan, Abfallentsorgung"
+],
+"P": []
+},
+"u": [
+"Ordnung am Arbeitsplatz"
+]
+},
+{
+"id": "ao_wasser_san",
+"k": "Arbeitsstätte und Organisation",
+"n": "Fehlende Sanitär-, Sozial- und Erholungsräume",
+"f": "Gesundheitliche Beeinträchtigung",
+"s": 2,
+"w": 2,
+"r": "AStV §§ 31–39",
+"m": {
+"S": [],
+"T": [
+"Waschgelegenheiten, Toiletten, Aufenthaltsräume"
+],
+"O": [],
+"P": []
+},
+"u": [
+"Hygienebereiche nutzen"
+]
+},
+{
+"id": "st_boden",
+"k": "Sturz und Absturz",
+"n": "Öffnungen und Vertiefungen im Boden (Schächte, Gruben)",
+"f": "Absturz, Knochenbrüche",
+"s": 4,
+"w": 2,
+"r": "AStV § 7, BauV",
+"m": {
+"S": [],
+"T": [
+"Abdeckungen tragfähig und gegen Verschieben gesichert, Geländer"
+],
+"O": [
+"Öffnungen sofort sichern und kennzeichnen"
+],
+"P": []
+},
+"u": [
+"Bodenöffnungen sichern"
+]
+},
+{
+"id": "st_treppe",
+"k": "Sturz und Absturz",
+"n": "Treppen und Stufen",
+"f": "Sturz, Prellungen, Knochenbrüche",
+"s": 3,
+"w": 3,
+"r": "AStV § 8",
+"m": {
+"S": [],
+"T": [
+"Handlauf, rutschhemmende Stufenkanten, Beleuchtung"
+],
+"O": [
+"Treppen frei halten, Handlauf benutzen, nichts Sichtbehinderndes tragen"
+],
+"P": []
+},
+"u": [
+"Handlauf benutzen"
+]
+},
+{
+"id": "st_dach",
+"k": "Sturz und Absturz",
+"n": "Arbeiten auf Dächern und nicht durchtrittsicheren Flächen (Lichtkuppeln, Wellplatten)",
+"f": "Absturz, Tod",
+"s": 5,
+"w": 3,
+"r": "BauV §§ 7–10, 87–89",
+"m": {
+"S": [],
+"T": [
+"Seitenschutz, Fangnetze, Laufstege, Abdeckung von Lichtkuppeln"
+],
+"O": [
+"Arbeiten nur nach Plan, Anschlageinrichtungen prüfen"
+],
+"P": [
+"Auffanggurt mit Falldämpfer"
+]
+},
+"u": [
+"Nicht durchtrittsichere Flächen nie betreten"
+]
+},
+{
+"id": "th_dampf",
+"k": "Thermische Gefährdungen",
+"n": "Heißer Dampf, heiße Flüssigkeiten und Fette",
+"f": "Verbrühungen",
+"s": 4,
+"w": 3,
+"r": "ASchG § 33",
+"m": {
+"S": [],
+"T": [
+"Spritzschutz, sichere Abläufe"
+],
+"O": [
+"Behälter nicht überfüllen, langsam öffnen"
+],
+"P": [
+"Hitzeschutzhandschuhe, Schürze, Gesichtsschutz"
+]
+},
+"u": [
+"Verbrühungen vermeiden",
+"Erste Hilfe bei Verbrennungen (kühlen mit Wasser)"
+]
+},
+{
+"id": "th_tiefkalt",
+"k": "Thermische Gefährdungen",
+"n": "Tiefkalte Stoffe (flüssiger Stickstoff, Trockeneis)",
+"f": "Kälteverbrennungen, Ersticken",
+"s": 4,
+"w": 2,
+"r": "GKV, ASchG § 33",
+"m": {
+"S": [],
+"T": [
+"Sauerstoffwarngeräte, Lüftung"
+],
+"O": [
+"Nur in offenen, belüfteten Bereichen umgehen"
+],
+"P": [
+"Kälteschutzhandschuhe, Gesichtsschild"
+]
+},
+"u": [
+"Kryogene Stoffe sicher handhaben"
+]
+},
+{
+"id": "tr_ladung",
+"k": "Transport",
+"n": "Ladungssicherung und Be- und Entladen",
+"f": "Herabfallende Ladung, Unfälle",
+"s": 4,
+"w": 3,
+"r": "KFG § 101, ASchG",
+"m": {
+"S": [],
+"T": [
+"Zurrmittel, Antirutschmatten, Ladebordwand"
+],
+"O": [
+"Ladung formschlüssig sichern, Gewichte beachten"
+],
+"P": []
+},
+"u": [
+"Grundregeln der Ladungssicherung"
+]
+},
+{
+"id": "tr_rangieren",
+"k": "Transport",
+"n": "Rangieren und Rückwärtsfahren von Fahrzeugen",
+"f": "Anfahren, Quetschen",
+"s": 5,
+"w": 3,
+"r": "ASchG, StVO",
+"m": {
+"S": [],
+"T": [
+"Rückfahrkameras und -warner"
+],
+"O": [
+"Einweiser:in mit Sichtkontakt, Gefahrenbereich frei"
+],
+"P": [
+"Warnkleidung"
+]
+},
+"u": [
+"Nie hinter rückwärtsfahrenden Fahrzeugen stehen"
+]
+},
+{
+"id": "tr_bahn",
+"k": "Transport",
+"n": "Arbeiten im Gleisbereich",
+"f": "Erfasstwerden von Schienenfahrzeugen",
+"s": 5,
+"w": 2,
+"r": "EisbAV, ASchG",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Sicherungsposten, Gleissperrung, Anmeldung beim Bahnbetreiber"
+],
+"P": [
+"Warnkleidung Klasse 2/3"
+]
+},
+"u": [
+"Verhalten im Gleisbereich"
+]
+},
+{
+"id": "tr_wasser",
+"k": "Transport",
+"n": "Arbeiten an oder über Wasser",
+"f": "Ertrinken, Unterkühlung",
+"s": 5,
+"w": 2,
+"r": "BauV § 50",
+"m": {
+"S": [],
+"T": [
+"Absturzsicherung, Rettungsringe, Boot"
+],
+"O": [
+"Nie alleine arbeiten"
+],
+"P": [
+"Rettungsweste"
+]
+},
+"u": [
+"Rettungsweste tragen"
+]
+},
+{
+"id": "fr_tiere",
+"k": "Biologische Arbeitsstoffe",
+"n": "Gefährliche Tiere (Hunde, Insekten, Weidetiere)",
+"f": "Bisse, Stiche, allergische Reaktionen",
+"s": 3,
+"w": 2,
+"r": "ASchG § 4",
+"m": {
+"S": [],
+"T": [],
+"O": [
+"Vor Betreten Tierhaltung abklären, Notfallset für Allergiker:innen"
+],
+"P": []
+},
+"u": [
+"Verhalten gegenüber Tieren"
+]
+},
+{
+"id": "ao_homeoffice",
+"k": "Arbeitsstätte und Organisation",
+"n": "Arbeiten im Homeoffice und an wechselnden Arbeitsorten",
+"f": "Ergonomische und psychische Belastungen",
+"s": 2,
+"w": 3,
+"r": "ASchG, Telearbeitsgesetz",
+"m": {
+"S": [],
+"T": [
+"Geeignete Arbeitsmittel bereitstellen (Bildschirm, Tastatur, Sessel)"
+],
+"O": [
+"Hinweise zur Ergonomie und zu Arbeitszeiten"
+],
+"P": []
+},
+"u": [
+"Ergonomischer Heimarbeitsplatz"
+]
+}
+]

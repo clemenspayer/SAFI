@@ -1,1 +1,3629 @@
-[{"id": "aceton", "n": "Aceton", "cas": "67-64-1", "sw": "Gefahr", "ghs": ["GHS02", "GHS07"], "h": ["H225", "H319", "H336", "EUH066"], "k": "Lösemittel", "gw": "TMW 500 ppm (1200 mg/m³) · KZW 2000 ppm (4800 mg/m³)"}, {"id": "ethanol", "n": "Ethanol", "cas": "64-17-5", "sw": "Gefahr", "ghs": ["GHS02", "GHS07"], "h": ["H225", "H319"], "k": "Lösemittel", "gw": "TMW 1000 ppm (1900 mg/m³) · KZW 2000 ppm (3800 mg/m³)"}, {"id": "isopropanol", "n": "2-Propanol (Isopropanol)", "cas": "67-63-0", "sw": "Gefahr", "ghs": ["GHS02", "GHS07"], "h": ["H225", "H319", "H336"], "k": "Lösemittel", "gw": "TMW 200 ppm (500 mg/m³) · KZW 800 ppm (2000 mg/m³)"}, {"id": "methanol", "n": "Methanol", "cas": "67-56-1", "sw": "Gefahr", "ghs": ["GHS02", "GHS06", "GHS08"], "h": ["H225", "H301", "H311", "H331", "H370"], "k": "Lösemittel", "gw": "TMW 200 ppm (260 mg/m³) · KZW 800 ppm (1040 mg/m³) · hautresorptiv (H)"}, {"id": "toluol", "n": "Toluol", "cas": "108-88-3", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08"], "h": ["H225", "H304", "H315", "H336", "H361d", "H373"], "k": "Lösemittel", "gw": "TMW 50 ppm (190 mg/m³) · KZW 100 ppm (380 mg/m³) · hautresorptiv (H)"}, {"id": "xylol", "n": "Xylol (Isomerengemisch)", "cas": "1330-20-7", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08"], "h": ["H226", "H304", "H312", "H315", "H319", "H332", "H335", "H373"], "k": "Lösemittel", "gw": "TMW 50 ppm (221 mg/m³) · KZW 100 ppm (442 mg/m³)"}, {"id": "nhexan", "n": "n-Hexan", "cas": "110-54-3", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08", "GHS09"], "h": ["H225", "H304", "H315", "H336", "H361f", "H373", "H411"], "k": "Lösemittel", "gw": "TMW 20 ppm (72 mg/m³) · KZW 80 ppm (288 mg/m³)"}, {"id": "cyclohexan", "n": "Cyclohexan", "cas": "110-82-7", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08", "GHS09"], "h": ["H225", "H304", "H315", "H336", "H410"], "k": "Lösemittel", "gw": "TMW 200 ppm (700 mg/m³) · KZW 800 ppm (2800 mg/m³)"}, {"id": "ethylacetat", "n": "Ethylacetat", "cas": "141-78-6", "sw": "Gefahr", "ghs": ["GHS02", "GHS07"], "h": ["H225", "H319", "H336", "EUH066"], "k": "Lösemittel", "gw": "TMW 200 ppm (734 mg/m³) · KZW 400 ppm (1468 mg/m³)"}, {"id": "butylacetat", "n": "n-Butylacetat", "cas": "123-86-4", "sw": "Achtung", "ghs": ["GHS02", "GHS07"], "h": ["H226", "H336", "EUH066"], "k": "Lösemittel", "gw": "TMW 50 ppm (241 mg/m³) · KZW 100 ppm (480 mg/m³)"}, {"id": "mek", "n": "2-Butanon (Methylethylketon)", "cas": "78-93-3", "sw": "Gefahr", "ghs": ["GHS02", "GHS07"], "h": ["H225", "H319", "H336", "EUH066"], "k": "Lösemittel", "gw": "TMW 100 ppm (295 mg/m³) · KZW 200 ppm (590 mg/m³) · hautresorptiv (H)"}, {"id": "testbenzin", "n": "Testbenzin / Lackbenzin (entaromatisiert)", "cas": "64742-48-9", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08"], "h": ["H226", "H304", "H336", "EUH066"], "k": "Lösemittel", "gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB"}, {"id": "terpentin", "n": "Terpentinöl", "cas": "8006-64-2", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08", "GHS09"], "h": ["H226", "H302", "H304", "H312", "H315", "H317", "H319", "H332", "H411"], "k": "Lösemittel", "gw": "TMW 100 ppm (560 mg/m³) · KZW 100 ppm (560 mg/m³) · hautresorptiv, hautsensibilisierend (H, Sh)"}, {"id": "dichlormethan", "n": "Dichlormethan", "cas": "75-09-2", "sw": "Achtung", "ghs": ["GHS07", "GHS08"], "h": ["H315", "H319", "H336", "H351", "H373"], "k": "Lösemittel", "gw": "TMW 50 ppm (175 mg/m³) · KZW 200 ppm (700 mg/m³) · hautresorptiv (H)"}, {"id": "tetrachlorethen", "n": "Tetrachlorethen (Perchlorethylen)", "cas": "127-18-4", "sw": "Achtung", "ghs": ["GHS07", "GHS08", "GHS09"], "h": ["H315", "H317", "H319", "H336", "H351", "H411"], "k": "Lösemittel", "gw": "TMW 20 ppm (138 mg/m³) · KZW 40 ppm (275 mg/m³) · hautresorptiv (H)"}, {"id": "styrol", "n": "Styrol", "cas": "100-42-5", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08"], "h": ["H226", "H315", "H319", "H332", "H361d", "H372"], "k": "Kunstharze", "gw": "TMW 20 ppm (85 mg/m³) · KZW 80 ppm (340 mg/m³)"}, {"id": "benzin", "n": "Ottokraftstoff (Benzin)", "cas": "86290-81-5", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08", "GHS09"], "h": ["H224", "H304", "H315", "H336", "H340", "H350", "H361fd", "H411"], "k": "Kraftstoffe", "gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB"}, {"id": "diesel", "n": "Dieselkraftstoff / Heizöl extra leicht", "cas": "68334-30-5", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08", "GHS09"], "h": ["H226", "H304", "H315", "H332", "H351", "H373", "H411"], "k": "Kraftstoffe", "gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB"}, {"id": "bremsenreiniger", "n": "Bremsenreiniger (Aerosol, Kohlenwasserstoffe)", "cas": "Gemisch", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS09"], "h": ["H222", "H229", "H315", "H336", "H411"], "k": "Kfz", "gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB"}, {"id": "glykol", "n": "Ethylenglykol (Kühlerfrostschutz)", "cas": "107-21-1", "sw": "Achtung", "ghs": ["GHS07", "GHS08"], "h": ["H302", "H373"], "k": "Kfz", "gw": "TMW 10 ppm (26 mg/m³) · KZW 20 ppm (52 mg/m³) · hautresorptiv (H)"}, {"id": "natronlauge", "n": "Natriumhydroxid / Natronlauge", "cas": "1310-73-2", "sw": "Gefahr", "ghs": ["GHS05"], "h": ["H290", "H314"], "k": "Säuren und Laugen", "gw": "TMW 2 mg/m³ (E) · KZW 4 mg/m³ (E)"}, {"id": "kalilauge", "n": "Kaliumhydroxid / Kalilauge", "cas": "1310-58-3", "sw": "Gefahr", "ghs": ["GHS05", "GHS07"], "h": ["H290", "H302", "H314"], "k": "Säuren und Laugen", "gw": "TMW 2 mg/m³ (E)"}, {"id": "salzsaeure", "n": "Salzsäure ≥ 25 %", "cas": "7647-01-0", "sw": "Gefahr", "ghs": ["GHS05", "GHS07"], "h": ["H290", "H314", "H335"], "k": "Säuren und Laugen", "gw": "TMW 5 ppm (8 mg/m³) · KZW 10 ppm (15 mg/m³) – Chlorwasserstoff"}, {"id": "schwefelsaeure", "n": "Schwefelsäure ≥ 15 % (inkl. Batteriesäure)", "cas": "7664-93-9", "sw": "Gefahr", "ghs": ["GHS05"], "h": ["H290", "H314"], "k": "Säuren und Laugen", "gw": "TMW 0,1 mg/m³ (E) · KZW 0,2 mg/m³ (E) – thorakal 0,05 mg/m³"}, {"id": "phosphorsaeure", "n": "Phosphorsäure ≥ 25 %", "cas": "7664-38-2", "sw": "Gefahr", "ghs": ["GHS05"], "h": ["H290", "H314"], "k": "Säuren und Laugen", "gw": "TMW 1 mg/m³ · KZW 2 mg/m³"}, {"id": "salpetersaeure", "n": "Salpetersäure > 70 %", "cas": "7697-37-2", "sw": "Gefahr", "ghs": ["GHS03", "GHS05", "GHS06"], "h": ["H272", "H290", "H314", "H331", "EUH071"], "k": "Säuren und Laugen", "gw": "TMW 1 ppm (2,6 mg/m³) · KZW 1 ppm (2,6 mg/m³)"}, {"id": "essigsaeure", "n": "Essigsäure ≥ 90 %", "cas": "64-19-7", "sw": "Gefahr", "ghs": ["GHS02", "GHS05"], "h": ["H226", "H314"], "k": "Säuren und Laugen", "gw": "TMW 10 ppm (25 mg/m³) · KZW 20 ppm (50 mg/m³)"}, {"id": "ameisensaeure", "n": "Ameisensäure ≥ 90 %", "cas": "64-18-6", "sw": "Gefahr", "ghs": ["GHS02", "GHS05", "GHS06"], "h": ["H226", "H302", "H314", "H331", "EUH071"], "k": "Säuren und Laugen", "gw": "TMW 5 ppm (9 mg/m³) · KZW 5 ppm (9 mg/m³)"}, {"id": "zitronensaeure", "n": "Zitronensäure", "cas": "77-92-9", "sw": "Achtung", "ghs": ["GHS07"], "h": ["H319"], "k": "Säuren und Laugen"}, {"id": "amidosulfonsaeure", "n": "Amidosulfonsäure (Entkalker)", "cas": "5329-14-6", "sw": "Achtung", "ghs": ["GHS07"], "h": ["H315", "H319", "H412"], "k": "Reinigung"}, {"id": "ammoniak", "n": "Ammoniaklösung 25 %", "cas": "1336-21-6", "sw": "Gefahr", "ghs": ["GHS05", "GHS07", "GHS09"], "h": ["H314", "H335", "H400"], "k": "Säuren und Laugen", "gw": "TMW 20 ppm (14 mg/m³) · KZW 50 ppm (36 mg/m³)"}, {"id": "wasserstoffperoxid", "n": "Wasserstoffperoxid-Lösung 30–35 %", "cas": "7722-84-1", "sw": "Gefahr", "ghs": ["GHS05", "GHS07"], "h": ["H302", "H318"], "k": "Reinigung und Desinfektion", "hin": "Einstufung stark konzentrationsabhängig – Sicherheitsdatenblatt prüfen.", "gw": "TMW 1 ppm (1,4 mg/m³) · KZW 2 ppm (2,8 mg/m³)"}, {"id": "hypochlorit", "n": "Natriumhypochlorit-Lösung (Chlorbleichlauge)", "cas": "7681-52-9", "sw": "Gefahr", "ghs": ["GHS05", "GHS09"], "h": ["H290", "H314", "H400", "EUH031"], "k": "Reinigung und Desinfektion", "hin": "Nicht mit sauren Reinigern mischen – Chlorgasbildung."}, {"id": "handdesinfektion", "n": "Händedesinfektionsmittel (alkoholisch)", "cas": "Gemisch", "sw": "Gefahr", "ghs": ["GHS02", "GHS07"], "h": ["H225", "H319"], "k": "Reinigung und Desinfektion"}, {"id": "quats", "n": "Benzalkoniumchlorid (Flächendesinfektion, Konzentrat)", "cas": "8001-54-5", "sw": "Gefahr", "ghs": ["GHS05", "GHS07", "GHS09"], "h": ["H302", "H312", "H314", "H400", "H410"], "k": "Reinigung und Desinfektion"}, {"id": "peressigsaeure", "n": "Peressigsäure-Lösung ~15 %", "cas": "79-21-0", "sw": "Gefahr", "ghs": ["GHS02", "GHS05", "GHS07", "GHS09"], "h": ["H226", "H242", "H302", "H312", "H314", "H332", "H335", "H400"], "k": "Reinigung und Desinfektion", "hin": "Konzentrationsabhängig – Sicherheitsdatenblatt prüfen."}, {"id": "formaldehyd", "n": "Formaldehyd-Lösung 37 %", "cas": "50-00-0", "sw": "Gefahr", "ghs": ["GHS05", "GHS06", "GHS08"], "h": ["H301", "H311", "H314", "H317", "H331", "H341", "H350", "EUH071"], "k": "Reinigung und Desinfektion", "gw": "TMW 0,3 ppm (0,37 mg/m³) · KZW 0,6 ppm (0,74 mg/m³) · hautsensibilisierend (Sh)"}, {"id": "glutaral", "n": "Glutaral (Glutaraldehyd)", "cas": "111-30-8", "sw": "Gefahr", "ghs": ["GHS05", "GHS06", "GHS08", "GHS09"], "h": ["H301", "H314", "H317", "H330", "H334", "H335", "H400", "H411"], "k": "Reinigung und Desinfektion", "gw": "TMW 0,05 ppm (0,2 mg/m³) · KZW 0,05 ppm (0,2 mg/m³) · atemwegs- und hautsensibilisierend (Sah)"}, {"id": "mdi", "n": "MDI (Diphenylmethandiisocyanat, z. B. in PU-Schaum und PU-Klebern)", "cas": "101-68-8", "sw": "Gefahr", "ghs": ["GHS07", "GHS08"], "h": ["H315", "H317", "H319", "H332", "H334", "H335", "H351", "H373", "EUH204"], "k": "Kunstharze", "gw": "TMW 0,005 ppm (0,05 mg/m³) · KZW 0,01 ppm (0,1 mg/m³) · atemwegs- und hautsensibilisierend (Sah); Diphenylmethandiisocyanat alle Isomere"}, {"id": "epoxidharz", "n": "Epoxidharz (Bisphenol-A-Epichlorhydrin, MW ≤ 700)", "cas": "25068-38-6", "sw": "Achtung", "ghs": ["GHS07", "GHS09"], "h": ["H315", "H317", "H319", "H411", "EUH205"], "k": "Kunstharze"}, {"id": "kolophonium", "n": "Kolophonium (Lötflussmittel)", "cas": "8050-09-7", "sw": "Achtung", "ghs": ["GHS07"], "h": ["H317"], "k": "Sonstiges"}, {"id": "zement", "n": "Zement (Portlandzement, nass verarbeitet)", "cas": "65997-15-1", "sw": "Gefahr", "ghs": ["GHS05", "GHS07"], "h": ["H315", "H317", "H318", "H335"], "k": "Baustoffe", "gw": "TMW 5 mg/m³ (E) – Portlandzement-Staub"}, {"id": "kalkhydrat", "n": "Calciumhydroxid (Kalkhydrat)", "cas": "1305-62-0", "sw": "Gefahr", "ghs": ["GHS05", "GHS07"], "h": ["H315", "H318", "H335"], "k": "Baustoffe", "gw": "TMW 1 mg/m³ (E) · KZW 4 mg/m³ (E)"}, {"id": "branntkalk", "n": "Calciumoxid (Branntkalk)", "cas": "1305-78-8", "sw": "Gefahr", "ghs": ["GHS05", "GHS07"], "h": ["H315", "H318", "H335"], "k": "Baustoffe", "gw": "TMW 1 mg/m³ (E) · KZW 4 mg/m³ (E)"}, {"id": "propan", "n": "Propan / Flüssiggas", "cas": "74-98-6", "sw": "Gefahr", "ghs": ["GHS02", "GHS04"], "h": ["H220", "H280"], "k": "Gase", "x": ["ex_atmos"], "gw": "TMW 1000 ppm (1800 mg/m³) · KZW 2000 ppm (3600 mg/m³)"}, {"id": "butan", "n": "Butan", "cas": "106-97-8", "sw": "Gefahr", "ghs": ["GHS02", "GHS04"], "h": ["H220", "H280"], "k": "Gase", "x": ["ex_atmos"], "gw": "TMW 800 ppm (1900 mg/m³) · KZW 1600 ppm (3800 mg/m³)"}, {"id": "acetylen", "n": "Acetylen", "cas": "74-86-2", "sw": "Gefahr", "ghs": ["GHS02", "GHS04"], "h": ["H220", "H230", "H280"], "k": "Gase", "x": ["ex_atmos"]}, {"id": "wasserstoff", "n": "Wasserstoff", "cas": "1333-74-0", "sw": "Gefahr", "ghs": ["GHS02", "GHS04"], "h": ["H220", "H280"], "k": "Gase", "x": ["ex_atmos"]}, {"id": "sauerstoff", "n": "Sauerstoff (verdichtet)", "cas": "7782-44-7", "sw": "Gefahr", "ghs": ["GHS03", "GHS04"], "h": ["H270", "H280"], "k": "Gase"}, {"id": "stickstoff", "n": "Stickstoff (verdichtet)", "cas": "7727-37-9", "sw": "Achtung", "ghs": ["GHS04"], "h": ["H280"], "k": "Gase", "x": ["erstickung"]}, {"id": "stickstoff_fl", "n": "Stickstoff (tiefgekühlt, flüssig)", "cas": "7727-37-9", "sw": "Achtung", "ghs": ["GHS04"], "h": ["H281"], "k": "Gase", "x": ["erstickung", "therm_kalt"]}, {"id": "co2", "n": "Kohlendioxid", "cas": "124-38-9", "sw": "Achtung", "ghs": ["GHS04"], "h": ["H280"], "k": "Gase", "x": ["erstickung"], "gw": "TMW 5000 ppm (9000 mg/m³) · KZW 10000 ppm (18000 mg/m³)"}, {"id": "argon", "n": "Argon / Schweißschutzgas (Argon-CO2)", "cas": "7440-37-1", "sw": "Achtung", "ghs": ["GHS04"], "h": ["H280"], "k": "Gase", "x": ["erstickung"]}, {"id": "trichlorethen", "n": "Trichlorethen (Entfettung)", "cas": "79-01-6", "sw": "Gefahr", "ghs": ["GHS07", "GHS08"], "h": ["H315", "H319", "H336", "H341", "H350", "H412"], "k": "Lösemittel", "gw": "TMW 0,6 ppm (3,3 mg/m³) · KZW 2,4 ppm (13,2 mg/m³) · hautresorptiv (H)", "hin": "Krebserzeugend – Ersatzstoffprüfung zwingend"}, {"id": "phenol", "n": "Phenol", "cas": "108-95-2", "sw": "Gefahr", "ghs": ["GHS05", "GHS06", "GHS08"], "h": ["H301", "H311", "H331", "H314", "H341", "H373"], "k": "Labor und Spezialchemikalien", "gw": "TMW 2 ppm (8 mg/m³) · KZW 4 ppm (16 mg/m³) · hautresorptiv (H)", "hin": "Einstufung mit aktuellem SDB abgleichen"}, {"id": "kohlenmonoxid", "n": "Kohlenmonoxid (Verbrennungsabgas, Prüfgas)", "cas": "630-08-0", "sw": "Gefahr", "ghs": ["GHS02", "GHS04", "GHS06", "GHS08"], "h": ["H220", "H280", "H331", "H360D", "H372"], "k": "Gase", "hin": "Gefahr in Garagen, Hallen mit Verbrennungsmotoren, Heizräumen – CO-Warngerät"}, {"id": "chlor", "n": "Chlor (Gas, z. B. Wasseraufbereitung)", "cas": "7782-50-5", "sw": "Gefahr", "ghs": ["GHS03", "GHS04", "GHS06", "GHS09"], "h": ["H270", "H280", "H331", "H315", "H319", "H335", "H400"], "k": "Gase", "hin": "Einstufung mit aktuellem SDB abgleichen"}, {"id": "percarbonat", "n": "Natriumpercarbonat (Bleich- und Waschmittel)", "cas": "15630-89-4", "sw": "Gefahr", "ghs": ["GHS03", "GHS05", "GHS07"], "h": ["H272", "H302", "H318"], "k": "Reinigung und Desinfektion"}, {"id": "soda", "n": "Natriumcarbonat (Soda)", "cas": "497-19-8", "sw": "Achtung", "ghs": ["GHS07"], "h": ["H319"], "k": "Reinigung und Desinfektion"}, {"id": "kss", "n": "Kühlschmierstoff (wassergemischt)", "cas": "Gemisch", "sw": "", "ghs": [], "h": [], "k": "Metallbearbeitung", "hin": "Einstufung je Produkt laut SDB; Hautschutzplan, regelmäßige KSS-Pflege und Konzentrationskontrolle", "x": ["haut_feucht"]}, {"id": "nitroverd", "n": "Nitroverdünnung (typische Einstufung)", "cas": "Gemisch", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08"], "h": ["H225", "H304", "H315", "H319", "H336", "H373"], "k": "Lösemittel", "hin": "Typische Einstufung – unbedingt mit dem Produkt-SDB abgleichen"}, {"id": "no2", "n": "Stickstoffdioxid (Abgas, Schweißen)", "cas": "10102-44-0", "sw": "Gefahr", "ghs": ["GHS03", "GHS04", "GHS05", "GHS06"], "h": ["H270", "H280", "H330", "H314", "EUH071"], "k": "Gase", "gw": "TMW 0,5 ppm (0,96 mg/m³) · KZW 1 ppm (1,91 mg/m³)", "hin": "Entsteht bei Verbrennung und Gasschweißen"}, {"id": "so2", "n": "Schwefeldioxid", "cas": "7446-09-5", "sw": "Gefahr", "ghs": ["GHS04", "GHS05", "GHS06"], "h": ["H280", "H331", "H314"], "k": "Gase", "gw": "TMW 0,5 ppm (1,3 mg/m³) · KZW 1 ppm (2,7 mg/m³)"}, {"id": "trimethylbenzol", "n": "Trimethylbenzol (z. B. in Verdünnungen, Lacken)", "cas": "95-63-6", "sw": "Achtung", "ghs": ["GHS02", "GHS07", "GHS09"], "h": ["H226", "H332", "H315", "H319", "H335", "H411"], "k": "Lösemittel", "gw": "TMW 20 ppm (100 mg/m³) · KZW 30 ppm (150 mg/m³) – alle Isomere", "hin": "Einstufung mit aktuellem SDB abgleichen"}, {"id": "ozon", "n": "Ozon (Kopierer, Desinfektion, UV-Anlagen)", "cas": "10028-15-6", "sw": "", "ghs": [], "h": [], "k": "Gase", "gw": "TMW 0,1 ppm (0,2 mg/m³) · KZW 0,2 ppm (0,4 mg/m³)", "hin": "Entsteht in Anlagen – Lüftung und Wartung sicherstellen"}, {"id": "quarz", "n": "Quarzhaltiger Staub (Beton, Stein, Fliesen)", "cas": "14808-60-7", "sw": "", "ghs": [], "h": [], "k": "Stäube", "gw": "TMW 0,05 mg/m³ (alveolengängig, A) – Quarzfeinstaub", "hin": "Krebserzeugend in alveolengängiger Form – staubarme Verfahren, Absaugung, FFP3", "x": ["staub_quarz"]}, {"id": "mehlstaub", "n": "Mehlstaub (Bäckerei, Konditorei)", "cas": "Gemisch", "sw": "", "ghs": [], "h": [], "k": "Stäube", "hin": "Atemwegsallergen (Bäckerasthma) – staubarm arbeiten, Absaugung", "x": ["allergene", "staub"]}, {"id": "toner", "n": "Tonerstaub (Laserdrucker, Kopierer)", "cas": "Gemisch", "sw": "", "ghs": [], "h": [], "k": "Stäube", "hin": "Meist nicht eingestuft; beim Wechseln Staubentwicklung vermeiden, Geräte warten lassen"}, {"id": "kontaktkleber", "n": "Kontaktklebstoff lösemittelhaltig (typische Einstufung)", "cas": "Gemisch", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08", "GHS09"], "h": ["H225", "H304", "H315", "H336", "H411"], "k": "Klebstoffe und Bauchemie", "hin": "Typische Einstufung – unbedingt mit dem Produkt-SDB abgleichen"}, {"id": "pu_schaum", "n": "PU-Montageschaum, 1K (typische Einstufung)", "cas": "Gemisch", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08"], "h": ["H222", "H229", "H332", "H315", "H317", "H319", "H334", "H335", "H351", "H373"], "k": "Klebstoffe und Bauchemie", "hin": "Enthält MDI – seit 2023 Schulungspflicht für Diisocyanate (REACH Anhang XVII); Produkt-SDB prüfen"}, {"id": "haarfarbe", "n": "Oxidationshaarfarbe (typische Einstufung)", "cas": "Gemisch", "sw": "Achtung", "ghs": ["GHS07"], "h": ["H317", "H319"], "k": "Friseur und Kosmetik", "hin": "Hautsensibilisierend – Handschuhe beim Färben, Waschen und Schneiden gefärbter Haare", "x": ["allergene", "haut_feucht"]}, {"id": "benzol", "n": "Benzol", "cas": "71-43-2", "sw": "Gefahr", "ghs": ["GHS02", "GHS07", "GHS08"], "h": ["H225", "H304", "H315", "H319", "H340", "H350", "H372"], "k": "Lösemittel", "x": ["petro_benzol"]}, {"id": "h2s", "n": "Schwefelwasserstoff", "cas": "7783-06-4", "sw": "Gefahr", "ghs": ["GHS02", "GHS04", "GHS06", "GHS09"], "h": ["H220", "H280", "H330", "H400"], "k": "Gase", "x": ["petro_h2s"]}]
+[
+{
+"id": "aceton",
+"n": "Aceton",
+"cas": "67-64-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319",
+"H336",
+"EUH066"
+],
+"k": "Lösemittel",
+"gw": "TMW 500 ppm (1200 mg/m³) · KZW 2000 ppm (4800 mg/m³)",
+"f": "C3H6O"
+},
+{
+"id": "ethanol",
+"n": "Ethanol",
+"cas": "64-17-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319"
+],
+"k": "Lösemittel",
+"gw": "TMW 1000 ppm (1900 mg/m³) · KZW 2000 ppm (3800 mg/m³)",
+"f": "C2H6O"
+},
+{
+"id": "isopropanol",
+"n": "2-Propanol (Isopropanol)",
+"cas": "67-63-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319",
+"H336"
+],
+"k": "Lösemittel",
+"gw": "TMW 200 ppm (500 mg/m³) · KZW 800 ppm (2000 mg/m³)",
+"f": "C3H8O"
+},
+{
+"id": "methanol",
+"n": "Methanol",
+"cas": "67-56-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS06",
+"GHS08"
+],
+"h": [
+"H225",
+"H301",
+"H311",
+"H331",
+"H370"
+],
+"k": "Lösemittel",
+"gw": "TMW 200 ppm (260 mg/m³) · KZW 800 ppm (1040 mg/m³) · hautresorptiv (H)",
+"f": "CH4O"
+},
+{
+"id": "toluol",
+"n": "Toluol",
+"cas": "108-88-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H336",
+"H361d",
+"H373"
+],
+"k": "Lösemittel",
+"gw": "TMW 50 ppm (190 mg/m³) · KZW 100 ppm (380 mg/m³) · hautresorptiv (H)",
+"f": "C7H8"
+},
+{
+"id": "xylol",
+"n": "Xylol (Isomerengemisch)",
+"cas": "1330-20-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H226",
+"H304",
+"H312",
+"H315",
+"H319",
+"H332",
+"H335",
+"H373"
+],
+"k": "Lösemittel",
+"gw": "TMW 50 ppm (221 mg/m³) · KZW 100 ppm (442 mg/m³)",
+"f": "C8H10"
+},
+{
+"id": "nhexan",
+"n": "n-Hexan",
+"cas": "110-54-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H336",
+"H361f",
+"H373",
+"H411"
+],
+"k": "Lösemittel",
+"gw": "TMW 20 ppm (72 mg/m³) · KZW 80 ppm (288 mg/m³)",
+"f": "C6H14"
+},
+{
+"id": "cyclohexan",
+"n": "Cyclohexan",
+"cas": "110-82-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H336",
+"H410"
+],
+"k": "Lösemittel",
+"gw": "TMW 200 ppm (700 mg/m³) · KZW 800 ppm (2800 mg/m³)",
+"f": "C6H12"
+},
+{
+"id": "ethylacetat",
+"n": "Ethylacetat",
+"cas": "141-78-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319",
+"H336",
+"EUH066"
+],
+"k": "Lösemittel",
+"gw": "TMW 200 ppm (734 mg/m³) · KZW 400 ppm (1468 mg/m³)",
+"f": "C4H8O2"
+},
+{
+"id": "butylacetat",
+"n": "n-Butylacetat",
+"cas": "123-86-4",
+"sw": "Achtung",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H226",
+"H336",
+"EUH066"
+],
+"k": "Lösemittel",
+"gw": "TMW 50 ppm (241 mg/m³) · KZW 100 ppm (480 mg/m³)",
+"f": "C6H12O2"
+},
+{
+"id": "mek",
+"n": "2-Butanon (Methylethylketon)",
+"cas": "78-93-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319",
+"H336",
+"EUH066"
+],
+"k": "Lösemittel",
+"gw": "TMW 100 ppm (295 mg/m³) · KZW 200 ppm (590 mg/m³) · hautresorptiv (H)",
+"f": "C4H8O"
+},
+{
+"id": "testbenzin",
+"n": "Testbenzin / Lackbenzin (entaromatisiert)",
+"cas": "64742-48-9",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H226",
+"H304",
+"H336",
+"EUH066"
+],
+"k": "Lösemittel",
+"gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB",
+"zs": [
+[
+"Aliphaten C9–C12",
+82,
+"ca. 80 %"
+],
+[
+"Aromaten",
+18,
+"< 20 %"
+]
+]
+},
+{
+"id": "terpentin",
+"n": "Terpentinöl",
+"cas": "8006-64-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H226",
+"H302",
+"H304",
+"H312",
+"H315",
+"H317",
+"H319",
+"H332",
+"H411"
+],
+"k": "Lösemittel",
+"gw": "TMW 100 ppm (560 mg/m³) · KZW 100 ppm (560 mg/m³) · hautresorptiv, hautsensibilisierend (H, Sh)"
+},
+{
+"id": "dichlormethan",
+"n": "Dichlormethan",
+"cas": "75-09-2",
+"sw": "Achtung",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H315",
+"H319",
+"H336",
+"H351",
+"H373"
+],
+"k": "Lösemittel",
+"gw": "TMW 50 ppm (175 mg/m³) · KZW 200 ppm (700 mg/m³) · hautresorptiv (H)",
+"f": "CH2Cl2"
+},
+{
+"id": "tetrachlorethen",
+"n": "Tetrachlorethen (Perchlorethylen)",
+"cas": "127-18-4",
+"sw": "Achtung",
+"ghs": [
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H315",
+"H317",
+"H319",
+"H336",
+"H351",
+"H411"
+],
+"k": "Lösemittel",
+"gw": "TMW 20 ppm (138 mg/m³) · KZW 40 ppm (275 mg/m³) · hautresorptiv (H)",
+"f": "C2Cl4"
+},
+{
+"id": "styrol",
+"n": "Styrol",
+"cas": "100-42-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H226",
+"H315",
+"H319",
+"H332",
+"H361d",
+"H372"
+],
+"k": "Kunstharze",
+"gw": "TMW 20 ppm (85 mg/m³) · KZW 80 ppm (340 mg/m³)",
+"f": "C8H8"
+},
+{
+"id": "benzin",
+"n": "Ottokraftstoff (Benzin)",
+"cas": "86290-81-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H224",
+"H304",
+"H315",
+"H336",
+"H340",
+"H350",
+"H361fd",
+"H411"
+],
+"k": "Kraftstoffe",
+"gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB",
+"zs": [
+[
+"Alkane und Cycloalkane",
+55,
+"ca. 50–60 %"
+],
+[
+"Aromaten (u. a. Toluol, Xylol)",
+35,
+"ca. 30–35 %, Benzol < 1 %"
+],
+[
+"Alkene",
+10,
+"ca. 10 %"
+]
+]
+},
+{
+"id": "diesel",
+"n": "Dieselkraftstoff / Heizöl extra leicht",
+"cas": "68334-30-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H226",
+"H304",
+"H315",
+"H332",
+"H351",
+"H373",
+"H411"
+],
+"k": "Kraftstoffe",
+"gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB",
+"zs": [
+[
+"Alkane und Cycloalkane",
+75,
+"ca. 75 %"
+],
+[
+"Aromaten",
+18,
+"ca. 15–25 %"
+],
+[
+"Biodiesel (FAME)",
+7,
+"bis 7 %"
+]
+]
+},
+{
+"id": "bremsenreiniger",
+"n": "Bremsenreiniger (Aerosol, Kohlenwasserstoffe)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H222",
+"H229",
+"H315",
+"H336",
+"H411"
+],
+"k": "Kfz",
+"gw": "Bewertung als Kohlenwasserstoffdämpfe nach § 6 GKV – Wert laut SDB"
+},
+{
+"id": "glykol",
+"n": "Ethylenglykol (Kühlerfrostschutz)",
+"cas": "107-21-1",
+"sw": "Achtung",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H302",
+"H373"
+],
+"k": "Kfz",
+"gw": "TMW 10 ppm (26 mg/m³) · KZW 20 ppm (52 mg/m³) · hautresorptiv (H)",
+"f": "C2H6O2"
+},
+{
+"id": "natronlauge",
+"n": "Natriumhydroxid / Natronlauge",
+"cas": "1310-73-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H290",
+"H314"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 2 mg/m³ (E) · KZW 4 mg/m³ (E)",
+"f": "NaOH"
+},
+{
+"id": "kalilauge",
+"n": "Kaliumhydroxid / Kalilauge",
+"cas": "1310-58-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H290",
+"H302",
+"H314"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 2 mg/m³ (E)",
+"f": "KOH"
+},
+{
+"id": "salzsaeure",
+"n": "Salzsäure ≥ 25 %",
+"cas": "7647-01-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H290",
+"H314",
+"H335"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 5 ppm (8 mg/m³) · KZW 10 ppm (15 mg/m³) – Chlorwasserstoff",
+"f": "HCl"
+},
+{
+"id": "schwefelsaeure",
+"n": "Schwefelsäure ≥ 15 % (inkl. Batteriesäure)",
+"cas": "7664-93-9",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H290",
+"H314"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 0,1 mg/m³ (E) · KZW 0,2 mg/m³ (E) – thorakal 0,05 mg/m³",
+"f": "H2SO4"
+},
+{
+"id": "phosphorsaeure",
+"n": "Phosphorsäure ≥ 25 %",
+"cas": "7664-38-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H290",
+"H314"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 1 mg/m³ · KZW 2 mg/m³",
+"f": "H3PO4"
+},
+{
+"id": "salpetersaeure",
+"n": "Salpetersäure > 70 %",
+"cas": "7697-37-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS05",
+"GHS06"
+],
+"h": [
+"H272",
+"H290",
+"H314",
+"H331",
+"EUH071"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 1 ppm (2,6 mg/m³) · KZW 1 ppm (2,6 mg/m³)",
+"f": "HNO3"
+},
+{
+"id": "essigsaeure",
+"n": "Essigsäure ≥ 90 %",
+"cas": "64-19-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS05"
+],
+"h": [
+"H226",
+"H314"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 10 ppm (25 mg/m³) · KZW 20 ppm (50 mg/m³)",
+"f": "C2H4O2"
+},
+{
+"id": "ameisensaeure",
+"n": "Ameisensäure ≥ 90 %",
+"cas": "64-18-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS05",
+"GHS06"
+],
+"h": [
+"H226",
+"H302",
+"H314",
+"H331",
+"EUH071"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 5 ppm (9 mg/m³) · KZW 5 ppm (9 mg/m³)",
+"f": "CH2O2"
+},
+{
+"id": "zitronensaeure",
+"n": "Zitronensäure",
+"cas": "77-92-9",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H319"
+],
+"k": "Säuren und Laugen",
+"f": "C6H8O7"
+},
+{
+"id": "amidosulfonsaeure",
+"n": "Amidosulfonsäure (Entkalker)",
+"cas": "5329-14-6",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H315",
+"H319",
+"H412"
+],
+"k": "Reinigung",
+"f": "H3NSO3"
+},
+{
+"id": "ammoniak",
+"n": "Ammoniaklösung 25 %",
+"cas": "1336-21-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H314",
+"H335",
+"H400"
+],
+"k": "Säuren und Laugen",
+"gw": "TMW 20 ppm (14 mg/m³) · KZW 50 ppm (36 mg/m³)",
+"f": "NH3"
+},
+{
+"id": "wasserstoffperoxid",
+"n": "Wasserstoffperoxid-Lösung 30–35 %",
+"cas": "7722-84-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H302",
+"H318"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Einstufung stark konzentrationsabhängig – Sicherheitsdatenblatt prüfen.",
+"gw": "TMW 1 ppm (1,4 mg/m³) · KZW 2 ppm (2,8 mg/m³)",
+"f": "H2O2"
+},
+{
+"id": "hypochlorit",
+"n": "Natriumhypochlorit-Lösung (Chlorbleichlauge)",
+"cas": "7681-52-9",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS09"
+],
+"h": [
+"H290",
+"H314",
+"H400",
+"EUH031"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Nicht mit sauren Reinigern mischen – Chlorgasbildung.",
+"f": "NaClO"
+},
+{
+"id": "handdesinfektion",
+"n": "Händedesinfektionsmittel (alkoholisch)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319"
+],
+"k": "Reinigung und Desinfektion"
+},
+{
+"id": "quats",
+"n": "Benzalkoniumchlorid (Flächendesinfektion, Konzentrat)",
+"cas": "8001-54-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H302",
+"H312",
+"H314",
+"H400",
+"H410"
+],
+"k": "Reinigung und Desinfektion"
+},
+{
+"id": "peressigsaeure",
+"n": "Peressigsäure-Lösung ~15 %",
+"cas": "79-21-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS05",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H226",
+"H242",
+"H302",
+"H312",
+"H314",
+"H332",
+"H335",
+"H400"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Konzentrationsabhängig – Sicherheitsdatenblatt prüfen.",
+"f": "C2H4O3"
+},
+{
+"id": "formaldehyd",
+"n": "Formaldehyd-Lösung 37 %",
+"cas": "50-00-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS06",
+"GHS08"
+],
+"h": [
+"H301",
+"H311",
+"H314",
+"H317",
+"H331",
+"H341",
+"H350",
+"EUH071"
+],
+"k": "Reinigung und Desinfektion",
+"gw": "TMW 0,3 ppm (0,37 mg/m³) · KZW 0,6 ppm (0,74 mg/m³) · hautsensibilisierend (Sh)",
+"f": "CH2O"
+},
+{
+"id": "glutaral",
+"n": "Glutaral (Glutaraldehyd)",
+"cas": "111-30-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS06",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H301",
+"H314",
+"H317",
+"H330",
+"H334",
+"H335",
+"H400",
+"H411"
+],
+"k": "Reinigung und Desinfektion",
+"gw": "TMW 0,05 ppm (0,2 mg/m³) · KZW 0,05 ppm (0,2 mg/m³) · atemwegs- und hautsensibilisierend (Sah)",
+"f": "C5H8O2"
+},
+{
+"id": "mdi",
+"n": "MDI (Diphenylmethandiisocyanat, z. B. in PU-Schaum und PU-Klebern)",
+"cas": "101-68-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H315",
+"H317",
+"H319",
+"H332",
+"H334",
+"H335",
+"H351",
+"H373",
+"EUH204"
+],
+"k": "Kunstharze",
+"gw": "TMW 0,005 ppm (0,05 mg/m³) · KZW 0,01 ppm (0,1 mg/m³) · atemwegs- und hautsensibilisierend (Sah); Diphenylmethandiisocyanat alle Isomere",
+"f": "C15H10N2O2"
+},
+{
+"id": "epoxidharz",
+"n": "Epoxidharz (Bisphenol-A-Epichlorhydrin, MW ≤ 700)",
+"cas": "25068-38-6",
+"sw": "Achtung",
+"ghs": [
+"GHS07",
+"GHS09"
+],
+"h": [
+"H315",
+"H317",
+"H319",
+"H411",
+"EUH205"
+],
+"k": "Kunstharze"
+},
+{
+"id": "kolophonium",
+"n": "Kolophonium (Lötflussmittel)",
+"cas": "8050-09-7",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H317"
+],
+"k": "Sonstiges"
+},
+{
+"id": "zement",
+"n": "Zement (Portlandzement, nass verarbeitet)",
+"cas": "65997-15-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H315",
+"H317",
+"H318",
+"H335"
+],
+"k": "Baustoffe",
+"gw": "TMW 5 mg/m³ (E) – Portlandzement-Staub"
+},
+{
+"id": "kalkhydrat",
+"n": "Calciumhydroxid (Kalkhydrat)",
+"cas": "1305-62-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H315",
+"H318",
+"H335"
+],
+"k": "Baustoffe",
+"gw": "TMW 1 mg/m³ (E) · KZW 4 mg/m³ (E)",
+"f": "Ca(OH)2"
+},
+{
+"id": "branntkalk",
+"n": "Calciumoxid (Branntkalk)",
+"cas": "1305-78-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H315",
+"H318",
+"H335"
+],
+"k": "Baustoffe",
+"gw": "TMW 1 mg/m³ (E) · KZW 4 mg/m³ (E)",
+"f": "CaO"
+},
+{
+"id": "propan",
+"n": "Propan / Flüssiggas",
+"cas": "74-98-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04"
+],
+"h": [
+"H220",
+"H280"
+],
+"k": "Gase",
+"x": [
+"ex_atmos"
+],
+"gw": "TMW 1000 ppm (1800 mg/m³) · KZW 2000 ppm (3600 mg/m³)",
+"f": "C3H8"
+},
+{
+"id": "butan",
+"n": "Butan",
+"cas": "106-97-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04"
+],
+"h": [
+"H220",
+"H280"
+],
+"k": "Gase",
+"x": [
+"ex_atmos"
+],
+"gw": "TMW 800 ppm (1900 mg/m³) · KZW 1600 ppm (3800 mg/m³)",
+"f": "C4H10"
+},
+{
+"id": "acetylen",
+"n": "Acetylen",
+"cas": "74-86-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04"
+],
+"h": [
+"H220",
+"H230",
+"H280"
+],
+"k": "Gase",
+"x": [
+"ex_atmos"
+],
+"f": "C2H2"
+},
+{
+"id": "wasserstoff",
+"n": "Wasserstoff",
+"cas": "1333-74-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04"
+],
+"h": [
+"H220",
+"H280"
+],
+"k": "Gase",
+"x": [
+"ex_atmos"
+],
+"f": "H2"
+},
+{
+"id": "sauerstoff",
+"n": "Sauerstoff (verdichtet)",
+"cas": "7782-44-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS04"
+],
+"h": [
+"H270",
+"H280"
+],
+"k": "Gase",
+"f": "O2"
+},
+{
+"id": "stickstoff",
+"n": "Stickstoff (verdichtet)",
+"cas": "7727-37-9",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"x": [
+"erstickung"
+],
+"f": "N2"
+},
+{
+"id": "stickstoff_fl",
+"n": "Stickstoff (tiefgekühlt, flüssig)",
+"cas": "7727-37-9",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H281"
+],
+"k": "Gase",
+"x": [
+"erstickung",
+"therm_kalt"
+],
+"f": "N2"
+},
+{
+"id": "co2",
+"n": "Kohlendioxid",
+"cas": "124-38-9",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"x": [
+"erstickung"
+],
+"gw": "TMW 5000 ppm (9000 mg/m³) · KZW 10000 ppm (18000 mg/m³)",
+"f": "CO2"
+},
+{
+"id": "argon",
+"n": "Argon / Schweißschutzgas (Argon-CO2)",
+"cas": "7440-37-1",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"x": [
+"erstickung"
+],
+"f": "Ar"
+},
+{
+"id": "trichlorethen",
+"n": "Trichlorethen (Entfettung)",
+"cas": "79-01-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H315",
+"H319",
+"H336",
+"H341",
+"H350",
+"H412"
+],
+"k": "Lösemittel",
+"gw": "TMW 0,6 ppm (3,3 mg/m³) · KZW 2,4 ppm (13,2 mg/m³) · hautresorptiv (H)",
+"hin": "Krebserzeugend – Ersatzstoffprüfung zwingend",
+"f": "C2HCl3"
+},
+{
+"id": "phenol",
+"n": "Phenol",
+"cas": "108-95-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS06",
+"GHS08"
+],
+"h": [
+"H301",
+"H311",
+"H331",
+"H314",
+"H341",
+"H373"
+],
+"k": "Labor und Spezialchemikalien",
+"gw": "TMW 2 ppm (8 mg/m³) · KZW 4 ppm (16 mg/m³) · hautresorptiv (H)",
+"hin": "Einstufung mit aktuellem SDB abgleichen",
+"f": "C6H6O"
+},
+{
+"id": "kohlenmonoxid",
+"n": "Kohlenmonoxid (Verbrennungsabgas, Prüfgas)",
+"cas": "630-08-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04",
+"GHS06",
+"GHS08"
+],
+"h": [
+"H220",
+"H280",
+"H331",
+"H360D",
+"H372"
+],
+"k": "Gase",
+"hin": "Gefahr in Garagen, Hallen mit Verbrennungsmotoren, Heizräumen – CO-Warngerät",
+"f": "CO"
+},
+{
+"id": "chlor",
+"n": "Chlor (Gas, z. B. Wasseraufbereitung)",
+"cas": "7782-50-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS04",
+"GHS06",
+"GHS09"
+],
+"h": [
+"H270",
+"H280",
+"H331",
+"H315",
+"H319",
+"H335",
+"H400"
+],
+"k": "Gase",
+"hin": "Einstufung mit aktuellem SDB abgleichen",
+"f": "Cl2"
+},
+{
+"id": "percarbonat",
+"n": "Natriumpercarbonat (Bleich- und Waschmittel)",
+"cas": "15630-89-4",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS05",
+"GHS07"
+],
+"h": [
+"H272",
+"H302",
+"H318"
+],
+"k": "Reinigung und Desinfektion",
+"f": "C2H6Na4O12"
+},
+{
+"id": "soda",
+"n": "Natriumcarbonat (Soda)",
+"cas": "497-19-8",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H319"
+],
+"k": "Reinigung und Desinfektion",
+"f": "Na2CO3"
+},
+{
+"id": "kss",
+"n": "Kühlschmierstoff (wassergemischt)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Metallbearbeitung",
+"hin": "Einstufung je Produkt laut SDB; Hautschutzplan, regelmäßige KSS-Pflege und Konzentrationskontrolle",
+"x": [
+"haut_feucht"
+]
+},
+{
+"id": "nitroverd",
+"n": "Nitroverdünnung (typische Einstufung)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H319",
+"H336",
+"H373"
+],
+"k": "Lösemittel",
+"hin": "Typische Einstufung – unbedingt mit dem Produkt-SDB abgleichen"
+},
+{
+"id": "no2",
+"n": "Stickstoffdioxid (Abgas, Schweißen)",
+"cas": "10102-44-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS04",
+"GHS05",
+"GHS06"
+],
+"h": [
+"H270",
+"H280",
+"H330",
+"H314",
+"EUH071"
+],
+"k": "Gase",
+"gw": "TMW 0,5 ppm (0,96 mg/m³) · KZW 1 ppm (1,91 mg/m³)",
+"hin": "Entsteht bei Verbrennung und Gasschweißen",
+"f": "NO2"
+},
+{
+"id": "so2",
+"n": "Schwefeldioxid",
+"cas": "7446-09-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS04",
+"GHS05",
+"GHS06"
+],
+"h": [
+"H280",
+"H331",
+"H314"
+],
+"k": "Gase",
+"gw": "TMW 0,5 ppm (1,3 mg/m³) · KZW 1 ppm (2,7 mg/m³)",
+"f": "SO2"
+},
+{
+"id": "trimethylbenzol",
+"n": "Trimethylbenzol (z. B. in Verdünnungen, Lacken)",
+"cas": "95-63-6",
+"sw": "Achtung",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H226",
+"H332",
+"H315",
+"H319",
+"H335",
+"H411"
+],
+"k": "Lösemittel",
+"gw": "TMW 20 ppm (100 mg/m³) · KZW 30 ppm (150 mg/m³) – alle Isomere",
+"hin": "Einstufung mit aktuellem SDB abgleichen",
+"f": "C9H12"
+},
+{
+"id": "ozon",
+"n": "Ozon (Kopierer, Desinfektion, UV-Anlagen)",
+"cas": "10028-15-6",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Gase",
+"gw": "TMW 0,1 ppm (0,2 mg/m³) · KZW 0,2 ppm (0,4 mg/m³)",
+"hin": "Entsteht in Anlagen – Lüftung und Wartung sicherstellen",
+"f": "O3"
+},
+{
+"id": "quarz",
+"n": "Quarzhaltiger Staub (Beton, Stein, Fliesen)",
+"cas": "14808-60-7",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Stäube",
+"gw": "TMW 0,05 mg/m³ (alveolengängig, A) – Quarzfeinstaub",
+"hin": "Krebserzeugend in alveolengängiger Form – staubarme Verfahren, Absaugung, FFP3",
+"x": [
+"staub_quarz"
+],
+"f": "SiO2"
+},
+{
+"id": "mehlstaub",
+"n": "Mehlstaub (Bäckerei, Konditorei)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Stäube",
+"hin": "Atemwegsallergen (Bäckerasthma) – staubarm arbeiten, Absaugung",
+"x": [
+"allergene",
+"staub"
+]
+},
+{
+"id": "toner",
+"n": "Tonerstaub (Laserdrucker, Kopierer)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Stäube",
+"hin": "Meist nicht eingestuft; beim Wechseln Staubentwicklung vermeiden, Geräte warten lassen"
+},
+{
+"id": "kontaktkleber",
+"n": "Kontaktklebstoff lösemittelhaltig (typische Einstufung)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H336",
+"H411"
+],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung – unbedingt mit dem Produkt-SDB abgleichen"
+},
+{
+"id": "pu_schaum",
+"n": "PU-Montageschaum, 1K (typische Einstufung)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H222",
+"H229",
+"H332",
+"H315",
+"H317",
+"H319",
+"H334",
+"H335",
+"H351",
+"H373"
+],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Enthält MDI – seit 2023 Schulungspflicht für Diisocyanate (REACH Anhang XVII); Produkt-SDB prüfen"
+},
+{
+"id": "haarfarbe",
+"n": "Oxidationshaarfarbe (typische Einstufung)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H317",
+"H319"
+],
+"k": "Friseur und Kosmetik",
+"hin": "Hautsensibilisierend – Handschuhe beim Färben, Waschen und Schneiden gefärbter Haare",
+"x": [
+"allergene",
+"haut_feucht"
+]
+},
+{
+"id": "benzol",
+"n": "Benzol",
+"cas": "71-43-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H319",
+"H340",
+"H350",
+"H372"
+],
+"k": "Lösemittel",
+"x": [
+"petro_benzol"
+],
+"f": "C6H6"
+},
+{
+"id": "h2s",
+"n": "Schwefelwasserstoff",
+"cas": "7783-06-4",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04",
+"GHS06",
+"GHS09"
+],
+"h": [
+"H220",
+"H280",
+"H330",
+"H400"
+],
+"k": "Gase",
+"x": [
+"petro_h2s"
+],
+"f": "H2S"
+},
+{
+"id": "butanol",
+"n": "1-Butanol (n-Butanol)",
+"cas": "71-36-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS05",
+"GHS07"
+],
+"h": [
+"H226",
+"H302",
+"H315",
+"H318",
+"H335",
+"H336"
+],
+"k": "Lösemittel",
+"f": "C4H10O",
+"q": "h"
+},
+{
+"id": "isobutanol",
+"n": "Isobutanol (2-Methylpropan-1-ol)",
+"cas": "78-83-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS05",
+"GHS07"
+],
+"h": [
+"H226",
+"H315",
+"H318",
+"H335",
+"H336"
+],
+"k": "Lösemittel",
+"f": "C4H10O",
+"q": "h"
+},
+{
+"id": "methoxypropanol",
+"n": "1-Methoxy-2-propanol",
+"cas": "107-98-2",
+"sw": "Achtung",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H226",
+"H336"
+],
+"k": "Lösemittel",
+"f": "C4H10O2",
+"q": "h"
+},
+{
+"id": "pgmea",
+"n": "1-Methoxy-2-propylacetat",
+"cas": "108-65-6",
+"sw": "Achtung",
+"ghs": [
+"GHS02"
+],
+"h": [
+"H226"
+],
+"k": "Lösemittel",
+"f": "C6H12O3",
+"q": "h"
+},
+{
+"id": "diethylether",
+"n": "Diethylether",
+"cas": "60-29-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H224",
+"H302",
+"H336",
+"EUH019",
+"EUH066"
+],
+"k": "Lösemittel",
+"f": "C4H10O",
+"q": "h"
+},
+{
+"id": "thf",
+"n": "Tetrahydrofuran",
+"cas": "109-99-9",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H225",
+"H302",
+"H319",
+"H335",
+"H351",
+"EUH019"
+],
+"k": "Lösemittel",
+"f": "C4H8O",
+"q": "h"
+},
+{
+"id": "acetonitril",
+"n": "Acetonitril",
+"cas": "75-05-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H302",
+"H312",
+"H332",
+"H319"
+],
+"k": "Lösemittel",
+"f": "C2H3N",
+"q": "h"
+},
+{
+"id": "nmp",
+"n": "N-Methyl-2-pyrrolidon (NMP)",
+"cas": "872-50-4",
+"sw": "Gefahr",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H315",
+"H319",
+"H335",
+"H360D"
+],
+"k": "Lösemittel",
+"f": "C5H9NO",
+"hin": "Beschränkung nach REACH Anhang XVII beachten.",
+"q": "h"
+},
+{
+"id": "dmf",
+"n": "N,N-Dimethylformamid",
+"cas": "68-12-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H226",
+"H312",
+"H332",
+"H319",
+"H360D"
+],
+"k": "Lösemittel",
+"f": "C3H7NO",
+"q": "h"
+},
+{
+"id": "ethylbenzol",
+"n": "Ethylbenzol",
+"cas": "100-41-4",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H225",
+"H304",
+"H332",
+"H373"
+],
+"k": "Lösemittel",
+"f": "C8H10",
+"q": "h"
+},
+{
+"id": "heptan",
+"n": "n-Heptan",
+"cas": "142-82-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H336",
+"H400",
+"H410"
+],
+"k": "Lösemittel",
+"f": "C7H16",
+"q": "h"
+},
+{
+"id": "pentan",
+"n": "n-Pentan",
+"cas": "109-66-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H225",
+"H304",
+"H336",
+"H411",
+"EUH066"
+],
+"k": "Lösemittel",
+"f": "C5H12",
+"q": "h"
+},
+{
+"id": "cyclohexanon",
+"n": "Cyclohexanon",
+"cas": "108-94-1",
+"sw": "Achtung",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H226",
+"H332"
+],
+"k": "Lösemittel",
+"f": "C6H10O",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "methylacetat",
+"n": "Methylacetat",
+"cas": "79-20-9",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319",
+"H336",
+"EUH066"
+],
+"k": "Lösemittel",
+"f": "C3H6O2",
+"q": "h"
+},
+{
+"id": "limonen",
+"n": "d-Limonen (Orangenterpene)",
+"cas": "5989-27-5",
+"sw": "Achtung",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H226",
+"H315",
+"H317",
+"H400",
+"H410"
+],
+"k": "Lösemittel",
+"f": "C10H16",
+"q": "h"
+},
+{
+"id": "benzylalkohol",
+"n": "Benzylalkohol",
+"cas": "100-51-6",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H302",
+"H332"
+],
+"k": "Lösemittel",
+"f": "C7H8O",
+"q": "h"
+},
+{
+"id": "propylenglykol",
+"n": "Propylenglykol (1,2-Propandiol)",
+"cas": "57-55-6",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Lösemittel",
+"f": "C3H8O2",
+"hin": "Nicht als gefährlich eingestuft.",
+"q": "h"
+},
+{
+"id": "glycerin",
+"n": "Glycerin",
+"cas": "56-81-5",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Lösemittel",
+"f": "C3H8O3",
+"hin": "Nicht als gefährlich eingestuft.",
+"q": "h"
+},
+{
+"id": "dmso",
+"n": "Dimethylsulfoxid (DMSO)",
+"cas": "67-68-5",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Lösemittel",
+"f": "C2H6OS",
+"hin": "Nicht eingestuft; fördert jedoch die Hautaufnahme anderer Stoffe.",
+"q": "h"
+},
+{
+"id": "chloroform",
+"n": "Chloroform (Trichlormethan)",
+"cas": "67-66-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS06",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H302",
+"H315",
+"H319",
+"H331",
+"H336",
+"H351",
+"H361d",
+"H372"
+],
+"k": "Lösemittel",
+"f": "CHCl3",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "butylglykol",
+"n": "2-Butoxyethanol (Butylglykol)",
+"cas": "111-76-2",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H302",
+"H312",
+"H332",
+"H315",
+"H319"
+],
+"k": "Lösemittel",
+"f": "C6H14O2",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "mibk",
+"n": "Methylisobutylketon (MIBK)",
+"cas": "108-10-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319",
+"H332",
+"H335",
+"EUH066"
+],
+"k": "Lösemittel",
+"f": "C6H12O",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "waschbenzin",
+"n": "Waschbenzin / Spezialbenzin",
+"cas": "64742-49-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H225",
+"H304",
+"H315",
+"H336",
+"H411"
+],
+"k": "Lösemittel",
+"zs": [
+[
+"Alkane C6–C7",
+90,
+"> 90 %"
+],
+[
+"Cycloalkane",
+10,
+"< 10 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "spiritus",
+"n": "Brennspiritus (vergällter Alkohol)",
+"cas": "64-17-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319"
+],
+"k": "Lösemittel",
+"zs": [
+[
+"Ethanol",
+94,
+"ca. 94 %"
+],
+[
+"Vergällungsmittel (z. B. MEK, Bitterstoff)",
+4,
+"ca. 2–5 %"
+],
+[
+"Wasser",
+2,
+"Rest"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "flusssaeure",
+"n": "Flusssäure (Fluorwasserstoffsäure)",
+"cas": "7664-39-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS06"
+],
+"h": [
+"H300",
+"H310",
+"H330",
+"H314"
+],
+"k": "Säuren und Laugen",
+"f": "HF",
+"hin": "Calciumgluconat-Gel als Erste-Hilfe-Mittel bereithalten; jede Exposition ärztlich abklären.",
+"q": "h"
+},
+{
+"id": "oxalsaeure",
+"n": "Oxalsäure",
+"cas": "144-62-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H302",
+"H312",
+"H318"
+],
+"k": "Säuren und Laugen",
+"f": "C2H2O4",
+"q": "h"
+},
+{
+"id": "milchsaeure",
+"n": "Milchsäure",
+"cas": "79-33-4",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H315",
+"H318"
+],
+"k": "Säuren und Laugen",
+"f": "C3H6O3",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "chromtrioxid",
+"n": "Chromtrioxid (Chromsäure)",
+"cas": "1333-82-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS05",
+"GHS06",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H271",
+"H301",
+"H311",
+"H330",
+"H314",
+"H317",
+"H334",
+"H340",
+"H350",
+"H361f",
+"H372",
+"H410"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "CrO3",
+"hin": "Zulassungspflichtig nach REACH Anhang XIV.",
+"q": "h"
+},
+{
+"id": "natriumnitrit",
+"n": "Natriumnitrit",
+"cas": "7632-00-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS06",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H272",
+"H301",
+"H319",
+"H400"
+],
+"k": "Anorganische Salze",
+"f": "NaNO2",
+"q": "h"
+},
+{
+"id": "ammoniumnitrat",
+"n": "Ammoniumnitrat",
+"cas": "6484-52-2",
+"sw": "Achtung",
+"ghs": [
+"GHS03",
+"GHS07"
+],
+"h": [
+"H272",
+"H319"
+],
+"k": "Anorganische Salze",
+"f": "H4N2O3",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "kmno4",
+"n": "Kaliumpermanganat",
+"cas": "7722-64-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H272",
+"H302",
+"H361d",
+"H410"
+],
+"k": "Anorganische Salze",
+"f": "KMnO4",
+"q": "h"
+},
+{
+"id": "persulfat",
+"n": "Natriumpersulfat",
+"cas": "7775-27-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H272",
+"H302",
+"H315",
+"H317",
+"H319",
+"H334",
+"H335"
+],
+"k": "Anorganische Salze",
+"f": "Na2S2O8",
+"q": "h"
+},
+{
+"id": "wasserglas",
+"n": "Natriumsilikat (Wasserglas)",
+"cas": "1344-09-8",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H315",
+"H319"
+],
+"k": "Anorganische Salze",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "eisenchlorid",
+"n": "Eisen(III)-chlorid",
+"cas": "7705-08-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H290",
+"H302",
+"H315",
+"H318"
+],
+"k": "Anorganische Salze",
+"f": "FeCl3",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "kupfersulfat",
+"n": "Kupfer(II)-sulfat-Pentahydrat",
+"cas": "7758-99-8",
+"sw": "Achtung",
+"ghs": [
+"GHS07",
+"GHS09"
+],
+"h": [
+"H302",
+"H315",
+"H319",
+"H410"
+],
+"k": "Anorganische Salze",
+"f": "CuSO4.5H2O",
+"q": "h"
+},
+{
+"id": "zinkoxid",
+"n": "Zinkoxid",
+"cas": "1314-13-2",
+"sw": "Achtung",
+"ghs": [
+"GHS09"
+],
+"h": [
+"H400",
+"H410"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "ZnO",
+"q": "h"
+},
+{
+"id": "zinkchlorid",
+"n": "Zinkchlorid",
+"cas": "7646-85-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H302",
+"H314",
+"H335",
+"H410"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "ZnCl2",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "borsaeure",
+"n": "Borsäure",
+"cas": "10043-35-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS08"
+],
+"h": [
+"H360FD"
+],
+"k": "Anorganische Salze",
+"f": "H3BO3",
+"q": "h"
+},
+{
+"id": "borax",
+"n": "Natriumtetraborat-Decahydrat (Borax)",
+"cas": "1303-96-4",
+"sw": "Gefahr",
+"ghs": [
+"GHS08"
+],
+"h": [
+"H360FD"
+],
+"k": "Anorganische Salze",
+"f": "Na2B4O7.10H2O",
+"q": "h"
+},
+{
+"id": "blei",
+"n": "Blei (massiv, Pulver)",
+"cas": "7439-92-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS08"
+],
+"h": [
+"H360FD",
+"H362"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "Pb",
+"hin": "Pulver zusätzlich H400/H410. Arbeitsmedizinische Untersuchung nach VGÜ beachten.",
+"q": "h"
+},
+{
+"id": "quecksilber",
+"n": "Quecksilber",
+"cas": "7439-97-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS06",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H330",
+"H360D",
+"H372",
+"H410"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "Hg",
+"q": "h"
+},
+{
+"id": "nickel",
+"n": "Nickel (Pulver)",
+"cas": "7440-02-0",
+"sw": "Gefahr",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H317",
+"H351",
+"H372",
+"H412"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "Ni",
+"q": "h"
+},
+{
+"id": "alupulver",
+"n": "Aluminiumpulver (stabilisiert)",
+"cas": "7429-90-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02"
+],
+"h": [
+"H228",
+"H261"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "Al",
+"q": "h"
+},
+{
+"id": "magnesium",
+"n": "Magnesium (Pulver, Späne)",
+"cas": "7439-95-4",
+"sw": "Gefahr",
+"ghs": [
+"GHS02"
+],
+"h": [
+"H228",
+"H251",
+"H261"
+],
+"k": "Metalle und Metallverbindungen",
+"f": "Mg",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Brände nur mit Metallbrandlöscher (Klasse D) löschen, nie mit Wasser.",
+"q": "t"
+},
+{
+"id": "kalkstein",
+"n": "Calciumcarbonat (Kalksteinmehl)",
+"cas": "471-34-1",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Baustoffe",
+"f": "CaCO3",
+"hin": "Nicht eingestuft; Staub kann quarzhaltig sein.",
+"q": "h"
+},
+{
+"id": "gips",
+"n": "Gips (Calciumsulfat-Dihydrat)",
+"cas": "10101-41-4",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Baustoffe",
+"f": "CaSO4.2H2O",
+"hin": "Nicht eingestuft; allgemeinen Staubgrenzwert beachten.",
+"q": "h"
+},
+{
+"id": "salz",
+"n": "Natriumchlorid (Streusalz)",
+"cas": "7647-14-5",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Anorganische Salze",
+"f": "NaCl",
+"q": "h"
+},
+{
+"id": "natron",
+"n": "Natriumhydrogencarbonat",
+"cas": "144-55-8",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Anorganische Salze",
+"f": "NaHCO3",
+"q": "h"
+},
+{
+"id": "calciumchlorid",
+"n": "Calciumchlorid",
+"cas": "10043-52-4",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H319"
+],
+"k": "Anorganische Salze",
+"f": "CaCl2",
+"q": "h"
+},
+{
+"id": "methan",
+"n": "Methan / Erdgas",
+"cas": "74-82-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04"
+],
+"h": [
+"H220",
+"H280"
+],
+"k": "Gase",
+"f": "CH4",
+"x": [
+"ex_atmos"
+],
+"q": "h"
+},
+{
+"id": "ethylen",
+"n": "Ethylen",
+"cas": "74-85-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04",
+"GHS07"
+],
+"h": [
+"H220",
+"H280",
+"H336"
+],
+"k": "Gase",
+"f": "C2H4",
+"x": [
+"ex_atmos"
+],
+"q": "h"
+},
+{
+"id": "lachgas",
+"n": "Distickstoffmonoxid (Lachgas)",
+"cas": "10024-97-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS04"
+],
+"h": [
+"H270",
+"H280"
+],
+"k": "Gase",
+"f": "N2O",
+"q": "h"
+},
+{
+"id": "helium",
+"n": "Helium",
+"cas": "7440-59-7",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"f": "He",
+"x": [
+"erstickung"
+],
+"q": "h"
+},
+{
+"id": "sf6",
+"n": "Schwefelhexafluorid",
+"cas": "2551-62-4",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"f": "SF6",
+"x": [
+"erstickung"
+],
+"q": "h"
+},
+{
+"id": "r134a",
+"n": "Kältemittel R134a (1,1,1,2-Tetrafluorethan)",
+"cas": "811-97-2",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"f": "C2H2F4",
+"x": [
+"erstickung"
+],
+"q": "h"
+},
+{
+"id": "r32",
+"n": "Kältemittel R32 (Difluormethan)",
+"cas": "75-10-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04"
+],
+"h": [
+"H220",
+"H280"
+],
+"k": "Gase",
+"f": "CH2F2",
+"x": [
+"ex_atmos"
+],
+"q": "h"
+},
+{
+"id": "r1234yf",
+"n": "Kältemittel R1234yf",
+"cas": "754-12-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04"
+],
+"h": [
+"H220",
+"H280"
+],
+"k": "Gase",
+"f": "C3H2F4",
+"x": [
+"ex_atmos"
+],
+"q": "h"
+},
+{
+"id": "r744",
+"n": "Kältemittel R744 (CO₂ in Kälteanlagen)",
+"cas": "124-38-9",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"f": "CO2",
+"x": [
+"erstickung"
+],
+"q": "h"
+},
+{
+"id": "ethylenoxid",
+"n": "Ethylenoxid (Sterilisation)",
+"cas": "75-21-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS04",
+"GHS06",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H220",
+"H230",
+"H280",
+"H331",
+"H315",
+"H319",
+"H335",
+"H340",
+"H350"
+],
+"k": "Gase",
+"f": "C2H4O",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "schutzgas_mix",
+"n": "Schweißschutzgas Argon/CO₂ (z. B. 82/18)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"zs": [
+[
+"Argon",
+82,
+"82 %"
+],
+[
+"Kohlendioxid",
+18,
+"18 %"
+]
+],
+"x": [
+"erstickung"
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "formiergas",
+"n": "Formiergas (Stickstoff/Wasserstoff)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS04"
+],
+"h": [
+"H280"
+],
+"k": "Gase",
+"zs": [
+[
+"Stickstoff",
+95,
+"95 %"
+],
+[
+"Wasserstoff",
+5,
+"5 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "heizoel",
+"n": "Heizöl extra leicht",
+"cas": "68476-30-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H226",
+"H304",
+"H315",
+"H332",
+"H351",
+"H373",
+"H411"
+],
+"k": "Kraftstoffe",
+"zs": [
+[
+"Alkane und Cycloalkane",
+75,
+"ca. 75 %"
+],
+[
+"Aromaten",
+25,
+"ca. 25 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Abgeglichen mit Hersteller-Sicherheitsdatenblättern (z. B. Aral, TotalEnergies).",
+"q": "t"
+},
+{
+"id": "petroleum",
+"n": "Petroleum / Kerosin",
+"cas": "8008-20-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H226",
+"H304",
+"H315",
+"H336",
+"H411"
+],
+"k": "Kraftstoffe",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "motoroel",
+"n": "Motoröl (neu)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Kfz",
+"zs": [
+[
+"Grundöle",
+80,
+"ca. 75–90 %"
+],
+[
+"Additive",
+20,
+"ca. 10–25 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Neuöl meist nicht eingestuft; Hautkontakt vermeiden.",
+"q": "t"
+},
+{
+"id": "altoel",
+"n": "Altöl (gebrauchtes Motoröl)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS08"
+],
+"h": [
+"H350"
+],
+"k": "Kfz",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Enthält polyzyklische aromatische Kohlenwasserstoffe – Hautkontakt unbedingt vermeiden.",
+"q": "t"
+},
+{
+"id": "hydraulikoel",
+"n": "Hydrauliköl",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Kfz",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Meist nicht eingestuft; Hochdruck-Injektionsverletzungen sofort ärztlich versorgen.",
+"q": "t"
+},
+{
+"id": "adblue",
+"n": "AdBlue (Harnstofflösung 32,5 %)",
+"cas": "57-13-6",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Kfz",
+"zs": [
+[
+"Harnstoff",
+32.5,
+"32,5 %"
+],
+[
+"Wasser",
+67.5,
+"67,5 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Nicht eingestuft; bei Erhitzung Ammoniakbildung.",
+"q": "t"
+},
+{
+"id": "frostschutz",
+"n": "Kühlerfrostschutz (Ethylenglykol)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H302",
+"H373"
+],
+"k": "Kfz",
+"zs": [
+[
+"Ethylenglykol",
+90,
+"> 90 %"
+],
+[
+"Inhibitoren und Wasser",
+10,
+"< 10 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "scheibenreiniger",
+"n": "Scheibenreiniger-Konzentrat (Winter)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319"
+],
+"k": "Kfz",
+"zs": [
+[
+"Ethanol bzw. Isopropanol",
+50,
+"30–60 %"
+],
+[
+"Wasser",
+45,
+"Rest"
+],
+[
+"Tenside, Duft",
+5,
+"< 5 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "batteriesaeure",
+"n": "Batteriesäure (Schwefelsäure ca. 37 %)",
+"cas": "7664-93-9",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H290",
+"H314"
+],
+"k": "Kfz",
+"zs": [
+[
+"Schwefelsäure",
+37,
+"ca. 37 %"
+],
+[
+"Wasser",
+63,
+"ca. 63 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "kriechoel",
+"n": "Rostlöser / Kriechöl (Spray)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H222",
+"H229",
+"H315",
+"H336",
+"H411"
+],
+"k": "Kfz",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "zinkspray",
+"n": "Zinkspray",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H222",
+"H229",
+"H319",
+"H336",
+"H410"
+],
+"k": "Metalle und Metallverbindungen",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "fliesenkleber",
+"n": "Fliesenkleber (zementhaltig)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H315",
+"H318",
+"H335"
+],
+"k": "Klebstoffe und Bauchemie",
+"zs": [
+[
+"Zement",
+35,
+"ca. 30–40 %"
+],
+[
+"Sand",
+60,
+"ca. 55–65 %"
+],
+[
+"Zusatzmittel",
+5,
+"< 5 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Abgeglichen mit Hersteller-Sicherheitsdatenblättern (z. B. Knauf Flex-Fliesenkleber, Stand 2025).",
+"q": "t"
+},
+{
+"id": "bitumen",
+"n": "Bitumen",
+"cas": "8052-42-4",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Nicht eingestuft; heiße Dämpfe und Rauch reizen die Atemwege.",
+"q": "t"
+},
+{
+"id": "mineralwolle",
+"n": "Mineralwolle (Glas-, Steinwolle, neu)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Baustoffe",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Nach Anmerkung Q der CLP nicht als krebserzeugend eingestuft; alte Mineralwolle (vor ca. 1996) wie krebsverdächtig behandeln.",
+"q": "t"
+},
+{
+"id": "epoxhaerter",
+"n": "Epoxidharz-Härter (Amine)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H302",
+"H312",
+"H314",
+"H317",
+"H412"
+],
+"k": "Kunstharze",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "upharz",
+"n": "Polyesterharz (styrolhaltig)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H226",
+"H315",
+"H319",
+"H332",
+"H361d",
+"H372"
+],
+"k": "Kunstharze",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "mma",
+"n": "Methylmethacrylat (MMA)",
+"cas": "80-62-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H315",
+"H317",
+"H335"
+],
+"k": "Kunstharze",
+"f": "C5H8O2",
+"q": "h"
+},
+{
+"id": "cyanacrylat",
+"n": "Sekundenkleber (Ethylcyanacrylat)",
+"cas": "7085-85-0",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H315",
+"H319",
+"H335"
+],
+"k": "Klebstoffe und Bauchemie",
+"f": "C6H7NO2",
+"hin": "Klebt Haut und Augenlider in Sekunden.",
+"q": "h"
+},
+{
+"id": "silikon",
+"n": "Silikon-Dichtstoff (acetatvernetzend)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Meist nicht eingestuft; setzt beim Aushärten Essigsäure frei – lüften.",
+"q": "t"
+},
+{
+"id": "holzstaub_hart",
+"n": "Hartholzstaub (Buche, Eiche)",
+"cas": "—",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Stäube",
+"hin": "Als krebserzeugend eingestuft (GKV/Richtlinie 2004/37/EG) – Absaugung und Atemschutz.",
+"q": "h"
+},
+{
+"id": "asbest",
+"n": "Asbest (Chrysotil)",
+"cas": "12001-29-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS08"
+],
+"h": [
+"H350",
+"H372"
+],
+"k": "Stäube",
+"hin": "Verwendungsverbot; Sanierung nur durch fachkundige Firmen nach GKV.",
+"q": "h"
+},
+{
+"id": "fettloeser",
+"n": "Fettlöser / Grillreiniger (alkalisch)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H314"
+],
+"k": "Reinigung und Desinfektion",
+"zs": [
+[
+"Wasser",
+85,
+"Rest"
+],
+[
+"Natrium- bzw. Kaliumhydroxid",
+5,
+"1–10 %"
+],
+[
+"Tenside und Komplexbildner",
+10,
+"5–15 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "spuelmittel_gew",
+"n": "Gewerbe-Maschinenspülmittel (alkalisch)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H290",
+"H314"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "klarspueler",
+"n": "Klarspüler (gewerblich)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H319"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "wc_reiniger",
+"n": "Sanitärreiniger (salzsäurehaltig)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS05"
+],
+"h": [
+"H290",
+"H314"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Nie mit chlorhaltigen Reinigern mischen.",
+"q": "t"
+},
+{
+"id": "chlorreiniger",
+"n": "Chlorreiniger (hypochlorithaltig)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS09"
+],
+"h": [
+"H290",
+"H314",
+"H410",
+"EUH031"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Nie mit sauren Reinigern mischen – Chlorgas.",
+"q": "t"
+},
+{
+"id": "desinf_flaeche",
+"n": "Flächendesinfektion (alkoholisch)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319"
+],
+"k": "Reinigung und Desinfektion",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "ppd",
+"n": "p-Phenylendiamin (Haarfarben)",
+"cas": "106-50-3",
+"sw": "Gefahr",
+"ghs": [
+"GHS06",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H301",
+"H311",
+"H331",
+"H317",
+"H319",
+"H410"
+],
+"k": "Friseur und Kosmetik",
+"f": "C6H8N2",
+"q": "h"
+},
+{
+"id": "thioglykolat",
+"n": "Ammoniumthioglykolat (Dauerwelle)",
+"cas": "5421-46-5",
+"sw": "Gefahr",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H302",
+"H315",
+"H317"
+],
+"k": "Friseur und Kosmetik",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "h2o2_fris",
+"n": "Wasserstoffperoxid-Entwickler 6–12 %",
+"cas": "7722-84-1",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H302",
+"H319"
+],
+"k": "Friseur und Kosmetik",
+"f": "H2O2",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "acrylamid",
+"n": "Acrylamid",
+"cas": "79-06-1",
+"sw": "Gefahr",
+"ghs": [
+"GHS06",
+"GHS07",
+"GHS08"
+],
+"h": [
+"H301",
+"H312",
+"H332",
+"H315",
+"H317",
+"H319",
+"H340",
+"H350",
+"H361f",
+"H372"
+],
+"k": "Labor und Spezialchemikalien",
+"f": "C3H5NO",
+"q": "h"
+},
+{
+"id": "natriumazid",
+"n": "Natriumazid",
+"cas": "26628-22-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS06",
+"GHS09"
+],
+"h": [
+"H300",
+"H310",
+"H400",
+"H410",
+"EUH032"
+],
+"k": "Labor und Spezialchemikalien",
+"f": "NaN3",
+"q": "h"
+},
+{
+"id": "kcn",
+"n": "Kaliumcyanid",
+"cas": "151-50-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS06",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H290",
+"H300",
+"H310",
+"H330",
+"H372",
+"H410",
+"EUH032"
+],
+"k": "Labor und Spezialchemikalien",
+"f": "KCN",
+"q": "h"
+},
+{
+"id": "silbernitrat",
+"n": "Silbernitrat",
+"cas": "7761-88-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS03",
+"GHS05",
+"GHS09"
+],
+"h": [
+"H272",
+"H314",
+"H410"
+],
+"k": "Labor und Spezialchemikalien",
+"f": "AgNO3",
+"q": "h"
+},
+{
+"id": "jod",
+"n": "Iod",
+"cas": "7553-56-2",
+"sw": "Gefahr",
+"ghs": [
+"GHS07",
+"GHS08",
+"GHS09"
+],
+"h": [
+"H312",
+"H332",
+"H372",
+"H400"
+],
+"k": "Labor und Spezialchemikalien",
+"f": "I2",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "ethidiumbromid",
+"n": "Ethidiumbromid",
+"cas": "1239-45-8",
+"sw": "Gefahr",
+"ghs": [
+"GHS06",
+"GHS08"
+],
+"h": [
+"H302",
+"H330",
+"H341"
+],
+"k": "Labor und Spezialchemikalien",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "glyphosat",
+"n": "Glyphosat",
+"cas": "1071-83-6",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS09"
+],
+"h": [
+"H318",
+"H411"
+],
+"k": "Landwirtschaft",
+"f": "C3H8NO5P",
+"q": "h"
+},
+{
+"id": "harnstoff",
+"n": "Harnstoff (Dünger)",
+"cas": "57-13-6",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Landwirtschaft",
+"f": "CH4N2O",
+"hin": "Nicht eingestuft.",
+"q": "h"
+},
+{
+"id": "kalkstickstoff",
+"n": "Kalkstickstoff (Calciumcyanamid)",
+"cas": "156-62-7",
+"sw": "Gefahr",
+"ghs": [
+"GHS05",
+"GHS07"
+],
+"h": [
+"H302",
+"H318",
+"H335"
+],
+"k": "Landwirtschaft",
+"f": "CaCN2",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Kein Alkohol vor und nach der Anwendung (Alkoholunverträglichkeit).",
+"q": "t"
+},
+{
+"id": "frittierfett",
+"n": "Speiseöl / Frittierfett",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Gastronomie",
+"hin": "Nicht eingestuft. Fettbrand nie mit Wasser löschen – Fettbrandlöscher (Klasse F) oder Löschdecke.",
+"q": "h"
+},
+{
+"id": "trockeneis",
+"n": "Trockeneis (festes CO₂)",
+"cas": "124-38-9",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Gastronomie",
+"f": "CO2",
+"hin": "Kälteverbrennungen und Erstickungsgefahr in geschlossenen Räumen; nie in dicht verschlossenen Behältern lagern.",
+"q": "h"
+},
+{
+"id": "lotsn",
+"n": "Lötzinn bleifrei (Sn/Ag/Cu)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Metalle und Metallverbindungen",
+"zs": [
+[
+"Zinn",
+96.5,
+"96,5 %"
+],
+[
+"Silber",
+3,
+"3 %"
+],
+[
+"Kupfer",
+0.5,
+"0,5 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Flussmitteldämpfe absaugen.",
+"q": "t"
+},
+{
+"id": "lotpb",
+"n": "Lötzinn bleihaltig (Sn60Pb40)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS08"
+],
+"h": [
+"H360FD",
+"H362"
+],
+"k": "Metalle und Metallverbindungen",
+"zs": [
+[
+"Zinn",
+60,
+"60 %"
+],
+[
+"Blei",
+40,
+"40 %"
+]
+],
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "druckfarbe",
+"n": "Druckfarbe (lösemittelbasiert)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H225",
+"H319",
+"H336"
+],
+"k": "Lösemittel",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "wandfarbe",
+"n": "Dispersionsfarbe (wasserbasiert)",
+"cas": "Gemisch",
+"sw": "",
+"ghs": [],
+"h": [],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Meist nicht eingestuft; enthält Konservierungsmittel (EUH208 möglich).",
+"q": "t"
+},
+{
+"id": "lack_ls",
+"n": "Kunstharzlack (lösemittelhaltig)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS02",
+"GHS07"
+],
+"h": [
+"H226",
+"H336",
+"EUH066"
+],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "holzlasur",
+"n": "Holzschutzlasur (lösemittelhaltig)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS02",
+"GHS08"
+],
+"h": [
+"H226",
+"H304",
+"EUH066"
+],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "pu_kleber",
+"n": "PU-Kleber (isocyanathaltig)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS07",
+"GHS08"
+],
+"h": [
+"H317",
+"H332",
+"H334",
+"H351"
+],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers. Ab 2023 Schulungspflicht für Diisocyanate (REACH Anhang XVII Nr. 74).",
+"q": "t"
+},
+{
+"id": "montagekleber",
+"n": "Montagekleber (lösemittelhaltig)",
+"cas": "Gemisch",
+"sw": "Gefahr",
+"ghs": [
+"GHS02",
+"GHS07",
+"GHS09"
+],
+"h": [
+"H225",
+"H319",
+"H336",
+"H411"
+],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+},
+{
+"id": "abbeizer",
+"n": "Abbeizer (Benzylalkohol-basiert)",
+"cas": "Gemisch",
+"sw": "Achtung",
+"ghs": [
+"GHS07"
+],
+"h": [
+"H302",
+"H319",
+"H332"
+],
+"k": "Klebstoffe und Bauchemie",
+"hin": "Typische Einstufung eines Handelsprodukts – maßgeblich sind Etikett und Sicherheitsdatenblatt des Herstellers.",
+"q": "t"
+}
+]
