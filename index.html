@@ -669,6 +669,14 @@ body.ang:not(.finshow) [data-act="tab"][data-c="zeit"]:is([data-v="rech"],[data-
 .extpl .exg{border-top:1px solid var(--line);padding:4px 0}.extpl .exg>summary{display:flex;justify-content:space-between;gap:8px;cursor:pointer;padding:10px 0}.extpl .exg textarea{min-height:64px}
 .tl>span.tlh:first-of-type{transform:none}.tl>span.tlh:last-of-type{transform:translateX(-100%)}
 @media(max-width:760px){.tl>span.tlh:nth-of-type(even){display:none}.tlh{font-size:.64rem}}
+/* Arbeitsmittel-Editor, PSA-Empfehlung */
+.amedit .form{margin-bottom:6px}.ame-sim{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0;font-size:.85rem}.ame-sim small{flex-basis:100%}.ame-sim .chip{cursor:pointer;border:1px solid var(--line);background:var(--sf);font:inherit;font-size:.8rem}
+.ame-h{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 6px}.ame-h .mut{font-size:.78rem}.ame-h .btn{margin-left:auto}
+.amgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}.amg{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:.84rem;background:var(--sf)}.amg.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 9%,var(--sf))}.amg small{display:block;color:var(--mut);font-size:.7rem}.amg input{margin-top:3px;flex:none;width:16px;height:16px}.amt td:last-child{white-space:nowrap}
+.ame-ps{margin-top:12px}.ame-ps .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.psa-l{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:8px 0 6px}.psa-rec{padding:8px 10px;border-radius:12px;background:var(--sf2);margin-bottom:6px}
+.psa-rl{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}.psa-r{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;padding:6px 8px;border-radius:10px;background:var(--sf);border:1.5px solid var(--line)}.psa-r>:first-child{grid-row:span 2}.psa-r b{font-size:.82rem}.psa-r small{font-size:.7rem;color:var(--mut)}.psa-r.ok{border-color:var(--ok)}.psa-r.miss{border-color:var(--warn);border-style:dashed}
+.psa-warn{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 0;font-size:.82rem;color:#9a6a00}.psa-c.psrec:not(.on){border-style:dashed;border-color:var(--warn)}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -5667,16 +5675,11 @@ function awPaint(){const p=awEnsure();if(!p)return;const t=$('#awtab');const v=A
   if(!on){p.innerHTML='';return}
   CX_NARROW=true;let inner='';try{inner=v[1]()||'<p class="cx-none">Noch keine Daten für eine Auswertung.</p>'}catch(e){console.warn(e);inner='<p class="cx-none">Auswertung nicht verfügbar.</p>'}CX_NARROW=false;
   const sc=p.querySelector('.awp-b')?.scrollTop||0;
-  p.innerHTML=`<header class="awp-h">${ic('chart')}<b>${esc(v[0])}</b><button class="ib" data-act="aw-tog" aria-label="Auswertung schließen">${ic('x')}</button></header><div class="awp-b">${awMob()?'<p class="awp-sw">→ nach rechts wischen: zurück zur Liste · ← nach links: nächste Seite</p>':''}${inner}</div>`;
+  p.innerHTML=`<header class="awp-h">${ic('chart')}<b>${esc(v[0])}</b><button class="ib" data-act="aw-tog" aria-label="Auswertung schließen">${ic('x')}</button></header><div class="awp-b">${inner}</div>`;
   const b=p.querySelector('.awp-b');if(b)b.scrollTop=sc}
 const _renderAW=render;render=function(){_renderAW();try{awPaint()}catch(e){console.warn(e)}};
 A['aw-tog']=()=>{if(!AWV[S.view])return;S.aw[S.view]=!S.aw[S.view];awPaint();if(S.aw[S.view]&&awMob())buzz(6)};
 const awOpen=v=>{S.aw[S.view]=v;awPaint();swFeedback&&swFeedback(v?1:-1,v?AWV[S.view][0]:'Liste')};
-/* Wischgesten: in der Liste nach links wischen öffnet die Auswertung, in der Auswertung nach rechts zurück */
-const _swDoAW=swDo;swDo=function(dir){if(awMob()&&AWV[S.view]){if(!S.aw[S.view]&&dir>0){awOpen(true);return true}if(S.aw[S.view]){if(dir<0){awOpen(false);return true}S.aw[S.view]=false;awPaint()}}return _swDoAW(dir)};
-/* Touch im Panel: horizontales Wischen wie auf der Seite behandeln */
-(()=>{let s=null;document.addEventListener('touchstart',e=>{const p=e.target.closest&&e.target.closest('#awp');if(!p||e.touches.length!==1){s=null;return}if(e.target.closest('input,select,textarea,.cx-chips,.seg')){s=null;return}s={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now()}},{passive:true});
-  document.addEventListener('touchend',e=>{if(!s)return;const c=e.changedTouches[0];const dx=c.clientX-s.x,dy=c.clientY-s.y,dt=Date.now()-s.t;s=null;if(Math.abs(dx)<70||Math.abs(dy)>Math.abs(dx)*.6||dt>900)return;swDo(dx<0?1:-1)},{passive:true})})();
 window.addEventListener('resize',()=>{clearTimeout(window._awR);window._awR=setTimeout(()=>{try{awPaint()}catch(e){}},200)});
 
 /* ================= Rechner: Richtwerte je Kategorie ================= */
@@ -5725,7 +5728,7 @@ HELP.push(
   ['Werkseinstellungen','Setzt eigene Daten zurück. Der Datenstamm und dein Web3Forms-Schlüssel bleiben erhalten. Vorher unbedingt eine Datensicherung machen.']]},
  {id:'ausw',t:'Auswertungen und Diagramme',i:'chart',d:'Diagramme zu Kunden, Fristen, Maßnahmen sowie Zeit und Finanzen.',s:[
   ['Am PC','Auf den Seiten Kunden, Maßnahmen, Fristen sowie Zeit & Finanzen blendet der Button „Auswertung“ am rechten Rand die Diagramme seitlich neben der Liste ein.',()=>go('mass'),'Maßnahmen öffnen'],
-  ['Am Handy','Auf diesen Seiten nach links wischen – die Auswertung schiebt sich von rechts herein. Nach rechts wischen führt zurück zur Liste, nochmals nach links zur nächsten Seite.'],
+  ['Am Handy','Auf diesen Seiten den Button „Auswertung“ am rechten Rand antippen – die Auswertung öffnet sich bildschirmfüllend, mit × wieder schließen.'],
   ['Zeit & Finanzen filtern','In der Auswertung Zeitraum, Kunden und Tätigkeiten wählen – mehrere gleichzeitig möglich. Stunden, Umsatz, Ausgaben, Ergebnis und Präventionszeit passen sich sofort an.',()=>go('zeit'),'Zeit & Finanzen öffnen'],
   ['Details öffnen','Balken mit Kundennamen antippen öffnet den jeweiligen Kunden.']]},
  {id:'portal',t:'Kundenportal',i:'users',d:'Kund:innen sehen Maßnahmen, Risiken, Unterweisungen und geben Rückmeldung.',s:[
@@ -5789,7 +5792,7 @@ const kBrAm=k=>{const t=TPL[kTplKey(k)];return t?[...new Set(t[1].flatMap(p=>p.a
 function amRows(k){const ps=plaetzeOf(k.id);const docs=k.amDocs||{};const pr=D('pruef',k.id);
   return kAmIds(k).map(id=>{const a=amBy(id);if(!a)return null;const wo=ps.filter(p=>(p.am||[]).includes(id));const nm=a.n.toLowerCase().split(/[ ,(]/)[0];const pf=pr.filter(x=>(x.bez||'').toLowerCase().includes(nm));return {a,wo,doc:docs[id],pf}}).filter(Boolean).sort((x,y)=>x.a.n.localeCompare(y.a.n,'de'))}
 function amTable(k,compact){const rs=amRows(k);if(!rs.length)return '<p class="mut">Noch keine Arbeitsmittel in den Arbeitsplätzen ausgewählt.</p>';
-  return `<div class="scroll"><table class="stack amt"><thead><tr><th>Arbeitsmittel</th><th>Arbeitsstätten</th><th>Betriebsanleitung</th>${compact?'':'<th>Prüfung</th><th>BA</th>'}</tr></thead><tbody>${rs.map(({a,wo,doc,pf})=>`<tr><td><b>${esc(a.n)}</b><br><small class="mut">${esc(a.k||'')}</small></td><td>${wo.map(p=>`<button class="chip" data-act="platz" data-id="${p.id}">${esc(p.name||'Arbeitsplatz')}</button>`).join(' ')}</td>
+  return `<div class="scroll"><table class="stack amt"><thead><tr><th>Arbeitsmittel</th><th>Arbeitsstätten</th><th>Betriebsanleitung</th>${compact?'':'<th>Prüfung</th><th></th>'}</tr></thead><tbody>${rs.map(({a,wo,doc,pf})=>`<tr><td><b>${esc(a.n)}</b><br><small class="mut">${esc(a.k||'')}</small></td><td>${wo.map(p=>`<button class="chip" data-act="platz" data-id="${p.id}">${esc(p.name||'Arbeitsplatz')}</button>`).join(' ')}</td>
    <td>${doc?`<button class="chip ok" data-act="am-doc-open" data-id="${a.id}">${ic('doc')} ${esc((doc.name||'Anleitung').slice(0,28))}</button>${compact?'':` <button class="ib" data-act="am-doc-del" data-id="${a.id}" aria-label="Betriebsanleitung entfernen">${ic('trash')}</button>`}`:`<button class="btn sm" data-act="am-doc-up" data-id="${a.id}">${ic('up')} Hochladen</button>`}</td>
    ${compact?'':`<td>${pf.length?pf.map(x=>`<button class="chip ${nextPruef(x)&&nextPruef(x)<today()?'bad':''}" data-act="doc" data-id="${x.id}">${esc(x.bez||'Prüfung')} · ${fmtD(nextPruef(x))||'–'}</button>`).join(' '):'<span class="mut">–</span>'}</td><td><button class="ib" data-act="ba-am" data-id="${a.id}" title="Betriebsanweisung (PDF)" aria-label="Betriebsanweisung als PDF">${ic('down')}</button></td>`}</tr>`).join('')}</tbody></table></div>`}
 function kAmTab(k,ps){const rs=amRows(k);const br=kBrAm(k);const used=new Set(kAmIds(k));const miss=br.filter(id=>!used.has(id)).map(amBy).filter(Boolean);const bName=(TPL[kTplKey(k)]||[])[0]||k.branche||'';
@@ -5960,6 +5963,90 @@ try{TPLSEK.petrochemie='Industrie und Produktion'}catch(e){}
 const _vDashAng=vDash;vDash=function(){return _vDashAng().replace('data-act="go" data-v="zeit"><i class="ki">','data-act="go" data-v="zeit" data-fin="1"><i class="ki">')};
 
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.getAttribute&&t.getAttribute('data-act-sel')==='am-br'){const k=kunde();if(!k||!t.value)return;k.tpl=t.value;savK(k);softRender()}});
+
+/* ================= Eigene Arbeitsmittel je Kunde, empfohlene PSA aus Gefährdungen ================= */
+IC.pen=IC.pen||'<path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/>';
+/* ---------- Vorschläge für Gefahren eines Arbeitsmittels ---------- */
+const AMKW=[[/säge|kreiss/i,['mech_schneid','mech_wegschl','laerm','staub']],[/schleif|flex|trenn/i,['mech_wegschl','laerm','vib_hand','staub','brand']],[/bohr|schraub/i,['mech_erfasst','laerm','vib_hand']],[/presse|stanz|kant/i,['mech_quetsch','laerm']],[/stapler|lader|fahrzeug|lkw|bagger/i,['mech_anfahren','mech_umstuerz','innerbetr_verkehr','vib_ganz','dieselabgas']],[/kran|hebe|hub/i,['mech_herabfall','mech_pendeln','sturz_hoehe']],[/leiter|gerüst|bühne|podest/i,['sturz_hoehe','mech_umstuerz']],[/schweiß|löt|brenn/i,['schweissrauch','strahl_uv','brand','therm_heiss','elek_schlag']],[/kompressor|druck|kessel|behälter/i,['druck','laerm']],[/pumpe|verdicht/i,['druck','mech_erfasst','laerm']],[/messer|schneid|cutter/i,['mech_schneid']],[/fritteuse|herd|ofen|grill|heiß/i,['therm_heiss','brand']],[/reinig|hochdruck|spül/i,['haut_feucht','chem_haut','sturz_ebene']],[/bildschirm|pc|laptop|computer/i,['bildschirm','zwangshaltung']],[/elektr|kabel|verlänger|akku|lade/i,['elek_schlag','brand']],[/laser/i,['strahl_laser']],[/kühl|tiefkühl|kälte/i,['klima_kaelte']],[/mixer|rühr|knet|wolf/i,['mech_erfasst','mech_schneid']],[/tor|rolltor|schranke/i,['mech_quetsch']],[/regal|lager/i,['mech_herabfall','mech_umstuerz']],[/gas|propan|flüssiggas/i,['brand','ex_atmos']]];
+function amSuggest(name,cat,baseId){const n=String(name||'').toLowerCase();const cnt=new Map();const add=(r,w)=>{if(gefBy(r))cnt.set(r,(cnt.get(r)||0)+w)};
+  if(baseId){const b=amBy(baseId);(b&&b.g||[]).forEach(g=>add(g.r,10))}
+  for(const [rx,rs] of AMKW)if(rx.test(n))rs.forEach(r=>add(r,6));
+  const words=n.split(/[\s,()/-]+/).filter(w=>w.length>3);
+  for(const a of S.am){const an=a.n.toLowerCase();if(words.some(w=>an.includes(w)))(a.g||[]).forEach(g=>add(g.r,4));if(cat&&a.k===cat)(a.g||[]).forEach(g=>add(g.r,1))}
+  for(const g of allGef()){const gn=(g.n||'').toLowerCase();if(words.some(w=>gn.includes(w)))add(g.id,3)}
+  return [...cnt.entries()].sort((a,b)=>b[1]-a[1]).slice(0,12).map(x=>x[0])}
+const amSimilar=name=>{const ws=String(name||'').toLowerCase().split(/[\s,()/-]+/).filter(w=>w.length>3);if(!ws.length)return [];return allAm().filter(a=>ws.some(w=>a.n.toLowerCase().includes(w))).slice(0,6)};
+/* ---------- Editor ---------- */
+S.amE=null;
+function amEditOpen(id){const k=kunde();if(!k)return;const ps=plaetzeOf(k.id);const a=id?amBy(id):null;const isOwn=a&&String(a.id).startsWith('e_');
+  S.amE={id:id||'',own:!!isOwn,base:isOwn?(a.base||''):(id||''),n:a?a.n:'',k:a?a.k:'',refs:a?(a.g||[]).map(g=>g.r):[],u:a?(a.u||[]).join('\n'):'',pr:a?(a.pr||''):'',ps:id?ps.filter(p=>(p.am||[]).includes(id)).map(p=>p.id):(ps.length===1?[ps[0].id]:[]),q:''};
+  if(!id)S.amE.refs=[];amEditRender(true)}
+function amEditRender(first){const e=S.amE;if(!e)return;const k=kunde();const ps=plaetzeOf(k.id);const cats=[...new Set(allAm().map(a=>a.k).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'de'));
+  const sug=amSuggest(e.n,e.k,e.base);const sim=e.id?[]:amSimilar(e.n);const q=(e.q||'').toLowerCase();
+  const more=allGef().filter(g=>!sug.includes(g.id)&&(e.refs.includes(g.id)||(q&&(g.n+' '+g.k).toLowerCase().includes(q)))).slice(0,30);
+  const gk=g=>`<label class="amg ${e.refs.includes(g.id)?'on':''}"><input type="checkbox" data-amr="${esc(g.id)}"${e.refs.includes(g.id)?' checked':''}><span>${esc(g.n)}<small>${esc(g.k)}</small></span></label>`;
+  const html=`<h2>${e.id?(e.own?'Eigenes Arbeitsmittel bearbeiten':'Arbeitsmittel anpassen'):'Eigenes Arbeitsmittel'}</h2>
+   ${e.id&&!e.own?'<p class="mut" style="margin-top:0">Beim Speichern entsteht eine angepasste Version nur für diesen Kunden – der Datenstamm bleibt unverändert.</p>':''}
+   <div class="form"><label class="f full">Bezeichnung<input class="inp" id="ame-n" value="${esc(e.n)}" placeholder="z. B. Kantenschleifmaschine"></label>
+    <label class="f">Kategorie<input class="inp" id="ame-k" list="ame-kl" value="${esc(e.k)}" placeholder="z. B. Holzbearbeitung"><datalist id="ame-kl">${cats.map(c=>`<option value="${esc(c)}">`).join('')}</datalist></label>
+    <label class="f">Prüfhinweis<input class="inp" id="ame-pr" value="${esc(e.pr)}" placeholder="z. B. jährlich nach § 8 AM-VO"></label></div>
+   ${sim.length?`<div class="ame-sim"><b>Ähnlich im Datenstamm:</b> ${sim.map(a=>`<button class="chip" data-act="ame-take" data-id="${esc(a.id)}">${esc(a.n)}</button>`).join(' ')}<small class="mut">Antippen übernimmt Gefahren und Hinweise als Vorlage.</small></div>`:''}
+   <div class="ame-h"><b>Gefahren – Vorschläge</b><span class="mut">${sug.length?'aus Bezeichnung, Kategorie und ähnlichen Arbeitsmitteln':'Bezeichnung eingeben für Vorschläge'}</span>${sug.length?`<button class="btn sm ghost" data-act="ame-all">Alle Vorschläge übernehmen</button>`:''}</div>
+   <div class="amgs">${sug.map(gefBy).filter(Boolean).map(gk).join('')||'<p class="mut">Noch keine Vorschläge.</p>'}</div>
+   <label class="f full" style="margin-top:10px">Weitere Gefahren suchen<input class="inp" id="ame-q" value="${esc(e.q)}" placeholder="z. B. Lärm, Quetschen, Absturz"></label>
+   <div class="amgs">${more.map(gk).join('')}</div>
+   <label class="f full" style="margin-top:10px">Unterweisungspunkte und Hinweise (eine pro Zeile)<textarea class="inp" id="ame-u" rows="3">${esc(e.u)}</textarea></label>
+   <div class="ame-ps"><b>Arbeitsstätten</b><div class="chips">${ps.map(p=>`<label class="ck"><input type="checkbox" data-amp="${p.id}"${e.ps.includes(p.id)?' checked':''}> ${esc(p.name||'Arbeitsplatz')}</label>`).join('')||'<span class="mut">Noch keine Arbeitsplätze.</span>'}</div></div>
+   <div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="ame-save">${ic('check')} Speichern</button></div>`;
+  const L=$('#layer');const box=L&&L.querySelector('.amedit');if(!first&&box){const sc=box.closest('.modal')?.scrollTop||0;const ae=document.activeElement&&document.activeElement.id;box.innerHTML=html;const m=box.closest('.modal');if(m)m.scrollTop=sc;if(ae){const el=$('#'+ae);if(el){el.focus();const v=el.value;el.value='';el.value=v}}}else modal(`<div class="amedit">${html}</div>`,{label:'Arbeitsmittel'})}
+const ameRead=()=>{const e=S.amE;if(!e)return;const g=id=>$('#'+id);if(g('ame-n'))e.n=g('ame-n').value;if(g('ame-k'))e.k=g('ame-k').value;if(g('ame-pr'))e.pr=g('ame-pr').value;if(g('ame-u'))e.u=g('ame-u').value;if(g('ame-q'))e.q=g('ame-q').value};
+document.addEventListener('input',e=>{if(!S.amE||!e.target.closest||!e.target.closest('.amedit'))return;const id=e.target.id;ameRead();if(id==='ame-n'||id==='ame-q'||id==='ame-k'){clearTimeout(window._ameT);window._ameT=setTimeout(()=>amEditRender(),250)}e.stopImmediatePropagation()},true);
+document.addEventListener('change',e=>{const t=e.target;if(!S.amE||!t.closest||!t.closest('.amedit'))return;ameRead();
+  if(t.dataset.amr){const r=t.dataset.amr;const i=S.amE.refs.indexOf(r);if(t.checked&&i<0)S.amE.refs.push(r);if(!t.checked&&i>=0)S.amE.refs.splice(i,1);t.closest('.amg')?.classList.toggle('on',t.checked)}
+  if(t.dataset.amp){const r=t.dataset.amp;const i=S.amE.ps.indexOf(r);if(t.checked&&i<0)S.amE.ps.push(r);if(!t.checked&&i>=0)S.amE.ps.splice(i,1)}e.stopImmediatePropagation()},true);
+Object.assign(A,{
+ 'am-own':()=>amEditOpen(''),
+ 'am-edit':d=>amEditOpen(d.id),
+ 'ame-all':()=>{ameRead();const e=S.amE;amSuggest(e.n,e.k,e.base).forEach(r=>{if(!e.refs.includes(r))e.refs.push(r)});amEditRender()},
+ 'ame-take':d=>{ameRead();const a=amBy(d.id);if(!a)return;const e=S.amE;(a.g||[]).forEach(g=>{if(!e.refs.includes(g.r))e.refs.push(g.r)});if(!e.k)e.k=a.k||'';if(!e.u)e.u=(a.u||[]).join('\n');e.base=a.id;amEditRender()},
+ 'ame-save':()=>{ameRead();const e=S.amE;const k=kunde();if(!e||!k)return;const n=(e.n||'').trim();if(!n){toast('Bitte eine Bezeichnung eingeben.');return}if(!e.refs.length){toast('Bitte mindestens eine Gefahr wählen.');return}
+   const lines=s=>(s||'').split(/\n+/).map(x=>x.trim()).filter(Boolean);const prev=e.own?S.eigene.find(x=>x.id===e.id)||{}:{};
+   const o=Object.assign({},prev,{id:e.own?e.id:'e_'+uid(),t:'am',n,k:(e.k||'').trim()||'Eigene Arbeitsmittel',g:e.refs.map(r=>({r})),u:lines(e.u),pr:e.pr||'',kundeId:k.id,base:e.base||''});
+   Store.put('eigene',o,true);
+   for(const p of plaetzeOf(k.id)){const want=e.ps.includes(p.id);let ch=false;
+     if(e.id&&!e.own){const i=p.am.indexOf(e.id);if(i>=0&&want){p.am[i]=o.id;ch=true}else if(i>=0&&!want){p.am.splice(i,1);ch=true}else if(i<0&&want){p.am.push(o.id);ch=true}}
+     else{const i=p.am.indexOf(o.id);if(want&&i<0){p.am.push(o.id);ch=true}if(!want&&i>=0){p.am.splice(i,1);ch=true}}
+     if(ch){if(e.id&&!e.own)p.hz=p.hz.filter(h=>!String(h.key).startsWith('am:'+e.id+':'));try{generate(p)}catch(x){}savP(p)}}
+   S.amE=null;closeModal();toast('Arbeitsmittel gespeichert.');softRender()}});
+/* Buttons in der Arbeitsmittel-Liste */
+const _amTableX=amTable;amTable=function(k,compact){let h=_amTableX(k,compact);if(compact)return h;
+  return h.replace(/<button class="ib" data-act="ba-am" data-id="([^"]+)"/g,(m0,id)=>`<button class="ib" data-act="am-edit" data-id="${id}" title="Anpassen" aria-label="Arbeitsmittel anpassen">${ic('pen')}</button><button class="ib" data-act="ba-am" data-id="${id}"`)};
+const _kAmTabX=kAmTab;kAmTab=function(k,ps){const h=_kAmTabX(k,ps);const own=S.eigene.filter(e=>e.t==='am'&&e.kundeId===k.id);
+  return h.replace(`${B('am-pdf','Arbeitsmittelverzeichnis (PDF)',{c:'sm',i:'down'})}</header>`,`<span class="acts">${B('am-own','Eigenes Arbeitsmittel',{c:'sm pri',i:'plus'})}${B('am-pdf','Verzeichnis (PDF)',{c:'sm',i:'down'})}</span></header>`)
+   +(own.length?`<section class="card" style="margin-top:14px"><h3>Eigene Arbeitsmittel dieses Kunden</h3>${own.map(o=>`<div class="row"><span class="L lx">${ic('wrench')}</span><span><b>${esc(o.n)}</b><span class="sub">${esc(o.k||'')} · ${(o.g||[]).length} Gefahren${o.base&&amBy(o.base)&&o.base!==o.id?' · angepasst aus „'+esc(amBy(o.base).n)+'“':''}</span></span><span class="acts"><button class="btn sm" data-act="am-edit" data-id="${esc(o.id)}">${ic('pen')} Bearbeiten</button></span></div>`).join('')}</section>`:'')};
+
+/* ---------- Empfohlene PSA aus den Gefährdungen ---------- */
+PSA_STD.push(['Einmalhandschuhe','M009'],['Hitzeschutzhandschuhe','M009'],['Schweißerschutz (Schild, Schürze, Handschuhe)','M013'],['Störlichtbogen-Schutzkleidung','M010'],['Kälteschutzkleidung','M010'],['Rutschhemmende Arbeitsschuhe','M008'],['UV-Schutz (Kleidung, Kopfbedeckung, Sonnenschutz)','M010']);
+const PSA_GEF={laerm:['Gehörschutz'],mech_wegschl:['Schutzbrille','Gesichtsschutz'],mech_herabfall:['Schutzhelm','Sicherheitsschuhe S3'],mech_schneid:['Schnittschutzhandschuhe'],mech_quetsch:['Schutzhandschuhe (mechanisch)','Sicherheitsschuhe S3'],mech_anfahren:['Warnkleidung','Sicherheitsschuhe S3'],mech_pendeln:['Schutzhelm'],
+ staub:['Atemschutz FFP2'],staub_holz:['Atemschutz FFP2'],staub_quarz:['Atemschutz FFP3'],schweissrauch:['Atemschutz FFP3','Schweißerschutz (Schild, Schürze, Handschuhe)'],chem_haut:['Chemikalienschutzhandschuhe','Schutzbrille','Hautschutzmittel'],haut_feucht:['Chemikalienschutzhandschuhe','Hautschutzmittel'],chem_einatmen:['Atemschutz mit Gasfilter'],
+ sturz_hoehe:['Auffanggurt (Absturzsicherung)','Schutzhelm'],sturz_ebene:['Rutschhemmende Arbeitsschuhe'],verkehr:['Warnkleidung'],innerbetr_verkehr:['Warnkleidung'],strassenarbeit:['Warnkleidung'],klima_kaelte:['Kälteschutzkleidung'],therm_kalt:['Kälteschutzkleidung'],therm_heiss:['Hitzeschutzhandschuhe'],
+ elek_lichtbogen:['Störlichtbogen-Schutzkleidung','Gesichtsschutz'],ex_atmos:['Flammhemmende, antistatische Kleidung'],elek_statisch:['Flammhemmende, antistatische Kleidung'],feuerarbeiten:['Flammhemmende, antistatische Kleidung','Schweißerschutz (Schild, Schürze, Handschuhe)'],
+ petro_h2s:['Persönliches Gaswarngerät','Fluchtgerät (Selbstretter)'],petro_inert:['Persönliches Gaswarngerät'],erstickung:['Persönliches Gaswarngerät'],enge_raeume:['Persönliches Gaswarngerät','Auffanggurt (Absturzsicherung)'],petro_benzol:['Chemikalienschutzhandschuhe','Atemschutz mit Gasfilter'],
+ bio_infekt:['Einmalhandschuhe'],bio_stich:['Schnittschutzhandschuhe'],zytostatika:['Einmalhandschuhe','Schutzkleidung'],strahl_uv:['UV-Schutz (Kleidung, Kopfbedeckung, Sonnenschutz)','Schutzbrille'],strahl_laser:['Schutzbrille'],unwetter:['Wetterschutzkleidung'],zecken:['Schutzkleidung']};
+function psaRec(p){const why=new Map();const add=(n,r)=>{if(!why.has(n))why.set(n,new Set());why.get(n).add(r)};
+  for(const h of p.hz||[]){const key=String(h.key||'');let gid='';if(key.startsWith('g:'))gid=key.slice(2);else if(key.startsWith('am:'))gid=key.split(':')[2];else if(h.pic&&gefBy(h.pic))gid=h.pic;
+    const g=gid&&gefBy(gid);if(g&&PSA_GEF[g.id])PSA_GEF[g.id].forEach(n=>add(n,g.n.split(/[(–,]/)[0].trim()));
+    if(key.startsWith('st:')){const s=stBy(key.split(':')[1]);const hs=(s&&s.h)||[];if(hs.some(c=>/H31[4589]|H318|EUH066/.test(c))){add('Chemikalienschutzhandschuhe',s.n);add('Schutzbrille',s.n)}if(hs.some(c=>/H33[0-2]|H33[4-6]|H37[0-3]/.test(c)))add('Atemschutz mit Gasfilter',s.n)}}
+  for(const g of p.gef||[])if(PSA_GEF[g])PSA_GEF[g].forEach(n=>add(n,(gefBy(g)||{}).n||g));
+  return [...why.entries()].map(([n,rs])=>({n,why:[...rs].slice(0,3)}))}
+psaStdCard=function(k){const ps=plaetzeOf(k.id);if(!ps.length)return '';
+  return `<section class="card psastd"><header><div><h3>PSA je Arbeitsstätte</h3><small class="mut">Empfehlung aus den Gefährdungen der Evaluierung – darunter die festgelegte Standard-PSA (antippen zum Ändern).</small></div>${B('psa-std-pdf','PSA-Übersicht (PDF)',{c:'sm',i:'down'})}</header>
+  ${ps.map(p=>{const rec=psaRec(p);const set=Array.isArray(p.psaStd);const cur=set?p.psaStd:rec.map(r=>r.n);const own=cur.filter(n=>!PSA_STD.some(x=>x[0]===n));const missing=rec.filter(r=>!cur.includes(r.n));
+   return `<div class="psa-p"><div class="psa-ph"><b>${esc(p.name||'Arbeitsplatz')}</b>${set?'':'<span class="chip">Empfehlung übernommen</span>'}<span class="psa-pics">${pics([...new Set(cur.map(psaPic).filter(Boolean))],'sm')}</span></div>
+    <div class="psa-rec"><span class="psa-l">Empfohlen laut Gefährdungen</span>${rec.length?`<div class="psa-rl">${rec.map(r=>`<span class="psa-r ${cur.includes(r.n)?'ok':'miss'}">${pics(psaPic(r.n)?[psaPic(r.n)]:[],'sm')}<b>${esc(r.n)}</b><small>wegen ${esc(r.why.join(', '))}</small></span>`).join('')}</div>${missing.length?`<p class="psa-warn">${missing.length} empfohlene PSA nicht festgelegt. ${B('psa-rec-take','Empfehlung übernehmen',{c:'sm',d:`data-p="${p.id}"`})}</p>`:''}`:'<p class="mut" style="margin:4px 0">Aus den Gefährdungen ergibt sich keine PSA-Pflicht – bei Bedarf unten festlegen.</p>'}</div>
+    <span class="psa-l">Festgelegte Standard-PSA</span><div class="chips">${PSA_STD.map(([n])=>`<button class="chip psa-c ${cur.includes(n)?'on':''} ${rec.some(r=>r.n===n)?'psrec':''}" data-act="psa-std" data-p="${p.id}" data-v="${esc(n)}">${cur.includes(n)?'✓ ':''}${esc(n)}</button>`).join('')}${own.map(n=>`<button class="chip psa-c on" data-act="psa-std" data-p="${p.id}" data-v="${esc(n)}">✓ ${esc(n)} ×</button>`).join('')}<button class="chip" data-act="psa-std-add" data-p="${p.id}">+ Eigene</button></div></div>`}).join('')}</section>`};
+psaSuggest=p=>psaRec(p).map(r=>r.n);
+A['psa-rec-take']=d=>{const p=getP(d.p);if(!p)return;const cur=Array.isArray(p.psaStd)?p.psaStd:[];p.psaStd=[...new Set([...cur,...psaRec(p).map(r=>r.n)])];savP(p);toast('Empfohlene PSA übernommen.');softRender()};
 
 /* ================= Copyright und Entwickler ================= */
 const COPY_Y=Math.max(2026,new Date().getFullYear());
