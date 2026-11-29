@@ -656,6 +656,19 @@ body.awon .awtab{display:none}
 .rw-lim{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.rw-lim div{display:grid;gap:6px;padding:12px;border-radius:12px;background:var(--sf2)}.rw-lim span{display:flex;justify-content:space-between;font-size:.86rem}.rw-lim em{font-style:normal;font-weight:800;color:#fff;padding:2px 8px;border-radius:6px}.rw-lim em.warn{background:var(--warn)}.rw-lim em.bad{background:var(--bad)}
 @media(max-width:760px){.rw-r{grid-template-columns:minmax(0,1fr) auto;row-gap:6px}.rw-bar{grid-column:1/-1}.rw-r .btn{grid-column:1/-1;justify-self:start}.us-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ui-k div{min-width:64px;padding:8px}}
 @media(prefers-reduced-motion:reduce){.uthm,.uint,.uout,.ut-b,.ui-steps li,.uout li{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}.awp{transition:none}}
+@media(max-width:760px){.card>header{flex-wrap:wrap;gap:8px}}
+/* Angestellt-Modus: Finanzen ausblenden */
+body.ang:not(.finshow) [data-act="tab"][data-c="zeit"]:is([data-v="rech"],[data-v="ausg"],[data-v="jahr"]),body.ang:not(.finshow) .rcnt,body.ang:not(.finshow) [data-act="ktab"][data-v="rech"],body.ang:not(.finshow) :is([data-act="rech-neu"],[data-act="ang-neu"],[data-act="rech-sammel"]),body.ang:not(.finshow) [data-fin],body.ang:not(.finshow) #side [data-v="zeit"] i,body.ang:not(.finshow) .lf-more i{display:none!important}
+.fin-more{margin:18px 0 6px;display:flex;justify-content:center}
+.sfkart{display:grid;gap:8px;margin:0 0 14px;padding:12px 14px;border-radius:12px;background:var(--sf2)}.sfkart .seg{justify-self:start}.sfkart.set{background:transparent;padding:0}
+/* Arbeitsmittel, Unterweisungen, PSA, Sitzung, Ex */
+.amt td{vertical-align:top}.amt .chip{margin:2px 2px 2px 0}.ambr{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}.ambr-i{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--sf)}.ambr-i .btn{flex:none}.ambr-i>span:first-child{display:grid;grid-template-columns:22px 1fr;column-gap:8px;align-items:center}.ambr-i svg{width:18px;height:18px;grid-row:span 2;color:var(--mut)}.ambr-i small{color:var(--mut);font-size:.74rem}.ambr-i.on{opacity:.7;background:var(--sf2)}
+.uwflt{display:grid;gap:6px;margin:4px 0 10px}.uwflt .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.uwflt .chip{cursor:pointer;border:1px solid var(--line);background:var(--sf);font:inherit;font-size:.8rem}.uwflt .chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}.uwrow .L.ok{background:var(--ok);color:#fff}.uwrow .L.bad{background:var(--bad);color:#fff}.uwrow .L.warn{background:var(--warn);color:#fff}
+.psastd{margin-bottom:16px}.psa-p{padding:10px 0;border-top:1px solid var(--line)}.psa-p:first-of-type{border-top:0}.psa-ph{display:flex;align-items:center;gap:8px;margin-bottom:6px}.psa-pics{margin-left:auto;display:flex;gap:3px}.psa-c{cursor:pointer;border:1px solid var(--line);background:var(--sf);font:inherit;font-size:.78rem}.psa-c.on{background:color-mix(in srgb,var(--pri) 12%,var(--sf));border-color:var(--pri);font-weight:600}.psa-h2{margin:6px 0 10px}
+.sitzt td{vertical-align:top}.sitzt td:nth-child(2){min-width:170px}.sitzt td:nth-child(3){min-width:200px}.sitzt td:nth-child(5) .inp{min-width:140px}
+.extpl .exg{border-top:1px solid var(--line);padding:4px 0}.extpl .exg>summary{display:flex;justify-content:space-between;gap:8px;cursor:pointer;padding:10px 0}.extpl .exg textarea{min-height:64px}
+.tl>span.tlh:first-of-type{transform:none}.tl>span.tlh:last-of-type{transform:translateX(-100%)}
+@media(max-width:760px){.tl>span.tlh:nth-of-type(even){display:none}.tlh{font-size:.64rem}}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -4718,10 +4731,10 @@ heroCard=function(){const t=today();const ev=events().filter(e=>e.date>=addD(t,-
 /* 1 Heute-Zeitleiste */
 function tlCard(){const t=today();const ev=events().filter(e=>e.date===t);const tms=S.docs.filter(d=>d.typ==='termin'&&d.datum===t&&!d.done);
   const items=[...tms.map(d=>({t:d.zeit||d.von||'',l:d.titel||'Termin',k:d.kundeId,go:{a:'termin',id:d.id}})),...ev.filter(e=>e.kind!=='Termin').map(e=>({t:'',l:e.kind+': '+e.title,k:e.kid,go:e.go}))];
-  const z=items.filter(x=>/^\d{1,2}:\d{2}/.test(x.t)),g=items.filter(x=>!/^\d{1,2}:\d{2}/.test(x.t));const pos=hm=>{const [h,m]=hm.split(':').map(Number);return Math.max(0,Math.min(100,((h+m/60)-7)/12*100))};
+  const z=items.filter(x=>/^\d{1,2}:\d{2}/.test(x.t)),g=items.filter(x=>!/^\d{1,2}:\d{2}/.test(x.t));const pos=hm=>{const [h,m]=hm.split(':').map(Number);return Math.max(0,Math.min(100,(h+m/60)/24*100))};
   const now=new Date();const np=pos(now.getHours()+':'+now.getMinutes());
-  return `<section class="card tlc"><header><h2>Heute</h2><small>${items.length?items.length+' Einträge':'frei für Prävention'}</small></header>
-   <div class="tl"><div class="tlb"></div>${[7,9,11,13,15,17,19].map(h=>`<span class="tlh" style="left:${(h-7)/12*100}%">${h}</span>`).join('')}${z.map(x=>`<button class="tli" style="left:${pos(x.t)}%" data-act="go-ev" data-g='${esc(JSON.stringify(x.go))}' data-k="${esc(x.k||'')}"><b>${esc(x.t.slice(0,5))}</b><span>${esc(x.l)}</span></button>`).join('')}<i class="tlnow" style="left:${np}%" aria-label="Jetzt"></i></div>
+  return `<section class="card tlc"><header><h2>Heute</h2><small>00:00–23:59 · ${items.length?items.length+' Einträge':'frei für Prävention'}</small></header>
+   <div class="tl"><div class="tlb"></div>${[0,3,6,9,12,15,18,21,24].map(h=>`<span class="tlh" style="left:${h/24*100}%">${h===24?'23:59':String(h).padStart(2,'0')+':00'}</span>`).join('')}${z.map(x=>`<button class="tli" style="left:${pos(x.t)}%" data-act="go-ev" data-g='${esc(JSON.stringify(x.go))}' data-k="${esc(x.k||'')}"><b>${esc(x.t.slice(0,5))}</b><span>${esc(x.l)}</span></button>`).join('')}<i class="tlnow" style="left:${np}%" aria-label="Jetzt"></i></div>
    ${g.length?`<div class="tlg">${g.slice(0,6).map(x=>`<button class="chip" data-act="go-ev" data-g='${esc(JSON.stringify(x.go))}' data-k="${esc(x.k||'')}">${esc(x.l)}</button>`).join('')}</div>`:''}</section>`}
 /* 5 Nächster Termin mit Countdown */
 function nextApptCard(){const t=today();const tm=S.docs.filter(d=>d.typ==='termin'&&!d.done&&d.datum>=t).map(d=>({d:d.datum,z:d.zeit||'',l:d.titel||'Termin',k:d.kundeId,go:{a:'termin',id:d.id}}));
@@ -5729,10 +5742,224 @@ HELP.push(
   ['Rechner öffnen','Über „Mehr“ bzw. das Menü „Rechner“ – z. B. Präventionszeit, Lärm, Vibrationen, Beleuchtung.',()=>go('rechner'),'Rechner öffnen'],
   ['Richtwerte übernehmen','Beim Lärm-Rechner zeigt die Liste typische Schallpegel von Maschinen und Fahrzeugen. „Übernehmen“ setzt den Wert als Zeile ein – Dauer ergänzen. Bei der Beleuchtung wählt ein Antippen den Bereich.'],
   ['Rechtsgrundlagen','Stammdaten → „Rechtsgrundlagen“: ASchG und Verordnungen mit Links ins RIS (geltende Fassung).',()=>{go('stamm');S.tab.stamm='recht';render()},'Rechtsgrundlagen öffnen']]});
+HELP.push({id:'ang',t:'Angestellt oder freiberuflich',i:'gear',d:'Finanzfunktionen ausblenden und Arbeitgeberdaten verwenden.',s:[
+ ['Einstellen','Einstellungen → Darstellung → „Angestellt“ oder „Freiberuflich“. Die Frage kommt auch beim ersten Start.',goEG('darst'),'Zur Darstellung'],
+ ['Angestellt','Honorarnoten, Rechnungen, Ausgaben und Jahresabschluss werden ausgeblendet. In Zeit & Finanzen holt „Mehr anzeigen“ sie bei Bedarf zurück.'],
+ ['Arbeitgeber und Logo','Unter „Profil und Dokumente“ Firma und Anschrift des Arbeitgebers sowie dessen Logo hochladen – es erscheint auf allen Dokumenten anstelle deines Logos.']]},
+ {id:'kx2',t:'Arbeitsmittel, Unterweisungen, PSA, Sitzungen',i:'wrench',d:'Neue Bereiche beim Kunden.',s:[
+ ['Arbeitsmittel','Kunde → Evaluierung → Arbeitsmittel: alle Arbeitsmittel der Arbeitsstätten, Betriebsanleitungen hochladen und branchenübliche Arbeitsmittel zuordnen.',()=>goK('am'),'Arbeitsmittel öffnen'],
+ ['Unterweisungen','Kunde → Prüfen und Schützen → Unterweisungen: Status je Arbeitsplatz, Auswertung und alle Unterweisungen mit Filtern.',()=>goK('uwl'),'Unterweisungen öffnen'],
+ ['Standard-PSA','Kunde → PSA: erforderliche PSA je Arbeitsstätte festlegen (Vorschlag aus den Gefährdungen), darunter die PSA-Ausgabe.'],
+ ['Sitzungen','Neue Sitzungen starten mit einer Tagesordnungsvorlage. Je Thema Verantwortliche und Frist eintragen und mit „→ Maßnahme“ bzw. „Alle Themen als Maßnahmen“ übernehmen. Teilnehmer:innen unterschreiben direkt.'],
+ ['Explosionsschutz','„Mit Vorlage erstellen“ öffnet die Gliederung nach VEXAT zum Ausfüllen; ein vorhandenes Dokument lässt sich als PDF anhängen.']]});
 /* Unterweisung: Wissenstest und Unterschriften ergänzen */
 try{const u=HELP.find(h=>h.id==='uw');if(u){u.s.push(['Wissenstest','„Wissenstest + Unterschrift“ fragt gezielt die festgelegten Schutzmaßnahmen und die Gefahren am Arbeitsplatz ab – mit Erklärung nach jeder Antwort. Ab 75 % richtig gilt der Test als bestanden.']);
   u.s.push(['Unterschriftenfelder','Die Anzahl der Felder richtet sich nach den Beschäftigten des Arbeitsplatzes bzw. Kunden. Offene Felder antippen, um weitere Personen unterschreiben zu lassen.'])}
   const d=HELP.find(h=>h.id==='daten');if(d){const x=d.s.find(s=>s[0]==='Als App am Handy');if(x)x[1]='Android: in Chrome → ⋮ → „App installieren“. iPhone: in Safari → Teilen → „Zum Home-Bildschirm“.'}}catch(e){}
+
+/* ================= Kunde: Arbeitsmittel, Unterweisungen, Standard-PSA, Sitzungsvorlage, Ex-Vorlage, Angestellt-Modus, Petrochemie ================= */
+IC.up=IC.up||'<path d="M12 20V7M6 12l6-6 6 6M5 3h14"/>';
+/* ---------- Navigation ergänzen ---------- */
+try{const ev=KGRP.find(g=>g[0]==='Evaluierung');if(ev&&!ev[2].some(x=>x[0]==='am'))ev[2].splice(1,0,['am','Arbeitsmittel','wrench']);
+  const ps=KGRP.find(g=>g[0]==='Prüfen und Schützen');if(ps&&!ps[2].some(x=>x[0]==='uwl'))ps[2].push(['uwl','Unterweisungen','sign'])}catch(e){}
+const kAmIds=k=>[...new Set(plaetzeOf(k.id).flatMap(p=>p.am||[]))];
+const kxT=T=>{const k=kunde();if(!k)return T;const ps=plaetzeOf(k.id);const due=ps.filter(p=>!lastU(p)||dueU(p)<today()).length;return T.concat([['am','Arbeitsmittel',kAmIds(k).length],['uwl','Unterweisungen',ps.reduce((a,p)=>a+(p.uw||[]).length,0),due]])};
+const _kSideX=kSide;kSide=function(T,t){return _kSideX(kxT(T),t)};
+const _kTilesX=kTiles;kTiles=function(T,t){return _kTilesX(kxT(T),t)};
+const KX_TABS={am:()=>kAmTab,uwl:()=>kUwTab};
+const _kDokuX=kDoku;
+const _vKundeX=vKunde;vKunde=function(){const t=S.tab.kunde;if(!KX_TABS[t])return _vKundeX();const k=kunde();if(!k)return _vKundeX();const f=KX_TABS[t]();
+  S.tab.kunde='doku';const kdCur=kDoku;kDoku=()=>'<!--KX2-->';let h;try{h=_vKundeX()}finally{kDoku=kdCur;S.tab.kunde=t}
+  const [,l]=kLbl(t);h=h.replace('data-v="doku" aria-current="page"','data-v="doku"').replace(`data-act="ktab" data-v="${t}"`,`data-act="ktab" data-v="${t}" aria-current="page"`).replace('<b>Dokumente</b><span aria-hidden="true">▾</span>',`<b>${esc(l)}</b><span aria-hidden="true">▾</span>`);
+  let body='';try{body=f(k,plaetzeOf(k.id))}catch(e){console.warn(e);body='<p class="mut">Bereich konnte nicht geladen werden.</p>'}return h.replace('<!--KX2-->',body)};
+
+/* ---------- Dateien (Betriebsanleitung, Ex-Dokument) ---------- */
+async function kxPickFile(accept){return new Promise(res=>{const i=document.createElement('input');i.type='file';i.accept=accept||'application/pdf,image/*';i.onchange=()=>res(i.files&&i.files[0]||null);i.click()})}
+async function kxStoreFile(f){if(!f)return null;if(f.type.startsWith('image/'))return {ref:await storeImg(f,'img'),name:f.name,type:f.type,size:f.size};
+  if(!S.as&&window.claude){try{S.as=await claude.use('assets')}catch(e){}}
+  if(S.as){if(f.size>15e6)throw new Error('Datei zu groß (max. 15 MB).');const r=await S.as.upload(f,{type:f.type||'application/pdf'});return {ref:'a:'+r.id,name:f.name,type:f.type,size:f.size}}
+  if(f.size>4e6)throw new Error('Datei zu groß für den Offline-Speicher (max. 4 MB).');return {ref:'f:'+await blobUrl(f),name:f.name,type:f.type,size:f.size}}
+function kxOpenFile(o){if(!o||!o.ref)return;let u='';if(o.ref.startsWith('a:'))u='/_blob/'+o.ref.slice(2);else if(o.ref.startsWith('f:')||o.ref.startsWith('d:'))u=o.ref.slice(2);
+  if(u.startsWith('data:')){try{const b=dataUrlBlob(u);u=URL.createObjectURL(b)}catch(e){}}const w=window.open(u,'_blank');if(!w){const a=document.createElement('a');a.href=u;a.download=o.name||'Dokument';document.body.appendChild(a);a.click();a.remove()}}
+const kxSize=n=>n>1e6?fN(n/1e6,1)+' MB':fN((n||0)/1e3,0)+' kB';
+
+/* ---------- Arbeitsmittel (Evaluierung) ---------- */
+const kTplKey=k=>{if(k.tpl&&TPL[k.tpl])return k.tpl;const b=String(k.branche||'').toLowerCase().trim();if(!b)return '';const e=Object.entries(TPL);const f=e.find(([key,v])=>key===b||String(v[0]).toLowerCase()===b)||e.find(([key,v])=>String(v[0]).toLowerCase().startsWith(b)||b.startsWith(String(v[0]).toLowerCase().split(' ')[0]));return f?f[0]:''};
+const kBrAm=k=>{const t=TPL[kTplKey(k)];return t?[...new Set(t[1].flatMap(p=>p.am||[]))]:[]};
+function amRows(k){const ps=plaetzeOf(k.id);const docs=k.amDocs||{};const pr=D('pruef',k.id);
+  return kAmIds(k).map(id=>{const a=amBy(id);if(!a)return null;const wo=ps.filter(p=>(p.am||[]).includes(id));const nm=a.n.toLowerCase().split(/[ ,(]/)[0];const pf=pr.filter(x=>(x.bez||'').toLowerCase().includes(nm));return {a,wo,doc:docs[id],pf}}).filter(Boolean).sort((x,y)=>x.a.n.localeCompare(y.a.n,'de'))}
+function amTable(k,compact){const rs=amRows(k);if(!rs.length)return '<p class="mut">Noch keine Arbeitsmittel in den Arbeitsplätzen ausgewählt.</p>';
+  return `<div class="scroll"><table class="stack amt"><thead><tr><th>Arbeitsmittel</th><th>Arbeitsstätten</th><th>Betriebsanleitung</th>${compact?'':'<th>Prüfung</th><th>BA</th>'}</tr></thead><tbody>${rs.map(({a,wo,doc,pf})=>`<tr><td><b>${esc(a.n)}</b><br><small class="mut">${esc(a.k||'')}</small></td><td>${wo.map(p=>`<button class="chip" data-act="platz" data-id="${p.id}">${esc(p.name||'Arbeitsplatz')}</button>`).join(' ')}</td>
+   <td>${doc?`<button class="chip ok" data-act="am-doc-open" data-id="${a.id}">${ic('doc')} ${esc((doc.name||'Anleitung').slice(0,28))}</button>${compact?'':` <button class="ib" data-act="am-doc-del" data-id="${a.id}" aria-label="Betriebsanleitung entfernen">${ic('trash')}</button>`}`:`<button class="btn sm" data-act="am-doc-up" data-id="${a.id}">${ic('up')} Hochladen</button>`}</td>
+   ${compact?'':`<td>${pf.length?pf.map(x=>`<button class="chip ${nextPruef(x)&&nextPruef(x)<today()?'bad':''}" data-act="doc" data-id="${x.id}">${esc(x.bez||'Prüfung')} · ${fmtD(nextPruef(x))||'–'}</button>`).join(' '):'<span class="mut">–</span>'}</td><td><button class="ib" data-act="ba-am" data-id="${a.id}" title="Betriebsanweisung (PDF)" aria-label="Betriebsanweisung als PDF">${ic('down')}</button></td>`}</tr>`).join('')}</tbody></table></div>`}
+function kAmTab(k,ps){const rs=amRows(k);const br=kBrAm(k);const used=new Set(kAmIds(k));const miss=br.filter(id=>!used.has(id)).map(amBy).filter(Boolean);const bName=(TPL[kTplKey(k)]||[])[0]||k.branche||'';
+  return `<div class="kpis"><div class="kpi"><b>${rs.length}</b><span>Arbeitsmittel</span></div><div class="kpi"><b>${rs.filter(r=>r.doc).length}</b><span>mit Betriebsanleitung</span></div><div class="kpi"><b>${rs.filter(r=>r.pf.length).length}</b><span>im Prüfverzeichnis</span></div><div class="kpi"><b>${ps.length}</b><span>Arbeitsstätten</span></div></div>
+  <section class="card" style="margin-top:14px"><header><h3>Arbeitsmittel in den Arbeitsstätten</h3>${B('am-pdf','Arbeitsmittelverzeichnis (PDF)',{c:'sm',i:'down'})}</header><p class="mut" style="margin-top:0">Betriebsanleitungen hier hochladen (PDF oder Foto). Sie stehen damit bei Begehung, Unterweisung und Prüfung griffbereit zur Verfügung.</p>${amTable(k)}</section>
+  <section class="card" style="margin-top:14px"><header><h3>Branchenübliche Arbeitsmittel${bName?' – '+esc(bName):''}</h3></header>${br.length?`<p class="mut" style="margin-top:0">${miss.length?'Noch nicht zugeordnet – mit „Hinzufügen“ einem Arbeitsplatz zuordnen. Gefährdungen und Maßnahmen werden automatisch ergänzt.':'Alle branchenüblichen Arbeitsmittel sind zugeordnet.'}</p>
+   <div class="ambr">${br.map(amBy).filter(Boolean).map(a=>`<div class="ambr-i ${used.has(a.id)?'on':''}"><span>${ic('wrench')}<b>${esc(a.n)}</b><small>${esc(a.k||'')}</small></span>${used.has(a.id)?'<span class="chip ok">zugeordnet</span>':`<button class="btn sm" data-act="am-add-p" data-id="${a.id}">${ic('plus')} Hinzufügen</button>`}</div>`).join('')}</div>`:`<p class="mut">Für diesen Kunden ist keine passende Branche hinterlegt. Branche wählen, um die üblichen Arbeitsmittel zu sehen:</p><label class="f" style="max-width:360px">${sel('data-act-sel="am-br" aria-label="Branche"',[['','Branche wählen …'],...Object.entries(TPL).map(([key,v])=>[key,v[0]]).sort((a,b)=>a[1].localeCompare(b[1],'de'))],'')}</label>`}</section>`}
+Object.assign(A,{
+ 'am-doc-up':async d=>{const k=kunde();if(!k)return;const f=await kxPickFile('application/pdf,image/*');if(!f)return;busy('Betriebsanleitung wird gespeichert …');try{const o=await kxStoreFile(f);o.datum=today();k.amDocs=k.amDocs||{};k.amDocs[d.id]=o;savK(k);closeModal();toast('Betriebsanleitung gespeichert.');softRender()}catch(e){closeModal();toast(e.message||'Speichern nicht möglich.')}},
+ 'am-doc-open':d=>{const k=kunde();kxOpenFile((k&&k.amDocs||{})[d.id])},
+ 'am-doc-del':d=>{const k=kunde();if(!k||!k.amDocs)return;if(!confirm('Betriebsanleitung entfernen?'))return;delete k.amDocs[d.id];savK(k);softRender()},
+ 'am-add-p':async d=>{const k=kunde();if(!k)return;const ps=plaetzeOf(k.id);if(!ps.length){toast('Zuerst einen Arbeitsplatz anlegen.');return}const pid=ps.length===1?ps[0].id:await pickFrom('Welchem Arbeitsplatz zuordnen?',ps.map(p=>[p.id,p.name||'Arbeitsplatz','wrench']));if(!pid)return;
+   const p=ps.find(x=>x.id===pid);if(!p.am.includes(d.id))p.am.push(d.id);try{generate(p)}catch(e){}savP(p);toast((amBy(d.id)||{}).n+' zugeordnet.');softRender()},
+ 'am-pdf':()=>{const k=kunde();if(k)pdfAmVerz(k)}});
+async function pdfAmVerz(k){const rs=amRows(k);await withPdf('Erstelle Arbeitsmittelverzeichnis …',async()=>{const doc=await newDoc_('landscape');let y=await header(doc,'Arbeitsmittelverzeichnis',(k.name||'')+' · Stand '+fmtD(today()));
+  y=tb(doc,{startY:y,head:[['Arbeitsmittel','Kategorie','Arbeitsstätten','Betriebsanleitung','Prüfung (nächste)','Hinweise']],body:rs.map(({a,wo,doc:dd,pf})=>[T(a.n),T(a.k||''),T(wo.map(p=>p.name).join(', ')),dd?T('vorhanden ('+fmtD(dd.datum)+')'):'fehlt',T(pf.map(x=>(x.bez||'')+' '+(fmtD(nextPruef(x))||'')).join('; ')||'–'),T((a.u||[]).slice(0,2).join(' · '))]),styles:{fontSize:8}});
+  y=para(doc,'Arbeitsmittel sind nach § 33 ASchG und der AM-VO bestimmungsgemäß zu benutzen; Betriebsanleitungen der Hersteller müssen den Beschäftigten zugänglich sein.',y+6,8);
+  footer(doc,'Arbeitsmittelverzeichnis · '+(k.name||''));await savePdf(doc,fname(k,'Arbeitsmittelverzeichnis','pdf'))})}
+
+/* ---------- Dokumente: Arbeitsmittel über dem Prüfverzeichnis ---------- */
+kDoku=function(k,ps){let h=_kDokuX(k,ps);const mk='<button class="item" data-act="doc-gen" data-d="pruef-pdf">';const i=h.indexOf(mk);
+  const item=`<button class="item" data-act="ktab" data-v="am"><div><h3>Arbeitsmittel (${kAmIds(k).length})</h3><span class="mut">Gesammelte Arbeitsmittel aller Arbeitsstätten mit Betriebsanleitungen</span></div>${ic('wrench','width="22" height="22"')}</button><button class="item" data-act="am-pdf"><div><h3>Arbeitsmittelverzeichnis (PDF)</h3><span class="mut">Arbeitsmittel, Arbeitsstätten, Betriebsanleitung, Prüfungen</span></div>${ic('down','width="22" height="22"')}</button>`;
+  if(i>0)h=h.slice(0,i)+item+h.slice(i);
+  const card=`<section class="card"><header><h3>Arbeitsmittel in den Arbeitsstätten</h3><button class="btn sm ghost" data-act="ktab" data-v="am">Alle anzeigen</button></header>${amTable(k,true)}</section>`;
+  const j=h.indexOf('<section class="card"><h3>Betriebsanweisungen</h3>');return j>0?h.slice(0,j)+card+h.slice(j):h};
+const _kDokuX2=kDoku;
+
+/* ---------- Unterweisungen (Prüfen und Schützen) ---------- */
+S.uwf=S.uwf||{st:'',p:'',y:'',a:''};
+const UWART={erst:'Erstunterweisung',wdh:'Wiederholung',anlass:'Anlassbezogen',link:'per Link'};
+function uwStat(p){const l=lastU(p);if(!l)return ['nie','noch nie unterwiesen','bad'];const d=dueU(p);if(d<today())return ['faellig','fällig seit '+fmtD(d),'bad'];if(d<=addD(today(),30))return ['bald','fällig am '+fmtD(d),'warn'];return ['ok','aktuell bis '+fmtD(d),'ok']}
+function kUwTab(k,ps){const f=S.uwf;const all=[];ps.forEach(p=>(p.uw||[]).forEach(u=>all.push({p,u})));
+  const st=ps.map(p=>({p,s:uwStat(p),N:typeof uwN==='function'?uwN(p):0,last:(p.uw||[]).slice().sort((a,b)=>(b.datum||'').localeCompare(a.datum||''))[0]}));
+  const cnt=c=>st.filter(x=>x.s[0]===c).length;const yrs=[...new Set(all.map(x=>String(x.u.datum||'').slice(0,4)).filter(Boolean))].sort().reverse();
+  const rows=all.filter(({p,u})=>(!f.p||p.id===f.p)&&(!f.y||String(u.datum).startsWith(f.y))&&(!f.a||u.art===f.a)&&(!f.st||uwStat(p)[0]===f.st)).sort((a,b)=>(b.u.datum||'').localeCompare(a.u.datum||''));
+  const sigs=u=>(u.sig||[]).length+(u.tn||'').split(/\n+/).filter(x=>x.trim()).length;
+  const ms=cxMonths(addM(today(),-11).slice(0,7),today().slice(0,7));const perM=ms.map(m=>all.filter(x=>String(x.u.datum).startsWith(m)).length);
+  const chip=(key,v,l)=>`<button class="chip ${f[key]===v?'on':''}" data-act="uwf" data-k="${key}" data-v="${esc(v)}">${esc(l)}</button>`;
+  return `<div class="kpis"><div class="kpi"><b>${all.length}</b><span>Unterweisungen</span></div><div class="kpi"><b class="${cnt('ok')===ps.length&&ps.length?'ok':''}">${cnt('ok')}</b><span>Arbeitsplätze aktuell</span></div><div class="kpi"><b class="${cnt('faellig')+cnt('nie')?'bad':''}">${cnt('faellig')+cnt('nie')}</b><span>fällig bzw. nie unterwiesen</span></div><div class="kpi"><b>${all.reduce((a,x)=>a+(x.u.sig||[]).length,0)}</b><span>digitale Unterschriften</span></div></div>
+  <div class="cx-grid2">${cxCard('Status je Arbeitsplatz','',chDonut({items:[{l:'aktuell',v:cnt('ok'),c:'#2BA36B'},{l:'bald fällig',v:cnt('bald'),c:'#F2A900'},{l:'fällig',v:cnt('faellig'),c:'#E4002B'},{l:'nie unterwiesen',v:cnt('nie'),c:'#7A8899'}],center:ps.length,sub:'Arbeitsplätze'}))}
+   ${cxCard('Unterschriften je Arbeitsplatz','letzte Unterweisung · Strich = Beschäftigte',chHBars({items:st.map((x,i)=>({l:x.p.name||'Arbeitsplatz',v:x.last?sigs(x.last):0,soll:x.N,t:`${x.last?sigs(x.last):0}${x.N?' / '+x.N:''}`,c:x.N&&x.last&&sigs(x.last)>=x.N?'var(--ok)':'var(--warn)'})),fmt:v=>fN(v,0),empty:'Noch keine Unterweisungen.'}))}
+   ${cxCard('Unterweisungen pro Monat','letzte 12 Monate',chBars({labels:ms.map(cxMLab),series:[{n:'Unterweisungen',c:'#12355B',v:perM}],top:true,fmt:v=>fN(v,0),w:380}))}</div>
+  <section class="card" style="margin-top:14px"><h3>Arbeitsplätze</h3>${st.length?st.map(({p,s,N,last})=>`<div class="row uwrow"><span class="L lx ${s[2]}">${s[2]==='ok'?'✓':'!'}</span><span><b>${esc(p.name||'Arbeitsplatz')}</b><span class="sub">${esc(s[1])}${last?' · zuletzt '+fmtD(last.datum)+' · '+sigs(last)+(N?' von '+N:'')+' Unterschriften':''}</span></span><span class="acts"><button class="btn sm" data-act="uw-go" data-id="${p.id}">${ic('sign')} Unterweisen</button></span></div>`).join(''):'<p class="mut">Noch keine Arbeitsplätze.</p>'}</section>
+  <section class="card" style="margin-top:14px"><header><h3>Alle Unterweisungen</h3>${B('doc-gen','Nachweise (PDF)',{c:'sm',i:'down',d:'data-d="uw-all"'})}</header>
+   <div class="uwflt"><div class="chips"><span class="mut">Status:</span>${chip('st','','alle')}${chip('st','ok','aktuell')}${chip('st','bald','bald fällig')}${chip('st','faellig','fällig')}${chip('st','nie','nie unterwiesen')}</div>
+    <div class="chips"><span class="mut">Arbeitsplatz:</span>${chip('p','','alle')}${ps.map(p=>chip('p',p.id,p.name||'Arbeitsplatz')).join('')}</div>
+    <div class="chips"><span class="mut">Jahr:</span>${chip('y','','alle')}${yrs.map(y=>chip('y',y,y)).join('')}<span class="mut" style="margin-left:8px">Art:</span>${chip('a','','alle')}${Object.entries(UWART).map(([v,l])=>chip('a',v,l)).join('')}</div></div>
+   ${rows.length?`<div class="scroll"><table class="stack"><thead><tr><th>Datum</th><th>Arbeitsplatz</th><th>Art</th><th>Teilnehmende</th><th>Wissenstest</th><th>Status Arbeitsplatz</th></tr></thead><tbody>${rows.map(({p,u})=>{const s=uwStat(p);const N=typeof uwN==='function'?uwN(p):0;const q=(u.sig||[]).filter(x=>x.q);return `<tr><td><button class="crumb" data-act="uw-go" data-id="${p.id}">${fmtD(u.datum)}</button></td><td>${esc(p.name||'')}</td><td>${esc(UWART[u.art]||'Unterweisung')}</td><td><b>${sigs(u)}</b>${N?' / '+N:''}<br><small class="mut">${(u.sig||[]).length} digital</small></td><td>${q.length?q.map(x=>esc(x.q)).slice(0,3).join(', ')+(q.length>3?' …':''):'<span class="mut">–</span>'}</td><td><span class="chip ${s[2]}">${esc(s[1])}</span></td></tr>`}).join('')}</tbody></table></div>`:'<p class="mut">Keine Unterweisungen für diese Auswahl.</p>'}</section>`}
+A.uwf=d=>{S.uwf[d.k]=S.uwf[d.k]===d.v?'':d.v;softRender()};
+A['uw-go']=d=>{A.platz({id:d.id});S.tab.platz='unterw';render()};
+
+/* ---------- PSA: Standard-PSA je Arbeitsstätte ---------- */
+const PSA_STD=[['Schutzhelm','M014'],['Gehörschutz','M003'],['Schutzbrille','M004'],['Gesichtsschutz','M013'],['Atemschutz FFP2','M017'],['Atemschutz FFP3','M017'],['Atemschutz mit Gasfilter','M017'],['Schutzhandschuhe (mechanisch)','M009'],['Schnittschutzhandschuhe','M009'],['Chemikalienschutzhandschuhe','M009'],['Sicherheitsschuhe S3','M008'],['Sicherheitsschuhe S1','M008'],['Warnkleidung','M015'],['Schutzkleidung','M010'],['Flammhemmende, antistatische Kleidung','M010'],['Wetterschutzkleidung','M010'],['Auffanggurt (Absturzsicherung)','M018'],['Hautschutzmittel','M022'],['Persönliches Gaswarngerät',''],['Fluchtgerät (Selbstretter)','']];
+function psaSuggest(p){const t=JSON.stringify([(p.hz||[]).flatMap(h=>(h.m||[]).filter(m=>m.on&&m.l==='P').map(m=>m.t)),p.gef,p.am]).toLowerCase();const o=[];
+  const rx=[[/gehör|lärm|laerm/,'Gehörschutz'],[/schutzbrille|brille|splitter|augen/,'Schutzbrille'],[/helm|herabfall/,'Schutzhelm'],[/ffp2|staub/,'Atemschutz FFP2'],[/ffp3|quarz|holz/,'Atemschutz FFP3'],[/gasfilter|filter a|lösemittel|h2s|benzol/,'Atemschutz mit Gasfilter'],[/schnittschutz|messer/,'Schnittschutzhandschuhe'],[/chemikalien/,'Chemikalienschutzhandschuhe'],[/handschuh/,'Schutzhandschuhe (mechanisch)'],[/sicherheitsschuh|schuh|fuß/,'Sicherheitsschuhe S3'],[/warn|verkehr/,'Warnkleidung'],[/auffanggurt|absturz|sturz_hoehe/,'Auffanggurt (Absturzsicherung)'],[/hautschutz|haut_feucht/,'Hautschutzmittel'],[/flammhemm|antistat|ex_atmos/,'Flammhemmende, antistatische Kleidung'],[/gaswarn|petro_h2s|petro_inert/,'Persönliches Gaswarngerät'],[/fluchtgerät|selbstretter|petro_h2s/,'Fluchtgerät (Selbstretter)']];
+  for(const [r,n] of rx)if(r.test(t))o.push(n);return [...new Set(o)]}
+const psaStd=p=>Array.isArray(p.psaStd)?p.psaStd:psaSuggest(p);
+const psaPic=n=>(PSA_STD.find(x=>x[0]===n)||[])[1]||'';
+function psaStdCard(k){const ps=plaetzeOf(k.id);if(!ps.length)return '';
+  return `<section class="card psastd"><header><div><h3>Standard-PSA je Arbeitsstätte</h3><small class="mut">Aus Gefährdungen und Maßnahmen vorgeschlagen – antippen zum Ändern, eigene Einträge möglich.</small></div>${B('psa-std-pdf','PSA-Übersicht (PDF)',{c:'sm',i:'down'})}</header>
+   ${ps.map(p=>{const cur=psaStd(p);const own=cur.filter(n=>!PSA_STD.some(x=>x[0]===n));return `<div class="psa-p"><div class="psa-ph"><b>${esc(p.name||'Arbeitsplatz')}</b>${Array.isArray(p.psaStd)?'':'<span class="chip">Vorschlag</span>'}<span class="psa-pics">${pics([...new Set(cur.map(psaPic).filter(Boolean))],'sm')}</span></div>
+    <div class="chips">${PSA_STD.map(([n])=>`<button class="chip psa-c ${cur.includes(n)?'on':''}" data-act="psa-std" data-p="${p.id}" data-v="${esc(n)}">${cur.includes(n)?'✓ ':''}${esc(n)}</button>`).join('')}${own.map(n=>`<button class="chip psa-c on" data-act="psa-std" data-p="${p.id}" data-v="${esc(n)}">✓ ${esc(n)} ×</button>`).join('')}<button class="chip" data-act="psa-std-add" data-p="${p.id}">+ Eigene</button></div></div>`}).join('')}</section>`}
+const _kPsaX=kPsa;kPsa=function(k){return psaStdCard(k)+`<h3 class="psa-h2">PSA-Ausgabe</h3>`+_kPsaX(k)};
+Object.assign(A,{
+ 'psa-std':d=>{const p=getP(d.p);if(!p)return;const cur=[...psaStd(p)];const i=cur.indexOf(d.v);if(i>=0)cur.splice(i,1);else cur.push(d.v);p.psaStd=cur;savP(p);softRender()},
+ 'psa-std-add':d=>{const p=getP(d.p);if(!p)return;const n=(prompt('Eigene PSA (z. B. Kälteschutzhandschuhe):')||'').trim();if(!n)return;p.psaStd=[...new Set([...psaStd(p),n])];savP(p);softRender()},
+ 'psa-std-pdf':async()=>{const k=kunde();if(!k)return;const ps=plaetzeOf(k.id);await withPdf('Erstelle PSA-Übersicht …',async()=>{const doc=await newDoc_('portrait');let y=await header(doc,'Persönliche Schutzausrüstung je Arbeitsstätte',(k.name||'')+' · Stand '+fmtD(today()));
+   y=tb(doc,{startY:y,head:[['Arbeitsstätte','Erforderliche persönliche Schutzausrüstung']],body:ps.map(p=>[T(p.name||''),T(psaStd(p).join(', ')||'–')]),columnStyles:{0:{cellWidth:55}}});
+   y=para(doc,'Die PSA ist kostenlos zur Verfügung zu stellen, bestimmungsgemäß zu benutzen und instand zu halten (PSA-V). Die Ausgabe ist zu dokumentieren.',y+6,8);footer(doc,'PSA · '+(k.name||''));await savePdf(doc,fname(k,'PSA_Uebersicht','pdf'))})}});
+
+/* ---------- Sitzungen: Vorlage, Verantwortliche, Fristen, Unterschriften, Übernahme als Maßnahmen ---------- */
+const SITZ_TPL={asa:['Begrüßung und Feststellung der Anwesenden','Protokoll der letzten Sitzung und offene Punkte','Unfälle und Beinaheunfälle seit der letzten Sitzung','Ergebnisse der Begehungen und Evaluierung','Stand der Maßnahmen','Berichte der Präventivfachkräfte (SFK, Arbeitsmedizin)','Unterweisungen und Schulungen','Prüfungen und Fristen','Allfälliges','Termin der nächsten Sitzung'],
+ sicher:['Begrüßung','Aktuelle Gefährdungen und Vorfälle','Stand der Maßnahmen','Unterweisungsbedarf','Allfälliges'],svp:['Anliegen der Beschäftigten','Mängel und Verbesserungsvorschläge','Stand der Maßnahmen','Allfälliges'],sonst:['Begrüßung','Themen','Allfälliges']};
+const _dSitzX=dSitz;dSitz=function(s,k,back){if(!(s.tops||[]).length&&!s.tplDone){s.tops=(SITZ_TPL[s.art]||SITZ_TPL.sonst).map(t=>({id:uid(),t,n:'',wer:'',bis:''}));s.tplDone=1;putDoc(s,true)}
+  let h=_dSitzX(s,k,back);
+  /* Tagesordnung als Tabelle mit Verantwortlich und Frist */
+  const a=h.indexOf('<section class="card" style="margin-top:14px"><header><h3>Tagesordnung und Protokoll</h3>');const b=h.indexOf('<section class="card" style="margin-top:14px"><h3>Beschlüsse und Maßnahmen</h3>');
+  if(a>0&&b>a){const tops=s.tops||[];const imp=new Set((s.beschl||[]).map(m=>m.src));
+    const sec=`<section class="card sitz-t" style="margin-top:14px"><header><h3>Themen, Verantwortliche und Fristen</h3><span class="acts">${B('sitz-daten','Kennzahlen einfügen',{c:'sm',i:'list'})}${B('sitz-imp-all','Alle Themen als Maßnahmen',{c:'sm pri',i:'list'})}</span></header>
+     <div class="scroll"><table class="stack sitzt"><thead><tr><th>Nr</th><th>Thema</th><th>Protokoll / Ergebnis</th><th>Verantwortlich</th><th>Frist</th><th>Maßnahme</th><th></th></tr></thead><tbody>${tops.map((t,i)=>`<tr><td><b>${i+1}</b></td><td><textarea class="inp auto" data-dx="tops|${t.id}|t" aria-label="Thema ${i+1}">${esc(t.t)}</textarea></td><td><textarea class="inp auto" data-dx="tops|${t.id}|n" placeholder="Ergebnis" aria-label="Protokoll zu Thema ${i+1}">${esc(t.n||'')}</textarea></td><td><input class="inp" data-dx="tops|${t.id}|wer" value="${esc(t.wer||'')}" placeholder="Name" aria-label="Verantwortlich ${i+1}"></td><td><input class="inp" type="date" data-dx="tops|${t.id}|bis" value="${esc(t.bis||'')}" aria-label="Frist ${i+1}"></td>
+      <td>${imp.has(t.id)?'<span class="chip ok">übernommen</span>':`<button class="btn sm" data-act="sitz-imp" data-id="${t.id}">→ Maßnahme</button>`}</td><td><button class="x" data-act="dx-del" data-a="tops" data-id="${t.id}" aria-label="Entfernen">×</button></td></tr>`).join('')}</tbody></table></div><p>${B('dx-add','+ Thema',{c:'sm',d:'data-a="tops"'})}</p></section>`;
+    const names=(s.teilnehmer||'').split('\n').map(x=>x.trim()).filter(Boolean);const sg=s.sigs||{};
+    const sigSec=`<section class="card" style="margin-top:14px"><header><h3>Anwesenheit und Unterschriften</h3><small class="mut">${Object.keys(sg).filter(n=>names.includes(n)).length} von ${names.length} unterschrieben</small></header>${names.length?`<div class="us-grid">${names.map((n,i)=>sg[n]?`<div class="uslot ok"><span class="usn">${i+1}</span>${img(sg[n],'Unterschrift '+n)}<b>${esc(n)}</b></div>`:`<button class="uslot em" data-act="sitz-sig" data-i="${i}"><span class="usn">${i+1}</span>${ic('sign')}<b>${esc(n)}</b><small>unterschreiben</small></button>`).join('')}</div>`:'<p class="mut">Oben die Teilnehmer:innen eintragen (eine pro Zeile) – dann erscheinen hier die Unterschriftenfelder.</p>'}</section>`;
+    h=h.slice(0,a)+sec+sigSec+h.slice(b)}
+  return h};
+const sitzToM=(s,t)=>Object.assign(mkM('O',(t.t||'Thema')+(t.n?': '+t.n:'')),{wer:t.wer||'',bis:t.bis||'',src:t.id});
+Object.assign(A,{
+ 'sitz-imp':d=>{const s=docBy(S.did);if(!s)return;const t=(s.tops||[]).find(x=>x.id===d.id);if(!t)return;s.beschl=s.beschl||[];if(s.beschl.some(m=>m.src===t.id))return;s.beschl.push(sitzToM(s,t));putDoc(s,true);toast('Als Maßnahme übernommen.');softRender()},
+ 'sitz-imp-all':()=>{const s=docBy(S.did);if(!s)return;s.beschl=s.beschl||[];let n=0;for(const t of s.tops||[]){if(!t.t||s.beschl.some(m=>m.src===t.id))continue;if(/^(begrüßung|allfälliges|termin der nächsten)/i.test(t.t)&&!t.n)continue;s.beschl.push(sitzToM(s,t));n++}putDoc(s,true);toast(n?n+' Themen als Maßnahmen übernommen.':'Keine neuen Themen zum Übernehmen.');softRender()},
+ 'sitz-sig':async d=>{const s=docBy(S.did);if(!s)return;const names=(s.teilnehmer||'').split('\n').map(x=>x.trim()).filter(Boolean);const n=names[+d.i];if(!n)return;const r=await sigPad('Unterschrift: '+n,'Name');if(!r)return;busy('Unterschrift wird gespeichert …');const ref=await storeImg(r.blob,'sig');s.sigs=s.sigs||{};s.sigs[n]=ref;putDoc(s,true);closeModal();softRender()}});
+pdfSitz=async function(s){const k=kBy(s.kundeId);await withPdf('Erstelle Protokoll …',async()=>{const doc=await newDoc_('portrait');let y=await header(doc,'Protokoll: '+(SITZ[s.art]||'Sitzung'),(k.name||'')+' · '+fmtD(s.datum));
+  y=kv(doc,y,[['Betrieb',k.name],['Datum, Zeit',fmtD(s.datum)+(s.von?', '+s.von+(s.bis?'–'+s.bis:''):'')],['Ort',s.ort],['Nächste Sitzung',fmtD(s.next)]]);
+  y=tb(doc,{startY:y+4,head:[['Nr','Thema','Protokoll / Ergebnis','Verantwortlich','Frist']],body:(s.tops||[]).map((t,i)=>[String(i+1),T(t.t),T(t.n),T(t.wer),fmtD(t.bis)]),columnStyles:{0:{cellWidth:9},1:{cellWidth:45},3:{cellWidth:30},4:{cellWidth:22}},styles:{fontSize:8.5}});
+  if((s.beschl||[]).length)y=tb(doc,{startY:y+6,head:[['Beschluss / Maßnahme','Verantwortlich','Frist','Status']],body:s.beschl.map(m=>[T(m.t),T(m.wer),fmtD(m.bis),T(STL[m.st])])});
+  const names=(s.teilnehmer||'').split('\n').map(x=>x.trim()).filter(Boolean);const sg=s.sigs||{};
+  if(names.length){y=h2(doc,'Anwesenheit',y+8);y=tb(doc,{startY:y,head:[['Nr','Name / Funktion','Unterschrift']],body:names.map((n,i)=>[String(i+1),T(n),'']),columnStyles:{0:{cellWidth:9},2:{cellWidth:60,minCellHeight:13}},
+    styles:{fontSize:9}});
+    /* Unterschriftsbilder nachträglich einsetzen */
+    try{const tbl=doc.lastAutoTable;if(tbl&&tbl.body)for(let i=0;i<tbl.body.length;i++){const ref=sg[names[i]];if(!ref)continue;const im=await imgData(ref);const c=tbl.body[i].cells[2];if(im&&c)doc.addImage(im.d,im.f,c.x+2,c.y+1,Math.min(50,c.width-4),c.height-2)}}catch(e){}}
+  await sigBlock(doc,y+10,['Vorsitz','Protokoll']);footer(doc,'Protokoll · '+(k.name||''));await savePdf(doc,fname(k,'Protokoll_'+(s.art||'')+'_'+s.datum,'pdf'))})};
+
+/* ---------- Explosionsschutzdokument: Vorlage und Anhang ---------- */
+const EXTPL=[['allg','1. Allgemeine Angaben',[['betr','Betrieb, Arbeitsstätte, Anlage'],['zweck','Zweck und Geltungsbereich des Dokuments'],['vers','Bearbeitungsstand, Änderungsgrund']]],
+ ['stoffe','2. Brennbare Stoffe und Verfahren',[['verf','Beschreibung der Anlagen, Tätigkeiten und Verfahren'],['kenn','Sicherheitstechnische Kenngrößen (Flammpunkt, Explosionsgrenzen UEG/OEG, Zündtemperatur, Temperaturklasse, Explosionsgruppe, Staubkennzahlen)'],['mengen','Mengen und Lagerung']]],
+ ['bew','3. Ermittlung und Bewertung der Explosionsgefahren',[['bildung','Wo und wie kann explosionsfähige Atmosphäre entstehen (Normalbetrieb, Störung, Wartung)?'],['zq','Wirksame Zündquellen (heiße Oberflächen, Funken, elektrische Anlagen, statische Elektrizität, Flammen)'],['ausw','Mögliche Auswirkungen einer Explosion']]],
+ ['prim','4. Maßnahmen gegen explosionsfähige Atmosphäre',[['m1','Ersatz, Konzentrationsbegrenzung, Inertisierung, Lüftung, Gaswarnanlagen, Reinigung bei Staub']]],
+ ['sek','5. Vermeidung von Zündquellen',[['m2','Geeignete Geräte nach Zone und Kategorie, Erdung und Potentialausgleich, Rauch- und Feuerverbot, Arbeitsfreigaben für Heißarbeiten']]],
+ ['kon','6. Konstruktive Maßnahmen',[['m3','Explosionsfeste Bauweise, Druckentlastung, Unterdrückung, Entkopplung']]],
+ ['org','7. Organisatorische Maßnahmen',[['unterw','Unterweisung und Betriebsanweisungen'],['freig','Freigabesystem und Erlaubnisscheine'],['kennz','Kennzeichnung der Ex-Bereiche (Warnzeichen W021)'],['psa','Arbeitskleidung und PSA (z. B. antistatisch)'],['koord','Koordination bei mehreren Arbeitgebern (Fremdfirmen)']]],
+ ['am','8. Arbeitsmittel und Prüfungen',[['eign','Eignung der Arbeitsmittel und Schutzsysteme für die Zonen'],['pruef','Prüfungen vor der ersten Inbetriebnahme und wiederkehrend, Prüfintervalle'],['wart','Wartung und Instandhaltung']]],
+ ['ueb','9. Überprüfung',[['naechst','Datum der nächsten Überprüfung und Anlässe für eine Aktualisierung']]]];
+const _dExX=dEx;dEx=function(x,k,back){let h=_dExX(x,k,back);const t=x.tpl||{};const filled=EXTPL.reduce((a,[,,fs])=>a+fs.filter(([f])=>(t[f]||'').trim()).length,0),tot=EXTPL.reduce((a,[,,fs])=>a+fs.length,0);
+  const att=x.file?`<div class="row"><span class="L lx ok">✓</span><span><b>${esc(x.file.name||'Explosionsschutzdokument')}</b><span class="sub">angehängt am ${fmtD(x.file.datum)} · ${kxSize(x.file.size)}</span></span><span class="acts"><button class="btn sm" data-act="ex-file-open">${ic('doc')} Öffnen</button><button class="ib" data-act="ex-file-del" aria-label="Anhang entfernen">${ic('trash')}</button></span></div>`:`<p class="mut" style="margin:0 0 8px">Ein bestehendes Explosionsschutzdokument (z. B. von einem Ziviltechniker) als PDF anhängen.</p>`;
+  const tpl=`<section class="card" style="margin-top:14px"><header><h3>Anhang</h3>${B('ex-file-up',x.file?'Ersetzen':'Dokument anhängen',{c:'sm',i:'up'})}</header>${att}</section>
+   <section class="card extpl" style="margin-top:14px"><header><div><h3>Explosionsschutzdokument – Vorlage</h3><small class="mut">${filled} von ${tot} Punkten ausgefüllt · Gliederung nach VEXAT</small></div><div class="us-bar" style="width:160px"><i style="width:${(filled/tot*100).toFixed(0)}%"></i></div></header>
+   ${EXTPL.map(([id,ttl,fs],gi)=>`<details class="exg"${gi<2?' open':''}><summary><b>${esc(ttl)}</b><span class="mut">${fs.filter(([f])=>String(t[f]||'').trim()).length}/${fs.length}</span></summary><div class="form">${fs.map(([f,l])=>fld(l,`data-df="tpl.${f}"`,t[f]||'','textarea','full')).join('')}</div>${id==='bew'?'<p class="mut" style="font-size:.8rem">Die Bereiche mit Zoneneinteilung werden unten im Abschnitt „Bereiche“ erfasst.</p>':''}</details>`).join('')}</section><h3 style="margin:18px 0 6px">Bereiche und Zoneneinteilung</h3>`;
+  const i=h.indexOf('<section class="card" style="margin-top:12px;border-left');const j=h.indexOf('<p><button',h.indexOf('</section>')+10);
+  const at=i>0?i:j>0?j:-1;return at>0?h.slice(0,at)+tpl+h.slice(at):h+tpl};
+/* data-df="tpl.xxx" speichern */
+window.addEventListener('change',e=>{const el=e.target;const df=el&&el.dataset&&el.dataset.df;if(!df||!df.startsWith('tpl.'))return;const x=docBy(S.did);if(!x)return;x.tpl=x.tpl||{};x.tpl[df.slice(4)]=el.value;putDoc(x);e.stopImmediatePropagation()},true);
+window.addEventListener('input',e=>{const el=e.target;const df=el&&el.dataset&&el.dataset.df;if(!df||!df.startsWith('tpl.'))return;const x=docBy(S.did);if(!x)return;x.tpl=x.tpl||{};x.tpl[df.slice(4)]=el.value;clearTimeout(window._exT);window._exT=setTimeout(()=>putDoc(x),400);e.stopImmediatePropagation()},true);
+Object.assign(A,{
+ 'ex-file-up':async()=>{const x=docBy(S.did);if(!x)return;const f=await kxPickFile('application/pdf,image/*');if(!f)return;busy('Dokument wird angehängt …');try{const o=await kxStoreFile(f);o.datum=today();x.file=o;putDoc(x,true);closeModal();toast('Explosionsschutzdokument angehängt.');softRender()}catch(e){closeModal();toast(e.message||'Anhängen nicht möglich.')}},
+ 'ex-file-open':()=>{const x=docBy(S.did);if(x)kxOpenFile(x.file)},
+ 'ex-file-del':()=>{const x=docBy(S.did);if(!x||!confirm('Anhang entfernen?'))return;delete x.file;putDoc(x,true);softRender()},
+ 'ex-attach':async()=>{const kid=await pickKunde('Explosionsschutzdokument für welchen Kunden?');if(!kid)return;const f=await kxPickFile('application/pdf,image/*');if(!f)return;busy('Dokument wird angehängt …');try{const o=await kxStoreFile(f);o.datum=today();const x=newDoc('ex',kid,{datum:today(),von:S.settings.name||'',verantw:'',ber:[],file:o});putDoc(x,true);closeModal();S.kid=kid;openDoc(x.id)}catch(e){closeModal();toast(e.message||'Anhängen nicht möglich.')}}});
+const _kExX=kEx;kEx=function(k){const h=_kExX(k);return `<div class="acts" style="margin-bottom:12px">${B('ex-neu','Mit Vorlage erstellen',{c:'pri',i:'plus'})}${B('ex-attach','Vorhandenes Dokument anhängen',{i:'up'})}</div>`+h};
+/* PDF: Vorlage und Anhang ergänzen */
+const _pdfExX=pdfEx;pdfEx=async function(x){const t=x.tpl||{};const any=EXTPL.some(([,,fs])=>fs.some(([f])=>(t[f]||'').trim()));if(!any)return _pdfExX(x);const k=kBy(x.kundeId);
+  await withPdf('Erstelle Explosionsschutzdokument …',async()=>{const doc=await newDoc_('portrait');let y=await header(doc,'Explosionsschutzdokument','gemäß VEXAT · '+(k.name||''));
+   y=kv(doc,y,[['Betrieb',k.name],['Datum',fmtD(x.datum)],['Erstellt von',x.von],['Koordination',x.verantw],...(x.file?[['Anhang',x.file.name]]:[])]);
+   for(const [,tt,fs] of EXTPL){const rows=fs.filter(([f])=>(t[f]||'').trim());if(!rows.length)continue;y=h2(doc,tt,y+6);y=tb(doc,{startY:y,body:rows.map(([f,l])=>[T(l),T(t[f])]),columnStyles:{0:{cellWidth:60,fontStyle:'bold'}},styles:{fontSize:8.5}})}
+   if((x.ber||[]).length){y=h2(doc,'Bereiche und Zoneneinteilung',y+8);y=tb(doc,{startY:y,head:[['Nr','Bereich','Stoff','Quelle','Zone','Ausdehnung','Zündquellen','Maßnahmen']],body:x.ber.map((b,i)=>[String(i+1),T(b.bereich),T(b.stoff),T(b.quelle),b.zone?'Zone '+b.zone:'–',T(b.aus),T(b.zq),T(b.mass)]),styles:{fontSize:7.5}})}
+   await sigBlock(doc,y+10,['Arbeitgeber:in',['Sicherheitsfachkraft',S.settings.sig]]);footer(doc,'Explosionsschutzdokument · '+(k.name||''));await savePdf(doc,fname(k,'Explosionsschutzdokument','pdf'))})};
+
+/* ---------- Angestellt oder freiberuflich ---------- */
+const isAng=()=>S.settings.sfkArt==='ang';
+S.finShow=S.finShow||false;
+function angApply(){try{document.body.classList.toggle('ang',isAng());document.body.classList.toggle('finshow',!!S.finShow);
+  const n=document.querySelector('#side [data-act="go"][data-v="zeit"] span, #side [data-v="zeit"] span');if(n)n.textContent=isAng()&&!S.finShow?'Zeiten':'Zeit & Finanzen'}catch(e){}}
+const _vZeitAng=vZeit;vZeit=function(){if(isAng()&&!S.finShow&&['rech','ausg','jahr','steuer'].includes(S.tab.zeit))S.tab.zeit='liste';let h=_vZeitAng();
+  if(isAng())h=h+`<div class="fin-more">${S.finShow?B('fin-tog','Honorarnoten und Finanzen ausblenden',{c:'sm ghost',i:'eye'}):B('fin-tog','Mehr anzeigen: Honorarnoten, Rechnungen und Finanzen',{c:'sm',i:'euro'})}</div>`;return h};
+A['fin-tog']=()=>{S.finShow=!S.finShow;angApply();render()};
+A['sfk-art']=d=>{S.settings.sfkArt=d.v;Store.putSettings(true);angApply();render()};
+const _renderAng=render;render=function(){_renderAng();angApply()};
+/* Onboarding: Frage angestellt / freiberuflich und Arbeitgeberdaten */
+const _vOnbX=vOnb;vOnb=function(){let h=_vOnbX();const a=isAng();
+  const q=`<div class="sfkart"><b>Wie bist du als Sicherheitsfachkraft tätig?</b><div class="seg">${[['frei','Freiberuflich / selbstständig'],['ang','Angestellt']].map(([v,l])=>`<button aria-pressed="${(S.settings.sfkArt||'frei')===v}" data-act="sfk-art" data-v="${v}">${l}</button>`).join('')}</div><small class="mut">${a?'Honorarnoten, Rechnungen und Finanzen werden ausgeblendet – bei Bedarf über „Mehr anzeigen“. Gib die Daten und das Logo deines Arbeitgebers an.':'Mit Honorarnoten, Rechnungen und Finanzübersicht.'}</small></div>`;
+  h=h.replace('<h2 style="margin-bottom:12px">Sicherheitsfachkraft</h2>','<h2 style="margin-bottom:12px">Sicherheitsfachkraft</h2>'+q);
+  if(a)h=h.replace("Firma / Büro","Arbeitgeber (Firma)").replace('>Anschrift<','>Anschrift des Arbeitgebers<').replace(/<label class="f[^"]*">(?:(?!<\/label>).)*data-sf="satz"(?:(?!<\/label>).)*<\/label>/s,'').replace('<b>Logo</b>','<b>Logo des Arbeitgebers</b>').replace(', Honorarnoten und im Kundenportal',' und im Kundenportal');
+  return h};
+/* Einstellungen → Darstellung */
+const _vEinstAng=vEinst;vEinst=function(){let h=_vEinstAng();const card=`<section class="card"><h2>Darstellung: angestellt oder freiberuflich</h2><div class="sfkart set"><div class="seg">${[['frei','Freiberuflich'],['ang','Angestellt']].map(([v,l])=>`<button aria-pressed="${(S.settings.sfkArt||'frei')===v}" data-act="sfk-art" data-v="${v}">${l}</button>`).join('')}</div><small class="mut">${isAng()?'Honorarnoten, Rechnungen und Finanzen sind ausgeblendet und über „Mehr anzeigen“ erreichbar. Unter „Profil und Dokumente“ Arbeitgeber und dessen Logo eintragen – das Logo erscheint auf allen Dokumenten.':'Alle Funktionen inklusive Honorarnoten und Finanzen sind sichtbar.'}</small></div></section>`;
+  const k=h.lastIndexOf('</section>');return k>0?h.slice(0,k+10)+card+h.slice(k+10):h+card};
+/* Profil-Beschriftungen im Angestellt-Modus */
+const _vEinstAng2=vEinst;vEinst=function(){let h=_vEinstAng2();if(isAng())h=h.replace(/>Firma \/ Büro</g,'>Arbeitgeber (Firma)<').replace(/>Logo</,'>Logo des Arbeitgebers<');return h};
+
+/* ---------- Branche Petrochemie ---------- */
+Object.assign(TPL,{petrochemie:['Petrochemie und Raffinerie',[
+ {name:'Prozessanlage',taet:'Anlagenbedienung und Kontrollgänge\nProbenahme\nAn- und Abfahren von Anlagen',am:['prozesspumpe','rohrleitung','druckbehaelter','gaswarngeraet'],st:['benzin','diesel','benzol','h2s','wasserstoff'],gef:['ex_atmos','brand','druck','therm_heiss','petro_h2s','petro_benzol','petro_freigabe','elek_statisch','laerm','sturz_hoehe','chem_einatmen','chem_haut','nachtarbeit','flucht','erste_hilfe']},
+ {name:'Tanklager und Verladung',taet:'Befüllen und Entleeren von Tank- und Kesselwagen\nTankumschlag\nProbenahme an Tanks',am:['verladeanlage','prozesspumpe','rohrleitung','gaswarngeraet'],st:['benzin','diesel','benzol','h2s'],gef:['ex_atmos','brand','elek_statisch','sturz_hoehe','petro_h2s','chem_einatmen','chem_haut','innerbetr_verkehr','gefahrgut','klima_kaelte','flucht','erste_hilfe']},
+ {name:'Instandhaltung und Stillstand',taet:'Wartung und Reparatur an Anlagen\nArbeiten in Behältern und Kolonnen\nHeißarbeiten mit Erlaubnisschein',am:['schweissgeraet','winkelschleifer','hubarbeitsbuehne','fassadengeruest','kran','gaswarngeraet'],st:['stickstoff','argon'],gef:['enge_raeume','erstickung','petro_inert','petro_freigabe','feuerarbeiten','sturz_hoehe','mech_herabfall','laerm','schweissrauch','druck','therm_heiss','chem_haut','flucht','erste_hilfe']},
+ {name:'Labor',taet:'Analysen von Proben\nUmgang mit Lösemitteln und Prüfgasen',am:[],st:['toluol','nhexan','methanol','aceton','benzol'],gef:['chem_einatmen','chem_haut','brand','ex_atmos','petro_benzol','flucht','erste_hilfe']},
+ {name:'Leitwarte',taet:'Prozessüberwachung\nSchichtarbeit\nAlarmmanagement',am:['bildschirmarbeitsplatz'],st:[],gef:['bildschirm','nachtarbeit','psy_aufgabe','psy_ablauf','ermuedung','flucht','erste_hilfe']}]]});
+try{TPLSEK.petrochemie='Industrie und Produktion'}catch(e){}
+
+/* Dashboard: Finanz-Kennzahl markieren */
+const _vDashAng=vDash;vDash=function(){return _vDashAng().replace('data-act="go" data-v="zeit"><i class="ki">','data-act="go" data-v="zeit" data-fin="1"><i class="ki">')};
+
+document.addEventListener('change',e=>{const t=e.target;if(t&&t.getAttribute&&t.getAttribute('data-act-sel')==='am-br'){const k=kunde();if(!k||!t.value)return;k.tpl=t.value;savK(k);softRender()}});
 
 /* ================= Copyright und Entwickler ================= */
 const COPY_Y=Math.max(2026,new Date().getFullYear());

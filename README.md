@@ -21,6 +21,14 @@
 
 ---
 
+### Neu: Kundenbereiche und Modus
+- Arbeitsmittel je Kunde mit Betriebsanleitungen (Upload) und branchenüblichen Arbeitsmitteln, Arbeitsmittelverzeichnis (PDF)
+- Unterweisungen je Kunde mit Status, Filtern und Auswertung
+- Standard-PSA je Arbeitsstätte, Sitzungsvorlage mit Verantwortlichen, Fristen, Unterschriften und Übernahme als Maßnahmen
+- Explosionsschutzdokument mit Vorlage nach VEXAT und Dateianhang
+- Modus „angestellt“: Finanzfunktionen ausgeblendet, Arbeitgeberdaten und -logo
+- Branche Petrochemie und Raffinerie mit eigenen Gefährdungen, Arbeitsmitteln und Arbeitsstoffen
+
 ## Installation
 
 SAFI ist eine installierbare Web-App (PWA). Sie ist kostenlos, braucht keinen App-Store und löst keine Warnung „Unbekannte Quellen“ aus.
