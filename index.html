@@ -729,6 +729,36 @@ body.ang:not(.finshow) [data-act="tab"][data-c="zeit"]:is([data-v="rech"],[data-
 .tl2-e.now{border-color:#1D9E75}.tl2-e.now b{color:#1D9E75}.tl2-e.past{opacity:.6}.tl2-e.frist b{color:var(--warn)}
 @media(max-width:760px){.tl2-s span:nth-child(2),.tl2-s span:nth-child(4){display:none}}
 @media(prefers-reduced-motion:reduce){.tl2-b,.tl2-b.now,.tl2-now:after{animation:none}}
+/* Kundenmodus 2 */
+body.kmon .side,body.kmon .bnav,body.kmon #fab,body.kmon .gs,body.kmon #awtab,body.kmon .pbtop,body.kmon .hmini-w{display:none!important}
+body.kmon .app{grid-template-columns:minmax(0,1fr)}body.kmon #main{max-width:1100px;margin:0 auto;width:100%}
+.km2{font-size:1rem}.km-h{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:18px 20px;margin-bottom:14px;border-radius:20px;background:#12355B;color:#fff}
+.km-av{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--kc);color:#fff;font:700 1.2rem var(--fb)}
+.km-ht{flex:1;min-width:200px}.km-ht small{opacity:.75;font-size:.78rem}.km-ht h1{margin:2px 0;font-size:1.45rem;color:#fff}.km-ht .mut{color:rgba(255,255,255,.75)}
+.km-ha{display:flex;gap:8px;flex-wrap:wrap}.km-ha .btn.ghost{color:#fff;border-color:rgba(255,255,255,.35)}
+.km2 .tabs{margin-bottom:14px}.km-b>section.card,.km-b>.grid{margin-bottom:14px}
+.km-amp{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:16px;margin-bottom:14px;border:1px solid var(--line);background:var(--sf)}.km-amp i{flex:none;width:16px;height:16px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 5px color-mix(in srgb,var(--ok) 18%,transparent)}
+.km-amp.y i{background:var(--warn);box-shadow:0 0 0 5px color-mix(in srgb,var(--warn) 18%,transparent)}.km-amp.r i{background:var(--bad);box-shadow:0 0 0 5px color-mix(in srgb,var(--bad) 18%,transparent);animation:tl2dot 1.6s infinite}
+.km-amp div{display:grid}.km-amp span{color:var(--mut);font-size:.9rem}
+.km-g{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.km-r{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.km-r:last-child{border-bottom:0}.km-r>b{flex:none;min-width:84px;font-size:.88rem;color:var(--pri)}.km-r>span:not(.chip):not(.km-rk){flex:1;min-width:0}.km2 .chip{white-space:normal;max-width:100%;overflow-wrap:anywhere}.km-ha .btn.pri{background:#fff;color:#12355B;border-color:#fff}.km-r .chip{flex:none}
+.km-rk{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;color:#fff;font-weight:700;font-size:.85rem}
+.km-bar{display:grid;grid-template-columns:76px 1fr 28px;align-items:center;gap:8px;margin:8px 0;font-size:.86rem}.km-bar i{display:block;height:12px;width:var(--w);min-width:2px;border-radius:6px;animation:gr 1s ease-out}.km-bar b{text-align:right}
+.km-am{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.km-am:last-child{border-bottom:0}.km-am>span{display:grid;min-width:0}.km-am small{font-size:.8rem}
+.km-uw header .chip{flex:none}
+@keyframes gr{from{width:0}}
+@media(max-width:760px){.km-h{padding:14px}.km-ha{width:100%}.km-ha .btn{flex:1;justify-content:center}.km2 .tabs{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}.km2 .tab{flex:none}.km-r>b{min-width:70px}.km-am{flex-wrap:wrap}.km-am .btn{width:100%;justify-content:center}}
+/* Arbeitsmittel zuordnen / hinzufügen – mobil */
+.qcl .qcr{display:flex;width:100%;box-sizing:border-box;align-items:flex-start}.qcl .qcr>span{display:grid;flex:1;min-width:0}.qcl .qcr small{font-size:.78rem;color:var(--mut)}
+.qc-acts{flex-wrap:wrap}.qc-own{margin-right:auto}
+@media(max-width:760px){
+ .qc-acts{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}.qc-acts .qc-own{grid-column:1/-1;margin:0}.qc-acts .btn{width:100%;min-height:46px;justify-content:center;padding:10px 12px;font-size:.95rem}
+ .amedit .acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}.amedit .acts .btn{width:100%;min-height:46px;justify-content:center}
+ .amedit .ame-h{display:grid;gap:6px}.amedit .ame-h .btn{justify-self:stretch;min-height:42px;justify-content:center;border:1px solid var(--line)}
+ .amown .row{grid-template-columns:auto minmax(0,1fr)}.amown .row .acts{grid-column:1/-1}.amown .row .acts .btn{width:100%;min-height:42px;justify-content:center}
+ .ambr-i{flex-wrap:wrap;align-items:flex-start}.ambr-i>span:first-child{flex:1 1 100%;min-width:0}.ambr-i .btn{width:100%;min-height:42px;justify-content:center}.ambr-i .chip{margin-left:30px}
+ .card>header .acts:has([data-act="am-own"]){display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}.card>header .acts:has([data-act="am-own"]) .btn{width:100%;min-height:44px;justify-content:center;padding:8px 10px}
+}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -6075,7 +6105,7 @@ const _amTableX=amTable;amTable=function(k,compact){let h=_amTableX(k,compact);i
   return h.replace(/<button class="ib" data-act="ba-am" data-id="([^"]+)"/g,(m0,id)=>`<button class="ib" data-act="am-edit" data-id="${id}" title="Anpassen" aria-label="Arbeitsmittel anpassen">${ic('pen')}</button><button class="ib" data-act="ba-am" data-id="${id}"`)};
 const _kAmTabX=kAmTab;kAmTab=function(k,ps){const h=_kAmTabX(k,ps);const own=S.eigene.filter(e=>e.t==='am'&&e.kundeId===k.id);
   return h.replace(`${B('am-pdf','Arbeitsmittelverzeichnis (PDF)',{c:'sm',i:'down'})}</header>`,`<span class="acts">${B('am-own','Eigenes Arbeitsmittel',{c:'sm pri',i:'plus'})}${B('am-pdf','Verzeichnis (PDF)',{c:'sm',i:'down'})}</span></header>`)
-   +(own.length?`<section class="card" style="margin-top:14px"><h3>Eigene Arbeitsmittel dieses Kunden</h3>${own.map(o=>`<div class="row"><span class="L lx">${ic('wrench')}</span><span><b>${esc(o.n)}</b><span class="sub">${esc(o.k||'')} · ${(o.g||[]).length} Gefahren${o.base&&amBy(o.base)&&o.base!==o.id?' · angepasst aus „'+esc(amBy(o.base).n)+'“':''}</span></span><span class="acts"><button class="btn sm" data-act="am-edit" data-id="${esc(o.id)}">${ic('pen')} Bearbeiten</button></span></div>`).join('')}</section>`:'')};
+   +(own.length?`<section class="card amown" style="margin-top:14px"><h3>Eigene Arbeitsmittel dieses Kunden</h3>${own.map(o=>`<div class="row"><span class="L lx">${ic('wrench')}</span><span><b>${esc(o.n)}</b><span class="sub">${esc(o.k||'')} · ${(o.g||[]).length} Gefahren${o.base&&amBy(o.base)&&o.base!==o.id?' · angepasst aus „'+esc(amBy(o.base).n)+'“':''}</span></span><span class="acts"><button class="btn sm" data-act="am-edit" data-id="${esc(o.id)}">${ic('pen')} Bearbeiten</button></span></div>`).join('')}</section>`:'')};
 
 /* ---------- Empfohlene PSA aus den Gefährdungen ---------- */
 PSA_STD.push(['Einmalhandschuhe','M009'],['Hitzeschutzhandschuhe','M009'],['Schweißerschutz (Schild, Schürze, Handschuhe)','M013'],['Störlichtbogen-Schutzkleidung','M010'],['Kälteschutzkleidung','M010'],['Rutschhemmende Arbeitsschuhe','M008'],['UV-Schutz (Kleidung, Kopfbedeckung, Sonnenschutz)','M010']);
@@ -6099,6 +6129,80 @@ psaStdCard=function(k){const ps=plaetzeOf(k.id);if(!ps.length)return '';
     <span class="psa-l">Festgelegte Standard-PSA</span><div class="chips">${PSA_STD.map(([n])=>`<button class="chip psa-c ${cur.includes(n)?'on':''} ${rec.some(r=>r.n===n)?'psrec':''}" data-act="psa-std" data-p="${p.id}" data-v="${esc(n)}">${cur.includes(n)?'✓ ':''}${esc(n)}</button>`).join('')}${own.map(n=>`<button class="chip psa-c on" data-act="psa-std" data-p="${p.id}" data-v="${esc(n)}">✓ ${esc(n)} ×</button>`).join('')}<button class="chip" data-act="psa-std-add" data-p="${p.id}">+ Eigene</button></div></div>`}).join('')}</section>`};
 psaSuggest=p=>psaRec(p).map(r=>r.n);
 A['psa-rec-take']=d=>{const p=getP(d.p);if(!p)return;const cur=Array.isArray(p.psaStd)?p.psaStd:[];p.psaStd=[...new Set([...cur,...psaRec(p).map(r=>r.n)])];savP(p);toast('Empfohlene PSA übernommen.');softRender()};
+
+/* ================= Kundenmodus 2: nur Inhalte für den Betrieb (Basis Kundenportal, mit mehr Funktionen) ================= */
+/* Keine Zeiten, Honorare, Präventionszeit-Abrechnung oder SFK-Navigation – Ansicht zum Übergeben des Geräts an den Betrieb. */
+S.tab.km=S.tab.km||'ueb';
+const kmEv=k=>events(k.id).filter(e=>['Unterweisung','Prüfung','Maßnahme','Termin','PSA-Austausch','Untersuchung','Nachweis läuft ab','Begehung'].includes(e.kind)||!/rechnung|honorar|zeit/i.test(e.kind));
+const kmChip=(d,t)=>{if(!d)return '<span class="chip">offen</span>';const n=days(t,d);return n<0?`<span class="chip bad">${-n} Tage überfällig</span>`:n<=30?`<span class="chip warn">in ${n} Tagen</span>`:`<span class="chip ok">${fmtD(d)}</span>`};
+function kmData(k){const t=today();const ps=plaetzeOf(k.id);const ms=measures(k.id).filter(r=>openM(r.m));
+  const late=ms.filter(r=>r.m.bis&&r.m.bis<t);const uwF=ps.filter(p=>!lastU(p)||dueU(p)<=addD(t,30));const pr=D('pruef',k.id).map(x=>({x,n:nextPruef(x)}));const prF=pr.filter(o=>!o.n||o.n<=addD(t,30));
+  const hz=ps.flatMap(p=>(p.hz||[]).map(h=>({p,h,r:h.w*h.s,r2:rEff(h).r2})));const ev=kmEv(k).filter(e=>e.date>=addD(t,-60)).sort((a,b)=>a.date.localeCompare(b.date));
+  return {t,ps,ms,late,uwF,pr,prF,hz,ev,st:stoffVerz(k.id),am:amRows(k),unf:D('unf',k.id).sort((a,b)=>(b.datum||'').localeCompare(a.datum||''))}}
+function vKmode(){const k=kunde();if(!k){S.view='kunden';return vKunden()}const d=kmData(k);const s=S.settings;const tb=S.tab.km;
+  S.kmSel=S.kmSel||new Set();S.mIdx={};d.ms.forEach(r=>S.mIdx[r.m.id]=r);
+  const tl=[['ueb','Überblick'],['mass','Maßnahmen',d.ms.length,d.late.length>0],['term','Termine'],['uw','Unterweisungen',d.uwF.length||'',d.uwF.length>0],['pruef','Prüfungen',d.prF.length||'',d.prF.length>0],['gef','Gefährdungen'],['am','Arbeitsmittel',d.am.length||''],['st','Arbeitsstoffe',d.st.length||''],['psa','PSA'],['unf','Unfälle',d.unf.length||''],['kont','Kontakt']];
+  const head=`<div class="km-h"><span class="km-av" style="--kc:${kColor(k)}">${esc(kInit(k))}</span><div class="km-ht"><small>Kundenmodus · Sicherheit und Gesundheitsschutz</small><h1>${esc(k.name||'')}</h1><span class="mut">${esc([k.adresse,k.ort].filter(Boolean).join(', '))}${s.name?' · betreut von '+esc(s.name):''}</span></div>
+    <div class="km-ha">${B('km-meld','Meldung an die SFK',{c:'pri',i:'mail'})}${B('kmode-exit','Beenden',{c:'ghost',i:'x'})}</div></div>`;
+  const kp=(v,l,ic0,cls,tab)=>`<button class="kpi km-k ${cls||''}" data-act="tab" data-c="km" data-v="${tab}"><i class="ki">${ic(ic0)}</i><span>${l}</span><b>${v}</b></button>`;
+  let body='';
+  if(tb==='ueb'){const nx=d.ev.filter(e=>e.date>=d.t).slice(0,5);const top3=[...d.ms].sort((a,b)=>String(a.m.bis||'9').localeCompare(String(b.m.bis||'9'))||(b.r||0)-(a.r||0)).slice(0,4);
+    const amp=d.late.length||d.uwF.some(p=>!lastU(p)||dueU(p)<d.t)||d.prF.some(o=>o.n&&o.n<d.t)?'r':d.uwF.length||d.prF.length?'y':'g';
+    body=`<div class="km-amp ${amp}"><i></i><div><b>${{r:'Handlungsbedarf',y:'Demnächst fällig',g:'Alles im Plan'}[amp]}</b><span>${{r:'Es gibt überfällige Maßnahmen, Unterweisungen oder Prüfungen.',y:'In den nächsten 30 Tagen stehen Unterweisungen oder Prüfungen an.',g:'Aktuell ist nichts überfällig.'}[amp]}</span></div></div>
+     <div class="kpis kpis2 km-kp">${kp(d.ms.length,'Maßnahmen offen','check',d.late.length?'bad':'','mass')}${kp(d.late.length,'davon überfällig','cal',d.late.length?'bad':'','mass')}${kp(d.uwF.length,'Unterweisungen fällig','users',d.uwF.length?'warn':'','uw')}${kp(d.prF.length,'Prüfungen fällig (30 Tage)','check',d.prF.length?'warn':'','pruef')}${kp(d.ps.length,'Arbeitsplätze','wrench','','gef')}${kp(k.ma||'–','Beschäftigte','users','','uw')}</div>
+     <div class="grid km-g"><section class="card"><header><h3>Nächste Termine und Fristen</h3><button class="btn sm ghost" data-act="tab" data-c="km" data-v="term">Alle</button></header>${nx.length?nx.map(e=>`<div class="km-r"><b>${fmtD(e.date)}</b><span>${esc(e.kind)}: ${esc(e.title)}</span></div>`).join(''):'<p class="mut">Keine anstehenden Termine.</p>'}</section>
+      <section class="card"><header><h3>Wichtigste offene Maßnahmen</h3><button class="btn sm ghost" data-act="tab" data-c="km" data-v="mass">Alle</button></header>${top3.length?top3.map(r=>`<div class="km-r"><b>${r.m.bis?fmtD(r.m.bis):'ohne Frist'}</b><span>${esc(r.m.t||r.gef)}${r.where?' · '+esc(r.where):''}</span></div>`).join(''):'<p class="mut">Keine offenen Maßnahmen.</p>'}</section></div>
+     <section class="card"><header><h3>Unterlagen</h3></header><p class="mut" style="margin-top:0">Dokumente und Verzeichnisse für den Betrieb als PDF.</p><div class="acts">${B('am-pdf','Arbeitsmittelverzeichnis',{c:'sm',i:'down'})}${B('doc-gen','Prüfverzeichnis',{c:'sm',i:'down',d:'data-d="pruef-pdf"'})}${B('doc-gen','Unterweisungsnachweise',{c:'sm',i:'down',d:'data-d="uw-all"'})}${B('doc-gen','Sicherheits- und Gesundheitsschutzdokument',{c:'sm',i:'down',d:'data-d="sige"'})}</div></section>`}
+  else if(tb==='mass'){const rows=[...d.ms].sort((a,b)=>String(a.m.bis||'9').localeCompare(String(b.m.bis||'9')));
+    body=`<p class="mut">Erledigte Maßnahmen anhaken und am Ende mit Unterschrift bestätigen. Die SFK erhält ein Protokoll.</p>${rows.length?rows.map(r=>`<label class="mk ${S.kmSel.has(r.m.id)?'done':''}"><input type="checkbox" data-km="${r.m.id}"${S.kmSel.has(r.m.id)?' checked':''} aria-label="Erledigt"><span><b>${esc(r.m.t||r.gef)}</b><br><small>${esc(r.src)}${r.where?' · '+esc(r.where):''}${r.m.wer?' · verantwortlich: '+esc(r.m.wer):''}</small> ${r.m.bis?kmChip(r.m.bis,d.t):''}</span></label>`).join(''):empty('Keine offenen Maßnahmen','Alle Maßnahmen sind umgesetzt.','','E003')}
+     ${rows.length?bar(B('km-meld','Frage zu einer Maßnahme',{c:'ghost',i:'mail'})+B('kmode-ok',`${S.kmSel.size} als erledigt bestätigen`,{c:'pri',i:'sign'})):''}`}
+  else if(tb==='term'){const fut=d.ev.filter(e=>e.date>=d.t),past=d.ev.filter(e=>e.date<d.t);
+    body=`<section class="card">${fut.length||past.length?[...past.filter(e=>e.kind!=='Termin'),...fut].map(e=>`<div class="km-r"><b>${fmtD(e.date)}</b><span>${esc(e.kind)}: ${esc(e.title)}</span>${e.date<d.t?'<span class="chip bad">überfällig</span>':kmChip(e.date,d.t)}</div>`).join(''):'<p class="mut">Keine Termine oder Fristen.</p>'}</section>`}
+  else if(tb==='uw'){body=`<p class="mut">Unterweisungen je Arbeitsplatz (§ 14 ASchG). „Präsentation starten“ zeigt die Inhalte für die Unterweisung der Beschäftigten.</p>${d.ps.map(p=>{let secs=[];try{secs=uContent(p).filter(x=>x.kind!=='grund')}catch(e){}const l=lastU(p);
+     return `<section class="card km-uw"><header><h3>${esc(p.name||'Arbeitsplatz')}</h3>${l?kmChip(dueU(p),d.t):'<span class="chip bad">noch nicht unterwiesen</span>'}</header><p class="mut" style="margin:0 0 8px">${l?'Letzte Unterweisung '+fmtD(l)+' · nächste '+fmtD(dueU(p)):'Noch keine Unterweisung dokumentiert.'}</p>
+      ${secs.length?`<div class="chips">${secs.slice(0,8).map(x=>`<span class="chip">${esc(x.h||x.g||'')}</span>`).join('')}</div>`:''}<div class="acts" style="margin-top:10px">${B('km-uw','Präsentation starten',{c:'sm pri',i:'play',d:`data-id="${p.id}"`})}</div></section>`}).join('')||empty('Keine Arbeitsplätze','Die SFK legt die Arbeitsplätze an.','','E003')}`}
+  else if(tb==='pruef'){const xs=[...d.pr].sort((a,b)=>(a.n||'0').localeCompare(b.n||'0'));
+    body=`<section class="card">${xs.length?`<div class="tblw"><table class="tbl stack km-tb"><thead><tr><th>Prüfgegenstand</th><th>Art</th><th>Letzte Prüfung</th><th>Nächste Prüfung</th><th>Ergebnis</th></tr></thead><tbody>${xs.map(({x,n})=>`<tr><td><b>${esc(x.bez||'')}</b></td><td>${esc(PRK[x.art]?.n||'')}</td><td>${x.letzte?fmtD(x.letzte):'–'}</td><td>${kmChip(n,d.t)}</td><td>${esc(x.erg||'–')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="mut">Noch keine Prüfgegenstände erfasst.</p>'}</section>`}
+  else if(tb==='gef'){const cnt=a=>[1,2,3,4].map(l=>a.filter(v=>lvl(v)===l).length);const b=cnt(d.hz.map(x=>x.r)),a=cnt(d.hz.map(x=>x.r2));const mx=Math.max(1,...b,...a);const LB=['gering','mittel','hoch','sehr hoch'];
+    const bars=(v)=>v.map((n,i)=>`<div class="km-bar"><span>${LB[i]}</span><i style="--w:${(n/mx*100).toFixed(0)}%;background:var(--r${i+1})"></i><b>${n}</b></div>`).join('');
+    const top=[...d.hz].sort((x,y)=>y.r2-x.r2||y.r-x.r).slice(0,10);
+    body=`<div class="grid km-g"><section class="card"><h3>Risiko ohne Maßnahmen</h3>${bars(b)}</section><section class="card"><h3>Risiko mit umgesetzten Maßnahmen</h3>${bars(a)}</section></div>
+     <section class="card"><h3>Wichtigste Gefährdungen</h3>${top.length?top.map(x=>`<div class="km-r"><span class="km-rk" style="background:var(--r${lvl(x.r2)})">${x.r2}</span><span><b>${esc(x.h.n)}</b><small class="mut"> · ${esc(x.p.name||'')}</small></span></div>`).join(''):'<p class="mut">Noch keine Gefährdungen beurteilt.</p>'}</section>
+     <section class="card"><h3>Arbeitsplätze</h3>${d.ps.map(p=>`<div class="km-r"><b>${(p.hz||[]).length}</b><span>${esc(p.name||'')} · Gefährdungen</span></div>`).join('')||'<p class="mut">Keine Arbeitsplätze.</p>'}</section>`}
+  else if(tb==='am'){body=`<section class="card"><header><h3>Arbeitsmittel</h3>${B('am-pdf','Verzeichnis (PDF)',{c:'sm',i:'down'})}</header>${d.am.length?d.am.map(r=>`<div class="km-am"><span><b>${esc(r.a.n)}</b><small class="mut">${esc([r.a.k,r.wo.map(p=>p.name).join(', ')].filter(Boolean).join(' · '))}</small>${r.a.pr?`<small>Prüfung: ${esc(r.a.pr)}</small>`:''}</span>${r.doc?B('am-doc-open','Betriebsanleitung',{c:'sm',i:'file',d:`data-id="${r.a.id}"`}):'<span class="chip">keine Anleitung</span>'}</div>`).join(''):'<p class="mut">Noch keine Arbeitsmittel erfasst.</p>'}</section>`}
+  else if(tb==='st'){body=`<section class="card"><h3>Arbeitsstoffe</h3>${d.st.length?d.st.map(({s:x})=>`<div class="km-am"><span><b>${esc(x.n)}</b><small class="mut">${esc([(x.h||[]).slice(0,6).join(' '),x.sw?'Signalwort: '+x.sw:''].filter(Boolean).join(' · '))}</small></span>${pics((x.ghs||[]).slice(0,4),'sm')}</div>`).join(''):'<p class="mut">Keine Arbeitsstoffe erfasst.</p>'}</section>`}
+  else if(tb==='psa'){body=d.ps.map(p=>{const fx=psaStd(p);let rec={n:[]};try{rec=psaRec(p)}catch(e){}return `<section class="card"><h3>${esc(p.name||'Arbeitsplatz')}</h3><p class="mut" style="margin-top:0">Festgelegte persönliche Schutzausrüstung</p><div class="chips">${fx.length?fx.map(n=>`<span class="chip ok">${esc(n)}</span>`).join(''):'<span class="mut">Noch nicht festgelegt.</span>'}</div>${rec.n&&rec.n.filter(n=>!fx.includes(n)).length?`<p class="mut" style="margin:10px 0 4px">Laut Gefährdungen zusätzlich empfohlen</p><div class="chips">${rec.n.filter(n=>!fx.includes(n)).map(n=>`<span class="chip warn">${esc(n)}</span>`).join('')}</div>`:''}</section>`}).join('')||'<p class="mut">Keine Arbeitsplätze.</p>'}
+  else if(tb==='unf'){body=`<section class="card"><header><h3>Unfälle und Beinaheunfälle</h3>${B('km-meld','Ereignis melden',{c:'sm pri',i:'plus',d:'data-a="unf"'})}</header>${d.unf.length?d.unf.map(u=>`<div class="km-r"><b>${u.datum?fmtD(u.datum):'–'}</b><span>${esc(u.art==='beinahe'?'Beinaheunfall':'Unfall')}${getP(u.platzId)?' · '+esc(getP(u.platzId).name):''}${u.verl||u.koerper?' · '+esc(u.verl||u.koerper):''}${num(u.ausfall)?' · '+num(u.ausfall)+' Ausfalltage':''}</span></div>`).join(''):'<p class="mut">Keine Unfälle erfasst.</p>'}</section>`}
+  else if(tb==='kont'){body=contactCard()||'<p class="mut">Die SFK hat noch keine Kontaktdaten hinterlegt.</p>'}
+  return `<div class="kmode km2">${head}${tabs('km',tl)}<div class="km-b">${body}</div></div>`}
+/* Ansicht abschirmen: SFK-Navigation, Suche und Schnellaktionen ausblenden */
+const _renderKm=render;render=function(){_renderKm();document.body.classList.toggle('kmon',S.view==='kmode')};
+Object.assign(A,{
+ kmode:()=>{if(!S.kid){toast('Bitte zuerst einen Kunden öffnen.');return}S.kmSel=new Set();S.tab.km='ueb';go('kmode');window.scrollTo(0,0)},
+ 'kmode-exit':async()=>{if(!await ask('Kundenmodus beenden?','Danach sind wieder alle Bereiche der SFK sichtbar, auch Zeiten und Honorare.','Beenden'))return;document.body.classList.remove('kmon');openKunde(S.kid,'mass')},
+ 'km-uw':d=>{const p=getP(d.id);if(p)praesOpen(p)},
+ 'km-meld':d=>{const k=kunde();if(!k)return;const arts=[['hinweis','Hinweis oder Mangel'],['frage','Frage'],['beinahe','Beinaheunfall'],['unfall','Unfall']];
+   modal(`<h2>Meldung an die Sicherheitsfachkraft</h2><p class="mut" style="margin-top:0">${esc(k.name||'')} · Die Meldung erscheint bei der SFK unter „Rückmeldungen von Kunden“.</p>
+    <div class="form"><label class="f full">Art${sel('id="km-a"',arts,d.a==='unf'?'beinahe':'hinweis')}</label><label class="f full">Was ist passiert oder was soll geklärt werden?<textarea class="inp" id="km-t" rows="4" placeholder="z. B. Schutzhaube an der Kreissäge im Maschinenraum beschädigt"></textarea></label>
+    <label class="f full">Ihr Name<input class="inp" id="km-n" autocomplete="name"></label></div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="km-meld-ok">${ic('mail')} Meldung speichern</button></div>`,{label:'Meldung'})},
+ 'km-meld-ok':()=>{const k=kunde();const t=($('#km-t')?.value||'').trim(),n=($('#km-n')?.value||'').trim(),a=$('#km-a')?.value||'hinweis';if(!t){toast('Bitte die Meldung beschreiben.');return}
+   const L={hinweis:'Hinweis/Mangel',frage:'Frage',beinahe:'Beinaheunfall',unfall:'Unfall'}[a];const c=newDoc('kbest',k.id,{datum:today(),name:n||'Betrieb',items:[],msg:L+': '+t,meld:a,neu:true});putDoc(c,true);closeModal();toast('Meldung gespeichert – die SFK sieht sie in den Rückmeldungen.')}});
+const _kmOk=A['kmode-ok'];A['kmode-ok']=async d=>{const v=S.view;await _kmOk(d);if(v==='kmode'&&S.view!=='kmode'){S.tab.km='mass';go('kmode')}};
+
+/* ================= Angestellt: Auswertungen ohne Finanzen ================= */
+const FIN_RX=/Umsatz|Honorar|Ausgaben|Zahlung|Forderung|Ergebnis|Euro|Kilometergeld/i;
+function finStrip(h){if(!isAng()||S.finShow)return h;const t=document.createElement('template');t.innerHTML=h;
+  t.content.querySelectorAll('.cx-card').forEach(c=>{if(FIN_RX.test(c.querySelector('h3')?.textContent||''))c.remove()});
+  t.content.querySelectorAll('.cx-k').forEach(c=>{if(FIN_RX.test(c.querySelector('span')?.textContent||''))c.remove();else{const s=c.querySelector('small');if(s&&/€|EUR|Kilometergeld/.test(s.textContent))s.remove()}});
+  t.content.querySelectorAll('.cx-note').forEach(c=>{if(FIN_RX.test(c.textContent))c.remove()});return t.innerHTML}
+const _vZAuswAng=vZAusw;vZAusw=function(){return finStrip(_vZAuswAng.apply(this,arguments))};
+AWV.zeit[0]=null;Object.defineProperty(AWV.zeit,0,{get:()=>isAng()&&!S.finShow?'Auswertung Zeiten':'Auswertung Zeit & Finanzen'});
+
+/* ================= „+“ → Arbeitsmittel: auch eigene Arbeitsmittel anlegen ================= */
+const _pickPlatzQc=pickPlatz;pickPlatz=async function(kid,title){const r=await _pickPlatzQc(kid,title);S._qc={kid,pid:r};return r};
+const _qCatOwn=qCat;qCat=async function(t){await _qCatOwn(t);if(t!=='am'||!$('#qc-ok')||!S._qc||!S._qc.pid)return;
+  const acts=$('#qc-ok').closest('.acts');acts.classList.add('qc-acts');acts.insertAdjacentHTML('afterbegin',`<button class="btn ghost qc-own" data-act="qc-own">${ic('plus')} Eigenes Arbeitsmittel anlegen</button>`)};
+A['qc-own']=()=>{const c=S._qc;if(!c)return;const q=($('#qc-q')?.value||'').trim();closeModal();S.kid=c.kid;amEditOpen('');if(S.amE){S.amE.ps=[c.pid];if(q){S.amE.n=q}amEditRender()}};
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */
