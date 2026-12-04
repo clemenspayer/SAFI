@@ -35,6 +35,11 @@
 
 ### Neu: Basis-Wissen, Recht mit Paragraphen, Abkürzungen, Fristen-Kachel und Evaluierungs-Assistent
 - **Kundenseite neu gestaltet:** Kopfbereich mit Kennzahlen (Beschäftigte, Arbeitsplätze, Maßnahmen, Evaluierung, Präventionszeit, nächste Frist), Bereichskopf je Seite, übersichtliche Tabellen am PC und Handy
+- **Löschen direkt in Karte und Zeile:** Begehungen, Maßnahmen, Prüfungen, Zeiten und Arbeitsplätze (mit Papierkorb)
+- **Lesbarer:** Arbeitsstoffe und Maßnahmen beim Kunden als übersichtliche Karten, PSA je Arbeitsstätte und PSA-Ausgabe eingeklappt
+- **Neue Gefährdung:** passende Maßnahmen aus dem Datenstamm werden vorgeschlagen (nach STOP)
+- **Stammdaten:** neues Menü in zwei Gruppen (Wissen und Recht, Datenstamm); Recht mit konkreten Zahlen (SVP, Ersthelfer, Fluchtwege, Raumklima, Lärm u. a.)
+- **Navigation:** Kundenbereiche nach Arbeitsablauf (Betrieb, Evaluierung, Umsetzung, Dokumentation, Abrechnung)
 - **Auswählen und Papierkorb:** in allen Kundenbereichen einzeln oder mehrfach ("Alle auswählen") löschen, 30 Tage wiederherstellbar
 - **Grundriss:** größere, erweiterbare Fläche mit Zoom und Vollbild
 - **Test- und Beispielkunden:** zufällige Größe, Standort und Belegschaft mit Alter und Geschlecht; Auswertung der Belegschaft
