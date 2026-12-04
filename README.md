@@ -33,6 +33,23 @@
 
 ---
 
+### Neu in v33
+- **Optionen** (Einstellungen → Optionen und Sicherheit): Team-Modus mit „Bearbeiten“/„Nur lesen“ über die gemeinsame Sync-Datei, App-Sperre mit PIN oder Fingerabdruck, qualifiziert signieren mit ID Austria, E-Rechnung (ebInterface 6.1), mehrere Standorte je Kunde, Zeitmessung per Standort
+- **Änderungsprotokoll mit Rückgängig** (Strg+Z), Verlauf je Eintrag, verschlüsselte Sicherung mit Passwort
+- **PDF ohne Internet:** Bibliothek wird in der installierten App automatisch offline gespeichert
+- **Kalender-Import (.ics)** aus Outlook, Google oder iPhone
+- **Anonyme Kurzbefragung** zu psychischen Belastungen am Tablet (Ergebnisse ab 5 Antworten)
+- **Beinaheunfall-QR-Aushang** und Übernahme der Meldung mit einem Klick
+- **Betriebsanweisungen für 10 Tätigkeiten** (anpassbar, in der Vorlagen-Bibliothek)
+- **Messwerte** je Arbeitsplatz (Beleuchtung, Raumklima, Lärm) mit Grenz- und Richtwertvergleich
+- **Import von Gefährdungen** aus Excel (.xlsx) oder CSV
+- **Erstunterweisung** neuer Mitarbeiter:innen als Checkliste mit Fortschritt
+- **Zusammenlagerung** von Arbeitsstoffen (Orientierung nach H-Sätzen)
+- **Begehungsvergleich:** neu, wiederholt, behoben, noch offen
+- **Kennzahlen aller Kunden** im Vergleich (sortierbar)
+- **Einführungen** beim ersten Öffnen eines Bereichs, **Drucken** für alle Listen
+- **Automatischer Rauchtest** auf GitHub bei jeder neuen Version
+
 ### Neu in v32
 - **Foto-Rundgang** bei Begehungen: Fotos hintereinander aufnehmen, jedes wird ein Mangel (Text tippen oder diktieren, Ort wird übernommen)
 - **Digitale Unterschriften** jetzt auch für Unfallanalyse, Mutterschutz, Explosionsschutz, Sitzungsprotokoll (Vorsitz, Protokoll) und das SiGe-Dokument (Arbeitgeber:in, Arbeitsmedizin, SVP) – erscheinen im PDF
