@@ -33,8 +33,10 @@
 
 ---
 
-### Neu: Basis-Wissen, Fristen-Kachel, Evaluierungs-Assistent und Gefährdungsliste
-- **Stammdaten → Basis:** Stufenbau der Vorschriften (EU bis Bescheid), Grundsätze der Gefahrenverhütung (§ 7 ASchG), STOP-Prinzip, 5 Sicherheitsregeln, Verantwortung Arbeitgeber und Arbeitnehmer
+### Neu: Basis-Wissen, Recht mit Paragraphen, Abkürzungen, Fristen-Kachel und Evaluierungs-Assistent
+- **Stammdaten → Basis:** Stufenbau der Vorschriften, Prinzipien der Bundesverfassung, vier Grundfreiheiten des EU-Binnenmarkts, Grundsätze der Gefahrenverhütung (§ 7 ASchG), STOP-Prinzip, 5 Sicherheitsregeln, innerbetriebliche Verantwortung mit Verbindungspfeilen, Fürsorge-, Beratungs- und Treuepflicht, Rechtsfolgen (Verwaltungsstrafrecht, Strafrecht, Zivilrecht) und Verschuldensgrade
+- **Stammdaten → Recht:** Gesetze und Verordnungen mit den wichtigsten Paragraphen und Kurzinhalt, durchsuchbar bis auf Paragraphenebene
+- **Stammdaten → Abkürzungen:** Abkürzungsverzeichnis mit Suche
 - **Überfällige Fristen:** Tagesziel, drei Zeiträume, Zeitleiste, Kalenderblatt mit Eskalation, Priorität oder nach Kunde sortiert, Schnellknöpfe Erledigt, +1 Woche und Datum (mit Rückgängig)
 - **Evaluierung Schritt für Schritt:** 13 Schritte von Betriebsdaten bis Überprüfung, mit Fortschritt, Begründung und Leiste „Erledigt? Weiter“; auf der Übersicht „Assistent – nächster Schritt“
 - **Gefährdungen je Kunde:** Liste nach Arbeitsstätte mit Schadensausmaß (S), Wahrscheinlichkeit (W), Risiko (R) und Maßnahmen, mit Filter und CSV; Gefährdungen bearbeiten, hinzufügen und löschen

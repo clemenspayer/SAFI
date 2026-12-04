@@ -1489,11 +1489,59 @@ select.gef-sw{min-width:0!important;width:56px;padding:6px 4px;font-weight:700;t
 .bs-bolt{position:absolute;right:26px;top:22px;width:44px;height:auto}
 .bs-stop{display:grid;gap:10px}
 .bs-stop>div{display:flex;gap:14px;align-items:center;margin-left:calc(var(--i)*22px);padding:10px 14px;border-radius:14px;background:color-mix(in srgb,var(--c) 9%,var(--sf));border-left:5px solid var(--c)}
-.bs-stop span{font-size:2.2rem;font-weight:900;line-height:1;color:var(--c);width:36px;text-align:center;font-family:Georgia,serif}
+.bs-stop span{font-size:2.2rem;font-weight:900;line-height:1;color:light-dark(var(--c),color-mix(in srgb,var(--c) 40%,#fff));width:36px;text-align:center;font-family:Georgia,serif}
 .bs-stop b{display:block;font-size:.98rem}.bs-stop small{color:var(--mut);font-size:.82rem}
 .bs-note{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--sf2);font-weight:650;font-size:.9rem;line-height:1.45}
 .bs-disc{font-size:.8rem;margin:0}
 @media (max-width:1000px){.bs-h,.bs-2{grid-template-columns:minmax(0,1fr)}.bs-gv{grid-template-columns:minmax(0,1fr);gap:22px}.bs-gv li{order:0!important}.bs-gv li::after,.bs-gv li.rev::after,.bs-gv li.turn::after{content:'⇓'!important;display:block!important;right:auto!important;left:50%!important;top:auto!important;bottom:-22px!important;transform:translateX(-50%)!important}.bs-gv li:last-child::after{display:none!important}.bs-gv li:nth-child(4).rev::before{display:none}.bs-vb{grid-template-columns:minmax(0,1fr)}.bs-at .bs-lv{margin-left:calc(var(--d,0)*6px)}}
+
+/* Basis: Verbindungen, Pflichten, Verfassung, Binnenmarkt, Verschulden, Rechtsfolgen */
+.bs-v{position:relative;padding-left:38px}
+.bs-vl{position:absolute;left:0;top:0;pointer-events:none;overflow:visible;color:light-dark(#5A6B7F,#9FB0C3);z-index:1}
+.bs-leg{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:.78rem;color:var(--mut)}.bs-leg i{width:22px;height:0;border-top:1.6px solid currentColor;position:relative}.bs-leg i::after{content:'';position:absolute;right:-2px;top:-4.5px;border:4px solid transparent;border-left:6px solid currentColor;border-right:0}
+.bs-pf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.bs-pf article{display:block;border-radius:14px;padding:14px 16px;background:var(--sf);border:1px solid var(--line);border-top:4px solid var(--c)}
+.bs-pf .ag{--c:#0A5BAD}.bs-pf .sfk{--c:#8F5600}.bs-pf .an{--c:#0F7A53}
+.bs-pf h3{margin:0;font-size:1rem}.bs-pf small{display:block;color:var(--mut);font-size:.76rem;margin:2px 0 8px}
+.bs-pf ul{margin:0;padding-left:18px;display:grid;gap:6px}.bs-pf li{font-size:.86rem;line-height:1.45}
+.bs-pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bs-pr>div{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;padding:12px;border-radius:12px;background:color-mix(in srgb,#C4001F 6%,var(--sf));border:1px solid var(--line)}
+.bs-pr span{grid-row:span 2;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#C4001F;color:#fff;font-weight:800;font-size:.85rem}
+.bs-pr b{font-size:.9rem}.bs-pr small{font-size:.79rem;color:var(--mut);line-height:1.4}
+.bs-gf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bs-gf>div{display:grid;gap:4px;padding:14px;border-radius:14px;background:linear-gradient(135deg,#0A3D8F,#1F5FBF);color:#fff;position:relative;overflow:hidden}
+.bs-gf>div::before{content:'★';position:absolute;right:10px;top:6px;font-size:1.4rem;color:#FFD400;opacity:.9}
+.bs-gf b{font-size:.95rem;padding-right:24px}.bs-gf small{font-size:.8rem;color:#E3EDFF;line-height:1.4}.bs-gf em{font-style:normal;font-size:.76rem;color:#FFE680;font-weight:600;line-height:1.4}
+.bs-vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;position:relative;padding-top:14px}
+.bs-vs::before{content:'';position:absolute;left:0;right:0;top:0;height:6px;border-radius:99px;background:linear-gradient(90deg,#E59A00,#E4405F,#7A0014)}
+.bs-vs>div{display:grid;align-content:start;gap:6px;padding:14px;border-radius:14px;background:var(--sf);border:1px solid var(--line);border-top:4px solid var(--c)}
+.bs-vs .f1{--c:#E59A00}.bs-vs .f2{--c:#C42847}.bs-vs .f3{--c:#A3001A}
+.bs-vs>div>span{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font-weight:800}.bs-vs .f1 span{color:#2A1A00}
+.bs-vs b{font-size:1rem}.bs-vs small{color:var(--mut);font-size:.76rem}.bs-vs p{margin:0;font-size:.86rem;line-height:1.45}
+.bs-vs li b{font-size:inherit}.bs-vs ul{margin:0;padding-left:18px;font-size:.84rem;display:grid;gap:3px}.bs-vs em{font-style:normal;font-size:.8rem;color:light-dark(#0A5BAD,#9CC2FF)}.bs-vs i{font-style:normal;font-size:.78rem;font-weight:700;color:light-dark(#A3001A,#FF9A9A)}
+.bs-rf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.bs-rf article{display:grid;gap:10px;border-radius:14px;padding:14px 16px;background:var(--sf);border:1px solid var(--line);border-left:5px solid var(--c)}
+.bs-rf .v{--c:#E59A00}.bs-rf .s{--c:#C4001F}.bs-rf .z{--c:#0A5BAD}
+.bs-rf h3{margin:0;font-size:1rem}.bs-rf p{margin:0;font-size:.87rem;line-height:1.5}.bs-rf small{font-size:.79rem;color:var(--mut);line-height:1.45}
+.bs-ex2{display:grid;gap:4px;padding:10px 12px;border-radius:10px;background:var(--sf2)}.bs-ex2 b{font-size:.84rem}.bs-ex2 span{font-size:.84rem;line-height:1.45}
+.bs-ar{list-style:none;margin:0;padding:0;display:grid;gap:5px}.bs-ar li{font-size:.85rem;line-height:1.45;padding-left:20px;position:relative}.bs-ar li::before{content:'➔';position:absolute;left:0;color:var(--c)}
+.bs-h4{font-size:.86rem}
+.bs-box{border:1.5px solid var(--ink);border-radius:8px;padding:9px 11px;font-size:.85rem;line-height:1.45}
+@media (max-width:1100px){.bs-pf,.bs-rf,.bs-vs{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.bs-pr,.bs-gf{grid-template-columns:minmax(0,1fr)}.bs-v{padding-left:32px}}
+/* Recht: Paragraphen */
+.rq-w{border-bottom:1px solid var(--line)}.rq-w:last-child{border-bottom:0}.rq-w>.rq{border-bottom:0}
+.rp{margin:0 0 10px 0;padding:0 0 0 calc(var(--rqa,64px) + 12px)}
+.rp summary{cursor:pointer;font-size:.82rem;font-weight:700;color:light-dark(#0A5BAD,#9CC2FF);padding:4px 0;list-style-position:outside}
+.rp dl{margin:6px 0 4px;display:grid;gap:2px}
+.rp dl>div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:6px 8px;border-radius:8px}.rp dl>div:nth-child(odd){background:var(--sf2)}
+.rp dt{font-weight:800;font-size:.82rem;font-variant-numeric:tabular-nums}.rp dd{margin:0;display:grid;gap:1px}.rp dd b{font-size:.84rem}.rp dd span{font-size:.8rem;color:var(--mut);line-height:1.4}
+@media (max-width:600px){.rp{padding-left:0}}
+/* Abkürzungen */
+.abk{columns:3 300px;column-gap:12px}
+.abk-g{padding:12px 14px!important;break-inside:avoid;margin:0 0 12px!important;display:block}.abk-g h3{margin:0 0 6px;font-size:1.05rem;color:light-dark(#C4001F,#FF8A9A)}
+.abk-g dl{margin:0;display:grid;gap:3px}.abk-g dl>div{display:grid;grid-template-columns:minmax(80px,auto) 1fr;gap:10px;font-size:.86rem;padding:3px 0;border-bottom:1px dashed var(--line)}.abk-g dl>div:last-child{border-bottom:0}
+.abk-g dt{font-weight:800}.abk-g dd{margin:0;color:var(--ink)}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -6363,7 +6411,7 @@ function vRecht(){const q=(S.q.recht||'').toLowerCase();const m=x=>!q||x.slice(0
   <div id="r-recht" style="margin-top:12px">${grp||'<p class="mut">Kein Treffer.</p>'}
   <section class="card rq-g"><h3>Weitere Informationsquellen</h3>${RECHT_W.map(([t,u,d])=>`<div class="rq"><span class="rq-a">${ic('law')}</span><span class="rq-t"><b>${esc(t)}</b><span class="sub">${esc(d)}</span></span><span class="rq-l"><a class="btn sm ghost" href="${u}" target="_blank" rel="noopener">Öffnen</a></span></div>`).join('')}</section></div>`}
 const _rEigeneCX=rEigene;
-const _vStammCX=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(data-c="stamm" data-v="eig">[^]*?<\/button>)/,`$1<button class="tab" role="tab" aria-selected="${on}" data-act="tab" data-c="stamm" data-v="recht">Rechtsgrundlagen</button>`);
+const _vStammCX=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(data-c="stamm" data-v="eig">[^]*?<\/button>)/,`$1<button class="tab" role="tab" aria-selected="${on}" data-act="tab" data-c="stamm" data-v="recht">Recht</button>`);
   if(S.tab.stamm!=='recht')return addTab(_vStammCX(),false);
   S.tab.stamm='eig';rEigene=()=>'<!--CXRECHT-->';let h;try{h=_vStammCX()}finally{rEigene=_rEigeneCX;S.tab.stamm='recht'}
   h=h.replace('aria-selected="true" data-act="tab" data-c="stamm" data-v="eig"','aria-selected="false" data-act="tab" data-c="stamm" data-v="eig"');
@@ -6588,7 +6636,7 @@ HELP.push(
  {id:'recht',t:'Rechner, Richtwerte und Rechtsgrundlagen',i:'calc',d:'Berechnungen mit typischen Werten und Links zu Gesetzen und Verordnungen.',s:[
   ['Rechner öffnen','Am Computer links unter „Werkzeuge“, am Handy über „⋯ Mehr“ → „Rechner“ – z. B. Präventionszeit, Lärm, Vibrationen, Beleuchtung.',()=>go('rechner'),'Rechner öffnen'],
   ['Richtwerte übernehmen','Beim Lärm-Rechner zeigt die Liste typische Schallpegel von Maschinen und Fahrzeugen. „Übernehmen“ setzt den Wert als Zeile ein – Dauer ergänzen. Bei der Beleuchtung wählt ein Antippen den Bereich.'],
-  ['Rechtsgrundlagen','Stammdaten → „Rechtsgrundlagen“: ASchG und Verordnungen mit Links ins RIS (geltende Fassung).',()=>{go('stamm');S.tab.stamm='recht';render()},'Rechtsgrundlagen öffnen']]});
+  ['Recht','Stammdaten → „Recht“: Gesetze und Verordnungen mit den wichtigsten Paragraphen und Links ins RIS (geltende Fassung). Daneben das Abkürzungsverzeichnis.',()=>{go('stamm');S.tab.stamm='recht';render()},'Recht öffnen']]});
 HELP.push({id:'ang',t:'Angestellt oder freiberuflich',i:'gear',d:'Finanzfunktionen ausblenden und Arbeitgeberdaten verwenden.',s:[
  ['Einstellen','Einstellungen → Darstellung → „Angestellt“ oder „Freiberuflich“. Die Frage kommt auch beim ersten Start.',goEG('darst'),'Zur Darstellung'],
  ['Angestellt','Honorarnoten, Rechnungen, Ausgaben und Jahresabschluss werden ausgeblendet. In Zeit & Finanzen holt „Mehr anzeigen“ sie bei Bedarf zurück.'],
@@ -7906,17 +7954,40 @@ function basisHTML(){
   const GV=['Vermeiden von Risiken','Abschätzen nicht vermeidbarer Risiken','Gefahrenbekämpfung an der Quelle','Berücksichtigung Faktor Mensch','Berücksichtigung Stand der Technik','Ausschaltung oder Verringerung von Gefahren','Planung der Gefahrenverhütung','Kollektiver vor individuellem Schutz','Anweisungen an Arbeitnehmer:innen'];
   const gv=`<section class="card bs-card"><header><h2>Grundsätze der Gefahrenverhütung</h2><small>§ 7 ASchG – in dieser Reihenfolge anwenden</small></header>
    <ol class="bs-gv">${GV.map((t,i)=>`<li style="--o:${[1,2,3,6,5,4,7,8,9][i]}" class="${[3,4,5].includes(i)?'rev':''} ${i===2||i===5?'turn':''}"><span>${i+1}</span><b>${esc(t)}</b></li>`).join('')}</ol></section>`;
-  const vb=(t,d,rs,cls,adv)=>`<div class="bs-vb ${cls}"><div class="bs-vb-b"><b>${t}</b>${d?`<small>${d}</small>`:''}${adv?`<em>${adv}</em>`:''}</div><div class="bs-vb-r">${rs.map(r=>`<span class="${r==='keine'?'no':r==='nur fachliche Richtigkeit'?'fa':''}">${r}</span>`).join('')}</div></div>`;
+  const vb=(t,d,rs,cls,adv)=>`<div class="bs-vb ${cls}"><div class="bs-vb-b" data-vb="${cls}"><b>${t}</b>${d?`<small>${d}</small>`:''}${adv?`<em>${adv}</em>`:''}</div><div class="bs-vb-r">${rs.map(r=>`<span class="${r==='keine'?'no':r==='nur fachliche Richtigkeit'?'fa':''}">${r}</span>`).join('')}</div></div>`;
   const R3=['Verwaltungsstrafrecht','Strafrecht','Zivilrecht'];
   const ver=`<section class="card bs-card"><header><h2>Innerbetriebliche Verantwortung</h2><small>rechts: Verantwortung nach außen</small></header>
-   <div class="bs-v"><div class="bs-vz ag"><span class="bs-zone">Arbeitgeberseite</span>
+   <div class="bs-v"><svg class="bs-vl" aria-hidden="true"></svg><div class="bs-vz ag"><span class="bs-zone">Arbeitgeberseite</span>
      ${vb('Arbeitgeber:in','Hauptverantwortliche:r für Sicherheit im Betrieb',R3,'ag1')}
      ${vb('Verantwortliche:r Beauftragte:r','nach § 9 VStG iVm § 23 ArbIG',R3,'ag2')}
      ${vb('Präventivfachkräfte','Sicherheitsfachkraft, Arbeitsmediziner:in',['nur fachliche Richtigkeit'],'ag3','beraten Arbeitgeber:in und Beauftragte')}</div>
     <div class="bs-vz an"><span class="bs-zone">Arbeitnehmerseite</span>
      ${vb('Sicherheitsvertrauensperson','',['keine'],'an1','berät und unterstützt Arbeitnehmer:innen und Arbeitgeber:in')}
      ${vb('Betriebsrat','',['keine'],'an2','vertritt die Arbeitnehmer:innen')}
-     ${vb('Arbeitnehmer:innen','Verwendung von Sicherheitseinrichtungen und persönlicher Schutzausrüstung',R3,'an3')}</div></div></section>`;
+     ${vb('Arbeitnehmer:innen','Verwendung von Sicherheitseinrichtungen und persönlicher Schutzausrüstung',R3,'an3')}</div></div>
+   <p class="bs-leg"><i></i>Pfeile links: berät bzw. unterstützt · rechts: Verantwortung nach außen</p>
+   <div class="bs-pf">
+    <article class="ag"><h3>Fürsorgepflicht der Arbeitgeber:innen</h3><small>§ 1157 ABGB · § 3 ASchG</small><ul>
+     <li>Für Sicherheit und Gesundheitsschutz der Arbeitnehmer:innen in allen Aspekten, die die Arbeit betreffen, sorgen.</li>
+     <li>Gefahren ermitteln und beurteilen, Maßnahmen festlegen und dokumentieren (§§ 4, 5 ASchG) – nach den Grundsätzen der Gefahrenverhütung (§ 7).</li>
+     <li>Geeignete Arbeitsmittel, Arbeitsstoffe und PSA bereitstellen; die Kosten dürfen nicht zu Lasten der Arbeitnehmer:innen gehen.</li>
+     <li>Informieren und unterweisen (§§ 12, 14), Präventivfachkräfte bestellen (§§ 73, 79) und die nötige Organisation und Mittel bereitstellen.</li>
+     <li>Ist der Arbeitgeber nicht selbst im notwendigen Umfang anwesend, eine geeignete Person beauftragen, die auf die Schutzmaßnahmen achtet (§ 3 Abs. 3).</li>
+     <li>Auch Schutz der Persönlichkeit, z. B. vor Belästigung und Mobbing.</li></ul></article>
+    <article class="sfk"><h3>Beratung durch die Sicherheitsfachkraft</h3><small>§§ 76, 77, 86 ASchG · Pflicht zur fachlichen Richtigkeit</small><ul>
+     <li>Berät Arbeitgeber, Arbeitnehmer:innen, SVP und Belegschaftsorgane zu Arbeitssicherheit und menschengerechter Arbeitsgestaltung und unterstützt den Arbeitgeber bei seinen Pflichten.</li>
+     <li>Wird u. a. bei Evaluierung, Auswahl von Arbeitsmitteln und PSA, Unterweisung und Unfalluntersuchung beigezogen; dokumentiert ihre Tätigkeit (§ 84).</li>
+     <li>Ist bei der Anwendung ihrer Fachkunde weisungsfrei, hat aber keine Anordnungsbefugnis – die Umsetzung bleibt Sache des Arbeitgebers.</li>
+     <li>Meldet festgestellte Mängel dem Arbeitgeber bzw. den Verantwortlichen (§ 86).</li>
+     <li><b>Fachliche Richtigkeit:</b> Die SFK haftet dafür, dass ihre Beratung dem Stand der Technik und den Vorschriften entspricht. Eine fehlerhafte Beratung kann zivilrechtliche Folgen (Schadenersatz) und bei einem Unfall auch strafrechtliche Folgen haben. Empfehlungen daher nachvollziehbar schriftlich festhalten.</li></ul></article>
+    <article class="an"><h3>Treuepflicht der Arbeitnehmer:innen</h3><small>Arbeitsvertrag · § 15 ASchG</small><ul>
+     <li>Die Interessen des Arbeitgebers wahren und Schaden vom Betrieb abwenden.</li>
+     <li>Schutzmaßnahmen nach Unterweisung und Anweisung anwenden; Arbeitsmittel und PSA bestimmungsgemäß benutzen.</li>
+     <li>Schutzeinrichtungen nicht entfernen, verändern oder umgehen.</li>
+     <li>Sich nicht durch Alkohol, Arzneimittel oder Suchtgift in einen Zustand versetzen, in dem man sich oder andere gefährdet.</li>
+     <li>Arbeitsunfälle, Beinaheunfälle, ernste Gefahren und Mängel an Schutzeinrichtungen unverzüglich melden.</li>
+     <li>Verstöße können verwaltungsstrafrechtliche und arbeitsrechtliche Folgen haben.</li></ul></article>
+   </div></section>`;
   const SR=['Freischalten','Gegen Wiedereinschalten sichern','Spannungsfreiheit feststellen','Erden und kurzschließen','Benachbarte, unter Spannung stehende Teile abdecken oder abschranken'];
   const sr=`<section class="card bs-card"><header><h2>5 Sicherheitsregeln</h2><small>vor Beginn von Arbeiten an elektrischen Anlagen</small></header>
    <div class="bs-sign"><div class="bs-sign-i"><h3>5 Sicherheitsregeln</h3><p>Vor Beginn der Arbeiten:</p><ol>${SR.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div><svg class="bs-bolt" viewBox="0 0 60 140" aria-hidden="true"><path d="M38 2 8 74h22L14 138l40-84H32L46 2z" fill="#C4001F"/></svg></div></section>`;
@@ -7924,13 +7995,175 @@ function basisHTML(){
   const stop=`<section class="card bs-card"><header><h2>STOP-Prinzip</h2><small>Prinzip der Gefahrenverhütung</small></header>
    <div class="bs-stop">${SP.map(([l,t,d,c],i)=>`<div style="--c:${c};--i:${i}"><span>${l}</span><div><b>${t}</b><small>${d}</small></div></div>`).join('')}</div>
    <p class="bs-note">Arbeitsverfahren so gestalten, dass keine PSA notwendig ist bzw. auf ein Minimum reduziert wird.</p></section>`;
-  return `<div class="bs">${hier}${gv}<div class="bs-2">${stop}${sr}</div>${ver}<p class="mut bs-disc">Übersicht zur Orientierung. Maßgeblich sind die jeweils geltenden Rechtsvorschriften (Rechtsinformationssystem des Bundes, RIS). Die Beispiele sind eine Auswahl.</p></div>`}
+
+  const PR=[['Demokratisches Prinzip','Das Recht geht vom Volk aus (Art. 1 B-VG): Gesetze beschließt das gewählte Parlament.'],
+   ['Republikanisches Prinzip','Staatsoberhaupt ist der auf Zeit gewählte Bundespräsident.'],
+   ['Bundesstaatliches Prinzip','Bund und neun Länder mit eigener Gesetzgebung und Vollziehung (Art. 2 B-VG); die Kompetenzen regeln Art. 10 bis 15 B-VG.'],
+   ['Rechtsstaatliches Prinzip','Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze ausgeübt werden (Art. 18 B-VG); Rechtsschutz durch Gerichte.'],
+   ['Gewaltenteilendes Prinzip','Gesetzgebung, Verwaltung und Gerichtsbarkeit sind voneinander getrennt.'],
+   ['Liberales Prinzip','Grund- und Freiheitsrechte schützen den Einzelnen vor dem Staat (z. B. StGG 1867, EMRK).']];
+  const bvg=`<section class="card bs-card"><header><h2>Prinzipien der Bundesverfassung</h2><small>Grundprinzipien („Baugesetze“) des B-VG</small></header>
+   <div class="bs-pr">${PR.map(([t,d],i)=>`<div><span>${i+1}</span><b>${t}</b><small>${d}</small></div>`).join('')}</div>
+   <p class="bs-note">Eine Änderung dieser Grundprinzipien ist eine Gesamtänderung der Bundesverfassung und braucht eine Volksabstimmung (Art. 44 Abs. 3 B-VG). Arbeitnehmer:innenschutz ist Bundessache in Gesetzgebung und Vollziehung (Art. 10 B-VG); Ausnahmen gelten z. B. für Bedienstete von Ländern und Gemeinden sowie für die Land- und Forstwirtschaft.</p></section>`;
+  const GF=[['Freier Warenverkehr','Waren dürfen ohne Zölle und Handelshemmnisse gehandelt werden.','CE-Kennzeichnung, Maschinen- und PSA-Verordnung: einheitliche Anforderungen an Produkte.','box'],
+   ['Freier Personenverkehr','Arbeitnehmer:innen dürfen in jedem Mitgliedstaat arbeiten, Selbstständige sich niederlassen.','Unterweisung in verständlicher Sprache, Anerkennung von Qualifikationen.','users'],
+   ['Freier Dienstleistungsverkehr','Unternehmen dürfen Leistungen in anderen Mitgliedstaaten erbringen.','Entsendung, Fremdfirmen auf Baustellen – Koordination nach § 8 ASchG.','tool'],
+   ['Freier Kapital- und Zahlungsverkehr','Geld und Kapital dürfen frei über Grenzen fließen.','Investitionen und Zahlungen ohne Beschränkungen.','euro']];
+  const eu=`<section class="card bs-card"><header><h2>Europäischer Binnenmarkt</h2><small>die vier Grundfreiheiten</small></header>
+   <div class="bs-gf">${GF.map(([t,d,s2],i)=>`<div style="--i:${i}"><b>${t}</b><small>${d}</small><em>${s2}</em></div>`).join('')}</div>
+   <p class="bs-note">Produktvorschriften (z. B. Maschinen, PSA) gelten im Binnenmarkt einheitlich. Die Arbeitsschutz-Richtlinien sind dagegen Mindestvorschriften: Österreich darf strengere Regeln erlassen.</p></section>`;
+  const vs=`<section class="card bs-card"><header><h2>Verschuldensgrade</h2><small>§§ 5, 6 StGB – von leicht nach schwer</small></header>
+   <div class="bs-vs">
+    <div class="f1"><span>1</span><b>Fahrlässig</b><small>§ 6 Abs. 1 und 2 StGB</small><p>Wer die Sorgfalt außer Acht lässt, zu der er nach den Umständen verpflichtet, nach seinen geistigen und körperlichen Verhältnissen befähigt ist und die ihm zuzumuten ist.</p><ul><li><b>unbewusst:</b> erkennt nicht, dass etwas passieren könnte</li><li><b>bewusst:</b> hält es für möglich, will es aber nicht herbeiführen</li></ul><em>Beispiel: Schutzhaube nach dem Einrichten vergessen.</em></div>
+    <div class="f2"><span>2</span><b>Grob fahrlässig</b><small>§ 6 Abs. 3 StGB</small><p>Wer ungewöhnlich und auffallend sorgfaltswidrig handelt, sodass der Eintritt des Schadens als geradezu wahrscheinlich vorhersehbar war.</p><em>Beispiel: trotz bekanntem Mangel und Warnungen weiterarbeiten lassen.</em><i>Folgen u. a.: § 81 statt § 80 StGB, Regress nach § 334 ASVG</i></div>
+    <div class="f3"><span>3</span><b>Vorsätzlich</b><small>§ 5 StGB</small><p>Wer den Schaden bzw. das Tatbild verwirklichen will. Es genügt, dass er es ernstlich für möglich hält und sich damit abfindet (bedingter Vorsatz). Steigerungen: wissentlich, absichtlich.</p><em>Beispiel: Schutzeinrichtung bewusst überbrücken, um schneller zu arbeiten.</em><i>Folgen u. a.: kein Haftungsprivileg nach § 333 ASVG</i></div>
+   </div>
+   <p class="bs-note">Nach dem StGB ist nur vorsätzliches Handeln strafbar, außer das Gesetz bestimmt es auch für Fahrlässigkeit (§ 7 StGB), wie bei §§ 80, 81 und 88 StGB. Im Verwaltungsstrafrecht genügt Fahrlässigkeit (§ 5 VStG).</p></section>`;
+  const rf=`<section class="card bs-card"><header><h2>Rechtsfolgen</h2><small>Verwaltungsstrafrecht · Gerichtliches Strafrecht · Zivilrecht</small></header>
+   <div class="bs-rf">
+    <article class="v"><h3>Verwaltungsstrafrecht</h3><p>Geldstrafen werden nicht verhängt, weil ein Unfall passiert ist, sondern weil <b>Verhaltensnormen nicht eingehalten</b> wurden – also auch ganz ohne Unfall.</p>
+     <div class="bs-ex2"><b>Beispiel § 3 Abs. 3 ASchG – Allgemeine Pflichten der Arbeitgeber</b><span>Für eine Arbeitsstätte, Baustelle oder auswärtige Arbeitsstelle, auf der der Arbeitgeber nicht im notwendigen Umfang selbst anwesend ist, ist eine geeignete Person zu beauftragen, die auf die Durchführung der notwendigen Schutzmaßnahmen achtet.</span></div>
+     <small>Strafen nach § 130 ASchG; zuständig ist die Bezirksverwaltungsbehörde, meist auf Anzeige des Arbeitsinspektorats.</small></article>
+    <article class="s"><h3>Gerichtliches Strafrecht</h3><p>Wird bei einem Arbeitsunfall eine Person getötet oder verletzt, kann es bei <b>Fremdverschulden</b> zu einem Strafverfahren kommen. Voraussetzung ist die schuldhafte (vorsätzliche oder fahrlässige) Verwirklichung eines Tatbestands im StGB, z. B. §§ 80, 81, 88.</p>
+     <ul class="bs-ar"><li>Die Anzeige erstattet die Exekutive (Polizei).</li><li>Das Strafgericht wird nur auf Antrag des öffentlichen Anklägers (Staatsanwaltschaft) tätig.</li></ul>
+     <b class="bs-h4">Für die Höhe der Strafe sind ausschlaggebend:</b>
+     <ul class="bs-ar"><li><b>Verschuldensgrad</b> – fahrlässig, grob fahrlässig, vorsätzlich</li><li><b>Unfallfolgen</b> – leichte oder schwere Verletzungen, Tod</li><li><b>Milderungsgründe</b> – z. B. einwandfreies Vorleben, Mitverschulden des Verletzten</li><li><b>Erschwerungsgründe</b> – z. B. einschlägige Vorstrafen, Wissensstand des Angeklagten, klare gesetzliche Bestimmungen</li></ul>
+     <div class="bs-box">Auch eine <b>Unterlassung</b> (§ 2 StGB), die zu einem Unfall führt, steht unter Strafandrohung.</div>
+     <small>Im Strafrecht muss die Übertretung einer Vorschrift zur Verletzung oder Tötung einer Person führen, damit eine Strafe ausgesprochen werden kann.</small></article>
+    <article class="z"><h3>Zivilrecht</h3><p>Wer einen anderen schuldhaft (vorsätzlich oder fahrlässig) schädigt, ist gesetzlich verpflichtet, den Schaden zu ersetzen.</p>
+     <div class="bs-ex2"><b>Haftungsprivileg – § 333 ASVG</b><span>Der Arbeitgeber haftet dem verletzten Arbeitnehmer nach einem Arbeitsunfall in seinem Betrieb nur bei <u>vorsätzlicher</u> Unfallverursachung, nicht jedoch bei bloß fahrlässiger Schadenszufügung. Auch der Arbeitsaufseher haftet gegenüber dem Verletzten nach Zivilrecht nicht.</span></div>
+     <div class="bs-ex2"><b>Regress – § 334 ASVG</b><span>Der Sozialversicherungsträger kann bei grober Fahrlässigkeit und Vorsatz Rückgriff nehmen.</span></div></article>
+   </div></section>`;
+  return `<div class="bs">${hier}<div class="bs-2">${bvg}${eu}</div>${gv}<div class="bs-2">${stop}${sr}</div>${ver}${rf}${vs}<p class="mut bs-disc">Übersicht zur Orientierung. Maßgeblich sind die jeweils geltenden Rechtsvorschriften (Rechtsinformationssystem des Bundes, RIS). Die Beispiele sind eine Auswahl.</p></div>`}
 const _vStammBS=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(<div class="tabs"[^>]*>)/,`$1<button class="tab" role="tab" aria-selected="${on}" data-act="tab" data-c="stamm" data-v="basis">Basis</button>`);
   if(S.tab.stamm!=='basis')return addTab(_vStammBS(),false);
   S.tab.stamm='pic';let h;try{h=_vStammBS()}finally{S.tab.stamm='basis'}
   h=h.replace(/aria-selected="true"(\s+data-act="tab" data-c="stamm")/g,'aria-selected="false"$1');
   const i=h.indexOf('<div class="signs">');if(i>=0)h=h.slice(0,i)+basisHTML();
   return addTab(h,true)};
+
+/* Verbindungspfeile in der Grafik „Innerbetriebliche Verantwortung“ */
+function bsLines(){const v=document.querySelector('.bs-v');if(!v)return;const svg=v.querySelector('.bs-vl');if(!svg)return;
+  const R=v.getBoundingClientRect();if(!R.width)return;const b=k=>v.querySelector(`[data-vb="${k}"]`)?.getBoundingClientRect();
+  const C=[['an1','ag1',0,-9],['ag3','ag1',1,7],['ag3','ag2',2,0],['an1','an3',1,9],['an2','an3',2,-7]];
+  const L=[7,17,27];let d='';
+  C.forEach(([f,t,l,o])=>{const a=b(f),z=b(t);if(!a||!z)return;const sx=a.left-R.left,sy=a.top+a.height/2-R.top+(f==='ag3'?(t==='ag1'?-7:7):f==='an1'?(t==='ag1'?-6:6):0),ex=z.left-R.left-1,ey=z.top+z.height/2-R.top+o,x=L[l];
+    d+=`<path d="M${sx} ${sy}H${x}V${ey}H${ex}" marker-end="url(#bsar)"/>`});
+  svg.setAttribute('viewBox',`0 0 ${R.width} ${R.height}`);svg.setAttribute('width',R.width);svg.setAttribute('height',R.height);
+  svg.innerHTML=`<defs><marker id="bsar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">${d}</g>`;
+  if(!v.__ro&&window.ResizeObserver){v.__ro=new ResizeObserver(()=>requestAnimationFrame(bsLines));v.__ro.observe(v)}}
+const _renderBS=render;render=function(){const r=_renderBS.apply(this,arguments);if(typeof requestAnimationFrame==='function'&&document.querySelector('.bs-v'))requestAnimationFrame(bsLines);return r};
+
+/* ================= Stammdaten: „Recht“ – wichtige Paragraphen je Gesetz/Verordnung + Abkürzungsverzeichnis ================= */
+/* Paragraphen-Überschriften gegen RIS/JUSLINE abgeglichen (12/2026); Kurzinhalte sind eigene Zusammenfassungen zur Orientierung. */
+const RPAR={
+ 'ASchG':[['§ 3','Allgemeine Pflichten der Arbeitgeber','Für Sicherheit und Gesundheitsschutz der Arbeitnehmer:innen in allen Aspekten der Arbeit sorgen. Abs. 3: Ist der Arbeitgeber nicht im notwendigen Umfang anwesend, eine geeignete Person beauftragen, die auf die Schutzmaßnahmen achtet.'],
+  ['§ 4','Arbeitsplatzevaluierung','Gefahren ermitteln und beurteilen, Maßnahmen festlegen; Evaluierung überprüfen und anpassen, z. B. nach Unfällen oder Änderungen.'],
+  ['§ 5','Sicherheits- und Gesundheitsschutzdokumente','Ergebnisse der Evaluierung und die festgelegten Maßnahmen schriftlich festhalten (Details: DOK-VO).'],
+  ['§ 6','Einsatz der Arbeitnehmer','Eignung (Gesundheit, Ausbildung, Erfahrung) beim Einsatz berücksichtigen.'],
+  ['§ 7','Grundsätze der Gefahrenverhütung','Rangfolge der Schutzmaßnahmen: vermeiden, an der Quelle bekämpfen, kollektiv vor individuell, Anweisungen zuletzt.'],
+  ['§ 8','Koordination','Zusammenarbeit, wenn Arbeitnehmer:innen mehrerer Arbeitgeber (z. B. Fremdfirmen) in einer Arbeitsstätte tätig sind.'],
+  ['§ 9','Überlassung','Pflichten von Überlasser und Beschäftiger bei Arbeitskräfteüberlassung.'],
+  ['§ 10','Bestellung von Sicherheitsvertrauenspersonen','Bestellung von SVP abhängig von der Anzahl der Arbeitnehmer:innen (Mindestanzahl: SVP-VO).'],
+  ['§ 11','Aufgaben und Beteiligung der SVP','Information, Beratung und Unterstützung von Arbeitnehmer:innen und Arbeitgeber.'],
+  ['§ 12','Information','Arbeitnehmer:innen über Gefahren und Maßnahmen informieren.'],
+  ['§ 13','Anhörung und Beteiligung','Arbeitnehmer:innen bzw. SVP in Fragen der Sicherheit anhören und beteiligen.'],
+  ['§ 14','Unterweisung','Ausreichend und angemessen unterweisen: vor Arbeitsaufnahme, bei Änderungen, nach Unfällen und regelmäßig; verständlich.'],
+  ['§ 15','Pflichten der Arbeitnehmer','Schutzmaßnahmen anwenden, Arbeitsmittel und PSA richtig benutzen, Schutzeinrichtungen nicht entfernen, Unfälle und Gefahren melden.'],
+  ['§ 16','Aufzeichnungen und Berichte über Arbeitsunfälle','Tödliche Unfälle und Unfälle mit mehr als drei Kalendertagen Arbeitsausfall aufzeichnen.'],
+  ['§ 17','Instandhaltung, Reinigung, Prüfung','Arbeitsstätten, Einrichtungen und Schutzeinrichtungen instand halten, reinigen und prüfen.'],
+  ['§ 25','Brandschutz und Explosionsschutz','Maßnahmen gegen Brände und Explosionen, Löschhilfen, Brandschutzbeauftragte (Details: AStV, VEXAT).'],
+  ['§ 26','Erste Hilfe','Mittel und Einrichtungen für die Erste Hilfe, ausgebildete Ersthelfer:innen (Details: AStV).'],
+  ['§ 33','Arbeitsmittel','Nur geeignete Arbeitsmittel zur Verfügung stellen, die den Sicherheitsanforderungen entsprechen.'],
+  ['§ 35','Benutzung von Arbeitsmitteln','Bestimmungsgemäße Benutzung nach Anleitung; Unterweisung der Benutzer:innen.'],
+  ['§ 37','Prüfung von Arbeitsmitteln','Abnahme- und wiederkehrende Prüfungen (Details: AM-VO).'],
+  ['§ 40','Arbeitsstoffe','Begriffe und Einstufung gefährlicher Arbeitsstoffe.'],
+  ['§ 41','Ermittlung und Beurteilung von Arbeitsstoffen','Gefährliche Eigenschaften feststellen, z. B. über Etikett und Sicherheitsdatenblatt.'],
+  ['§ 42','Ersatz und Verbot von gefährlichen Arbeitsstoffen','Gefährliche Arbeitsstoffe ersetzen, wenn ein weniger gefährlicher Ersatz möglich ist (Substitution).'],
+  ['§ 43','Maßnahmen zur Gefahrenverhütung','Menge und Exposition minimieren, geschlossene Systeme, Absaugung, Hygiene.'],
+  ['§ 44','Kennzeichnung, Verpackung und Lagerung','Behälter kennzeichnen, sicher verpacken und lagern.'],
+  ['§ 45','Grenzwerte','MAK- und TRK-Werte einhalten (Details: GKV).'],
+  ['§ 47','Verzeichnis der Arbeitnehmer','Verzeichnis der Arbeitnehmer:innen, die besonders gefährlichen Arbeitsstoffen ausgesetzt sind.'],
+  ['§ 49','Gesundheitsüberwachung','Eignungs- und Folgeuntersuchungen bei bestimmten Einwirkungen (Details: VGÜ).'],
+  ['§ 60','Arbeitsvorgänge und Arbeitsplätze','Arbeitsvorgänge so gestalten, dass Gefahren vermieden und Belastungen gering gehalten werden.'],
+  ['§ 62','Fachkenntnisse und besondere Aufsicht','Bestimmte Arbeiten nur durch Personen mit Fachkenntnissen bzw. unter Aufsicht.'],
+  ['§ 64','Handhabung von Lasten','Manuelle Lastenhandhabung vermeiden oder durch Hilfsmittel und Organisation erleichtern.'],
+  ['§ 65','Lärm','Lärm so gering wie möglich halten (Details: VOLV).'],
+  ['§ 66','Sonstige Einwirkungen und Belastungen','z. B. Vibrationen, Strahlung, Hitze und Kälte begrenzen.'],
+  ['§ 67','Bildschirmarbeitsplätze','Ergonomische Gestaltung von Bildschirmarbeitsplätzen (Details: BS-V).'],
+  ['§ 68','Besondere Maßnahmen bei Bildschirmarbeit','Pausen bzw. Tätigkeitswechsel, Augenuntersuchung, Sehhilfen.'],
+  ['§ 69','Persönliche Schutzausrüstung','Kostenlos zur Verfügung stellen, wenn Gefahren nicht anders vermieden werden können.'],
+  ['§ 70','Auswahl der persönlichen Schutzausrüstung','PSA passend zur Gefahr und zur Person auswählen.'],
+  ['§ 73','Präventivdienste','Bestellung von Sicherheitsfachkräften und Arbeitsmediziner:innen.'],
+  ['§ 74','Fachkenntnisse der Sicherheitsfachkräfte','Nachweis der Fachkenntnisse durch Ausbildung zur SFK.'],
+  ['§ 76','Aufgaben, Information und Beiziehung der SFK','Beratung von Arbeitgeber, Arbeitnehmer:innen, SVP und Belegschaftsorganen; Unterstützung des Arbeitgebers.'],
+  ['§ 77','Tätigkeiten der Sicherheitsfachkräfte','Begehungen, Evaluierung, Unfalluntersuchung, Beratung bei Planung und Beschaffung.'],
+  ['§ 77a','Begehungen in Arbeitsstätten mit bis zu 50 AN','Regelmäßige Begehungen in kleinen Arbeitsstätten.'],
+  ['§ 78','Betreuung in Arbeitsstätten mit bis zu 50 AN','Sicherheitstechnische und arbeitsmedizinische Betreuung kleiner Arbeitsstätten.'],
+  ['§ 78a','Präventionszentren der Unfallversicherungsträger','Kostenlose Betreuung kleiner Betriebe, z. B. durch AUVAsicher.'],
+  ['§ 78b','Unternehmermodell','Arbeitgeber mit entsprechender Ausbildung übernimmt die Aufgaben der SFK selbst.'],
+  ['§ 79','Bestellung von Arbeitsmedizinern','Arbeitsmedizinische Betreuung sicherstellen.'],
+  ['§ 81','Aufgaben der Arbeitsmediziner','Beratung in Fragen des Gesundheitsschutzes, Untersuchungen, Unterweisung.'],
+  ['§ 82a','Präventionszeit','Mindesteinsatzzeit der Präventivfachkräfte je Arbeitnehmer:in und Jahr.'],
+  ['§ 84','Aufzeichnungen und Berichte','Präventivfachkräfte dokumentieren ihre Tätigkeit.'],
+  ['§ 86','Meldung von Mängeln','Festgestellte Mängel dem Arbeitgeber bzw. den Verantwortlichen melden.'],
+  ['§ 88','Arbeitsschutzausschuss','Ab regelmäßig mindestens 100 Arbeitnehmer:innen einzurichten.'],
+  ['§ 97','Meldung von Bauarbeiten','Bestimmte Bauarbeiten vorab dem Arbeitsinspektorat melden.'],
+  ['§ 130','Strafbestimmungen','Verwaltungsstrafen bei Übertretungen durch Arbeitgeber und Arbeitnehmer:innen.']],
+ 'DOK-VO':[['§ 2','Inhalt','Mindestinhalt der Sicherheits- und Gesundheitsschutzdokumente.'],['§ 3','Überprüfung und Anpassung','Dokumente bei Änderungen und nach Unfällen aktualisieren.'],['§ 4','Zuständige Personen','Festhalten, wer für die Durchführung der Maßnahmen zuständig ist.']],
+ 'SVP-VO':[['§ 1','Mindestanzahl der Sicherheitsvertrauenspersonen','Anzahl der SVP nach Anzahl der Arbeitnehmer:innen.'],['§ 4','Auswahl und Qualifikation','Anforderungen und Ausbildung der SVP.'],['§ 6','Frist für die Bestellung','Fristen für die Bestellung.'],['§ 9','Meldung und Information','Bestellung dem Arbeitsinspektorat melden und Arbeitnehmer:innen informieren.']],
+ 'ArbIG':[['§ 23','Verantwortliche Beauftragte','Bestellung nach § 9 VStG wird erst mit schriftlicher Mitteilung an das Arbeitsinspektorat wirksam.']],
+ 'AStV':[['§ 2','Allgemeine Bestimmungen für Arbeitsstätten','Verkehrswege, Bodenbeschaffenheit, sichere Gestaltung.'],['§ 3','Ausgänge','Anzahl und Lage der Ausgänge.'],['§ 4','Stiegen','Anforderungen an Stiegen und Handläufe.'],['§ 9','Sicherheitsbeleuchtung und Orientierungshilfen','Beleuchtung und Kennzeichnung für die Flucht bei Stromausfall.'],['§ 11','Gefahrenbereiche','Absichern und Kennzeichnen von Gefahrenbereichen.'],['§ 12','Alarmeinrichtungen','Alarmierung im Gefahrenfall.'],['§ 13','Prüfungen','Prüfung von Sicherheitsbeleuchtung, Alarm- und Brandschutzeinrichtungen.'],['§ 17','Fluchtwege, gesicherte Fluchtbereiche, Notausgänge','Wege ins Freie bzw. in einen gesicherten Bereich.'],['§ 18','Abmessungen von Fluchtwegen und Notausgängen','Mindestbreiten abhängig von der Personenzahl.'],['§ 23','Anforderungen an Arbeitsräume','Mindestanforderungen an Raumhöhe und Ausstattung.'],['§ 24','Bodenfläche und Luftraum','Mindestfläche und Luftraum je Arbeitnehmer:in.'],['§ 25','Lichteintrittsflächen und Sichtverbindung','Tageslicht und Sichtverbindung ins Freie.'],['§ 28','Raumklima in Arbeitsräumen','Lufttemperatur, Luftfeuchte und Luftgeschwindigkeit.'],['§ 29','Künstliche Beleuchtung in Arbeitsräumen','Ausreichende Beleuchtungsstärke.'],['§ 32','Sanitäre Vorkehrungen und Sozialeinrichtungen','Toiletten, Waschplätze, Umkleide- und Aufenthaltsräume.'],['§ 39','Erste Hilfe und Brandschutz','Erste-Hilfe-Mittel und Brandschutz in Arbeitsstätten.'],['§ 40','Erst-Helfer/innen','Anzahl und Ausbildung der Ersthelfer:innen.'],['§ 42','Löschhilfen','Ausreichende und geeignete Feuerlöscher bzw. Löschhilfen.'],['§ 43','Brandschutzbeauftragte und Brandschutzwarte','Bestellung bei erhöhtem Brandschutzbedarf.'],['§ 45','Maßnahmen bei erhöhtem Brandschutz','Brandschutzordnung, Brandschutzbuch und Übungen.']],
+ 'BauV':[['§ 3','Meldung von Bauarbeiten','Vorankündigung an das Arbeitsinspektorat.'],['§ 3a','Grundsätze der Gefahrenverhütung auf Baustellen','Anwendung der Grundsätze bei Planung und Ausführung.'],['§ 4','Aufsicht und Koordination','Aufsichtspersonen und Koordination auf Baustellen.'],['§ 7','Absturzgefahr','Wann Absturzgefahr vorliegt.'],['§ 8','Absturzsicherungen','Geländer, Brüstungen und andere Absturzsicherungen.'],['§ 10','Schutzeinrichtungen','Fanggerüste, Fangnetze, Dachfanggerüste.']],
+ 'AM-VO':[['§ 3','Sicherheits- und Gesundheitsanforderungen','Arbeitsmittel müssen den Vorschriften für das Inverkehrbringen entsprechen.'],['§ 5','Unterweisung','Unterweisung zur Benutzung der Arbeitsmittel.'],['§ 6','Prüfpflichten','Welche Arbeitsmittel geprüft werden müssen.'],['§ 7','Abnahmeprüfung','Prüfung vor der ersten Inbetriebnahme.'],['§ 8','Wiederkehrende Prüfung','Regelmäßige Prüfungen, meist jährlich.'],['§ 9','Prüfung nach außergewöhnlichen Ereignissen','Prüfung nach Unfällen, Umbauten oder längerem Stillstand.'],['§ 10','Prüfung nach Aufstellung','Prüfung nach jedem Aufstellen an einem neuen Ort.'],['§ 11','Prüfbefund, Prüfplan','Dokumentation der Prüfungen.'],['§ 13','Funktionskontrolle von Schutzeinrichtungen','Schutzeinrichtungen regelmäßig auf Funktion kontrollieren.'],['§ 16','Wartung','Wartung nach Herstellerangaben.'],['§ 23a','Enge Räume und Behälter','Maßnahmen bei Arbeiten in engen oder schlecht belüfteten Räumen.'],['§ 33','Fahrbewilligung','Schriftliche Bewilligung z. B. für Stapler und Krane.'],['§ 34','Leitern und Gerüste','Auswahl und Benutzung von Leitern und Gerüsten.']],
+ 'ESV 2012':[['§ 3','Basisschutz','Schutz gegen direktes Berühren.'],['§ 4','Fehlerschutz','Schutz bei indirektem Berühren.'],['§ 5','Zusatzschutz durch Fehlerstrom-Schutzeinrichtungen','FI-Schutzschalter als Zusatzschutz.'],['§ 7','Kontrollen und Prüfungen','Kontrolle elektrischer Anlagen und Betriebsmittel.'],['§ 8','Prüfungen vor Inbetriebnahme','Erstprüfung neuer oder geänderter Anlagen.'],['§ 9','Wiederkehrende Prüfungen','Regelmäßige Prüfungen von Anlagen und Betriebsmitteln.'],['§ 11','Prüfbefunde','Dokumentation der Prüfungen.'],['§ 12','Arbeiten im spannungsfreien Zustand','5 Sicherheitsregeln anwenden.'],['§ 13','Arbeiten unter Spannung','Nur mit besonderer Qualifikation und Freigabe.'],['§ 14','Arbeiten in der Nähe unter Spannung stehender Teile','Abstände und Schutzmaßnahmen.'],['§ 15','Blitzschutz','Blitzschutzanlagen und deren Prüfung.']],
+ 'BS-V':[['§ 3','Bildschirmarbeitsplätze','Allgemeine Anforderungen an Bildschirmarbeitsplätze.'],['§ 4','Arbeitstisch und Arbeitsfläche','Größe und Höhe der Arbeitsfläche.'],['§ 5','Arbeitsstuhl','Verstellbarer, ergonomischer Stuhl.'],['§ 6','Belichtung und Beleuchtung','Blendfreie Beleuchtung, Anordnung zum Fenster.'],['§ 10','Pausen und Tätigkeitswechsel','Regelmäßige Unterbrechungen der Bildschirmarbeit.'],['§ 11','Untersuchungen','Untersuchung der Augen und des Sehvermögens.'],['§ 12','Sehhilfen','Spezielle Bildschirmbrille, wenn notwendig.']],
+ 'KennV':[['§ 1','Allgemeine Vorschriften','Wann Sicherheits- und Gesundheitsschutzkennzeichnung nötig ist.'],['§ 1a','Arbeitsstoffkennzeichnung – Behälter','Kennzeichnung von Behältern und Rohrleitungen.'],['§ 2','Verwendung von Schildern und Sicherheitsfarben','Verbots-, Warn-, Gebots-, Rettungs- und Brandschutzzeichen.'],['§ 4','Leucht-, Schall-, Sprech- und Handzeichen','Signale und Handzeichen, z. B. beim Einweisen.'],['§ 7','Information und Unterweisung','Arbeitnehmer:innen über die Bedeutung der Zeichen unterweisen.']],
+ 'PSA-V':[['§ 1','Beschaffenheit','PSA muss den Vorschriften für das Inverkehrbringen entsprechen.'],['§ 2','Auswahl','Auswahl nach Gefahren und Eignung für die Person.'],['§ 3','Benutzung','Bestimmungsgemäße Benutzung, Wartung und Unterweisung.']],
+ 'GKV':[['§ 2','Maximale Arbeitsplatzkonzentration (MAK-Werte)','Grenzwerte, bei deren Einhaltung die Gesundheit im Allgemeinen nicht beeinträchtigt wird.'],['§ 3','Technische Richtkonzentration (TRK-Werte)','Werte für krebserzeugende Stoffe; Exposition trotzdem so gering wie möglich halten.'],['§ 4','Beurteilungszeitraum','Schichtmittelwert und Kurzzeitwerte.'],['§ 7','Bewertung von Stoffgemischen','Bewertung bei mehreren Stoffen gleichzeitig.'],['§ 10','Krebserzeugende Arbeitsstoffe','Einstufung und Unterteilung.'],['§ 12','Verbot eindeutig krebserzeugender Arbeitsstoffe','Verwendungsverbote.'],['§ 13','Meldung krebserzeugender u. a. Arbeitsstoffe','Meldung von Stoffen der Kategorie 1A oder 1B an das Arbeitsinspektorat.'],['§ 16a','Holzstaub: Pflicht zur Absaugung','Absaugung bei Holzbearbeitung.'],['§ 22','Meldung von Asbestarbeiten','Asbestarbeiten vorab melden.']],
+ 'VEXAT':[['§ 4','Ermittlung und Beurteilung der Explosionsgefahren','Wahrscheinlichkeit und Dauer explosionsfähiger Atmosphäre, Zündquellen.'],['§ 5','Explosionsschutzdokument','Dokumentation der Explosionsgefahren und Maßnahmen.'],['§ 6','Information, Unterweisung, Arbeitsfreigabe','Freigabesystem für gefährliche Arbeiten.'],['§ 7','Prüfungen','Prüfung vor Inbetriebnahme und wiederkehrend.'],['§ 10','Grundsätze des Explosionsschutzes','Reihenfolge: primär, sekundär, konstruktiv.'],['§ 11','Primärer Explosionsschutz','Entstehung explosionsfähiger Atmosphäre verhindern.'],['§ 12','Zonen','Einstufen und Kennzeichnen explosionsgefährdeter Bereiche.'],['§ 14','Sekundärer Explosionsschutz','Zündquellen vermeiden.'],['§ 20','Konstruktiver Explosionsschutz','Auswirkungen einer Explosion begrenzen.']],
+ 'VOLV':[['§ 3','Expositionsgrenzwert','Werte, die nicht überschritten werden dürfen.'],['§ 4','Auslösewert','Ab diesem Wert sind Maßnahmen zu setzen.'],['§ 6','Bewertungen und Messungen','Lärm und Vibrationen bewerten bzw. messen.'],['§ 7','Ermittlung und Beurteilung der Gefahren','Evaluierung bei Lärm und Vibrationen.'],['§ 9','Maßnahmen und Maßnahmenprogramm','Programm zur Verringerung der Exposition.'],['§ 14','Persönliche Schutzausrüstung, Kennzeichnung, Verzeichnis','Gehörschutz, Lärmbereiche kennzeichnen.']],
+ 'VGÜ':[['§ 2','Eignungs- und Folgeuntersuchungen (§ 49 Abs. 1 ASchG)','Untersuchungen bei bestimmten Arbeitsstoffen.'],['§ 4','Untersuchungen bei Lärmeinwirkung','Hörtests bei Lärm.'],['§ 5','Sonstige besondere Untersuchungen','Weitere Untersuchungen nach § 51 ASchG.'],['§ 7','Gesundheitliche Eignung','Beurteilung der Eignung.']],
+ 'MSchG':[['§ 2a','Evaluierung','Gefahren für werdende und stillende Mütter ermitteln.'],['§ 2b','Maßnahmen bei Gefährdung','Arbeitsplatz ändern, anderer Arbeitsplatz oder Freistellung.'],['§ 3','Beschäftigungsverbote','Absolutes Beschäftigungsverbot vor der Entbindung.'],['§ 4','Verbotene Arbeiten','Verbot schwerer und gefährlicher Arbeiten für werdende Mütter.'],['§ 4a','Beschäftigungsverbote für stillende Mütter','Verbotene Arbeiten während der Stillzeit.'],['§ 5','Beschäftigungsverbote nach der Entbindung','Schutzfrist nach der Geburt.'],['§ 6','Verbot der Nachtarbeit','Grundsätzlich keine Nachtarbeit.'],['§ 8','Verbot der Leistung von Überstunden','Keine Überstunden.'],['§ 8a','Ruhemöglichkeit','Möglichkeit zum Hinlegen und Ausruhen.'],['§ 9','Stillzeit','Freistellung zum Stillen.'],['§ 10','Kündigungs- und Entlassungsschutz','Schutz vor Kündigung.']],
+ 'KJBG':[['§ 2','Begriffsbestimmungen','Wer als Kind bzw. Jugendliche:r gilt.'],['§ 15','Ruhepausen und Ruhezeiten','Pausen und Ruhezeiten für Jugendliche.'],['§ 17','Nachtruhe','Grundsätzlich keine Nachtarbeit.'],['§ 23','Gesundheits- und Sittlichkeitsschutz','Schutz vor gefährlichen Arbeiten (Details: KJBG-VO).'],['§ 26','Verzeichnis der Jugendlichen','Verzeichnis führen.'],['§ 27','Aushänge','Aushangpflichten.']],
+ 'AZG':[['§ 3','Normalarbeitszeit','Grundsätzlich 8 Stunden täglich und 40 Stunden wöchentlich.'],['§ 7','Verlängerung der Arbeitszeit','Überstunden bei höherem Arbeitsbedarf.'],['§ 9','Höchstgrenzen der Arbeitszeit','Grundsätzlich höchstens 12 Stunden täglich und 60 Stunden wöchentlich.'],['§ 11','Ruhepausen','Pause ab mehr als 6 Stunden Arbeitszeit.'],['§ 12','Ruhezeiten','Tägliche Ruhezeit zwischen den Arbeitstagen.'],['§ 26','Aufzeichnungs- und Auskunftspflicht','Arbeitszeitaufzeichnungen führen.'],['§ 28','Strafbestimmungen','Verwaltungsstrafen bei Verstößen.']],
+ 'ASVG':[['§ 175','Arbeitsunfall','Unfall im Zusammenhang mit der versicherten Beschäftigung, auch auf dem Arbeitsweg.'],['§ 176','Gleichgestellte Unfälle','z. B. bei Erste-Hilfe-Leistung oder Ausbildung.'],['§ 333','Haftungsprivileg','Arbeitgeber und Aufseher im Betrieb haften dem verletzten Arbeitnehmer nur bei Vorsatz.'],['§ 334','Regress','Rückgriff des Sozialversicherungsträgers bei Vorsatz und grober Fahrlässigkeit.'],['§ 363','Meldung von Arbeitsunfällen','Unfallmeldung an den Unfallversicherungsträger binnen 5 Tagen.']],
+ 'StGB':[['§ 2','Begehung durch Unterlassung','Auch wer einen Erfolg nicht abwendet, obwohl er dazu verpflichtet ist, kann strafbar sein.'],['§ 5','Vorsatz','Wer die Verwirklichung eines Tatbilds will oder sie ernstlich für möglich hält und sich damit abfindet.'],['§ 6','Fahrlässigkeit','Außerachtlassen der gebotenen und zumutbaren Sorgfalt; Abs. 3: grobe Fahrlässigkeit.'],['§ 7','Strafbarkeit vorsätzlichen und fahrlässigen Handelns','Fahrlässiges Handeln ist nur strafbar, wenn das Gesetz es bestimmt.'],['§ 80','Fahrlässige Tötung','Fahrlässige Herbeiführung des Todes eines Menschen.'],['§ 81','Grob fahrlässige Tötung','Höhere Strafdrohung bei grober Fahrlässigkeit.'],['§ 88','Fahrlässige Körperverletzung','Fahrlässige Verletzung am Körper oder an der Gesundheit.'],['§ 89','Gefährdung der körperlichen Sicherheit','Strafbar auch ohne Verletzung bei bestimmten Gefährdungen.']],
+ 'VStG':[['§ 5','Schuld','Im Verwaltungsstrafrecht genügt fahrlässiges Verhalten.'],['§ 9','Besondere Fälle der Verantwortlichkeit','Verantwortliche Beauftragte für juristische Personen und Betriebsteile.']],
+ 'ABGB':[['§ 1157','Fürsorgepflicht','Arbeitgeber muss Leben und Gesundheit der Arbeitnehmer:innen schützen.'],['§ 1295','Schadenersatz','Wer einem anderen schuldhaft einen Schaden zufügt, muss ihn ersetzen.']]};
+const RECHT_X=['Haftung und Verantwortung',[
+  ['StGB','Strafgesetzbuch','Vorsatz, Fahrlässigkeit, Unterlassung, fahrlässige Tötung und Körperverletzung','','BGBl. Nr. 60/1974','stgb'],
+  ['VStG','Verwaltungsstrafgesetz 1991','Verwaltungsstrafverfahren, verantwortliche Beauftragte (§ 9)','','',''],
+  ['ABGB','Allgemeines bürgerliches Gesetzbuch','Fürsorgepflicht, Schadenersatz','10001622','JGS Nr. 946/1811','abgb']]];
+(function(){const z=RECHT.flatMap(g=>g[1]);const b=z.find(x=>x[0]==='BAV');if(b){b[0]='VbA';b[1]='Verordnung biologische Arbeitsstoffe'}
+  const g=z.find(x=>x[0]==='GKV');if(g)g[1]='Grenzwerteverordnung 2025';if(!RECHT.some(x=>x[0]===RECHT_X[0]))RECHT.push(RECHT_X)})();
+vRecht=function(){const q=(S.q.recht||'').toLowerCase().trim();const par=a=>RPAR[a]||[];
+  const pm=p=>p.join(' ').toLowerCase().includes(q);
+  const m=x=>!q||x.slice(0,3).join(' ').toLowerCase().includes(q)||par(x[0]).some(pm);
+  const ps=a=>{const xs=par(a);if(!xs.length)return'';const hit=q&&xs.some(pm);const ys=hit&&!a.toLowerCase().includes(q)?xs.filter(pm):xs;
+    return `<details class="rp"${hit?' open':''}><summary>Wichtige Paragraphen <span class="mut">(${ys.length})</span></summary><dl>${ys.map(([p,t,d])=>`<div><dt>${esc(p)}</dt><dd><b>${esc(t)}</b><span>${esc(d)}</span></dd></div>`).join('')}</dl></details>`};
+  const grp=RECHT.map(([g,xs])=>{const ys=xs.filter(m);return ys.length?`<section class="card rq-g"><h3>${esc(g)} <span class="mut">(${ys.length})</span></h3>${ys.map(([a,t,d,n,f,j])=>`<div class="rq-w"><div class="rq"><span class="rq-a">${esc(a)}</span><span class="rq-t"><b>${esc(t)}</b><span class="sub">${esc(d)}${f?' · '+esc(f):''}</span></span><span class="rq-l"><a class="btn sm ${n?'pri':''}" href="${n?RIS_G(n):RIS_S(a)}" target="_blank" rel="noopener">${ic('doc')} ${n?'RIS geltende Fassung':'RIS-Suche'}</a>${j?`<a class="btn sm ghost" href="https://www.jusline.at/gesetz/${j}" target="_blank" rel="noopener">JUSLINE</a>`:''}</span></div>${ps(a)}</div>`).join('')}</section>`:''}).join('');
+  return `<p class="mut" style="margin:0 0 10px">Die wichtigsten Rechtsvorschriften für den Arbeitnehmer:innenschutz mit ihren zentralen Paragraphen. Die Kurzinhalte sind vereinfachte Zusammenfassungen zur Orientierung – maßgeblich ist immer der Text im RIS.</p>
+  <input class="search" type="search" placeholder="Gesetz, Verordnung oder Paragraph suchen" data-q="recht" value="${esc(S.q.recht||'')}" aria-label="Recht durchsuchen">
+  <div id="r-recht" style="margin-top:12px">${grp||'<p class="mut">Kein Treffer.</p>'}
+  <section class="card rq-g"><h3>Weitere Informationsquellen</h3>${RECHT_W.map(([t,u,d])=>`<div class="rq"><span class="rq-a">${ic('law')}</span><span class="rq-t"><b>${esc(t)}</b><span class="sub">${esc(d)}</span></span><span class="rq-l"><a class="btn sm ghost" href="${u}" target="_blank" rel="noopener">Öffnen</a></span></div>`).join('')}</section></div>`};
+
+/* ---------- Abkürzungsverzeichnis ---------- */
+const ABK=[['Abs.','Absatz'],['ABGB','Allgemeines bürgerliches Gesetzbuch'],['AEUV','Vertrag über die Arbeitsweise der Europäischen Union'],['AG','Arbeitgeber:in'],['AI','Arbeitsinspektorat'],['AM','Arbeitsmedizin bzw. Arbeitsmediziner:in'],['AN','Arbeitnehmer:in'],['Art.','Artikel'],['ATEX','Explosionsschutz-Richtlinien der EU (atmosphères explosibles)'],['AUVA','Allgemeine Unfallversicherungsanstalt'],['BGBl.','Bundesgesetzblatt'],['BR','Betriebsrat'],['BSB','Brandschutzbeauftragte:r'],['BSW','Brandschutzwart:in'],['BVB','Bezirksverwaltungsbehörde'],['B-VG','Bundes-Verfassungsgesetz'],['CE','Konformitätskennzeichnung für den EU-Binnenmarkt'],['CLP','EU-Verordnung über Einstufung, Kennzeichnung und Verpackung (Classification, Labelling and Packaging)'],['EG','Europäische Gemeinschaft'],['EH','Ersthelfer:in'],['EMRK','Europäische Menschenrechtskonvention'],['EU','Europäische Union'],['EWG','Europäische Wirtschaftsgemeinschaft'],['FI','Fehlerstrom-Schutzschalter'],['GHS','Global harmonisiertes System zur Einstufung und Kennzeichnung von Chemikalien'],['H-Sätze','Gefahrenhinweise (Hazard statements)'],['idgF','in der geltenden Fassung'],['iVm','in Verbindung mit'],['JGS','Justizgesetzsammlung'],['lit.','litera (Buchstabe)'],['MAK','Maximale Arbeitsplatzkonzentration'],['ÖNORM','Österreichische Norm (Austrian Standards)'],['OIB','Österreichisches Institut für Bautechnik'],['ÖVE','Österreichischer Verband für Elektrotechnik'],['P-Sätze','Sicherheitshinweise (Precautionary statements)'],['PSA','Persönliche Schutzausrüstung'],['REACH','EU-Chemikalienverordnung (Registration, Evaluation, Authorisation of Chemicals)'],['RIS','Rechtsinformationssystem des Bundes'],['RL','Richtlinie'],['SDB','Sicherheitsdatenblatt'],['SFK','Sicherheitsfachkraft'],['SiGe-Dokument','Sicherheits- und Gesundheitsschutzdokument'],['STOP','Substitution, Technik, Organisation, Persönliche Schutzausrüstung'],['SVP','Sicherheitsvertrauensperson'],['TRK','Technische Richtkonzentration'],['TRVB','Technische Richtlinien Vorbeugender Brandschutz'],['VfGH','Verfassungsgerichtshof'],['VO','Verordnung'],['VwGH','Verwaltungsgerichtshof'],['Z','Ziffer']];
+function abkAll(){const m=new Map(ABK);RECHT.forEach(([,xs])=>xs.forEach(([a,t])=>{if(!m.has(a))m.set(a,t)}));
+  return [...m].sort((a,b)=>a[0].localeCompare(b[0],'de',{sensitivity:'base'}))}
+function vAbk(){const q=(S.q.abk||'').toLowerCase().trim();const xs=abkAll().filter(([a,t])=>!q||(a+' '+t).toLowerCase().includes(q));
+  const by={};xs.forEach(x=>{const l=x[0][0].toUpperCase().replace(/[ÄÖÜ]/,c=>({Ä:'A',Ö:'O',Ü:'U'})[c]);(by[l]=by[l]||[]).push(x)});
+  return `<p class="mut" style="margin:0 0 10px">Abkürzungen aus Arbeitnehmer:innenschutz, Recht und dieser App.</p>
+  <input class="search" type="search" placeholder="Abkürzung suchen" data-q="abk" value="${esc(S.q.abk||'')}" aria-label="Abkürzungen durchsuchen">
+  <div id="r-abk" class="abk" style="margin-top:12px">${Object.keys(by).length?Object.entries(by).map(([l,ys])=>`<section class="card abk-g"><h3>${esc(l)}</h3><dl>${ys.map(([a,t])=>`<div><dt>${esc(a)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl></section>`).join(''):'<p class="mut">Kein Treffer.</p>'}</div>`}
+(function(){const a=RECHT[0][1].find(x=>x[0]==='ASchG');if(a&&!a[3])a[3]='10008910'})();
+const _vStammAB=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(data-c="stamm" data-v="recht">[^<]*<\/button>)/,`$1<button class="tab" role="tab" aria-selected="${on}" data-act="tab" data-c="stamm" data-v="abk">Abkürzungen</button>`);
+  if(S.tab.stamm!=='abk')return addTab(_vStammAB(),false);
+  const vr=vRecht;S.tab.stamm='recht';vRecht=()=>'<!--ABK-->';let h;try{h=_vStammAB()}finally{vRecht=vr;S.tab.stamm='abk'}
+  h=h.replace('aria-selected="true" data-act="tab" data-c="stamm" data-v="recht"','aria-selected="false" data-act="tab" data-c="stamm" data-v="recht"');
+  return addTab(h,true).replace('<!--ABK-->',vAbk())};
+document.addEventListener('input',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.q==='abk'){S.q.abk=t.value;const r=$('#r-abk');if(r){const tmp=document.createElement('div');tmp.innerHTML=vAbk();const n=tmp.querySelector('#r-abk');if(n)r.innerHTML=n.innerHTML;e.stopImmediatePropagation()}}},true);
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */
