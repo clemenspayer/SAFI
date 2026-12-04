@@ -33,6 +33,14 @@
 
 ---
 
+### Neu in v35
+- **Startseite anpassen** (Kacheln ein-/ausblenden, sortieren), **Seitenfenster am PC** (Maßnahmen, Fristen, Aufgaben oder Notizblock neben der Arbeit)
+- **Schnellerfassung** („Lager: Kabel Stolpergefahr → Kabelbrücke“), **Textbausteine** mit #Kürzel, erweiterte **Sprachbefehle**
+- **Gefährdungen einzeln durchgehen** (wischen), **Risikomatrix** aller Gefährdungen eines Kunden, **Vorher-Nachher-Regler**
+- **Wochenansicht** mit Verschieben von Terminen, **Stoppuhr-Leiste** mit Pause, **Präventionszeit-Prognose** bis Jahresende
+- **Mappe:** mehrere Unterlagen in einem PDF mit Deckblatt und Inhaltsverzeichnis, **Leistungsübersicht** für den Kunden, optionales **Deckblatt** für Berichte
+- **Suche nach Zeitraum** („Begehungen März“, „Fristen nächste Woche“), **mehr Tastenkürzel**, **Akzentfarbe**, **Dunkel nach Tageszeit**, **Ein-Hand-Modus**, Begehung im **Querformat am Tablet**
+
 ### Neu in v34
 - **Sicherheit der Daten:** tägliche automatische Sicherung im Gerät (7 Tage, wiederherstellbar), „Rückgängig“ direkt nach dem Löschen, Speicherübersicht mit Verkleinern großer Bilder, mehrere Profile in einer App
 - **Kunde:** Aufgaben und Notizen mit Wiedervorlage, Chronik, Jahresplan (Termine oder PDF), Terminvorschlag als Kalendereinladung, Archiv statt Löschen
