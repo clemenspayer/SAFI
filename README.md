@@ -33,6 +33,15 @@
 
 ---
 
+### Neu in v37
+- **Assistent** jetzt über den Knopf neben der Suche (einmaliger Hinweis), die Karte auf der Übersicht entfällt
+- **Unterweisungen als Empfehlung:** zählen nicht mehr als Pflicht im Evaluierungsfortschritt und Pflichten-Check; eigene Unterweisungsthemen und allgemeine Unterweisung auch ohne Maßnahmen bzw. Arbeitsplätze
+- Zuletzt bearbeitete Arbeitsplätze im Menü, Tabellen als CSV, Fotos groß ansehen und zoomen, Vorlesen, kompakte Listen
+- Gefährdungen ohne Maßnahmen, Prüfliste Arbeitsstätte, Mängel sortieren, Nachweis je Person, Kunden-Steckbrief
+- Vertragsende mit Erinnerung, Stundenkontingent mit Warnung, Etiketten mit Filter, Betreuungsplan mit Unterschrift, Aushänge in der Mappe
+- Ausgaben nach Kategorien, Umsatzsteuer je Quartal, Gewinnschätzung
+- Speicherwarnung, Sync-Protokoll, Zähler am App-Symbol, schnellere Suche, Einstellungen exportieren und übernehmen
+
 ### Neu in v36
 - **Bedienung:** Favoriten ★, Kontextmenü (lange drücken bzw. rechte Maustaste), zuletzt verwendete Aktionen im Plus-Menü, Datum-Schnellwahl, Autovervollständigen, Warnung bei ungespeicherten Eingaben, Schriftart und große Tippflächen
 - **Evaluierung:** Evaluierungs-Check je Arbeitsplatz, Restrisiko-Vorschlag, Steckbrief (PDF), Arbeitsplatz in anderen Kunden kopieren, KJBG-Hinweis bei Jugendlichen
