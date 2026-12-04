@@ -35,6 +35,9 @@
 
 ### Neu: Basis-Wissen, Recht mit Paragraphen, Abkürzungen, Fristen-Kachel und Evaluierungs-Assistent
 - **Kundenseite neu gestaltet:** Kopfbereich mit Kennzahlen (Beschäftigte, Arbeitsplätze, Maßnahmen, Evaluierung, Präventionszeit, nächste Frist), Bereichskopf je Seite, übersichtliche Tabellen am PC und Handy
+- **Suche über alles:** auch Wissen (Basis), Paragraphen, Abkürzungen, H- und P-Sätze, Kennzeichnung und Hilfe; Gefährdungen werden zusätzlich über Branchen und Arbeitsmittel gefunden
+- **Präsentation:** 9 Musterfolien (z. B. So nicht – so richtig, Bild mit Erklärung, Merksatz, Ablauf, Piktogramme, Nummern, Frage), Layout wechselbar, eigene Bilder und Piktogramme auf jeder Folie
+- **Gliederung:** Seitenleiste mit Arbeit, Wissen & Werkzeuge (Wissen und Recht, Datenstamm, Rechner) und Büro
 - **Wischgesten:** im Kunden durch die Bereiche in Menü-Reihenfolge (mit Vorschau des Zielbereichs), vom linken Rand zurück zum Überblick bzw. zur Kundenliste, in den Stammdaten durch alle Reiter
 - **Basis erweitert:** wichtige Zahlen auf einen Blick, Evaluierung (§ 4), Risikomatrix, Unterweisung (§ 14), Sicherheitskennzeichnung, psychische Belastungen, Präventivdienste, Arbeitsunfall – mit Inhaltsnavigation
 - **Handy-Navigation neu:** schlanke Kopfzeile mit Suchsymbol, kompakter Kundenkopf (aufklappbar), Bereichswahl als Blatt mit Vor/Zurück, im Kunden eigene untere Leiste (Überblick, Bereiche, Neu, Maßnahmen, Kunden)
