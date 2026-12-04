@@ -35,6 +35,7 @@
 
 ### Neu: Basis-Wissen, Recht mit Paragraphen, Abkürzungen, Fristen-Kachel und Evaluierungs-Assistent
 - **Kundenseite neu gestaltet:** Kopfbereich mit Kennzahlen (Beschäftigte, Arbeitsplätze, Maßnahmen, Evaluierung, Präventionszeit, nächste Frist), Bereichskopf je Seite, übersichtliche Tabellen am PC und Handy
+- **Handy-Navigation neu:** schlanke Kopfzeile mit Suchsymbol, kompakter Kundenkopf (aufklappbar), Bereichswahl als Blatt mit Vor/Zurück, im Kunden eigene untere Leiste (Überblick, Bereiche, Neu, Maßnahmen, Kunden)
 - **Löschen direkt in Karte und Zeile:** Begehungen, Maßnahmen, Prüfungen, Zeiten und Arbeitsplätze (mit Papierkorb)
 - **Lesbarer:** Arbeitsstoffe und Maßnahmen beim Kunden als übersichtliche Karten, PSA je Arbeitsstätte und PSA-Ausgabe eingeklappt
 - **Neue Gefährdung:** passende Maßnahmen aus dem Datenstamm werden vorgeschlagen (nach STOP)

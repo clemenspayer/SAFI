@@ -1696,6 +1696,40 @@ td.kdel-td,th.kdel-td{width:46px;text-align:right}.sr{position:absolute;width:1p
 .stnav .stb::after{display:none!important}
 @media(max-width:1100px){.stnav{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.stnav .stb{flex:1 1 calc(50% - 8px);white-space:normal}.stnav .stb small{white-space:normal}}
+
+/* ===== Mobile Navigation A–D ===== */
+.kh-pills,.kh-tg,.gs-tg,.gs-brand{display:none}
+.lf-seg{font-size:clamp(.6rem,2.7vw,.72rem)!important;letter-spacing:-.02em}.lplus span{font-size:.69rem}
+td.kdel-td::before{display:none!important}
+@container kmain (max-width:720px){.kmain .stack tr{position:relative}.kmain .stack td.kdel-td{position:absolute;top:6px;right:0;width:auto;padding:0!important}}
+@media(max-width:860px){
+ .khead.kh2{grid-template-areas:"av t" "pills pills" "kpi kpi";position:relative;padding:14px 52px 14px 14px;gap:8px 12px}
+ .khead.kh2 .kav{width:44px;height:44px;border-radius:13px;font-size:.95rem}
+ .khead.kh2 .t h1{font-size:1.12rem;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:0}
+ .khead.kh2 .t .crumb{font-size:.8rem;min-height:0;padding:0;margin-bottom:2px}
+ .khead.kh2:not(.kh-open) .kh-kpi,.khead.kh2:not(.kh-open) .kh-meta,.khead.kh2:not(.kh-open) .t>.mut{display:none}
+ .kh-pills{grid-area:pills;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -2px}.kh-pills::-webkit-scrollbar{display:none}
+ .kh-p{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:var(--sf);color:var(--ink);font:500 .8rem var(--fb);cursor:pointer;white-space:nowrap}
+ .kh-p b{font-weight:800}.kh-p svg{width:15px;height:15px;color:var(--mut)}.kh-p.bad{background:color-mix(in srgb,var(--bad) 10%,var(--sf));border-color:color-mix(in srgb,var(--bad) 30%,var(--line));color:var(--bad)}.kh-p.bad svg{color:var(--bad)}
+ .kh-tg{display:grid;place-items:center;position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:12px;border:1px solid var(--line);background:var(--sf);color:var(--ink);cursor:pointer;font-size:1rem}.kh-tg span{transition:transform .2s}.kh-open .kh-tg span{transform:rotate(180deg)}
+ .kchips.kbar2{display:flex;align-items:center;gap:8px;overflow:visible}
+ .kbar2 .kc-cur{flex:1;justify-content:flex-start;min-height:44px;padding:8px 14px;border-radius:14px;background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+ .kbar2 .kc-cur svg{width:18px;height:18px;color:inherit}.kbar2 .kc-cur span{flex:1;text-align:left}.kbar2 .kc-cur b{font-size:.9rem;opacity:.8}
+ .kc-nav{display:flex;gap:6px}.kbar2 .kc-ar{width:44px;min-height:44px;justify-content:center;font-size:1.3rem;padding:0;border-radius:14px}.kbar2 .kc-ar:disabled{opacity:.35}
+ #main>.gs{position:relative;display:flex;align-items:center;gap:10px;min-height:46px;margin:-4px 0 12px;padding:0;background:none}
+ .gs-brand{display:inline-flex;align-items:center;gap:8px;flex:1}.gs-brand svg{width:30px;height:30px}.gs-brand b{font:900 1.15rem var(--fh);letter-spacing:.02em}.gs-brand b i{font-style:normal;color:#E4002B}
+ .gs-tg{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--sf);color:var(--ink);cursor:pointer}.gs-tg svg{width:20px;height:20px}
+ #main>.gs:not(.open) .search{display:none}
+ #main>.gs.open .gs-brand,#main>.gs.open .gs-tg{display:none}#main>.gs.open .search{flex:1}
+}
+.ks-h{margin-bottom:10px}
+.ks-ueb{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--sf);color:var(--ink);font:650 .95rem var(--fb);cursor:pointer}.ks-ueb svg{width:20px;height:20px}
+.ks-g{margin:14px 2px 6px;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.ks-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ks-i{display:flex;align-items:center;gap:8px;min-height:46px;padding:8px 10px;border-radius:12px;border:1px solid var(--line);background:var(--sf);color:var(--ink);font:600 .86rem var(--fb);cursor:pointer;text-align:left}
+.ks-i svg{width:18px;height:18px;flex:none;color:var(--mut)}.ks-i span{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.2}
+.ks-i i{font-style:normal;font-size:.7rem;font-weight:800;padding:1px 7px;border-radius:99px;background:var(--sf2);color:var(--mut)}.ks-i i.bad{background:var(--bad);color:#fff}
+.ks-i.on,.ks-ueb.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.ks-i.on svg,.ks-i.on i{color:inherit}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -6262,7 +6296,7 @@ const _vHilfeV=vHilfe;vHilfe=function(){const h=_vHilfeV();const m=h.match(/^\s*
 const _renderHV=render;render=function(){_renderHV();if(S.view==='hilfe'&&$('#hv')&&!$('#hv .hv-txt').innerHTML){HV2.play=false;hvShow2(0);hvBtn2()}else if(S.view!=='hilfe'&&HV2.play){HV2.play=false;clearTimeout(HV2.t)}};
 
 /* Echte Bildschirmfotos für das Einführungsvideo: Schritt → [Zielrechteck x,y,b,h (0–1), Aktion t=tippen/l=zeigen/y=eingeben, Text, Folgebild] */
-const HVSH={"0":[[0.041,0.0995,0.9179,0.1732],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5202,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5241,0.3548,0.0474],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.52,0.7641,0.0536],"l","",0],"6":[[0.0436,-0.3666,0.9128,1.8288],"l","",0],"7":[[0.1179,0.5218,0.5478,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6768,0.5742,0.2822,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.5701],"l","",0],"16":[[0.6508,0.5234,0.3458,0.0474],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5216,0.5383,0.0521],"t","",1],"20":[[0.0564,0.4604,0.9,0.1729],"t","",1],"21":[[0.2103,0.5202,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3161,0.6493,0.435,0.0521],"l","",0],"24":[[0.0846,0.5192,0.8308,0.0569],"t","",1],"25":[[0.0846,0.5236,0.4077,0.0474],"y","20 l",1],"26":[[0.0846,0.5234,0.8308,0.0474],"l","",0],"27":[[0.0846,0.5239,0.5901,0.0474],"l","",0],"28":[[0.041,0.5231,0.666,0.0474],"l","",0],"29":[[0.4682,0.5241,0.1436,0.0474],"l","",0],"30":[[0.3708,0.5239,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3143,0.8513,0.4656],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4738,0.0521],"l","",0],"35":[[0.041,0.4913,0.5164,0.0474],"t","",1],"36":[[0.0846,0.5237,0.7522,0.0474],"l","",0],"37":[[0.0436,0.5186,0.9128,0.0569],"t","",1],"38":[[0.041,0.5218,0.4084,0.0521],"t","",1],"39":[[0.041,0.5183,0.9179,0.0592],"t","",1],"40":[[0.041,0.2801,0.9179,0.5352],"l","",0],"41":[[0.3161,0.6493,0.435,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4471,0.8308,0.2006],"l","",0],"44":[[0.0846,0.5232,0.4687,0.0474],"l","",0],"45":[[0.0359,0.3051,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2718,0.6498,0.1899,0.0521],"t","",1],"48":[[0.0462,0.6681,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.5214,0.4037,0.0521],"l","",0],"51":[[0.1179,0.5172,0.7641,0.0592],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
+const HVSH={"0":[[0.041,0.0853,0.9179,0.1732],"l","",0],"1":[[0.1923,0.9301,0.1692,0.0592],"t","",1],"2":[[0.0846,0.5202,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5241,0.3548,0.0474],"l","",0],"4":[[0.0436,0.3621,0.9128,0.0877],"t","",1],"5":[[0.1179,0.52,0.7641,0.0536],"l","",0],"6":[[0.0436,-0.3666,0.9128,1.8288],"l","",0],"7":[[0.1179,0.5218,0.5478,0.0521],"l","",0],"8":[[0.041,0.0829,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3711,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3711,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3711,0.8308,0.0569],"l","",0],"14":[[0.6768,0.5742,0.2822,0.0521],"l","",0],"15":[[0.041,0.0829,0.9179,0.1779],"l","",0],"16":[[0.041,0.5082,0.4462,0.0782],"t","",1],"17":[[0.1744,0.2164,0.6513,0.0569],"l","",0],"18":[[0.041,0.4419,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5074,0.5383,0.0521],"t","",1],"20":[[0.0564,0.4604,0.9,0.1729],"t","",1],"21":[[0.2103,0.5202,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3161,0.6494,0.435,0.0521],"l","",0],"24":[[0.0846,0.5192,0.8308,0.0569],"t","",1],"25":[[0.0846,0.5237,0.4077,0.0474],"y","20 l",1],"26":[[0.0846,0.5234,0.8308,0.0474],"l","",0],"27":[[0.0846,0.5239,0.5901,0.0474],"l","",0],"28":[[0.041,0.5232,0.666,0.0474],"l","",0],"29":[[0.4682,0.5241,0.1436,0.0474],"l","",0],"30":[[0.3708,0.5239,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0829,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3143,0.8513,0.4656],"l","",0],"33":[[0.3615,0.9301,0.1692,0.0592],"t","",1],"34":[[0.041,0.5211,0.4738,0.0521],"l","",0],"35":[[0.041,0.47,0.5164,0.0474],"t","",1],"36":[[0.0846,0.5237,0.7522,0.0474],"l","",0],"37":[[0.0436,0.5186,0.9128,0.0569],"t","",1],"38":[[0.041,0.5218,0.4084,0.0521],"t","",1],"39":[[0.041,0.5183,0.9179,0.0592],"t","",1],"40":[[0.041,0.2801,0.9179,0.5352],"l","",0],"41":[[0.3161,0.6494,0.435,0.0521],"t","",1],"42":[[0.7,0.9301,0.1692,0.0592],"t","",1],"43":[[0.0846,0.4468,0.8308,0.2006],"l","",0],"44":[[0.0846,0.5232,0.4687,0.0474],"l","",0],"45":[[0.0359,0.3051,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2718,0.6498,0.1899,0.0521],"t","",1],"48":[[0.0462,0.6681,0.9077,0.0569],"l","",0],"49":[[0.041,0.2022,0.9179,0.106],"l","",0],"50":[[0.1179,0.5214,0.4037,0.0521],"l","",0],"51":[[0.1179,0.5172,0.7641,0.0592],"l","",0],"52":[[0.3615,0.9301,0.1692,0.0592],"l","",0]};
 
 /* ================= Einführungsvideo mit echten Bildschirmfotos und Mauszeiger ================= */
 const HV_IMG=(i,s)=>`video/s${String(i).padStart(2,'0')}${s}.jpg`;
@@ -8594,6 +8628,39 @@ const _moreKP=A.more;A.more=()=>{_moreKP();const m=$('#layer .menu');if(!m)retur
 /* Mobil: Bereichsleiste des Kunden direkt unter dem Kopf und beim Scrollen sichtbar */
 function kChipsApply(){if(S.view!=='kunde')return;const m=$('.kmain');const c=m&&m.querySelector(':scope>nav.kchips');if(c&&m.firstElementChild!==c)m.prepend(c);const on=c&&c.querySelector('.kc.on');if(on&&c.scrollWidth>c.clientWidth)c.scrollLeft=Math.max(0,on.offsetLeft-c.clientWidth/2+on.offsetWidth/2)}
 const _renderKC=render;render=function(){const r=_renderKC.apply(this,arguments);try{kChipsApply()}catch(e){}return r};
+
+/* ================= Mobile Navigation: kompakter Kundenkopf (A), Bereiche als Blatt (B), Kunden-Leiste unten (C), schlanke Kopfzeile (D) ================= */
+const isMob=()=>matchMedia('(max-width:860px)').matches;
+/* A – kompakter Kundenkopf: 3 Kennzahlen als Zeile, Rest aufklappbar */
+function khMobApply(){if(S.view!=='kunde')return;const k=kunde();const h=$('.khead.kh2');if(!k||!h||h.querySelector('.kh-pills'))return;
+  const om=measures(k.id).filter(r=>openM(r.m));const lt=om.filter(r=>late(r.m)).length;let ev=null;try{ev=evgPct(evgSteps(k))}catch(e){}
+  const nx=(()=>{try{const t=today();const e=events(k.id).find(x=>x.date>=t);return e?fmtD(e.date).replace(/\d{4}$/,''):''}catch(e){return ''}})();
+  const p=document.createElement('div');p.className='kh-pills';
+  p.innerHTML=`<button class="kh-p ${lt?'bad':''}" data-act="ktab" data-v="mass">${ic('list')}<b>${om.length}</b> offen${lt?` · ${lt} überfällig`:''}</button>${ev!=null?`<button class="kh-p" data-act="evg-open" data-k="${k.id}">${ic('check')}<b>${ev} %</b> Evaluierung</button>`:''}${nx?`<button class="kh-p" data-act="go" data-v="fristen">${ic('cal')}<b>${nx}</b> Frist</button>`:''}`;
+  const t=h.querySelector('.t');t&&t.after(p);
+  const tg=document.createElement('button');tg.className='kh-tg';tg.dataset.act='kh-tg';tg.setAttribute('aria-expanded',!!S.khOpen);tg.setAttribute('aria-label',S.khOpen?'Kundendetails ausblenden':'Kundendetails anzeigen');tg.innerHTML='<span aria-hidden="true">▾</span>';h.appendChild(tg);
+  h.classList.toggle('kh-open',!!S.khOpen)}
+A['kh-tg']=()=>{S.khOpen=!S.khOpen;const h=$('.khead.kh2');if(h){h.classList.toggle('kh-open',S.khOpen);const b=h.querySelector('.kh-tg');if(b){b.setAttribute('aria-expanded',S.khOpen);b.setAttribute('aria-label',S.khOpen?'Kundendetails ausblenden':'Kundendetails anzeigen')}}};
+/* B – Bereiche als Blatt: ein Knopf mit aktuellem Bereich öffnet alle Bereiche gruppiert */
+function kBarApply(){if(S.view!=='kunde')return;const c=$('.kmain>nav.kchips');if(!c||c.dataset.b2)return;const t=S.tab.kunde||'ueb';const L=kLbl(t);const fl=kFlat();const i=fl.findIndex(x=>x[0]===t);
+  const prev=fl[i-1],next=fl[i+1];
+  c.dataset.b2='1';c.classList.add('kbar2');
+  c.innerHTML=`<button class="kc kc-cur" data-act="ksheet" aria-haspopup="dialog" aria-label="Bereich wählen, aktuell ${esc(L[1])}">${ic(L[2]||'home')}<span>${esc(L[1])}</span><b aria-hidden="true">▾</b></button>
+   <span class="kc-nav"><button class="kc kc-ar" data-act="ktab" data-v="${prev?prev[0]:''}" ${prev?'':'disabled'} aria-label="${prev?'Zurück zu '+esc(prev[1]):'Kein vorheriger Bereich'}">‹</button><button class="kc kc-ar" data-act="ktab" data-v="${next?next[0]:''}" ${next?'':'disabled'} aria-label="${next?'Weiter zu '+esc(next[1]):'Kein weiterer Bereich'}">›</button></span>`}
+A.ksheet=()=>{const k=kunde();if(!k)return;const t=S.tab.kunde||'ueb';const I=kInfo(S._kT||[]);
+  modal(`<h2 class="ks-h">${esc(k.name||'Kunde')}</h2><button class="ks-ueb ${t==='ueb'?'on':''}" data-act="ktab" data-v="ueb">${ic('home')}<span>Überblick</span></button>${KGRP.slice(1).map(([g,,xs])=>{const ys=xs.filter(x=>kFlat().some(y=>y[0]===x[0]));return ys.length?`<p class="ks-g">${g}</p><div class="ks-l">${ys.map(([v,l,ic0])=>{const c=I[v]||{};return `<button class="ks-i ${t===v?'on':''}" data-act="ktab" data-v="${v}" ${t===v?'aria-current="page"':''}>${ic(ic0)}<span>${esc(l)}</span>${c.bad?`<i class="bad">${c.bad}</i>`:c.n?`<i>${c.n}</i>`:''}</button>`}).join('')}</div>`:''}).join('')}
+   <div class="acts"><button class="btn" data-act="m-no">Schließen</button></div>`,{label:'Bereich wählen'})};
+/* C – im Kunden zeigt die untere Leiste Kunden-Aktionen */
+const _laufMB=laufHTML;laufHTML=function(){if(S.view!=='kunde')return _laufMB();const k=kunde();const t=S.tab.kunde||'ueb';const lt=k?measures(k.id).filter(r=>openM(r.m)&&late(r.m)).length:0;
+  const it=[['ueb','Überblick','home','data-act="ktab" data-v="ueb"'],['__b','Bereiche','list','data-act="ksheet" aria-haspopup="dialog"'],['mass','Maßnahmen','check','data-act="ktab" data-v="mass"'],['kunden','Kunden','users','data-act="go" data-v="kunden"']];
+  const onI=t==='ueb'?0:t==='mass'?2:1;
+  return `<div class="lauf lf-main lf-k" style="--i:${onI>=2?onI+1:onI};--n:5"><div class="lf-track"><i class="lf-ind" aria-hidden="true"></i>${it.map(([k0,l,i0,d],j)=>(j===2?'<span class="lf-gap"><button class="lplus" data-act="fab" aria-label="Hinzufügen"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span>Neu</span></button></span>':'')+`<button class="lf-seg${j===onI?' on':''}" ${d} ${j===onI?'aria-current="page"':''}>${ic(i0)}<span>${l}</span>${k0==='mass'&&lt?`<em>${lt}</em>`:''}</button>`).join('')}</div><button class="lf-more" data-act="more" aria-label="Mehr">${ic('more')}</button><div class="lf-prog" aria-hidden="true"><i></i></div></div>`};
+/* D – schlanke Kopfzeile: Suchfeld als Symbol, öffnet sich beim Antippen */
+function gsMobApply(){const g=$('#main>.gs');if(!g||g.querySelector('.gs-tg'))return;g.insertAdjacentHTML('afterbegin',`<span class="gs-brand" aria-hidden="true">${typeof brandSvg==='function'?brandSvg():''}<b>SAF<i>I</i></b></span>`);const b=document.createElement('button');b.className='gs-tg';b.type='button';b.setAttribute('aria-label','Suchen');b.innerHTML=ic('search');g.appendChild(b);
+  const inp=g.querySelector('#gs-in');if(inp&&inp.value)g.classList.add('open');
+  b.onclick=()=>{g.classList.add('open');setTimeout(()=>inp&&inp.focus(),30)};
+  inp&&inp.addEventListener('blur',()=>{setTimeout(()=>{if(!inp.value&&!g.contains(document.activeElement))g.classList.remove('open')},200)})}
+const _renderMB=render;render=function(){const r=_renderMB.apply(this,arguments);try{khMobApply();kBarApply();gsMobApply()}catch(e){console.error(e)}return r};
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */
