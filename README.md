@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v39.6
+- **Recht:** ASchG nach Abschnitten, § 23 und weitere Paragraphen, MSV 2010; Basis mit Grafik der Konformitätsbewertung; Abkürzungen aktualisiert
+
 ### Neu in v39.5
 - **Lernhilfe:** 375 Single-Choice-Fragen, Fragetyp wählbar, Prüfung je Lernkartei-Fach
 

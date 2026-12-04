@@ -2,6 +2,14 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v39.6 – 4. Dezember 2026
+- Recht: ASchG nach den 10 Abschnitten gegliedert (farbige Zwischenüberschriften mit Paragraphenbereich), Überschriften an die amtlichen Bezeichnungen angepasst
+- Neu im ASchG: §§ 1, 2, 19–24 (darunter § 23 Sonstige Betriebsräume), 27, 28, 30, 34, 36, 38, 46, 61, 63, 71, 88a, 92, 93, 95, 96 und 98 – jetzt 76 Paragraphen
+- Nichtraucherschutz auf aktuellen Stand gebracht (§ 30 Abs. 2: Rauchverbot in Gebäuden, sofern Nichtraucher:innen beschäftigt sind), auch in Lernfragen
+- MSV 2010 neu in Recht (wichtige Paragraphen, Anhang IV) mit Hinweis auf die EU-Maschinenverordnung (EU) 2023/1230 ab 20. Jänner 2027
+- Basis: neuer Abschnitt „Maschinen-Sicherheitsverordnung“ mit Grafik der Konformitätsbewertungsverfahren (interne Fertigungskontrolle, Baumusterprüfung, umfassende Qualitätssicherung), Herstellerpflichten, unvollständige Maschinen
+- Abkürzungen: 27 neue (z. B. ASA, CMR, FK-V, MSV, MVO, UEG/OEG, VbA, VEMF, ZAI), „BAV“ zu „VbA“ korrigiert; DOK-VO-Beschreibung präzisiert; Kachel „sofort ans Arbeitsinspektorat“ verweist auf § 98 ASchG
+
 ## v39.5 – 4. Dezember 2026
 - Alle 198 offenen Fragen gibt es jetzt zusätzlich als Single Choice mit plausiblen falschen Antworten – insgesamt 375 Single-Choice-Fragen
 - Fragetyp wählbar: Single Choice, offene Fragen oder gemischt; Lernkartei und Prüfung folgen der Auswahl
