@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v39.7
+- **Lernkartei:** doppelte Fragen entfernt – 296 Single-Choice-Fragen, 190 offene Fragen
+
 ### Neu in v39.6
 - **Recht:** ASchG nach Abschnitten, § 23 und weitere Paragraphen, MSV 2010; Basis mit Grafik der Konformitätsbewertung; Abkürzungen aktualisiert
 

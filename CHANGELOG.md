@@ -2,6 +2,10 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v39.7 – 4. Dezember 2026
+- Lernkartei auf doppelte Fragen geprüft: 79 inhaltlich gleiche Fragen herausgenommen (71 Single-Choice-Fragen, die eine offene Frage mit Antwort bereits abdeckt, und 8 doppelte offene Fragen, z. B. „Stufenbau“ und „Stufenaufbau“ der Rechtsordnung)
+- Jetzt 296 Single-Choice-Fragen in 18 Themen, 190 davon auch als offene Frage; der bisherige Lernstand bleibt erhalten
+
 ## v39.6 – 4. Dezember 2026
 - Recht: ASchG nach den 10 Abschnitten gegliedert (farbige Zwischenüberschriften mit Paragraphenbereich), Überschriften an die amtlichen Bezeichnungen angepasst
 - Neu im ASchG: §§ 1, 2, 19–24 (darunter § 23 Sonstige Betriebsräume), 27, 28, 30, 34, 36, 38, 46, 61, 63, 71, 88a, 92, 93, 95, 96 und 98 – jetzt 77 Paragraphen
