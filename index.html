@@ -1805,6 +1805,22 @@ td.kdel-td::before{display:none!important}
 .dk-bar{position:relative;width:min(140px,80%);height:4px;border-radius:2px;background:var(--line)}.dk-bar i{position:absolute;top:-2px;width:18px;height:8px;margin-left:-9px;border-radius:4px;background:var(--ink);transition:left .25s}
 .dk-plus{width:46px;height:46px;border:0;border-radius:16px;background:#E4002B;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 16px rgba(228,0,43,.3)}
 .bnav.lfm .dock+.bplus,.bnav.lfm:has(.dock) .bplus{display:none}
+
+/* ===== v32 ===== */
+.crumb{min-height:32px;display:inline-flex;align-items:center;padding-block:4px}
+.v3-ser img{width:100%;max-height:38vh;object-fit:contain;border-radius:12px;background:#111;display:block;margin-bottom:8px}
+.v3-sigl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.v3-sigi{border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:6px;align-content:start}
+.v3-sigi img{max-width:100%;height:56px;object-fit:contain;background:#fff;border-radius:8px}.v3-sigi small{color:var(--mut);font-size:.78rem}
+.v3-rep header{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.v3-rep header .mut{font-size:.82rem}
+.v3-repg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin-top:6px}
+.v3-rb{display:grid;gap:3px;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--sf);color:var(--ink);cursor:pointer;min-height:64px}
+.v3-rb b{display:flex;gap:8px;align-items:center;font-size:.95rem}.v3-rb b svg{width:18px;height:18px;flex:none}.v3-rb small{color:var(--mut);font-size:.8rem;line-height:1.3}
+.v3-rb.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}.v3-rb.pri small{color:color-mix(in srgb,var(--bg) 78%,transparent)}
+.v3-rb:hover{border-color:var(--pri)}.v3-ksig{margin-top:12px}.v3-ksig summary{cursor:pointer;font-weight:700;padding:6px 0}.v3-ksig .v3-sig{margin-top:6px}.v3-ksig .v3-sig h2{display:none}
+.v3-rc header{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.v3-rci{border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:8px 0}
+.v3-rci summary{cursor:pointer;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.v3-rci summary .chip{margin-left:auto}.v3-rck .row{display:flex;gap:10px;align-items:center;min-height:44px}.v3-rck .row span{flex:1}
+.v3-lib{display:grid;gap:6px}.v3-lib .item{min-height:52px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -6381,7 +6397,7 @@ const _vHilfeV=vHilfe;vHilfe=function(){const h=_vHilfeV();const m=h.match(/^\s*
 const _renderHV=render;render=function(){_renderHV();if(S.view==='hilfe'&&$('#hv')&&!$('#hv .hv-txt').innerHTML){HV2.play=false;hvShow2(0);hvBtn2()}else if(S.view!=='hilfe'&&HV2.play){HV2.play=false;clearTimeout(HV2.t)}};
 
 /* Echte Bildschirmfotos für das Einführungsvideo: Schritt → [Zielrechteck x,y,b,h (0–1), Aktion t=tippen/l=zeigen/y=eingeben, Text, Folgebild] */
-const HVSH={"0":[[0.041,0.0853,0.9179,0.1732],"l","",0],"1":[[0.1923,0.9301,0.1692,0.0592],"t","",1],"2":[[0.0846,0.5202,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5241,0.3548,0.0474],"l","",0],"4":[[0.0436,0.3621,0.9128,0.0877],"t","",1],"5":[[0.1179,0.52,0.7641,0.0536],"l","",0],"6":[[0.0436,-0.3666,0.9128,1.8288],"l","",0],"7":[[0.1179,0.5218,0.5478,0.0521],"l","",0],"8":[[0.041,0.0829,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3711,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3711,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3711,0.8308,0.0569],"l","",0],"14":[[0.6768,0.5742,0.2822,0.0521],"l","",0],"15":[[0.041,0.0829,0.9179,0.1779],"l","",0],"16":[[0.041,0.5082,0.4462,0.0782],"t","",1],"17":[[0.1744,0.2164,0.6513,0.0569],"l","",0],"18":[[0.041,0.4419,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5074,0.5383,0.0521],"t","",1],"20":[[0.0564,0.4604,0.9,0.1729],"t","",1],"21":[[0.2103,0.5202,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3161,0.6494,0.435,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.0846,0.5237,0.4077,0.0474],"y","20 l",1],"26":[[0.0846,0.5234,0.8308,0.0474],"l","",0],"27":[[0.0846,0.5233,0.5901,0.0474],"l","",0],"28":[[0.041,0.5232,0.666,0.0474],"l","",0],"29":[[0.4682,0.5241,0.1436,0.0474],"l","",0],"30":[[0.3708,0.5239,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0829,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3143,0.8513,0.4656],"l","",0],"33":[[0.3615,0.9301,0.1692,0.0592],"t","",1],"34":[[0.041,0.5211,0.4738,0.0521],"l","",0],"35":[[0.041,0.47,0.5164,0.0474],"t","",1],"36":[[0.0846,0.5237,0.7522,0.0474],"l","",0],"37":[[0.0436,0.5186,0.9128,0.0569],"t","",1],"38":[[0.041,0.5218,0.4084,0.0521],"t","",1],"39":[[0.041,0.5183,0.9179,0.0592],"t","",1],"40":[[0.041,0.2801,0.9179,0.5352],"l","",0],"41":[[0.3161,0.6494,0.435,0.0521],"t","",1],"42":[[0.7,0.9301,0.1692,0.0592],"t","",1],"43":[[0.0846,0.4471,0.8308,0.2006],"l","",0],"44":[[0.0846,0.5232,0.4687,0.0474],"l","",0],"45":[[0.0359,0.3051,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2718,0.6498,0.1899,0.0521],"t","",1],"48":[[0.0462,0.6681,0.9077,0.0569],"l","",0],"49":[[0.041,0.2022,0.9179,0.106],"l","",0],"50":[[0.1179,0.5214,0.4037,0.0521],"l","",0],"51":[[0.1179,0.5172,0.7641,0.0592],"l","",0],"52":[[0.3615,0.9301,0.1692,0.0592],"l","",0]};
+const HVSH={"0":[[0.041,0.0853,0.9179,0.1732],"l","",0],"1":[[0.1923,0.9301,0.1692,0.0592],"t","",1],"2":[[0.0846,0.5202,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5241,0.3548,0.0474],"l","",0],"4":[[0.0436,0.3621,0.9128,0.0877],"t","",1],"5":[[0.1179,0.52,0.7641,0.0536],"l","",0],"6":[[0.0436,-0.3666,0.9128,1.8288],"l","",0],"7":[[0.1179,0.5218,0.5478,0.0521],"l","",0],"8":[[0.041,0.0829,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3711,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3711,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3711,0.8308,0.0569],"l","",0],"14":[[0.6768,0.5742,0.2822,0.0521],"l","",0],"15":[[0.041,0.0829,0.9179,0.1779],"l","",0],"16":[[0.041,0.5082,0.4462,0.0782],"t","",1],"17":[[0.1744,0.2164,0.6513,0.0569],"l","",0],"18":[[0.041,0.4419,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5074,0.5383,0.0521],"t","",1],"20":[[0.0564,0.4604,0.9,0.1729],"t","",1],"21":[[0.2103,0.5202,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3161,0.6494,0.435,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.0846,0.5237,0.4077,0.0474],"y","20 l",1],"26":[[0.0846,0.5234,0.8308,0.0474],"l","",0],"27":[[0.0846,0.5233,0.5901,0.0474],"l","",0],"28":[[0.041,0.5232,0.666,0.0474],"l","",0],"29":[[0.4682,0.5241,0.1436,0.0474],"l","",0],"30":[[0.3708,0.5239,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0829,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3143,0.8513,0.4656],"l","",0],"33":[[0.3615,0.9301,0.1692,0.0592],"t","",1],"34":[[0.041,0.5211,0.4738,0.0521],"l","",0],"35":[[0.041,0.47,0.5164,0.0474],"t","",1],"36":[[0.0846,0.5237,0.7522,0.0474],"l","",0],"37":[[0.0436,0.5186,0.9128,0.0569],"t","",1],"38":[[0.041,0.5218,0.4084,0.0521],"t","",1],"39":[[0.041,0.5183,0.9179,0.0592],"t","",1],"40":[[0.041,0.2801,0.9179,0.5352],"l","",0],"41":[[0.3161,0.6494,0.435,0.0521],"t","",1],"42":[[0.7,0.9301,0.1692,0.0592],"t","",1],"43":[[0.0846,0.4469,0.8308,0.2006],"l","",0],"44":[[0.0846,0.5232,0.4687,0.0474],"l","",0],"45":[[0.0359,0.3051,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2718,0.6498,0.1899,0.0521],"t","",1],"48":[[0.0462,0.6681,0.9077,0.0569],"l","",0],"49":[[0.041,0.2022,0.9179,0.106],"l","",0],"50":[[0.1179,0.5212,0.4037,0.0521],"l","",0],"51":[[0.1179,0.5182,0.7641,0.0592],"l","",0],"52":[[0.3615,0.9301,0.1692,0.0592],"l","",0]};
 
 /* ================= Einführungsvideo mit echten Bildschirmfotos und Mauszeiger ================= */
 const HV_IMG=(i,s)=>`video/s${String(i).padStart(2,'0')}${s}.jpg`;
@@ -9013,6 +9029,156 @@ const _swPeekD=swPeek;swPeek=function(dx){const q=dockSeq();if(q.kind==='page'){
 lfDrag=function(dx){const m=$('#main');const w=window.innerWidth;const f=Math.max(-1,Math.min(1,dx/w));if(m){m.style.transition='none';m.style.transform=`translateX(${dx*.55}px)`;m.style.opacity=String(1-Math.abs(f)*.35)}swPeek(dx);
   const mid=$('#bnav .dk-mid');if(mid)mid.style.transform=`translateX(${(dx*.12).toFixed(1)}px)`};
 const _lfRelD=lfRelease;lfRelease=function(d){const mid=$('#bnav .dk-mid');if(mid)mid.style.transform='';return _lfRelD(d)};
+
+/* ================= Paket v32: Foto-Rundgang, Unterschriften in allen Dokumenten, Berichte mit einem Klick, Mitteilungen, Sync mit Fotos, Diktat-Satzzeichen, Rechtsänderungen, Vorlagen-Bibliothek, Barrierefreiheit ================= */
+
+/* ---------- 1. Foto-Rundgang: Fotos in Serie, jedes Foto wird ein Mangel ---------- */
+A['beg-serie']=async()=>{const b=docBy(S.did);if(!b||b.typ!=='beg')return;b.maengel=b.maengel||[];let n=0;
+  for(;;){const f=await pickPhoto();if(!f)break;busy('Foto wird gespeichert …');let ref='';try{ref=await storeImg(f,'img')}catch(e){}$('#layer').innerHTML='';if(!ref){toast('Foto konnte nicht verarbeitet werden.');break}
+    const m={id:uid(),foto:ref,text:'',ort:'',w:3,s:3,l:'',t:'',wer:kBy(b.kundeId)?.ansprech||'',bis:autoBis(9),bisAuto:true,st:'offen'};b.maengel.push(m);putDoc(b,true);n++;
+    const r=await new Promise(res=>{S._v3res=res;modal(`<h2>Foto ${n} gespeichert</h2><div class="v3-ser"><img src="${esc(imgSrc(ref))}" alt="Aufgenommenes Foto ${n}"></div>
+      <label class="f">Was ist zu sehen? <span class="hint">optional – Tippen oder Diktieren</span><textarea id="v3-txt" rows="2" placeholder="z. B. Fluchtweg verstellt"></textarea></label>
+      <label class="f">Ort <span class="hint">optional</span><input id="v3-ort" type="text" value="${esc(S._v3ort||'')}"></label>
+      <div class="acts"><button class="btn" data-act="v3-ser" data-r="stop">Fertig</button><button class="btn pri" data-act="v3-ser" data-r="next">${ic('camera')} Nächstes Foto</button></div>`,{label:'Foto-Rundgang'});setTimeout(()=>{try{addMics()}catch(e){}},30)});
+    m.text=r.text;m.ort=r.ort;S._v3ort=r.ort;putDoc(b,true);if(r.r!=='next')break}
+  if(n){render();toast(`${n} Mängel mit Foto erfasst. Bewertung und Frist bitte in der Liste ergänzen.`)}};
+A['v3-ser']=d=>{const res=S._v3res;S._v3res=null;const text=($('#v3-txt')?.value||'').trim(),ort=($('#v3-ort')?.value||'').trim();closeModal();res&&res({r:d.r,text,ort})};
+function v3BegApply(){if(S.view!=='doc')return;const b=docBy(S.did);if(!b||b.typ!=='beg')return;const x=$('#main [data-act="mangel-foto"]');if(!x||$('#main [data-act="beg-serie"]'))return;
+  x.insertAdjacentHTML('afterend',` <button class="btn" data-act="beg-serie" title="Mehrere Fotos hintereinander – jedes wird ein Mangel">${ic('camera')} Foto-Rundgang</button>`)}
+
+/* ---------- 2. Digitale Unterschriften für Unfallanalyse, Mutterschutz, Explosionsschutz, Sitzungsprotokoll und SiGe-Dokument ---------- */
+const V3_SIG={unf:['Arbeitgeber:in'],mschg:['Arbeitgeber:in','Arbeitsmediziner:in'],ex:['Arbeitgeber:in'],sitz:['Vorsitz','Protokoll']};
+const V3_SIGK=['Arbeitgeber:in','Arbeitsmediziner:in','Sicherheitsvertrauensperson / Belegschaftsorgan'];
+const _sigBlockV3=sigBlock;sigBlock=async function(doc,y,labels){const o=S._v3sig;if(o&&o.sigs)labels=labels.map(l=>{if(Array.isArray(l)){if(!l[1]&&o.sigs[l[0]])return [l[0],o.sigs[l[0]].r];return l}return o.sigs[l]?[l,o.sigs[l].r]:l});return _sigBlockV3(doc,y,labels)};
+const v3SW=f=>async function(x){S._v3sig=x;try{return await f.apply(this,arguments)}finally{S._v3sig=null}};pdfUnf=v3SW(pdfUnf);pdfMschg=v3SW(pdfMschg);pdfEx=v3SW(pdfEx);pdfSitz=v3SW(pdfSitz);
+const _pdfSigeV3=pdfSige0;pdfSige0=async function(k){S._v3sig=k;try{return await _pdfSigeV3.apply(this,arguments)}finally{S._v3sig=null}};
+function v3SigCard(o,labels,act){const sg=o.sigs||{};return `<section class="card v3-sig"><h2 style="margin-bottom:4px">Unterschriften</h2><p class="mut" style="margin-top:0">Direkt am Handy oder Tablet unterschreiben – erscheint im PDF.</p><div class="v3-sigl">${labels.map(l=>{const s=sg[l];return `<div class="v3-sigi"><b>${esc(l)}</b>${s?`<img src="${esc(imgSrc(s.r))}" alt="Unterschrift ${esc(s.n||l)}"><small>${esc(s.n||'')}${s.t?' · '+fmtD(new Date(s.t).toISOString().slice(0,10)):''}</small><button class="btn sm ghost" data-act="${act}" data-l="${esc(l)}" data-x="1">Entfernen</button>`:`<button class="btn sm" data-act="${act}" data-l="${esc(l)}">${ic('pen')} Unterschreiben</button>`}</div>`}).join('')}</div></section>`}
+async function v3Sign(o,l,rm,save){if(rm){if(!await ask('Unterschrift entfernen?',l,'Entfernen',true))return;delete o.sigs[l];save();softRender();return}
+  const r=await sigPad('Unterschrift '+l,'Vor- und Nachname');if(!r)return;busy('Unterschrift wird gespeichert …');const ref=await storeImg(r.blob,'sig');o.sigs=o.sigs||{};o.sigs[l]={r:ref,n:r.name,t:Date.now()};save();$('#layer').innerHTML='';softRender();toast('Unterschrift gespeichert.')}
+A['v3-dsig']=d=>{const x=docBy(S.did);if(x)v3Sign(x,d.l,d.x,()=>putDoc(x,true))};
+A['v3-ksig']=d=>{const k=kunde();if(k)v3Sign(k,d.l,d.x,()=>savK(k))};
+const _vDocV3=vDoc;vDoc=function(){const h=_vDocV3.apply(this,arguments);try{const x=docBy(S.did);if(x&&V3_SIG[x.typ])return h+v3SigCard(x,V3_SIG[x.typ],'v3-dsig')}catch(e){console.error(e)}return h};
+
+/* ---------- 3. Berichte mit einem Klick im Kunden-Überblick ---------- */
+function v3RepCard(k){return `<section class="card v3-rep"><header><h2>Berichte</h2><span class="mut">ein Klick, fertiges PDF</span></header><div class="v3-repg">
+  <button class="v3-rb pri" data-act="v3-rep" data-r="jahr"><b>${ic('doc')} Kundenbericht ${year()}</b><small>Begehungen, Maßnahmen, Unterweisungen, Prüfungen, Unfälle</small></button>
+  <button class="v3-rb" data-act="v3-rep" data-r="mgmt"><b>${ic('eye')} Management-Bericht</b><small>eine Seite für die Geschäftsführung</small></button>
+  <button class="v3-rb" data-act="v3-rep" data-r="sige"><b>${ic('shield')} Evaluierung (SiGe-Dokument)</b><small>mit Prüfung vor der Abgabe</small></button>
+  <button class="v3-rb" data-act="v3-rep" data-r="mass"><b>${ic('list')} Offene Maßnahmen</b><small>Liste mit Fristen und Verantwortlichen</small></button>
+  <button class="v3-rb" data-act="v3-rep" data-r="zip"><b>${ic('down')} Alle Unterlagen (ZIP)</b><small>geordnet in Ordnern</small></button></div>
+  ${v3SigCardK(k)}</section>`}
+function v3SigCardK(k){const n=Object.keys(k.sigs||{}).length;return `<details class="v3-ksig"><summary>Unterschriften für das SiGe-Dokument (${n} von ${V3_SIGK.length})</summary>${v3SigCard(k,V3_SIGK,'v3-ksig').replace('<section class="card v3-sig">','<div class="v3-sig">').replace(/<\/section>$/,'</div>')}</details>`}
+A['v3-rep']=d=>{const k=kunde();if(!k)return;const r=d.r;if(r==='jahr')return pdfJahrK(k,year());if(r==='mgmt')return pdfMgmt(k);if(r==='sige')return pdfSige(k,plaetzeOf(k.id));if(r==='mass')return pdfMass(k,measures(k.id).filter(x=>x.m.st!=='erledigt'));if(r==='zip'&&A['zip-k'])return A['zip-k']({id:k.id})};
+const _kUebV3=kUeb;kUeb=function(k,ps){const h=_kUebV3.apply(this,arguments);try{return h+v3RepCard(k)}catch(e){console.error(e);return h}};
+
+/* ---------- 4. Erinnerungen als Mitteilung (Benachrichtigung am Gerät) ---------- */
+const v3NotOk=()=>'Notification' in window&&'serviceWorker' in navigator&&window.top===window.self;
+function v3Due(){const t=today(),t7=addD?addD(t,7):t;let E=[];try{E=events().filter(e=>e.date<=t7)}catch(e){}const late=E.filter(e=>e.date<t),now=E.filter(e=>e.date===t),soon=E.filter(e=>e.date>t);
+  return {t,late:late.length,now:now.length,soon:soon.length,top:[...late,...now,...soon].slice(0,4).map(e=>e.kind+': '+(e.title||'')+' ('+(kBy(e.kid)?.name||'')+')')}}
+function v3DueText(d){const p=[];if(d.late)p.push(d.late+' überfällig');if(d.now)p.push(d.now+' heute');if(d.soon)p.push(d.soon+' in den nächsten 7 Tagen');return p.join(' · ')}
+async function v3DueStore(){try{if(!('caches' in window))return;const d=v3Due();const c=await caches.open('safi-meta');const old=await c.match('due');let shown='';if(old){try{shown=(await old.json()).shown||''}catch(e){}}
+  await c.put('due',new Response(JSON.stringify(Object.assign(d,{shown,txt:v3DueText(d)})),{headers:{'Content-Type':'application/json'}}))}catch(e){}}
+async function v3Notify(force){if(!v3NotOk()||Notification.permission!=='granted'||!S.settings.notif)return;const d=v3Due();const key='safi-notif-day';let last='';try{last=localStorage.getItem(key)||''}catch(e){}
+  if(!force&&(last===d.t||!(d.late+d.now)))return;const reg=await navigator.serviceWorker.getRegistration();const body=(v3DueText(d)||'Nichts fällig.')+(d.top.length?'\n'+d.top.slice(0,3).join('\n'):'');
+  const opt={body,tag:'safi-due',icon:'icons/icon-192.png',badge:'icons/icon-192.png',data:{url:location.href}};try{if(reg)await reg.showNotification('SAFI – Fristen',opt);else new Notification('SAFI – Fristen',opt)}catch(e){}
+  try{localStorage.setItem(key,d.t)}catch(e){}try{const c=await caches.open('safi-meta');const r=await c.match('due');if(r){const o=await r.json();o.shown=d.t;await c.put('due',new Response(JSON.stringify(o)))}}catch(e){}}
+A['v3-not-on']=async()=>{if(!v3NotOk()){toast('Mitteilungen sind nur in der installierten App bzw. im Browser möglich, nicht in dieser Vorschau.');return}
+  const p=await Notification.requestPermission();if(p!=='granted'){toast('Mitteilungen wurden nicht erlaubt. Sie können das in den Browser-Einstellungen ändern.');return}
+  S.settings.notif=true;Store.putSettings(true);await v3DueStore();try{const reg=await navigator.serviceWorker.ready;if(reg.periodicSync){const st=await navigator.permissions.query({name:'periodic-background-sync'}).catch(()=>null);if(!st||st.state==='granted')await reg.periodicSync.register('safi-due',{minInterval:12*60*60*1000})}}catch(e){}
+  await v3Notify(true);softRender();toast('Mitteilungen eingeschaltet.')};
+A['v3-not-off']=async()=>{S.settings.notif=false;Store.putSettings(true);try{const reg=await navigator.serviceWorker.getRegistration();if(reg&&reg.periodicSync)await reg.periodicSync.unregister('safi-due')}catch(e){}softRender();toast('Mitteilungen ausgeschaltet.')};
+A['v3-not-test']=()=>v3Notify(true);
+function v3NotCard(){const ok=v3NotOk();const on=ok&&S.settings.notif&&Notification.permission==='granted';
+  return `<section class="card v3-not"><h2 style="margin-bottom:4px">Mitteilungen für Fristen</h2><p class="mut" style="margin-top:0">Einmal am Tag eine Mitteilung, wenn Maßnahmen, Prüfungen, Unterweisungen oder Begehungen überfällig oder heute fällig sind.</p>
+   ${ok?`<div class="acts">${on?B('v3-not-test','Test-Mitteilung',{i:'alert'})+B('v3-not-off','Ausschalten',{c:'ghost'}):B('v3-not-on','Mitteilungen einschalten',{c:'pri',i:'alert'})}</div>
+   <p class="mut" style="font-size:.8rem;margin:10px 0 0">Bei geöffneter App immer. Bei geschlossener App nur in der installierten App unter Android (Chrome, Edge). Am iPhone ab iOS 16.4 nur über „Zum Home-Bildschirm“, und Hintergrund-Erinnerungen sind dort nicht möglich. Zusätzlich gibt es den Kalenderexport.</p>`
+   :note('In dieser Vorschau nicht verfügbar. Bitte die App unter clemenspayer.github.io/SAFI öffnen oder installieren.','info','W001')}</section>`}
+let v3DueT=null;const _renderV3=render;render=function(){const r=_renderV3.apply(this,arguments);try{if(window.__sfk&&!window.__sfk.v3t)window.__sfk.v3t={sigBlock:(...a)=>sigBlock(...a)};v3BegApply();v3A11y()}catch(e){console.error(e)}
+  if(S.kunden){clearTimeout(v3DueT);v3DueT=setTimeout(()=>{v3DueStore();v3Notify(false)},2500)}return r};
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&S.ready)setTimeout(()=>v3Notify(false),800)});
+
+/* ---------- 5. Synchronisieren inklusive Fotos und Unterschriften ---------- */
+const v3Img=new Map();
+function v3Refs(o,out){if(!o)return out;if(typeof o==='string'){if(o.startsWith('a:'))out.add(o);return out}if(Array.isArray(o)){for(const x of o)v3Refs(x,out);return out}if(typeof o==='object')for(const k in o)v3Refs(o[k],out);return out}
+async function v3Prefetch(){const refs=v3Refs(COLLS.map(c=>S[c]),new Set());if(S.settings.sig)refs.add(S.settings.sig);let n=0;
+  for(const r of refs){if(v3Img.has(r))continue;try{const res=await fetch(imgSrc(r));if(!res.ok)continue;const b=await res.blob();v3Img.set(r,'d:'+await blobUrl(b));n++}catch(e){}}return n}
+function v3Inline(o){if(!v3Img.size)return o;if(typeof o==='string')return v3Img.get(o)||o;if(Array.isArray(o))return o.map(v3Inline);if(o&&typeof o==='object'){const r={};for(const k in o)r[k]=v3Inline(o[k]);return r}return o}
+const _sySnapV3=sySnap;sySnap=function(){return v3Inline(_sySnapV3.apply(this,arguments))};
+const _syRunV3=syRun;syRun=async function(){try{await v3Prefetch()}catch(e){}return _syRunV3.apply(this,arguments)};
+const _syShareV3=A['sy-share'];A['sy-share']=async function(){busy('Fotos werden für die Sync-Datei vorbereitet …');try{await v3Prefetch()}catch(e){}$('#layer').innerHTML='';return _syShareV3.apply(this,arguments)};
+const _syncCardV3=syncCard;syncCard=function(){return _syncCardV3().replace(/Fotos und Unterschriften im Bildspeicher der Claude-Version werden nicht mitsynchronisiert\./,'Fotos und Unterschriften werden mitsynchronisiert.')};
+
+/* ---------- 6. Diktieren: Satzzeichen per Sprache ---------- */
+const V3_PUNKT=[[/\s*\b(neue zeile|neuer absatz|absatz)\b\s*/gi,'\n'],[/\s*\bpunkt\b/gi,'.'],[/\s*\bkomma\b/gi,','],[/\s*\bfragezeichen\b/gi,'?'],[/\s*\bausrufezeichen\b/gi,'!'],[/\s*\bdoppelpunkt\b/gi,':'],[/\s*\bstrichpunkt\b/gi,';'],[/\s+\bbindestrich\b\s+/gi,'-'],[/\s*\bklammer auf\b\s*/gi,' ('],[/\s*\bklammer zu\b/gi,')']];
+function v3Punkt(s){let t=String(s);for(const [re,r] of V3_PUNKT)t=t.replace(re,r);return t.replace(/([.!?]\s+|\n)([a-zäöü])/g,(m,a,b)=>a+b.toUpperCase()).replace(/^([a-zäöü])/,m=>m.toUpperCase())}
+document.addEventListener('input',e=>{const ta=e.target;if(ta!==dictTa||ta.tagName!=='TEXTAREA')return;const v=v3Punkt(ta.value);if(v!==ta.value){ta.value=v;if(typeof dictBase==='string')dictBase=v3Punkt(dictBase)}},true);
+
+/* ---------- 7. Rechtsänderungen verfolgen: betroffene Kunden, informieren, abhaken ---------- */
+const v3Laws=()=>{const out=[];try{for(const [g,xs] of RECHT)for(const x of xs)out.push([x[0],x[1]])}catch(e){}return out};
+function v3Affected(law){const L=String(law).toUpperCase();const ks=S.kunden.filter(k=>k.id&&!k.test&&!k.deleted);const y=new Date().getFullYear();
+  const age=p=>p.geb?y-(+p.geb):99;const brT=k=>String(k.branche||'').toLowerCase();
+  const hasHz=(k,re)=>plaetzeOf(k.id).some(p=>(p.hz||[]).some(h=>re.test(String(h.t||h.name||h.gef||''))));
+  const rule={'KJBG':k=>(k.pers||[]).some(p=>age(p)<18)||plaetzeOf(k.id).some(p=>/lehrling|jugend/i.test(p.name||'')),'KJBG-VO':k=>(k.pers||[]).some(p=>age(p)<18),
+   'MSCHG':k=>(k.pers||[]).some(p=>p.geschl==='w')||!(k.pers||[]).length,'VEXAT':k=>D('ex',k.id).length>0||/tankstelle|lack|chemie|mühle|bäckerei|tischlerei|petro/i.test(brT(k)),
+   'BAUV':k=>/bau|dach|zimmer|spengler|maurer|gerüst/i.test(brT(k)),'AM-VO':k=>(typeof amRows==='function'&&amRows(k).length>0)||plaetzeOf(k.id).length>0,
+   'GKV':k=>typeof stoffVerz==='function'&&stoffVerz(k.id).length>0,'VOLV':k=>hasHz(k,/lärm|vibration/i),'BS-V':k=>hasHz(k,/bildschirm/i)||/büro|verwaltung|it/i.test(brT(k)),
+   'AStV':k=>true,'ESV':k=>true,'SVP-VO':k=>true,'DOK-VO':k=>true,'PSA-V':k=>true,'VGÜ':k=>hasHz(k,/lärm|staub|chemisch|gefahrstoff|asbest/i),'KENV':k=>true,'BEKV':k=>true};
+  const f=Object.entries(rule).find(([key])=>L===key.toUpperCase()||L.startsWith(key.toUpperCase()+' '))?.[1];return f?ks.filter(k=>{try{return f(k)}catch(e){return true}}):ks}
+const v3Rchg=()=>S.settings.rchg||(S.settings.rchg=[]);
+function v3RchgCard(){const xs=v3Rchg();const open=xs.reduce((a,x)=>a+v3Affected(x.law).filter(k=>!(x.ok||{})[k.id]).length,0);
+  return `<section class="card v3-rc"><header><h2>Rechtsänderungen verfolgen</h2>${open?`<span class="chip warn">${open} Kunden zu informieren</span>`:''}</header>
+   <p class="mut" style="margin-top:0">Neue Fassung eines Gesetzes oder einer Verordnung eintragen – SAFI zeigt, welche Kunden betroffen sind, bereitet die Info-Mail vor und hakt ab.</p>
+   ${xs.length?xs.slice().sort((a,b)=>(b.d||'').localeCompare(a.d||'')).map(x=>{const af=v3Affected(x.law);const done=af.filter(k=>(x.ok||{})[k.id]).length;
+     return `<details class="v3-rci"><summary><b>${esc(x.law)}</b> <span class="mut">${x.d?fmtD(x.d):''}${x.bgbl?' · '+esc(x.bgbl):''}</span><span class="chip ${done===af.length?'ok':''}">${done} / ${af.length} informiert</span></summary>
+      ${x.txt?`<p>${esc(x.txt)}</p>`:''}<div class="v3-rck">${af.map(k=>`<label class="row"><input type="checkbox" data-act="v3-rc-ok" data-id="${x.id}" data-k="${k.id}" ${(x.ok||{})[k.id]?'checked':''}><span>${esc(k.name||'Kunde')}</span>${k.email?`<button class="btn sm ghost" data-act="v3-rc-mail" data-id="${x.id}" data-k="${k.id}">${ic('mail')} Mail</button>`:''}</label>`).join('')||'<p class="mut">Kein Kunde betroffen.</p>'}</div>
+      <div class="acts"><button class="btn sm ghost" data-act="v3-rc-del" data-id="${x.id}">Löschen</button></div></details>`}).join(''):''}
+   <div class="acts">${B('v3-rc-new','Änderung eintragen',{c:'pri',i:'plus'})}<a class="btn ghost" href="https://www.ris.bka.gv.at/Bgbl-Auth/" target="_blank" rel="noopener">${ic('share')} Bundesgesetzblatt (RIS)</a></div>
+   <p class="mut" style="font-size:.8rem;margin:8px 0 0">Die Zuordnung der betroffenen Kunden ist eine Vorauswahl nach Branche, Belegschaft, Arbeitsstoffen, Gefährdungen und Explosionsschutz – bitte fachlich prüfen.</p></section>`}
+A['v3-rc-new']=()=>{modal(`<h2>Rechtsänderung eintragen</h2><div class="form"><label class="f">Gesetz oder Verordnung<select id="v3-law">${v3Laws().map(([a,n])=>`<option value="${esc(a)}">${esc(a)} – ${esc(n)}</option>`).join('')}</select></label>
+  ${fld('In Kraft ab','id="v3-d"',today(),'date')}${fld('Fundstelle','id="v3-bgbl"','','text','','z. B. BGBl. II Nr. …/2026')}${fld('Was ändert sich?','id="v3-txt" rows="3"','','textarea')}</div>
+  <div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="v3-rc-save">Speichern</button></div>`,{label:'Rechtsänderung'})};
+A['v3-rc-save']=()=>{const law=$('#v3-law')?.value;if(!law)return;v3Rchg().push({id:uid(),law,d:$('#v3-d')?.value||'',bgbl:($('#v3-bgbl')?.value||'').trim(),txt:($('#v3-txt')?.value||'').trim(),ok:{}});Store.putSettings(true);closeModal();render();toast('Rechtsänderung gespeichert.')};
+A['v3-rc-ok']=d=>{const x=v3Rchg().find(o=>o.id===d.id);if(!x)return;x.ok=x.ok||{};x.ok[d.k]=!x.ok[d.k];if(!x.ok[d.k])delete x.ok[d.k];Store.putSettings(true);softRender()};
+A['v3-rc-del']=async d=>{if(!await ask('Eintrag löschen?','Die Rechtsänderung wird aus der Liste entfernt.','Löschen',true))return;S.settings.rchg=v3Rchg().filter(o=>o.id!==d.id);Store.putSettings(true);render()};
+A['v3-rc-mail']=d=>{const x=v3Rchg().find(o=>o.id===d.id),k=kBy(d.k);if(!x||!k||!k.email)return;const s=S.settings;
+  const body=`Sehr geehrte Damen und Herren,\n\nich möchte Sie über eine Änderung bei ${x.law}${x.bgbl?' ('+x.bgbl+')':''}${x.d?', in Kraft ab '+fmtD(x.d):''} informieren.\n\n${x.txt||''}\n\nGerne bespreche ich mit Ihnen, was das für Ihren Betrieb bedeutet.\n\nMit freundlichen Grüßen\n${s.name||''}${s.firma?'\n'+s.firma:''}`;
+  location.href=`mailto:${encodeURIComponent(k.email)}?subject=${encodeURIComponent('Rechtsänderung: '+x.law)}&body=${encodeURIComponent(body)}`;x.ok=x.ok||{};x.ok[k.id]=true;Store.putSettings(true);setTimeout(softRender,400)};
+if(typeof vRecht==='function'){const _vRechtV3=vRecht;vRecht=function(){const h=_vRechtV3.apply(this,arguments);try{return v3RchgCard()+h}catch(e){return h}}}
+const _nsV3=nextSteps;nextSteps=function(){const out=_nsV3.apply(this,arguments);try{const n=v3Rchg().reduce((a,x)=>a+v3Affected(x.law).filter(k=>!(x.ok||{})[k.id]).length,0);if(n)out.push({prio:3,icon:'doc',title:`Rechtsänderung: ${n} Kunde${n>1?'n':''} noch informieren`,sub:v3Rchg().map(x=>x.law).join(', '),act:'go-st',d:'data-t="recht"',label:'Öffnen'})}catch(e){}return out};
+
+/* ---------- 9. Vorlagen-Bibliothek: alle Vorlagen an einem Ort ---------- */
+function v3Lib(){const ks=S.kunden.filter(k=>k.id&&!k.deleted);const k=kBy(S._v3lk)||kunde()||ks[0];const q=sFold?sFold(S._v3lq||''):String(S._v3lq||'').toLowerCase();
+  const hit=s=>!q||(sFold?sFold(s):s.toLowerCase()).includes(q);
+  const sec=(t,items)=>{const xs=items.filter(x=>hit(x.n+' '+(x.s||'')));return xs.length?`<p class="ks-g">${t}</p><div class="v3-lib">${xs.map(x=>`<button class="item" data-act="${x.a}" ${x.d}><div><h3>${esc(x.n)}</h3>${x.s?`<span class="mut">${esc(x.s)}</span>`:''}</div>${ic(x.i||'down','width="20" height="20"')}</button>`).join('')}</div>`:''};
+  const aus=[['alarm','Alarmplan (Aushang)','Verhalten bei Brand und Unfall, Notrufnummern, Sammelplatz'],['eh','Erste-Hilfe-Aushang','Ersthelfer:innen, Erste-Hilfe-Kästen, Notruf'],['bso','Brandschutzordnung','Brandverhütung, Verhalten im Brandfall, Räumung']].map(([v,n,s])=>({n,s,a:'v3-lv',d:`data-v="${v}"`}));
+  const chk=Object.entries(typeof CHK==='object'?CHK:{}).map(([key,c])=>({n:c.n,s:(c.r||'')+(c.i?' · '+c.i.length+' Prüfpunkte':''),a:'v3-lc',d:`data-v="${esc(key)}"`,i:'check'}));
+  const ams=k&&typeof amRows==='function'?amRows(k).slice(0,40).map(r=>{const o=r.a||r.am||r;return o&&o.id?{n:'Betriebsanweisung: '+(o.n||o.name||'Arbeitsmittel'),s:'Arbeitsmittel',a:'v3-lba',d:`data-k="am" data-id="${o.id}"`}:null}).filter(Boolean):[];
+  const sts=k&&typeof stoffVerz==='function'?stoffVerz(k.id).slice(0,40).map(r=>{const o=r.s||r.st||r;return o&&o.id?{n:'Betriebsanweisung: '+(o.n||o.name||'Arbeitsstoff'),s:'Arbeitsstoff',a:'v3-lba',d:`data-k="st" data-id="${o.id}"`}:null}).filter(Boolean):[];
+  const body=sec('Aushänge',aus)+sec('Checklisten und Protokolle',chk)+sec('Betriebsanweisungen'+(k?' für '+(k.name||''):''),[...ams,...sts]);
+  return `<h2 class="ks-h">Vorlagen-Bibliothek</h2><div class="form" style="margin-bottom:6px"><label class="f">Für Kunde<select data-act="v3-lk" id="v3-lk">${ks.map(x=>`<option value="${x.id}" ${k&&x.id===k.id?'selected':''}>${esc(x.name||'Kunde')}</option>`).join('')}</select></label>
+   <label class="f">Suchen<input id="v3-lq" type="search" value="${esc(S._v3lq||'')}" placeholder="z. B. Leiter, Homeoffice, Brand" data-nomic></label></div>
+   <div id="v3-lb">${body||'<p class="mut">Keine passende Vorlage.</p>'}</div><div class="acts"><button class="btn" data-act="m-no">Schließen</button></div>`}
+A['v3-lib']=()=>{modal(v3Lib(),{label:'Vorlagen-Bibliothek'})};
+document.addEventListener('input',e=>{if(e.target.id!=='v3-lq')return;S._v3lq=e.target.value;const m=document.createElement('div');m.innerHTML=v3Lib();const nb=m.querySelector('#v3-lb'),ob=$('#v3-lb');if(nb&&ob)ob.innerHTML=nb.innerHTML});
+document.addEventListener('change',e=>{if(e.target.id!=='v3-lk')return;S._v3lk=e.target.value;const m=document.createElement('div');m.innerHTML=v3Lib();const nb=m.querySelector('#v3-lb'),ob=$('#v3-lb');if(nb&&ob)ob.innerHTML=nb.innerHTML});
+A['v3-lk']=()=>{};
+const v3K=()=>kBy(S._v3lk)||kunde()||S.kunden.find(k=>k.id&&!k.deleted);
+A['v3-lv']=d=>{const k=v3K();if(!k){toast('Bitte zuerst einen Kunden anlegen.');return}closeModal();pdfVorlage(k,d.v)};
+A['v3-lc']=d=>{const k=v3K();if(!k){toast('Bitte zuerst einen Kunden anlegen.');return}closeModal();chkNew(k.id,d.v)};
+A['v3-lba']=d=>{const k=v3K();if(!k)return;closeModal();S.kid=k.id;pdfBA(d.k,d.id)};
+const _dockHomeV3=A['dock-home'];A['dock-home']=function(){_dockHomeV3.apply(this,arguments);const l=$('#layer .ks-g:nth-of-type(3)')||[...$$('#layer .ks-g')].find(x=>/Wissen/.test(x.textContent));const box=l&&l.nextElementSibling;
+  if(box&&!box.querySelector('[data-act="v3-lib"]'))box.insertAdjacentHTML('beforeend',`<button class="ks-i" data-act="v3-lib">${ic('doc')}<span>Vorlagen</span></button>`)};
+A.more=A['dock-home'];
+
+/* ---------- 4./9. Einstellungen: Mitteilungen ---------- */
+const _vEinstV3=vEinst;vEinst=function(){const h=_vEinstV3.apply(this,arguments);try{return h.replace(/(<section class="card syc")/,v3NotCard()+'$1')+(h.includes('class="card syc"')?'':v3NotCard())}catch(e){return h}};
+
+/* ---------- 10. Barrierefreiheit: Namen für Schaltflächen und Felder, Ziele groß genug ---------- */
+function v3A11y(){const root=document;
+  root.querySelectorAll('button:not([aria-label]):not([aria-labelledby])').forEach(b=>{if((b.textContent||'').trim())return;const t=b.getAttribute('title')||b.dataset.tip||({'del':'Löschen','m-no':'Schließen','more':'Mehr','fab':'Hinzufügen','suche':'Suchen'})[b.dataset.act]||'';if(t)b.setAttribute('aria-label',t)});
+  root.querySelectorAll('input:not([type=hidden]):not([aria-label]):not([id]),select:not([aria-label]):not([id]),textarea:not([aria-label]):not([id])').forEach(el=>{if(el.closest('label'))return;const t=el.getAttribute('placeholder')||el.getAttribute('title')||'';if(t)el.setAttribute('aria-label',t)});
+  root.querySelectorAll('img:not([alt])').forEach(i=>i.setAttribute('alt',''));
+  root.querySelectorAll('svg:not([role]):not([aria-hidden])').forEach(s=>{if(!s.closest('button,a')||s.querySelector('title'))return;s.setAttribute('aria-hidden','true')})}
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */

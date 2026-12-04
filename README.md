@@ -33,6 +33,17 @@
 
 ---
 
+### Neu in v32
+- **Foto-Rundgang** bei Begehungen: Fotos hintereinander aufnehmen, jedes wird ein Mangel (Text tippen oder diktieren, Ort wird übernommen)
+- **Digitale Unterschriften** jetzt auch für Unfallanalyse, Mutterschutz, Explosionsschutz, Sitzungsprotokoll (Vorsitz, Protokoll) und das SiGe-Dokument (Arbeitgeber:in, Arbeitsmedizin, SVP) – erscheinen im PDF
+- **Berichte mit einem Klick** im Kunden-Überblick: Kundenbericht, Management-Bericht, SiGe-Dokument, offene Maßnahmen, alle Unterlagen als ZIP
+- **Mitteilungen für Fristen:** einmal täglich bei Überfälligem bzw. heute Fälligem; im Hintergrund in der installierten App unter Android
+- **Synchronisieren mit Fotos und Unterschriften** (auch aus der Claude-Version)
+- **Diktieren mit Satzzeichen:** „Punkt“, „Komma“, „Fragezeichen“, „neue Zeile“ …
+- **Rechtsänderungen verfolgen:** Änderung eintragen, betroffene Kunden sehen, Info-Mail vorbereiten, abhaken
+- **Vorlagen-Bibliothek:** Aushänge, Checklisten und Betriebsanweisungen an einem Ort, mit Suche (Menü → Vorlagen)
+- **Barrierefreiheit:** Namen für Symbol-Schaltflächen, größere Tippflächen, reduzierte Bewegung wird beachtet
+
 ### Neu in v31: Kontext-Dock, flüssigere Wischgesten, neue Suche
 - **Kontext-Dock (Handy):** eine untere Leiste für alle Bereiche – aktueller Bereich mit Punkten bzw. Fortschritt (z. B. 3 / 6), Pfeile ‹ › für vor/zurück, Tipp auf die Mitte öffnet alle Bereiche, „+“ zum Anlegen, „⋯“ öffnet das Menü mit Zähler für Überfälliges
 - **Wischen ohne Ruckeln:** Seite gleitet hinaus, wird unsichtbar aufgebaut und gleitet wieder herein; lange Belegschaftslisten zeigen zuerst 25 Personen
