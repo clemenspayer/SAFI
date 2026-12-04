@@ -1698,6 +1698,7 @@ td.kdel-td,th.kdel-td{width:46px;text-align:right}.sr{position:absolute;width:1p
 @media(max-width:640px){.stnav .stb{flex:1 1 calc(50% - 8px);white-space:normal}.stnav .stb small{white-space:normal}}
 
 /* ===== Mobile Navigation A–D ===== */
+#swpeek{position:fixed;top:45%;z-index:90;padding:10px 14px;border-radius:14px;background:var(--ink);color:var(--bg);font:700 .9rem var(--fb);pointer-events:none;opacity:0;transition:opacity .12s;max-width:60vw;box-shadow:0 10px 30px rgba(0,0,0,.25)}#swpeek.r{right:10px}#swpeek.l{left:10px}#swpeek:not(.on){opacity:0!important}
 .kh-pills,.kh-tg,.gs-tg,.gs-brand{display:none}
 .lf-seg{font-size:clamp(.6rem,2.7vw,.72rem)!important;letter-spacing:-.02em}.lplus span{font-size:.69rem}
 td.kdel-td::before{display:none!important}
@@ -1730,6 +1731,34 @@ td.kdel-td::before{display:none!important}
 .ks-i svg{width:18px;height:18px;flex:none;color:var(--mut)}.ks-i span{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.2}
 .ks-i i{font-style:normal;font-size:.7rem;font-weight:800;padding:1px 7px;border-radius:99px;background:var(--sf2);color:var(--mut)}.ks-i i.bad{background:var(--bad);color:#fff}
 .ks-i.on,.ks-ueb.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.ks-i.on svg,.ks-i.on i{color:inherit}
+
+/* ===== Basis: Erweiterungen ===== */
+.bs-toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.bs-toc button{min-height:36px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--sf);color:var(--ink);font:600 .82rem var(--fb);cursor:pointer}.bs-toc button:hover{border-color:color-mix(in srgb,var(--pri) 40%,var(--line))}
+.bs-card{scroll-margin-top:16px}.bs-hl{animation:bshl 1.4s ease}@keyframes bshl{0%,40%{box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 45%,transparent)}100%{box-shadow:none}}
+.bs-kz{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.bs-kz>div{display:grid;gap:2px;align-content:start;padding:12px;border-radius:14px;background:var(--sf2);border:1px solid var(--line)}
+.bs-kz b{font:800 1.25rem/1.15 var(--fh);letter-spacing:-.01em;color:light-dark(#0A3D8F,#9CC2FF)}.bs-kz span{font-size:.82rem;line-height:1.35}.bs-kz small{font-size:.72rem;color:var(--mut);font-weight:700}
+.bs-cyc{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:none}
+.bs-cyc li{display:flex;align-items:center;gap:8px;padding:8px 12px 8px 8px;border-radius:99px;background:color-mix(in srgb,#0F7A53 9%,var(--sf));border:1px solid color-mix(in srgb,#0F7A53 25%,var(--line));font-size:.86rem;font-weight:650;position:relative}
+.bs-cyc li span{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#0F7A53;color:#fff;font-size:.8rem;font-weight:800}
+.bs-cyc li:not(:last-child)::after{content:'→';margin-left:4px;color:var(--mut)}.bs-cyc li:last-child::after{content:'↺';margin-left:4px;color:var(--mut)}
+.bs-2c{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.bs-2c h3{margin:0 0 8px;font-size:.95rem}
+.bs-ul{margin:0;padding-left:18px;display:grid;gap:5px}.bs-ul li{font-size:.87rem;line-height:1.45}
+.bs-sm{margin:10px 0 0;font-size:.8rem;color:var(--mut);line-height:1.45}
+.bs-rm{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start}
+.bs-mx{border-collapse:separate;border-spacing:4px}.bs-mx th{font-size:.72rem;color:var(--mut);font-weight:700;padding:2px 4px}.bs-mx td{width:44px;height:40px;text-align:center;border-radius:8px;font-weight:800;font-size:.9rem}
+.bs-mx td.l1,.bs-lv4 .l1{background:#CDEBDB;color:#0B4F33}.bs-mx td.l2,.bs-lv4 .l2{background:#FBE7A6;color:#5C4000}.bs-mx td.l3,.bs-lv4 .l3{background:#F8C7A2;color:#6E2A00}.bs-mx td.l4,.bs-lv4 .l4{background:#F3A3AE;color:#6B0016}
+.bs-dl{margin:0;display:grid;gap:3px}.bs-dl dt{font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-top:6px}.bs-dl dd{margin:0;font-size:.84rem}.bs-dl dd b{display:inline-block;width:18px}
+.bs-lv4{display:grid;gap:4px;margin-top:10px}.bs-lv4 span{padding:6px 10px;border-radius:10px;font-size:.8rem}.bs-lv4 b{text-transform:uppercase;font-size:.72rem;letter-spacing:.05em;margin-right:6px}
+.bs-kn{display:grid;gap:8px}.bs-kn>div{display:flex;align-items:center;gap:12px;padding:8px 10px;border-radius:12px;border:1px solid var(--line)}.bs-kn .pics{flex:none}.bs-kn svg{width:40px;height:40px}.bs-kn span{display:grid}.bs-kn b{font-size:.9rem}.bs-kn small{font-size:.78rem;color:var(--mut)}
+.bs-pd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bs-pd>div{display:grid;grid-template-columns:auto 1fr;column-gap:10px;padding:10px;border-radius:12px;background:color-mix(in srgb,#7B5BB6 8%,var(--sf));border:1px solid var(--line)}
+.bs-pd span{grid-row:span 2;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#6A4BA8;color:#fff;font-weight:800;font-size:.8rem}.bs-pd b{font-size:.88rem}.bs-pd small{font-size:.78rem;color:var(--mut);line-height:1.35}
+.bs-pv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}.bs-pv>div{display:grid;padding:12px;border-radius:14px;background:var(--sf2);border:1px solid var(--line)}.bs-pv b{font:800 1.5rem var(--fh);color:light-dark(#0A5BAD,#9CC2FF)}.bs-pv span{font-weight:700;font-size:.88rem}.bs-pv small{font-size:.76rem;color:var(--mut)}
+.bs-pyr{display:grid;justify-items:center;gap:4px;text-align:center}.bs-pyr>div{display:flex;align-items:center;justify-content:center;gap:8px;padding:8px;font-size:.84rem;font-weight:650;clip-path:polygon(8% 0,92% 0,100% 100%,0 100%)}
+.bs-pyr .p1{width:40%;background:#A3001A;color:#fff}.bs-pyr .p2{width:70%;background:#B8461A;color:#fff}.bs-pyr .p3{width:100%;background:#FBE7A6;color:#5C4000}.bs-pyr b{font-size:1.05rem}.bs-pyr small{font-size:.76rem;color:var(--mut);margin-top:6px;max-width:320px}
+@media(max-width:1100px){.bs-kz{grid-template-columns:repeat(2,minmax(0,1fr))}.bs-rm{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.bs-2c,.bs-pd{grid-template-columns:minmax(0,1fr)}.bs-pv{grid-template-columns:minmax(0,1fr)}.bs-mx td{width:auto;min-width:36px;height:34px}.bs-mx{width:100%}}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -8123,7 +8152,7 @@ Object.assign(A,{
 function basisHTML(){
   const chips=xs=>`<span class="bs-ex">${xs.map(x=>`<i>${esc(x)}</i>`).join('')}</span>`;
   const lvl=(c,t,d,ex)=>`<div class="bs-lv ${c}"><b>${esc(t)}</b><small>${esc(d)}</small>${ex?chips(ex):''}</div>`;
-  const hier=`<section class="card bs-card"><header><h2>Stufenbau der Vorschriften</h2><small>vom Allgemeinen zum Einzelfall</small></header>
+  const hier=`<section class="card bs-card" id="bs-st"><header><h2>Stufenbau der Vorschriften</h2><small>vom Allgemeinen zum Einzelfall</small></header>
    <div class="bs-h">
     <div class="bs-eu">
      <span class="bs-zone">Europäische Union</span>
@@ -8143,11 +8172,11 @@ function basisHTML(){
     </div>
    </div></section>`;
   const GV=['Vermeiden von Risiken','Abschätzen nicht vermeidbarer Risiken','Gefahrenbekämpfung an der Quelle','Berücksichtigung Faktor Mensch','Berücksichtigung Stand der Technik','Ausschaltung oder Verringerung von Gefahren','Planung der Gefahrenverhütung','Kollektiver vor individuellem Schutz','Anweisungen an Arbeitnehmer:innen'];
-  const gv=`<section class="card bs-card"><header><h2>Grundsätze der Gefahrenverhütung</h2><small>§ 7 ASchG – in dieser Reihenfolge anwenden</small></header>
+  const gv=`<section class="card bs-card" id="bs-gv"><header><h2>Grundsätze der Gefahrenverhütung</h2><small>§ 7 ASchG – in dieser Reihenfolge anwenden</small></header>
    <ol class="bs-gv">${GV.map((t,i)=>`<li style="--o:${[1,2,3,6,5,4,7,8,9][i]}" class="${[3,4,5].includes(i)?'rev':''} ${i===2||i===5?'turn':''}"><span>${i+1}</span><b>${esc(t)}</b></li>`).join('')}</ol></section>`;
   const vb=(t,d,rs,cls,adv)=>`<div class="bs-vb ${cls}"><div class="bs-vb-b" data-vb="${cls}"><b>${t}</b>${d?`<small>${d}</small>`:''}${adv?`<em>${adv}</em>`:''}</div><div class="bs-vb-r">${rs.map(r=>`<span class="${r==='keine'?'no':r==='nur fachliche Richtigkeit'?'fa':''}">${r}</span>`).join('')}</div></div>`;
   const R3=['Verwaltungsstrafrecht','Strafrecht','Zivilrecht'];
-  const ver=`<section class="card bs-card"><header><h2>Innerbetriebliche Verantwortung</h2><small>rechts: Verantwortung nach außen</small></header>
+  const ver=`<section class="card bs-card" id="bs-ve"><header><h2>Innerbetriebliche Verantwortung</h2><small>rechts: Verantwortung nach außen</small></header>
    <div class="bs-v"><svg class="bs-vl" aria-hidden="true"></svg><div class="bs-vz ag"><span class="bs-zone">Arbeitgeberseite</span>
      ${vb('Arbeitgeber:in','Hauptverantwortliche:r für Sicherheit im Betrieb',R3,'ag1')}
      ${vb('Verantwortliche:r Beauftragte:r','nach § 9 VStG iVm § 23 ArbIG',R3,'ag2')}
@@ -8183,7 +8212,7 @@ function basisHTML(){
   const sr=`<section class="card bs-card"><header><h2>5 Sicherheitsregeln</h2><small>vor Beginn von Arbeiten an elektrischen Anlagen</small></header>
    <div class="bs-sign"><div class="bs-sign-i"><h3>5 Sicherheitsregeln</h3><p>Vor Beginn der Arbeiten:</p><ol>${SR.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div><svg class="bs-bolt" viewBox="0 0 60 140" aria-hidden="true"><path d="M38 2 8 74h22L14 138l40-84H32L46 2z" fill="#C4001F"/></svg></div></section>`;
   const SP=[['S','Substitution','Ersetzen – Gefahr beseitigen oder durch Ungefährlicheres ersetzen','#0F7A53'],['T','Technische Maßnahmen','Schutzeinrichtungen, Absaugung, Abschirmung','#0A5BAD'],['O','Organisatorische Maßnahmen','Abläufe, Unterweisung, Prüfungen, Zeitbegrenzung','#8F5600'],['P','Persönliche Schutzausrüstung','erst wenn S, T und O nicht ausreichen','#A0154B']];
-  const stop=`<section class="card bs-card"><header><h2>STOP-Prinzip</h2><small>Prinzip der Gefahrenverhütung</small></header>
+  const stop=`<section class="card bs-card" id="bs-stop"><header><h2>STOP-Prinzip</h2><small>Prinzip der Gefahrenverhütung</small></header>
    <div class="bs-stop">${SP.map(([l,t,d,c],i)=>`<div style="--c:${c};--i:${i}"><span>${l}</span><div><b>${t}</b><small>${d}</small></div></div>`).join('')}</div>
    <p class="bs-note">Arbeitsverfahren so gestalten, dass keine PSA notwendig ist bzw. auf ein Minimum reduziert wird.</p></section>`;
 
@@ -8203,14 +8232,14 @@ function basisHTML(){
   const eu=`<section class="card bs-card"><header><h2>Europäischer Binnenmarkt</h2><small>die vier Grundfreiheiten</small></header>
    <div class="bs-gf">${GF.map(([t,d,s2],i)=>`<div style="--i:${i}"><b>${t}</b><small>${d}</small><em>${s2}</em></div>`).join('')}</div>
    <p class="bs-note">Produktvorschriften (z. B. Maschinen, PSA) gelten im Binnenmarkt einheitlich. Die Arbeitsschutz-Richtlinien sind dagegen Mindestvorschriften: Österreich darf strengere Regeln erlassen.</p></section>`;
-  const vs=`<section class="card bs-card"><header><h2>Verschuldensgrade</h2><small>§§ 5, 6 StGB – von leicht nach schwer</small></header>
+  const vs=`<section class="card bs-card" id="bs-vs"><header><h2>Verschuldensgrade</h2><small>§§ 5, 6 StGB – von leicht nach schwer</small></header>
    <div class="bs-vs">
     <div class="f1"><span>1</span><b>Fahrlässig</b><small>§ 6 Abs. 1 und 2 StGB</small><p>Wer die Sorgfalt außer Acht lässt, zu der er nach den Umständen verpflichtet, nach seinen geistigen und körperlichen Verhältnissen befähigt ist und die ihm zuzumuten ist.</p><ul><li><b>unbewusst:</b> erkennt nicht, dass etwas passieren könnte</li><li><b>bewusst:</b> hält es für möglich, will es aber nicht herbeiführen</li></ul><em>Beispiel: Schutzhaube nach dem Einrichten vergessen.</em></div>
     <div class="f2"><span>2</span><b>Grob fahrlässig</b><small>§ 6 Abs. 3 StGB</small><p>Wer ungewöhnlich und auffallend sorgfaltswidrig handelt, sodass der Eintritt des Schadens als geradezu wahrscheinlich vorhersehbar war.</p><em>Beispiel: trotz bekanntem Mangel und Warnungen weiterarbeiten lassen.</em><i>Folgen u. a.: § 81 statt § 80 StGB, Regress nach § 334 ASVG</i></div>
     <div class="f3"><span>3</span><b>Vorsätzlich</b><small>§ 5 StGB</small><p>Wer den Schaden bzw. das Tatbild verwirklichen will. Es genügt, dass er es ernstlich für möglich hält und sich damit abfindet (bedingter Vorsatz). Steigerungen: wissentlich, absichtlich.</p><em>Beispiel: Schutzeinrichtung bewusst überbrücken, um schneller zu arbeiten.</em><i>Folgen u. a.: kein Haftungsprivileg nach § 333 ASVG</i></div>
    </div>
    <p class="bs-note">Nach dem StGB ist nur vorsätzliches Handeln strafbar, außer das Gesetz bestimmt es auch für Fahrlässigkeit (§ 7 StGB), wie bei §§ 80, 81 und 88 StGB. Im Verwaltungsstrafrecht genügt Fahrlässigkeit (§ 5 VStG).</p></section>`;
-  const rf=`<section class="card bs-card"><header><h2>Rechtsfolgen</h2><small>Verwaltungsstrafrecht · Gerichtliches Strafrecht · Zivilrecht</small></header>
+  const rf=`<section class="card bs-card" id="bs-rf"><header><h2>Rechtsfolgen</h2><small>Verwaltungsstrafrecht · Gerichtliches Strafrecht · Zivilrecht</small></header>
    <div class="bs-rf">
     <article class="v"><h3>Verwaltungsstrafrecht</h3><p>Geldstrafen werden nicht verhängt, weil ein Unfall passiert ist, sondern weil <b>Verhaltensnormen nicht eingehalten</b> wurden – also auch ganz ohne Unfall.</p>
      <div class="bs-ex2"><b>Beispiel § 3 Abs. 3 ASchG – Allgemeine Pflichten der Arbeitgeber</b><span>Für eine Arbeitsstätte, Baustelle oder auswärtige Arbeitsstelle, auf der der Arbeitgeber nicht im notwendigen Umfang selbst anwesend ist, ist eine geeignete Person zu beauftragen, die auf die Durchführung der notwendigen Schutzmaßnahmen achtet.</span></div>
@@ -8225,7 +8254,41 @@ function basisHTML(){
      <div class="bs-ex2"><b>Haftungsprivileg – § 333 ASVG</b><span>Der Arbeitgeber haftet dem verletzten Arbeitnehmer nach einem Arbeitsunfall in seinem Betrieb nur bei <u>vorsätzlicher</u> Unfallverursachung, nicht jedoch bei bloß fahrlässiger Schadenszufügung. Auch der Arbeitsaufseher haftet gegenüber dem Verletzten nach Zivilrecht nicht.</span></div>
      <div class="bs-ex2"><b>Regress – § 334 ASVG</b><span>Der Sozialversicherungsträger kann bei grober Fahrlässigkeit und Vorsatz Rückgriff nehmen.</span></div></article>
    </div></section>`;
-  return `<div class="bs">${hier}<div class="bs-2">${bvg}${eu}</div>${gv}<div class="bs-2">${stop}${sr}</div>${ver}${rf}${vs}<p class="mut bs-disc">Übersicht zur Orientierung. Maßgeblich sind die jeweils geltenden Rechtsvorschriften (Rechtsinformationssystem des Bundes, RIS). Die Beispiele sind eine Auswahl.</p></div>`}
+
+  const KZ=[['ab 11','Beschäftigten: Sicherheitsvertrauensperson','§ 10 ASchG'],['ab 100','Beschäftigten: Arbeitsschutzausschuss (Büro ab 250)','§ 88 ASchG'],['1 bis 19','Beschäftigte: eine Ersthelfer:in (Büro bis 29)','§ 40 AStV'],['1,2 / 1,5 h','Präventionszeit je Beschäftigte:n und Jahr (Büro / sonstige)','§ 82a ASchG'],
+   ['80 / 85 dB','Lärm: Auslösewert / Expositionsgrenzwert','§§ 3, 4 VOLV'],['50 / 10 min','Bildschirm: nach 50 Minuten mindestens 10 Minuten Pause oder Wechsel','§ 10 BS-V'],['19–25 °C','Raumtemperatur bei geringer körperlicher Belastung','§ 28 AStV'],['10 / 40 m','bis zum Fluchtweg / zum gesicherten Fluchtbereich','§ 17 AStV'],
+   ['1,0 m','Fluchtwegbreite bis 20 Personen','§ 18 AStV'],['8 m² · 12 m³','Bodenfläche und Luftraum (geringe Belastung) für eine Person','§ 24 AStV'],['jährlich','Arbeitsmittelprüfung, längstens alle 15 Monate','§ 8 AM-VO'],['5 Jahre','wiederkehrende Prüfung elektrischer Anlagen (Regelfall)','§ 9 ESV 2012'],
+   ['5 Tage','Unfallmeldung an den Unfallversicherungsträger','§ 363 ASVG'],['8 + 8 Wo.','Mutterschutz vor / nach der Entbindung','§§ 3, 5 MSchG'],['8 / 40 h','Normalarbeitszeit (höchstens 12 / 60 h)','§§ 3, 9 AZG'],['11 h','tägliche Ruhezeit; 30 min Pause ab mehr als 6 h','§§ 11, 12 AZG']];
+  const kz=`<section class="card bs-card" id="bs-kz"><header><h2>Wichtige Zahlen auf einen Blick</h2><small>Details unter Stammdaten → Recht</small></header><div class="bs-kz">${KZ.map(([v,l,q])=>`<div><b>${v}</b><span>${l}</span><small>${q}</small></div>`).join('')}</div></section>`;
+  const EF=['Gestaltung und Einrichtung der Arbeitsstätte','Gestaltung und Einsatz von Arbeitsmitteln','Verwendung von Arbeitsstoffen','Gestaltung der Arbeitsplätze','Gestaltung der Arbeitsverfahren und Arbeitsvorgänge und deren Zusammenwirken','Gestaltung der Arbeitsaufgaben, Art der Tätigkeiten, Arbeitsumgebung, Arbeitsabläufe und Arbeitsorganisation','Stand der Ausbildung und Unterweisung der Arbeitnehmer:innen'];
+  const EA=['nach Unfällen','bei Erkrankungen mit begründetem Verdacht auf arbeitsbedingte Ursache','nach Zwischenfällen mit erhöhter arbeitsbedingter psychischer Fehlbeanspruchung','bei Umständen oder Ereignissen, die auf eine Gefahr hinweisen','bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren','bei neuen Erkenntnissen (Stand der Technik, Arbeitsgestaltung)','auf begründetes Verlangen des Arbeitsinspektorats'];
+  const EZ=['Gefahren ermitteln','Gefahren beurteilen','Maßnahmen festlegen','Maßnahmen umsetzen','Wirksamkeit prüfen','Dokumentieren','Anpassen'];
+  const ev=`<section class="card bs-card" id="bs-ev"><header><h2>Arbeitsplatzevaluierung</h2><small>§§ 4, 5 ASchG</small></header>
+   <ol class="bs-cyc">${EZ.map((t,i)=>`<li><span>${i+1}</span>${t}</li>`).join('')}</ol>
+   <div class="bs-2c"><div><h3>Zu berücksichtigen</h3><ul class="bs-ul">${EF.map(t=>`<li>${t}</li>`).join('')}</ul><p class="bs-sm">Außerdem: besonders gefährdete oder schutzbedürftige Personen und die Eignung der Arbeitnehmer:innen (Konstitution, Körperkräfte, Alter, Qualifikation).</p></div>
+   <div><h3>Überprüfen und anpassen – insbesondere</h3><ul class="bs-ul">${EA.map(t=>`<li>${t}</li>`).join('')}</ul><p class="bs-sm">Maßnahmen müssen Störungen sowie Not- und Rettungsfälle berücksichtigen, in alle Tätigkeiten und Führungsebenen eingebunden sein und möglichst auch bei menschlichen Fehlern wirksam bleiben. Ergebnisse im Sicherheits- und Gesundheitsschutzdokument festhalten (DOK-VO).</p></div></div></section>`;
+  const cell=(s0,w)=>{const r=s0*w,l=r<=4?1:r<=9?2:r<=16?3:4;return `<td class="l${l}" title="S ${s0} × W ${w} = ${r} – ${LVL[l]}">${r}</td>`};
+  const rm=`<section class="card bs-card" id="bs-rm"><header><h2>Risikobeurteilung</h2><small>Risiko R = Schadensausmaß S × Wahrscheinlichkeit W</small></header>
+   <div class="bs-rm"><table class="bs-mx" aria-label="Risikomatrix 5 mal 5"><thead><tr><th></th>${[1,2,3,4,5].map(w=>`<th>W ${w}</th>`).join('')}</tr></thead><tbody>${[5,4,3,2,1].map(s0=>`<tr><th>S ${s0}</th>${[1,2,3,4,5].map(w=>cell(s0,w)).join('')}</tr>`).join('')}</tbody></table>
+   <div><dl class="bs-dl"><dt>Schadensausmaß S</dt>${S_L.slice(1).map((t,i)=>`<dd><b>${i+1}</b> ${esc(t)}</dd>`).join('')}<dt>Wahrscheinlichkeit W</dt>${W_L.slice(1).map((t,i)=>`<dd><b>${i+1}</b> ${esc(t)}</dd>`).join('')}</dl>
+   <div class="bs-lv4">${[1,2,3,4].map(l=>`<span class="l${l}"><b>${LVL[l]}</b> ${esc(LVL_T[l])}</span>`).join('')}</div></div></div>
+   <p class="bs-sm">Skala und Einstufung entsprechen der Beurteilung in dieser App. Das Gesetz schreibt keine bestimmte Methode vor – sie muss nachvollziehbar sein.</p></section>`;
+  const UA=['vor Aufnahme der Tätigkeit','bei Versetzung oder Veränderung des Aufgabenbereichs','bei Einführung oder Änderung von Arbeitsmitteln','bei Einführung neuer Arbeitsstoffe','bei Einführung oder Änderung von Arbeitsverfahren','nach Unfällen oder Beinaheunfällen, wenn dies zur Verhütung weiterer Unfälle sinnvoll ist'];
+  const uw=`<section class="card bs-card" id="bs-uw"><header><h2>Unterweisung</h2><small>§ 14 ASchG</small></header><div class="bs-2c"><div><h3>Wann</h3><ul class="bs-ul">${UA.map(t=>`<li>${t}</li>`).join('')}<li>bei Bedarf in regelmäßigen Abständen wiederholen</li></ul></div>
+   <div><h3>Wie</h3><ul class="bs-ul"><li>während der Arbeitszeit und nachweislich</li><li>auf Arbeitsplatz und Aufgabenbereich bezogen, an neue Gefahren angepasst</li><li>verständlich und an die Erfahrung angepasst – bei unzureichenden Deutschkenntnissen in einer verständlichen Sprache</li><li>sich vergewissern, dass die Unterweisung verstanden wurde</li><li>erforderlichenfalls schriftliche Anweisungen ausgeben und aushängen</li></ul></div></div></section>`;
+  const KN=[['Verbotszeichen','rund, roter Rand und Balken','P002'],['Warnzeichen','dreieckig, gelb mit schwarzem Rand','W001'],['Gebotszeichen','rund, blau','M001'],['Rettungszeichen','rechteckig, grün','E003'],['Brandschutzzeichen','rechteckig, rot','F001']];
+  const kn=`<section class="card bs-card" id="bs-kn"><header><h2>Sicherheitskennzeichnung</h2><small>KennV</small></header><div class="bs-kn">${KN.map(([t,d,c])=>`<div>${pics([c],'')}<span><b>${t}</b><small>${d}</small></span></div>`).join('')}</div><p class="bs-sm">Kennzeichnung ersetzt keine Schutzmaßnahmen – sie weist auf verbleibende Gefahren hin. Bedeutung der Zeichen unterweisen (§ 7 KennV).</p></section>`;
+  const PD=[['Arbeitsaufgaben und Tätigkeiten','z. B. Handlungsspielraum, Vollständigkeit, Qualifikation, emotionale Belastung'],['Arbeitsumgebung','z. B. Lärm, Klima, Beleuchtung, Arbeitsmittel, Ergonomie'],['Arbeitsabläufe und Arbeitsorganisation','z. B. Zeitdruck, Unterbrechungen, Arbeitszeit, Informationsfluss'],['Organisationsklima','z. B. Zusammenarbeit, Führung, Kommunikation, Konflikte']];
+  const pd=`<section class="card bs-card" id="bs-ps"><header><h2>Psychische Belastungen</h2><small>Teil der Evaluierung nach § 4 ASchG</small></header><div class="bs-pd">${PD.map(([t,d],i)=>`<div><span>${i+1}</span><b>${t}</b><small>${d}</small></div>`).join('')}</div><p class="bs-sm">Bewertet werden die Arbeitsbedingungen, nicht einzelne Personen. Bewährt sind standardisierte Fragebögen oder moderierte Gruppenverfahren.</p></section>`;
+  const pv=`<section class="card bs-card" id="bs-pv"><header><h2>Präventivdienste</h2><small>§§ 73–82b ASchG</small></header><div class="bs-pv">
+   <div><b>40 %</b><span>Sicherheitsfachkraft</span><small>mindestens</small></div><div><b>35 %</b><span>Arbeitsmedizin</span><small>mindestens</small></div><div><b>25 %</b><span>frei einsetzbar</span><small>z. B. Arbeitspsychologie, sonstige Fachleute</small></div></div>
+   <ul class="bs-ul"><li><b>Präventionszeit</b> je Beschäftigte:n und Jahr: 1,2 h an Büroarbeitsplätzen, 1,5 h an sonstigen Arbeitsplätzen, +0,5 h bei mindestens 50 Nächten Nachtarbeit (§ 82a).</li><li><b>Bis 50 Beschäftigte:</b> Betreuung auch kostenlos durch das Präventionszentrum des Unfallversicherungsträgers (AUVAsicher, § 78a) oder über das Unternehmermodell (§ 78b).</li><li>Präventivfachkräfte beraten und unterstützen – die Verantwortung für die Umsetzung bleibt beim Arbeitgeber.</li></ul></section>`;
+  const un=`<section class="card bs-card" id="bs-un"><header><h2>Arbeitsunfall</h2><small>§§ 175, 363 ASVG · § 16 ASchG</small></header><div class="bs-2c"><div>
+   <ul class="bs-ul"><li><b>Arbeitsunfall:</b> Unfall im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der versicherten Beschäftigung – auch auf dem direkten Arbeitsweg (§ 175 ASVG).</li><li><b>Meldung</b> an den Unfallversicherungsträger binnen 5 Tagen (§ 363 ASVG).</li><li><b>Aufzeichnung</b> im Betrieb nach § 16 ASchG und Evaluierung überprüfen (§ 4 Abs. 5).</li><li><b>Ursachen</b> meist kombiniert: technisch, organisatorisch, personenbezogen – Maßnahmen wieder nach dem STOP-Prinzip.</li></ul></div>
+   <div class="bs-pyr" aria-label="Unfallpyramide nach Heinrich"><div class="p1"><b>1</b>schwerer Unfall</div><div class="p2"><b>29</b>leichte Unfälle</div><div class="p3"><b>300</b>Beinaheunfälle</div><small>Unfallpyramide nach Heinrich (Modell): Wer Beinaheunfälle ernst nimmt, verhindert schwere Unfälle.</small></div></div></section>`;
+  const toc=[['bs-kz','Zahlen'],['bs-st','Vorschriften'],['bs-gv','Gefahrenverhütung'],['bs-ev','Evaluierung'],['bs-rm','Risiko'],['bs-stop','STOP'],['bs-uw','Unterweisung'],['bs-kn','Kennzeichnung'],['bs-ps','Psych. Belastungen'],['bs-ve','Verantwortung'],['bs-pv','Präventivdienste'],['bs-un','Arbeitsunfall'],['bs-rf','Rechtsfolgen'],['bs-vs','Verschulden']];
+  const tocH=`<nav class="bs-toc" aria-label="Inhalt der Seite Basis">${toc.map(([id,l])=>`<button data-act="bs-go" data-id="${id}">${l}</button>`).join('')}</nav>`;
+  return `<div class="bs">${tocH}${kz}${hier}<div class="bs-2">${bvg}${eu}</div>${gv}${ev}${rm}<div class="bs-2">${stop}${sr}</div>${uw}<div class="bs-2">${kn}${pd}</div>${ver}${pv}${un}${rf}${vs}<p class="mut bs-disc">Übersicht zur Orientierung. Maßgeblich sind die jeweils geltenden Rechtsvorschriften (Rechtsinformationssystem des Bundes, RIS). Die Beispiele sind eine Auswahl.</p></div>`}
 const _vStammBS=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(<div class="tabs"[^>]*>)/,`$1<button class="tab" role="tab" aria-selected="${on}" data-act="tab" data-c="stamm" data-v="basis">Basis</button>`);
   if(S.tab.stamm!=='basis')return addTab(_vStammBS(),false);
   S.tab.stamm='pic';let h;try{h=_vStammBS()}finally{S.tab.stamm='basis'}
@@ -8244,6 +8307,8 @@ function bsLines(){const v=document.querySelector('.bs-v');if(!v)return;const sv
   svg.innerHTML=`<defs><marker id="bsar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">${d}</g>`;
   if(!v.__ro&&window.ResizeObserver){v.__ro=new ResizeObserver(()=>requestAnimationFrame(bsLines));v.__ro.observe(v)}}
 const _renderBS=render;render=function(){const r=_renderBS.apply(this,arguments);if(typeof requestAnimationFrame==='function'&&document.querySelector('.bs-v'))requestAnimationFrame(bsLines);return r};
+
+A['bs-go']=d=>{const el=document.getElementById(d.id);if(el){el.scrollIntoView({behavior:motionOK()?'smooth':'auto',block:'start'});el.classList.remove('bs-hl');void el.offsetWidth;el.classList.add('bs-hl')}};
 
 /* ================= Stammdaten: „Recht“ – wichtige Paragraphen je Gesetz/Verordnung + Abkürzungsverzeichnis ================= */
 /* Paragraphen-Überschriften gegen RIS/JUSLINE abgeglichen (12/2026); Kurzinhalte sind eigene Zusammenfassungen zur Orientierung. */
@@ -8661,6 +8726,22 @@ function gsMobApply(){const g=$('#main>.gs');if(!g||g.querySelector('.gs-tg'))re
   b.onclick=()=>{g.classList.add('open');setTimeout(()=>inp&&inp.focus(),30)};
   inp&&inp.addEventListener('blur',()=>{setTimeout(()=>{if(!inp.value&&!g.contains(document.activeElement))g.classList.remove('open')},200)})}
 const _renderMB=render;render=function(){const r=_renderMB.apply(this,arguments);try{khMobApply();kBarApply();gsMobApply()}catch(e){console.error(e)}return r};
+/* ================= Wischgesten passend zur neuen Navigation ================= */
+swKTabs=function(){return kFlat().map(x=>x[0])};
+const STORD=()=>STG.flatMap(g=>g[2].map(x=>[x[0],x[1]]));
+const _swDoMB=swDo;swDo=function(dir){const lay=$('#layer');const modalOpen=lay&&lay.innerHTML;
+  if(!modalOpen&&!$('#praes')&&S.view==='kunde'){const L=kFlat();const i=Math.max(0,L.findIndex(x=>x[0]===(S.tab.kunde||'ueb')));const j=i+dir;if(j<0||j>=L.length){swFeedback(dir,j<0?'Erster Bereich':'Letzter Bereich');return false}
+    S.ksel=null;S.tab.kunde=L[j][0];render();window.scrollTo(0,0);swFeedback(dir,`${L[j][1]} · ${j+1}/${L.length}`);return true}
+  if(!modalOpen&&!$('#praes')&&S.view==='stamm'){const L=STORD();const i=Math.max(0,L.findIndex(x=>x[0]===S.tab.stamm));const j=i+dir;if(j<0||j>=L.length)return false;S.tab.stamm=L[j][0];render();window.scrollTo(0,0);swFeedback(dir,L[j][1]);return true}
+  return _swDoMB(dir)};
+/* Vom linken Rand wischen: im Kunden zuerst zum Überblick, dann zur Kundenliste */
+const _swBackMB=swBack;swBack=function(){if(S.view==='kunde'&&(S.tab.kunde||'ueb')!=='ueb'){S.ksel=null;S.tab.kunde='ueb';render();window.scrollTo(0,0);swFeedback(-1,'Überblick');return true}if(S.view==='kunde'){go('kunden');swFeedback(-1,'Kunden');return true}return _swBackMB()};
+/* Beim Ziehen im Kunden bzw. in den Stammdaten den Zielbereich am Rand anzeigen statt die untere Leiste zu verschieben */
+function swPeek(dx){let p=$('#swpeek');const L=S.view==='kunde'?kFlat().map(x=>[x[0],x[1]]):STORD();const cur=S.view==='kunde'?(S.tab.kunde||'ueb'):S.tab.stamm;const i=L.findIndex(x=>x[0]===cur);const t=L[i+(dx<0?1:-1)];
+  if(!p){p=document.createElement('div');p.id='swpeek';p.setAttribute('aria-hidden','true');document.body.appendChild(p)}
+  if(!t){p.classList.remove('on');return}p.textContent=(dx<0?'':'‹ ')+t[1]+(dx<0?' ›':'');p.classList.toggle('r',dx<0);p.classList.toggle('l',dx>0);p.style.opacity=String(Math.min(1,Math.abs(dx)/90));p.classList.add('on')}
+const _lfDragMB=lfDrag;lfDrag=function(dx){if(S.view==='kunde'||S.view==='stamm'){const m=$('#main');const w=window.innerWidth;const f=Math.max(-1,Math.min(1,dx/w));if(m){m.style.transition='none';m.style.transform=`translateX(${dx*.55}px)`;m.style.opacity=String(1-Math.abs(f)*.35)}swPeek(dx);return}return _lfDragMB(dx)};
+const _lfRelMB=lfRelease;lfRelease=function(d){const p=$('#swpeek');if(p){p.classList.remove('on');p.style.opacity=''}return _lfRelMB(d)};
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */
