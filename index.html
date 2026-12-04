@@ -1974,6 +1974,14 @@ html:root.ff-sys{--fh:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--fb:
 html:root.sw-s{--nav:216px}html:root.sw-w{--nav:288px}
 html:root.mot-r *,html:root.mot-r *::before,html:root.mot-r *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 html:root.ul-l a{text-decoration:underline}
+/* v39.4 Fristen verschieben, Suchleiste */
+.evw{display:flex;align-items:center;gap:8px;margin:0 0 6px}.evw>.ev{flex:1;min-width:0;margin:0}.ev-sh{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;flex:none}
+.ev-sh .u2-b{min-width:44px;height:36px;font-size:.78rem}.ev-sh .ev-inf{background:color-mix(in srgb,var(--warn) 16%,var(--sf));color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,transparent);padding:0 10px;width:auto}
+.evw.moved>.ev .d{background:color-mix(in srgb,var(--pri) 14%,var(--sf));color:var(--pri);box-shadow:inset 0 0 0 1.5px var(--pri)}.ev-vs{display:block;font-style:normal;font-size:.76rem;color:var(--pri);font-weight:600;margin-top:2px}.ev-vs s{opacity:.75}
+.fr-card{border-left:4px solid var(--warn);margin-bottom:14px}
+@media (max-width:760px){.evw{flex-direction:column;align-items:stretch;gap:4px}.ev-sh{justify-content:flex-start}}
+#main>.gs .search{padding-right:118px}#main>.gs:has(.v8-asb) .cp-btn{right:64px}#main>.gs .cp-btn{display:flex;gap:3px;align-items:center;opacity:.8}#main>.gs .cp-btn kbd{font-size:.7rem;padding:2px 6px;border-radius:6px;border:1px solid var(--line);background:var(--sf2);color:var(--mut)}
+@media (max-width:760px){#main>.gs .search{padding-right:14px}}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -11144,6 +11152,58 @@ const _vEinstV39=vEinst;vEinst=function(){let h=_vEinstV39.apply(this,arguments)
   if(!h.includes('id="v39-lic"'))h+=`<section class="card" id="v39-lic"><h2 style="margin-bottom:4px">Lizenz und Rechte</h2><p style="margin:0 0 6px"><b>Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler: Clemens Payer.</b></p><p class="mut" style="margin:0">${esc(LIC_SHORT)}</p><div class="acts">${B('v39-lic','Lizenztext anzeigen',{c:'sm'})}</div></section>`;return h};
 A['v39-lic']=()=>modal(`<h2>Lizenz</h2><pre class="v39-pre">${esc(LIC_TXT)}</pre><div class="acts"><button class="btn pri" data-act="m-no">Schließen</button></div>`,{label:'Lizenz'});
 if(typeof vHilfe==='function'){const _vHilfeV39=vHilfe;vHilfe=function(){const h=_vHilfeV39.apply(this,arguments);return typeof h==='string'?h+`<p class="mut v39-lich">${esc(LIC_SHORT)}</p>`:h}}
+
+/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. */
+/* ================= Fristen verschieben: neues Datum überall (Fristen, Kalender, Heute, Übersicht, Kundenportal), mehrfach verschiebbar, Kund:innen informieren ================= */
+const frSnz=()=>{const s=(S.settings.urgSnz=S.settings.urgSnz||{});const lim=addD(today(),-400);for(const k in s){if(typeof s[k]==='string')s[k]={d:s[k],o:'',n:1,info:true};if(!s[k]||!s[k].d||s[k].d<lim)delete s[k]}return s};
+try{frSnz()}catch(e){}
+const _eventsFR=events;events=function(){const xs=_eventsFR.apply(this,arguments);let s;try{s=frSnz()}catch(e){return xs}
+  return xs.map(e=>{const k=uKey(e);const v=s[k];if(!v)return e;const real=(e.go&&e.go.a==='termin')||e.mid;
+    if(real){return v.d===e.date?Object.assign({},e,{vs:v,key:k,snz:true}):e}
+    return Object.assign({},e,{date:v.d,vs:v,key:k,snz:true})})};
+const frBase=e=>{const t=today();return e.date>t?e.date:t};
+function frFind(key){return events().find(e=>uKey(e)===key)}
+function frShift(e,nd,label){if(!e||!nd)return;const k=uKey(e);const s=frSnz();const prev=s[k]?Object.assign({},s[k]):null;const from=prev&&prev.o?prev.o:e.date;let undoData=null;
+  if(e.go&&e.go.a==='termin'){const d=S.docs.find(x=>x.id===e.go.id);if(d){const old=d.datum;d.datum=nd;Store.put('docs',d);undoData=()=>{d.datum=old;Store.put('docs',d)}}}
+  else if(e.mid){const r=measures(e.kid||null).find(x=>x.m.id===e.mid);if(r){const old=r.m.bis;r.m.bis=nd;r.save();undoData=()=>{r.m.bis=old;r.save()}}}
+  s[k]={d:nd,o:from,n:(prev?prev.n||0:0)+1,info:!e.kid,kid:e.kid||'',t:(e.kind||'')+': '+(e.title||'')};try{Store.putSettings()}catch(x){}softRender();
+  const undo=()=>{if(undoData)undoData();if(prev)s[k]=prev;else delete s[k];try{Store.putSettings()}catch(x){}softRender()};
+  toast(`${label||'Verschoben'} auf ${fmtD(nd)}${e.kid?' · Kunde noch informieren':''}`,{act:e.kid?'Kunde informieren':'Rückgängig',fn:e.kid?()=>frInform(e.kid):undo})}
+const frPending=kid=>Object.entries(frSnz()).filter(([k,v])=>v&&!v.info&&v.kid&&(!kid||v.kid===kid)&&kBy(v.kid)?.id);
+function frMsg(k,xs){const s=S.settings;return `Guten Tag${k.ansprech?' '+k.ansprech:''},\n\nfolgende Termine bzw. Fristen haben sich geändert:\n${xs.map(([,v])=>`• ${v.t}: ${v.o?fmtD(v.o)+' → ':''}${fmtD(v.d)}`).join('\n')}\n\nDie aktuellen Daten sehen Sie auch im Kundenportal.\n\nMit freundlichen Grüßen\n${s.name||''}${s.firma?'\n'+s.firma:''}${s.tel?'\nTel. '+s.tel:''}`}
+function frInform(kid){const k=kBy(kid);const xs=frPending(kid);if(!k||!k.id){toast('Kunde nicht gefunden.');return}if(!xs.length){toast('Alle Verschiebungen sind schon mitgeteilt.');return}const msg=frMsg(k,xs);S._frK=kid;
+  const tel=String(k.mobil||k.tel||'').replace(/[^\d+]/g,'').replace(/^00/,'+').replace(/^0/,'+43');
+  modal(`<h2>${esc(k.name)} informieren</h2><p class="mut" style="margin-top:0">${xs.length} geänderte Frist${xs.length>1?'en':''}. Das Kundenportal zeigt die neuen Daten automatisch, sobald du den Link neu teilst oder der Kunde ihn öffnet. Eine direkte Nachricht musst du selbst absenden – SAFI bereitet sie vor.</p>
+   <textarea class="inp" id="fr-msg" rows="9" aria-label="Nachricht">${esc(msg)}</textarea>
+   <div class="acts">${k.email?`<a class="btn pri" data-act="fr-sent" href="mailto:${esc(k.email)}?subject=${encodeURIComponent('Geänderte Termine – '+(S.settings.firma||'Sicherheitsfachkraft'))}&body=${encodeURIComponent(msg)}">${ic('share')} E-Mail öffnen</a>`:''}${tel?`<a class="btn" data-act="fr-sent" href="https://wa.me/${esc(tel.replace('+',''))}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener">WhatsApp</a>`:''}<button class="btn" data-act="fr-copy">Text kopieren</button><button class="btn" data-act="fr-ok">Als mitgeteilt markieren</button><button class="btn ghost" data-act="m-no">Später</button></div>
+   ${!k.email&&!tel?'<p class="mut">Beim Kunden ist keine E-Mail-Adresse oder Telefonnummer hinterlegt.</p>':''}`,{label:'Kunde informieren'})}
+const frMark=kid=>{const s=frSnz();for(const [k,v] of Object.entries(s))if(v&&v.kid===kid)v.info=true;try{Store.putSettings()}catch(e){}};
+Object.assign(A,{
+  'fr-inf':d=>frInform(d.k),
+  'fr-sent':()=>{const kid=S._frK;setTimeout(()=>{frMark(kid);closeModal();softRender();toast('Als mitgeteilt markiert.')},300)},
+  'fr-copy':async()=>{const t=$('#fr-msg')?.value||'';try{await navigator.clipboard.writeText(t);toast('Text kopiert.')}catch(e){toast('Kopieren nicht möglich.')}frMark(S._frK);softRender()},
+  'fr-ok':()=>{frMark(S._frK);closeModal();softRender();toast('Als mitgeteilt markiert.')},
+  'fr-w':d=>{const e=frFind(d.key);if(e)frShift(e,addD(frBase(e),7),'Um eine Woche verschoben')},
+  'fr-m':d=>{const e=frFind(d.key);if(e)frShift(e,addM(frBase(e),1),'Um einen Monat verschoben')},
+  'fr-d':async d=>{const e=frFind(d.key);if(!e)return;const v=await new Promise(res=>{modal(`<h2>Neues Datum</h2><p class="mut" style="margin-top:0">${esc(e.kind+': '+(e.title||''))}${e.vs&&e.vs.o?` · ursprünglich ${fmtD(e.vs.o)}`:''}</p><div class="form">${fld('Neues Datum','id="fr-dd"',addD(frBase(e),7),'date')}</div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" id="fr-dok">Verschieben</button></div>`,{label:'Neues Datum'});const b=$('#fr-dok');if(b)b.onclick=()=>{const x=$('#fr-dd').value;closeModal();res(x)}});if(v&&v!==e.date)frShift(e,v,'Verschoben')},
+  'u2-snz':d=>{const e=frFind(d.key);if(e)frShift(e,addD(frBase(e),7),'Um eine Woche verschoben')},
+  'u2-date':d=>A['fr-d'](d)
+});
+/* Fristenkarten mit Verschiebe-Knöpfen und Hinweis „verschoben von …“ */
+function frEnhance(){const main=document.getElementById('main');if(!main)return;const evs=main.querySelectorAll('button.ev:not([data-fr])');if(!evs.length)return;
+  const all=events();const idx=new Map(all.map(e=>[JSON.stringify(e.go||{})+'|'+(e.kid||'')+'|'+(e.title||''),e]));
+  evs.forEach(b=>{b.dataset.fr='1';const e=idx.get((b.getAttribute('data-g')||'{}')+'|'+(b.getAttribute('data-k')||'')+'|'+(b.querySelector('b')?.textContent||''));if(!e)return;const key=uKey(e);
+    const w=document.createElement('div');w.className='evw'+(e.vs?' moved':'');b.replaceWith(w);w.appendChild(b);
+    if(e.vs){const sp=b.querySelector('span:not(.d):not(.chip)');if(sp)sp.insertAdjacentHTML('beforeend',`<em class="ev-vs">${e.vs.o?`verschoben von <s>${fmtD(e.vs.o)}</s>`:'verschoben'}${(e.vs.n||1)>1?` · ${e.vs.n}×`:''}</em>`)}
+    w.insertAdjacentHTML('beforeend',`<div class="ev-sh" role="group" aria-label="Frist verschieben"><button class="u2-b" data-act="fr-w" data-key="${esc(key)}" title="Eine Woche später">+1 W</button><button class="u2-b" data-act="fr-m" data-key="${esc(key)}" title="Einen Monat später">+1 M</button><button class="u2-b" data-act="fr-d" data-key="${esc(key)}" title="Neues Datum wählen" aria-label="Neues Datum wählen">${ic('cal')}</button>${e.vs&&!e.vs.info&&e.kid?`<button class="u2-b ev-inf" data-act="fr-inf" data-k="${esc(e.kid)}" title="Kunde über die Verschiebung informieren">Kunde informieren</button>`:''}</div>`)})}
+const _renderFR=render;render=function(){const r=_renderFR.apply(this,arguments);try{frEnhance()}catch(e){}return r};
+if(typeof softRender==='function'){const _softFR=softRender;softRender=function(){const r=_softFR.apply(this,arguments);try{frEnhance()}catch(e){}return r}}
+/* Fristen: offene Mitteilungen oben */
+function frCard(kid){const xs=frPending(kid);if(!xs.length)return '';const by=new Map();xs.forEach(x=>{const k=x[1].kid;if(!by.has(k))by.set(k,[]);by.get(k).push(x)});
+  return `<section class="card fr-card"><h3 style="margin:0 0 6px">${xs.length} verschobene Frist${xs.length>1?'en':''} noch nicht mitgeteilt</h3><p class="mut" style="margin:0 0 8px">Bitte die betroffenen Kund:innen informieren – SAFI bereitet die Nachricht vor.</p>
+   ${[...by.entries()].map(([k,ys])=>`<div class="v4-lr"><div><b>${esc(kBy(k).name||'')}</b><small>${ys.map(([,v])=>`${esc(v.t)}: ${v.o?fmtD(v.o)+' → ':''}${fmtD(v.d)}`).join(' · ')}</small></div><button class="btn sm pri" data-act="fr-inf" data-k="${esc(k)}">Informieren</button></div>`).join('')}</section>`}
+const _vFristenFR=vFristen;vFristen=function(){const h=_vFristenFR.apply(this,arguments);const c=frCard(S.q.fk||'');if(!c)return h;const i=h.indexOf('<div class="acts" style="margin-bottom:14px">');return i<0?c+h:h.slice(0,i)+c+h.slice(i)};
+const _nextStepsFR=nextSteps;nextSteps=function(){const out=_nextStepsFR.apply(this,arguments);try{const xs=frPending();if(xs.length){const ks=[...new Set(xs.map(x=>x[1].kid))];out.push({prio:2,icon:'cal',title:`${xs.length} verschobene Frist${xs.length>1?'en':''} dem Kunden mitteilen`,sub:ks.map(k=>kBy(k).name).slice(0,3).join(', '),act:'fr-inf',d:`data-k="${esc(ks[0])}"`,label:'Informieren'});out.sort((a,b)=>a.prio-b.prio)}}catch(e){}return out};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

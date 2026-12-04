@@ -2,6 +2,13 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v39.4 – 4. Dezember 2026
+- Fristen verschieben überall: jede Frist in Fristen, Übersicht und Kundenansicht mit „+1 W“, „+1 M“ und freiem Datum – beliebig oft, jeweils ab dem aktuellen Datum
+- Verschobene Fristen zeigen vorne das neue Datum (markiert) und „verschoben von …“ mit Anzahl; Kalender (Monat, Woche), „Heute: X Termine“, Tagesplan und Kundenportal verwenden überall das neue Datum
+- Termine und Maßnahmen werden direkt umgestellt; berechnete Fristen (Unterweisung, Prüfung, Begehung usw.) bleiben auch nach Ablauf des neuen Datums verschoben
+- Kund:innen informieren: Hinweis „Kunde informieren“ an jeder verschobenen Frist, Sammelkarte in Fristen und Eintrag in „Nächste Schritte“; vorbereitete Nachricht mit allen Änderungen per E-Mail, WhatsApp oder zum Kopieren
+- Suchleiste: Tastenkürzel steht jetzt im Suchfeld
+
 ## v39.3 – 4. Dezember 2026
 - Lernhilfe mit einem gemeinsamen Fragenpool: 375 Fragen in 18 Themen – 177 Single Choice und 198 offene Fragen
 - Offene Fragen sind Teil der Lernkartei und der Prüfungssimulation: Antwort aufdecken, „Gewusst“ oder „Nicht gewusst“ – zählt in die Auswertung

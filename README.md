@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v39.4
+- **Fristen verschieben:** mehrfach, mit neuem Datum überall sichtbar und Kundeninformation
+
 ### Neu in v39.3
 - **Lernhilfe:** 375 Fragen in einem Pool – Single Choice und offene Fragen gemeinsam in Lernkartei und Prüfungssimulation
 
