@@ -33,6 +33,15 @@
 
 ---
 
+### Neu in v34
+- **Sicherheit der Daten:** tägliche automatische Sicherung im Gerät (7 Tage, wiederherstellbar), „Rückgängig“ direkt nach dem Löschen, Speicherübersicht mit Verkleinern großer Bilder, mehrere Profile in einer App
+- **Kunde:** Aufgaben und Notizen mit Wiedervorlage, Chronik, Jahresplan (Termine oder PDF), Terminvorschlag als Kalendereinladung, Archiv statt Löschen
+- **Arbeitsplätze:** als eigene Vorlage speichern, Gefährdungen auf andere Arbeitsplätze übertragen, zwei Arbeitsplätze vergleichen, Dubletten finden und zusammenführen, PSA-Aushang, Verlauf der Messwerte als Diagramm, Lärm im Grundriss
+- **Vorlagen:** Hautschutzplan aus den Arbeitsstoffen, Notfall-Aushang in 6 Sprachen, eigene Checklisten
+- **Unterwegs:** QR-Codes scannen (Prüfetiketten, Unterschriftenlisten), Tagestour in Google Maps, Papier-Unterschriftenliste mit QR-Code
+- **Befragung:** Vergleich mit der vorherigen Befragung, Maßnahmen direkt aus dem Ergebnis
+- **Option PDF-Vorschau** vor dem Speichern
+
 ### Neu in v33
 - **Optionen** (Einstellungen → Optionen und Sicherheit): Team-Modus mit „Bearbeiten“/„Nur lesen“ über die gemeinsame Sync-Datei, App-Sperre mit PIN oder Fingerabdruck, qualifiziert signieren mit ID Austria, E-Rechnung (ebInterface 6.1), mehrere Standorte je Kunde, Zeitmessung per Standort
 - **Änderungsprotokoll mit Rückgängig** (Strg+Z), Verlauf je Eintrag, verschlüsselte Sicherung mit Passwort
