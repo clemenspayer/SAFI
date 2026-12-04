@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v39.1
+- **Lernhilfe:** 177 eigene Fragen in 17 Themen, private Karteikarten zum Importieren, „Fachwissen kompakt“ in der Basis
+
 ### Neu in v39
 - **Lernhilfe SFK:** eigener Fragenkatalog (Single Choice) nach Rechtsgrundlagen, Prüfungssimulation, Lernkartei, Lernpaket
 - **Tagestour und Wochenroute:** Kalender mit hervorgehobenen Terminen, Route ab der eigenen Anschrift und zurück – Vorschau mit km und Uhrzeiten, PDF, Google Maps

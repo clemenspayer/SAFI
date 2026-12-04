@@ -2,6 +2,16 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v39.1 – 4. Dezember 2026
+
+**Lernhilfe erweitert**
+- 105 neue eigene Single-Choice-Fragen zu den Themen der SFK-Ausbildung: Rechtskunde, ASchG, Evaluierung, Arbeitsstätten, Arbeitsmittel und Maschinen, Arbeitsstoffe und Chemie, Explosionsschutz, Lärm und Vibration, Alleinarbeit und Gewalt, Krane und Hebezeuge, elektrische Sicherheit, Managementsysteme – jetzt 177 Fragen in 17 Themen
+- Eigene Karteikarten: offene Fragen mit eigenen Antworten als JSON oder CSV importieren, mit „Antwort zeigen“ und „Gewusst / Nicht gewusst“ lernen; die Karten bleiben privat auf dem Gerät und werden nicht veröffentlicht
+- Lernpaket um sechs Karten ergänzt (Arbeitsstätten in Zahlen, Sanitärräume, Explosionsschutz, Vibrationen, Befahren von Behältern, Arbeitsmittel)
+
+**Basis**
+- Neuer Abschnitt „Fachwissen kompakt“: Kennzahlen der AStV, MSV und AM-VO, Arbeitsstoffe und CMR, biologische Risikogruppen, Befahren von Behältern, Explosionsschutz-Zonen, Lärm- und Vibrationswerte
+
 ## v39 – 4. Dezember 2026
 
 **Neu**
