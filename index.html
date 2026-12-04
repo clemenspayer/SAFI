@@ -8589,6 +8589,11 @@ function psaApply(){if(S.view!=='kunde'||S.tab.kunde!=='psa')return;$$('.kmain .
 document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('psa-pd'))S.psaEd[d.dataset.p]=d.open},true);
 /* Hauptnavigation: Stammdaten (Wissen) vor dem Rechner */
 try{const i=SBG.findIndex(g=>g[0]==='Werkzeuge');if(i>=0)SBG[i]=['Wissen & Werkzeuge',[['stamm','Stammdaten','db'],['rechner','Rechner','calc']]]}catch(e){}
+/* Mobil: „Mehr“ ohne doppelte Fristen (stehen schon in der unteren Leiste), Reihenfolge wie am PC */
+const _moreKP=A.more;A.more=()=>{_moreKP();const m=$('#layer .menu');if(!m)return;m.querySelector('[data-v="fristen"]')?.remove();const st=m.querySelector('[data-v="stamm"]'),re=m.querySelector('[data-v="rechner"]');if(st&&re)re.before(st)};
+/* Mobil: Bereichsleiste des Kunden direkt unter dem Kopf und beim Scrollen sichtbar */
+function kChipsApply(){if(S.view!=='kunde')return;const m=$('.kmain');const c=m&&m.querySelector(':scope>nav.kchips');if(c&&m.firstElementChild!==c)m.prepend(c);const on=c&&c.querySelector('.kc.on');if(on&&c.scrollWidth>c.clientWidth)c.scrollLeft=Math.max(0,on.offsetLeft-c.clientWidth/2+on.offsetWidth/2)}
+const _renderKC=render;render=function(){const r=_renderKC.apply(this,arguments);try{kChipsApply()}catch(e){}return r};
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */
