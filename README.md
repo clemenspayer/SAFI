@@ -33,7 +33,16 @@
 
 ---
 
-### Neu: Übersicht, Navigation und Marke
+### Neu: Evaluierungs-Assistent, Gefährdungsliste und bearbeitbare Unterweisungen
+- **Evaluierung Schritt für Schritt:** 13 Schritte von Betriebsdaten bis Überprüfung, mit Fortschritt, Begründung und Leiste „Erledigt? Weiter“; auf der Übersicht „Assistent – nächster Schritt“
+- **Gefährdungen je Kunde:** Liste nach Arbeitsstätte mit Schadensausmaß (S), Wahrscheinlichkeit (W), Risiko (R) und Maßnahmen, mit Filter und CSV
+- **Arbeitsmittel und Arbeitsstoffe:** Arbeitsstätte als Standort direkt beim Kunden wählbar
+- **Maßnahmen:** Text und STOP-Art direkt in der Liste bearbeiten, „Neue Maßnahme“
+- **Unterweisungen:** Folien im 16:9-Format, STOP-Pyramide mit den Maßnahmen, Inhalte und Folien bearbeitbar
+- **Übersicht:** gleichmäßige Kacheln, die sich einzeln minimieren lassen; neue Kunden-Ampel
+- **Erfolge** mit noch zu erreichenden Zielen, PDFs ohne Überlappung der Fußzeile, Datensicherung als `SAFI_Datum_Uhrzeit`
+
+### Übersicht, Navigation und Marke
 - Neues Logo „Schild-Puls“, App-Symbol und Wortmarke
 - Ruhige Übersicht: ein Satz zum Stand, dringende Punkte zuerst, Kennzahlen als Leiste, zwei Spalten am Computer, weitere Auswertungen eingeklappt
 - Seitenleiste in Gruppen (Arbeit, Werkzeuge, Büro) mit Suche, zuletzt geöffneten Kunden und Einklappen
