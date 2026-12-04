@@ -35,8 +35,8 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
-### Neu in v39.1
-- **Lernhilfe:** 177 eigene Fragen in 17 Themen, private Karteikarten zum Importieren, „Fachwissen kompakt“ in der Basis
+### Neu in v39.3
+- **Lernhilfe:** 375 Fragen in einem Pool – Single Choice und offene Fragen gemeinsam in Lernkartei und Prüfungssimulation
 
 ### Neu in v39
 - **Lernhilfe SFK:** eigener Fragenkatalog (Single Choice) nach Rechtsgrundlagen, Prüfungssimulation, Lernkartei, Lernpaket
