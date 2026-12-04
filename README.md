@@ -33,9 +33,11 @@
 
 ---
 
-### Neu: Evaluierungs-Assistent, Gefährdungsliste und bearbeitbare Unterweisungen
+### Neu: Basis-Wissen, Fristen-Kachel, Evaluierungs-Assistent und Gefährdungsliste
+- **Stammdaten → Basis:** Stufenbau der Vorschriften (EU bis Bescheid), Grundsätze der Gefahrenverhütung (§ 7 ASchG), STOP-Prinzip, 5 Sicherheitsregeln, Verantwortung Arbeitgeber und Arbeitnehmer
+- **Überfällige Fristen:** Tagesziel, drei Zeiträume, Zeitleiste, Kalenderblatt mit Eskalation, Priorität oder nach Kunde sortiert, Schnellknöpfe Erledigt, +1 Woche und Datum (mit Rückgängig)
 - **Evaluierung Schritt für Schritt:** 13 Schritte von Betriebsdaten bis Überprüfung, mit Fortschritt, Begründung und Leiste „Erledigt? Weiter“; auf der Übersicht „Assistent – nächster Schritt“
-- **Gefährdungen je Kunde:** Liste nach Arbeitsstätte mit Schadensausmaß (S), Wahrscheinlichkeit (W), Risiko (R) und Maßnahmen, mit Filter und CSV
+- **Gefährdungen je Kunde:** Liste nach Arbeitsstätte mit Schadensausmaß (S), Wahrscheinlichkeit (W), Risiko (R) und Maßnahmen, mit Filter und CSV; Gefährdungen bearbeiten, hinzufügen und löschen
 - **Arbeitsmittel und Arbeitsstoffe:** Arbeitsstätte als Standort direkt beim Kunden wählbar
 - **Maßnahmen:** Text und STOP-Art direkt in der Liste bearbeiten, „Neue Maßnahme“
 - **Unterweisungen:** Folien im 16:9-Format, STOP-Pyramide mit den Maßnahmen, Inhalte und Folien bearbeitbar

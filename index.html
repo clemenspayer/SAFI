@@ -1377,7 +1377,123 @@ img.ld{animation:none!important;background:none!important}
 .as-nx-d{grid-column:1/-1;margin:0;font-size:.84rem;line-height:1.45;color:var(--mut)}
 .as-next.done{grid-template-columns:40px 1fr}.as-nx-ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--ok);color:#fff;font-weight:800}
 .as-next.done small{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);display:block}
-.gef-t th:nth-child(2){width:30%}.gef-t th:nth-child(6){width:38%}
+.gef-t th:nth-child(1){width:34%}.gef-t th:nth-child(5){width:auto}
+/* Überfällige Fristen 2 */
+.urg.u2>header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.u2-ring{--p:0;width:56px;height:56px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;background:conic-gradient(var(--ok) calc(var(--p)*1%),color-mix(in srgb,var(--bad) 16%,var(--sf2)) 0);position:relative}
+.u2-ring::before{content:'';position:absolute;inset:5px;border-radius:50%;background:var(--sf)}
+.u2-ring b{position:relative;font-size:1rem;font-variant-numeric:tabular-nums;color:var(--ink)}.u2-ring small{font-size:.7rem;color:var(--mut)}
+.u2-ht{flex:1;min-width:160px;display:grid;gap:2px}.u2-ht h2{margin:0;font-size:1.1rem;color:light-dark(#A3001A,#FF9A9A)}.urg.u2:not(.has-late) .u2-ht h2{color:light-dark(#7A4A00,#FFD27A)}
+.u2-ht small{color:var(--mut);font-size:.84rem}.u2-ht em{font-style:normal;color:light-dark(#A3001A,#FF9A9A);font-weight:650}
+.u2-seg button{font-size:.8rem;padding:6px 10px}
+.u2-tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:2px 0 14px}
+.u2-tile{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:2px;padding:12px 14px;border-radius:14px;background:var(--sf);border:1px solid var(--line);min-width:0;transition:transform .15s,box-shadow .15s}
+@media (hover:hover){.u2-tile:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(11,31,51,.08)}}
+.u2-tile:focus-visible{outline:3px solid var(--pri)}
+.u2-tile b{font-size:1.6rem;line-height:1.1;font-variant-numeric:tabular-nums}.u2-tile span{font-size:.8rem;font-weight:650}.u2-tile small{font-size:.74rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.u2-tile.late{border-top:4px solid #E4002B}.u2-tile.late b{color:light-dark(#A3001A,#FF9A9A)}
+.u2-tile.week{border-top:4px solid #E59A00}.u2-tile.week b{color:light-dark(#7A4A00,#FFD27A)}
+.u2-tile.month{border-top:4px solid var(--ok)}.u2-tile.month b{color:light-dark(#0B5E40,#7FE0B6)}
+.u2-tl{margin:0 0 14px;padding:10px 12px 8px;border-radius:12px;background:var(--sf)}
+.u2-tl-a{display:flex;justify-content:space-between;font-size:.7rem;color:var(--mut);margin-bottom:6px}
+.u2-tl-b{position:relative;height:18px;border-radius:99px;background:linear-gradient(90deg,color-mix(in srgb,#E4002B 30%,var(--sf2)),color-mix(in srgb,#E59A00 22%,var(--sf2)) 53%,var(--sf2))}
+.u2-tl-14{position:absolute;left:53.3%;top:-4px;bottom:-4px;width:2px;background:color-mix(in srgb,#C4001F 55%,transparent)}
+.u2-dot{all:unset;cursor:pointer;position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:#E59A00;border:2px solid var(--sf);transform:translate(-50%,-50%);box-shadow:0 1px 4px rgba(0,0,0,.25);transition:transform .15s}
+.u2-dot.esc{background:#C4001F}.u2-dot:hover,.u2-dot:focus-visible{transform:translate(-50%,-50%) scale(1.35);outline:none}
+.u2-list{display:grid;gap:8px}
+.u2-row{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:12px 12px 16px;border-radius:14px;background:var(--sf);border:1px solid var(--line)}
+.u2-row.late{border-left:4px solid #E4002B}.u2-row.soon{border-left:4px solid #E59A00}
+.u2-cal{position:relative;width:48px;border-radius:10px;overflow:visible;background:var(--sf);box-shadow:0 2px 6px rgba(11,31,51,.12);text-align:center;display:grid;transform:rotate(-3deg)}
+.u2-cal i{font-style:normal;font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#C4001F;border-radius:10px 10px 0 0;padding:2px 0}
+.u2-cal.warn i{background:#B36B00}
+.u2-cal b{font-size:1.2rem;padding:2px 0 4px;color:var(--ink);font-variant-numeric:tabular-nums}
+.u2-cal em{position:absolute;left:50%;bottom:-10px;margin-left:-20px;min-width:40px;text-align:center;box-sizing:border-box;font-style:normal;font-size:.62rem;font-weight:800;color:#fff;background:#C4001F;border-radius:99px;padding:2px 6px;box-shadow:0 2px 6px rgba(196,0,31,.35);white-space:nowrap}
+.u2-main{all:unset;cursor:pointer;display:grid;gap:3px;min-width:0}
+.u2-main b{font-size:.92rem;line-height:1.3;color:var(--ink);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.u2-main small{font-size:.78rem;color:var(--mut)}.u2-main:focus-visible{outline:3px solid var(--pri);outline-offset:2px;border-radius:6px}
+.u2-esc{display:block;height:5px;border-radius:99px;background:var(--sf2);overflow:hidden;margin-top:3px;max-width:260px}
+.u2-esc i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#F5B700,#E08A00 45%,#C4001F)}
+.u2-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.u2-prio{font-size:.72rem;font-weight:800;font-variant-numeric:tabular-nums;padding:3px 8px;border-radius:8px;background:color-mix(in srgb,var(--bad) 12%,var(--sf));color:light-dark(#A3001A,#FF9A9A)}
+.u2-eskal{font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:99px;background:#7A0014;color:#fff}
+.u2-act{display:flex;gap:4px}
+.u2-b{all:unset;cursor:pointer;box-sizing:border-box;height:32px;min-width:32px;padding:0 8px;border-radius:9px;display:grid;place-items:center;font-size:.76rem;font-weight:700;color:var(--ink);background:var(--sf2);border:1px solid var(--line);transition:background .15s}
+.u2-b:hover{background:color-mix(in srgb,var(--pri) 10%,var(--sf2))}.u2-b:focus-visible{outline:3px solid var(--pri)}
+.u2-b.ok{background:light-dark(#E3F4EC,rgba(60,210,150,.16));color:light-dark(#0B5E40,#7FE0B6);border-color:transparent}
+.u2-b svg{width:15px;height:15px}
+.u2-grp{display:grid;gap:8px;padding:10px;border-radius:14px;background:color-mix(in srgb,var(--sf2) 60%,transparent)}
+.u2-gh{display:flex;align-items:center;gap:10px}.u2-gh .am4-av{width:30px;height:30px;font-size:.7rem;border-radius:9px}.u2-gh b{font-size:.92rem}.u2-gh small{color:var(--mut);font-size:.78rem}.u2-gh em{font-style:normal;color:light-dark(#A3001A,#FF9A9A);font-weight:650}
+.u2-more{all:unset;cursor:pointer;display:block;text-align:center;margin-top:8px;padding:8px;border-radius:10px;font-size:.84rem;font-weight:650;color:var(--pri)}.u2-more:hover{background:var(--sf2)}
+@media (max-width:760px){.u2-tri{gap:6px}.u2-tile{padding:10px}.u2-tile b{font-size:1.3rem}.u2-tile small{display:none}
+ .u2-row{grid-template-columns:48px minmax(0,1fr) auto;gap:10px}.u2-act{grid-column:2/-1;justify-content:flex-start}.u2-seg{order:5}}
+.gef-ed{display:grid;gap:6px;min-width:220px}
+.gef-in{width:100%;border:1px solid transparent;background:transparent;border-radius:9px;padding:6px 8px;font:500 .84rem var(--fb);color:var(--mut)}
+.gef-in.b{font-weight:700;font-size:.92rem;color:var(--ink)}
+.gef-in:hover{border-color:var(--line);background:var(--sf2)}.gef-in:focus{outline:none;border-color:var(--pri);background:var(--sf);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri) 18%,transparent)}
+.gef-tools{display:flex;gap:4px;padding-left:6px}.gef-tools .u2-b{height:28px;min-width:28px;padding:0 6px}
+select.gef-sw{min-width:0!important;width:56px;padding:6px 4px;font-weight:700;text-align:center;border-radius:9px}
+.gef-mt{min-height:30px!important;padding:4px 6px!important;font-weight:500!important;font-size:.88rem!important}
+.gef-madd{margin-top:8px}
+.gef-grp td{background:var(--sf2);padding:8px 10px!important;border-top:2px solid var(--line)}
+.gef-grp td>*{vertical-align:middle}.gef-gl{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-right:8px}
+.gef-grp small{color:var(--mut);margin-left:8px;font-size:.78rem}
+.gef-t{table-layout:fixed;min-width:640px}.gef-t .gef-mt{width:100%}
+.gef-t th.n,.gef-t td.n{width:66px!important}
+/* Stammdaten: Basis */
+.bs{display:grid;gap:20px;margin-top:6px}
+.bs-card>header{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}.bs-card>header h2{margin:0;font-size:1.1rem}.bs-card>header small{color:var(--mut)}
+.bs-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.bs-zone{display:block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+.bs-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.bs-eu,.bs-at{display:grid;gap:8px;position:relative}
+.bs-lv{border-radius:14px;padding:12px 14px;display:grid;gap:3px;border:1px solid var(--line);background:var(--sf);position:relative}
+.bs-lv b{font-size:.95rem}.bs-lv small{font-size:.8rem;color:var(--mut);line-height:1.4}
+.bs-lv.eu{background:linear-gradient(135deg,#0A3D8F,#1255C4);color:#fff;border:0}.bs-lv.eu small{color:#D6E4FF}
+.bs-lv.eu2{background:linear-gradient(135deg,#1F5FBF,#3B7BDB);color:#fff;border:0}.bs-lv.eu2 small{color:#E3EDFF}
+.bs-lv.eu3{border-left:4px solid #3B7BDB}
+.bs-sub{display:grid;gap:8px;padding-left:18px;border-left:2px dashed color-mix(in srgb,#3B7BDB 50%,var(--line));margin-left:10px}
+.bs-at .bs-lv{margin-left:calc(var(--d,0)*14px)}
+.bs-lv.at1{background:linear-gradient(135deg,#7A0014,#C4001F);color:#fff;border:0;--d:0}.bs-lv.at1 small{color:#FFD9DF}
+.bs-lv.at2{border-left:4px solid #C4001F;--d:1}.bs-lv.at3{border-left:4px solid #E4405F;--d:2}.bs-lv.at4{border-left:4px solid #E59A00;--d:3}.bs-lv.at5{border-left:4px solid #0F7A53;--d:4}.bs-lv.at6{border-left:4px solid #5A6B7F;--d:5}
+.bs-at .bs-lv::before{content:'';position:absolute;left:-10px;top:-9px;width:2px;height:10px;background:var(--line)}.bs-at .bs-lv.at1::before{display:none}
+.bs-ex{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.bs-ex i{font-style:normal;font-size:.72rem;font-weight:650;padding:3px 8px;border-radius:99px;background:var(--sf2);color:var(--ink);border:1px solid var(--line)}
+.bs-lv.eu .bs-ex i,.bs-lv.at1 .bs-ex i{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.25)}
+.bs-arrow{display:flex;align-items:center;gap:10px;margin-top:4px;padding:10px 14px;border-radius:12px;background:color-mix(in srgb,#3B7BDB 10%,var(--sf));color:light-dark(#0A3D8F,#9CC2FF);font-size:.84rem;font-weight:650}
+.bs-arrow::after{content:'→';font-size:1.3rem;margin-left:auto}
+.bs-gv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 34px;counter-reset:none}
+.bs-gv li{order:var(--o);position:relative;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:999px;background:var(--sf);border:2px solid color-mix(in srgb,var(--pri) 40%,var(--line));min-height:64px}
+.bs-gv li span{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--pri);color:var(--on-pri);font-weight:800}
+.bs-gv li b{font-size:.9rem;line-height:1.3}
+.bs-gv li::after{content:'⇒';position:absolute;right:-28px;top:50%;transform:translateY(-50%);font-size:1.3rem;color:color-mix(in srgb,var(--pri) 60%,var(--mut))}
+.bs-gv li.rev::after{content:'⇐';right:auto;left:-28px}
+.bs-gv li.turn::after,.bs-gv li:last-child::after{content:'⇓';right:50%;left:auto;top:auto;bottom:-22px;transform:translateX(50%)}
+.bs-gv li:last-child::after{display:none}
+.bs-gv li:nth-child(1){border-color:#0F7A53}.bs-gv li:nth-child(1) span{background:#0F7A53;color:#fff}
+.bs-v{display:grid;gap:16px}
+.bs-vz{display:grid;gap:8px;padding:14px;border-radius:16px}
+.bs-vz.ag{background:color-mix(in srgb,#0A5BAD 7%,var(--sf))}.bs-vz.an{background:color-mix(in srgb,#0F7A53 7%,var(--sf))}
+.bs-vb{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;align-items:center}
+.bs-vb-b{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:3px;box-shadow:0 4px 12px rgba(11,31,51,.05)}
+.bs-vb-b b{font-size:.95rem}.bs-vb-b small{font-size:.8rem;color:var(--mut)}.bs-vb-b em{font-style:normal;font-size:.76rem;color:light-dark(#0A5BAD,#9CC2FF);font-weight:600}
+.bs-vb-r{display:flex;flex-wrap:wrap;gap:6px}
+.bs-vb-r span{font-size:.76rem;font-weight:700;padding:5px 10px;border-radius:99px;background:light-dark(#FDECEE,rgba(255,99,99,.16));color:light-dark(#A3001A,#FF9A9A)}
+.bs-vb-r span::before{content:'→ '}
+.bs-vb-r span.fa{background:light-dark(#E8F0FC,rgba(120,170,255,.16));color:light-dark(#0A3D8F,#9CC2FF)}
+.bs-vb-r span.no{background:var(--sf2);color:var(--mut)}
+.bs-sign{position:relative;background:#FFD400;border-radius:14px;padding:14px;box-shadow:0 10px 26px rgba(0,0,0,.12)}
+.bs-sign-i{border:4px solid #C4001F;border-radius:8px;padding:16px 70px 16px 18px;color:#2A1A00}
+.bs-sign h3{margin:0 0 6px;font-size:1.35rem;font-weight:900;letter-spacing:-.01em;color:#2A1A00}
+.bs-sign p{margin:0 0 6px;font-weight:800;color:#2A1A00}
+.bs-sign ol{margin:0;padding-left:22px;display:grid;gap:4px}.bs-sign li{font-weight:800;font-size:.98rem;line-height:1.3;color:#2A1A00}
+.bs-bolt{position:absolute;right:26px;top:22px;width:44px;height:auto}
+.bs-stop{display:grid;gap:10px}
+.bs-stop>div{display:flex;gap:14px;align-items:center;margin-left:calc(var(--i)*22px);padding:10px 14px;border-radius:14px;background:color-mix(in srgb,var(--c) 9%,var(--sf));border-left:5px solid var(--c)}
+.bs-stop span{font-size:2.2rem;font-weight:900;line-height:1;color:var(--c);width:36px;text-align:center;font-family:Georgia,serif}
+.bs-stop b{display:block;font-size:.98rem}.bs-stop small{color:var(--mut);font-size:.82rem}
+.bs-note{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--sf2);font-weight:650;font-size:.9rem;line-height:1.45}
+.bs-disc{font-size:.8rem;margin:0}
+@media (max-width:1000px){.bs-h,.bs-2{grid-template-columns:minmax(0,1fr)}.bs-gv{grid-template-columns:minmax(0,1fr);gap:22px}.bs-gv li{order:0!important}.bs-gv li::after,.bs-gv li.rev::after,.bs-gv li.turn::after{content:'⇓'!important;display:block!important;right:auto!important;left:50%!important;top:auto!important;bottom:-22px!important;transform:translateX(-50%)!important}.bs-gv li:last-child::after{display:none!important}.bs-gv li:nth-child(4).rev::before{display:none}.bs-vb{grid-template-columns:minmax(0,1fr)}.bs-at .bs-lv{margin-left:calc(var(--d,0)*6px)}}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -1775,7 +1891,7 @@ function events(kid){
   for(const k of ks){if(!k.id)continue;
     for(const p of plaetzeOf(k.id)){add(dueU(p),'Unterweisung',p.name||'Arbeitsplatz',k.id,{a:'platz',id:p.id,t:'unterw'});
       if(p.evDat)add(addM(p.evDat,S.settings.evalInt||24),'Evaluierung überprüfen',p.name||'Arbeitsplatz',k.id,{a:'platz',id:p.id,t:'beurt'})}
-    for(const r of measures(k.id))if(r.m.bis&&openM(r.m))add(r.m.bis,'Maßnahme',r.m.t||r.gef,k.id,r.go,{r:r.r});
+    for(const r of measures(k.id))if(r.m.bis&&openM(r.m))add(r.m.bis,'Maßnahme',r.m.t||r.gef,k.id,r.go,{r:r.r,mid:r.m.id});
     for(const x of D('pruef',k.id))add(nextPruef(x),'Prüfung',x.bez||PRK[x.art]?.n||'Prüfung',k.id,{a:'doc',id:x.id});
     const begs=D('beg',k.id).map(b=>b.datum).filter(Boolean).sort();
     add(begs.length?addM(begs.at(-1),k.begInt||S.settings.begInt||12):'' ,'Begehung','Nächste Begehung',k.id,{a:'kunde',id:k.id,t:'beg'});
@@ -7666,19 +7782,19 @@ Object.assign(A,{
 /* ================= Kunde: Gefährdungsliste (Arbeitsstätte, S, W, R, Maßnahmen) ================= */
 (()=>{const g=KGRP.find(x=>x[0]==='Evaluierung');if(g&&!g[2].some(x=>x[0]==='gef')){const i=g[2].findIndex(x=>x[0]==='ap');g[2].splice(i+1,0,['gef','Gefährdungen','alert'])}})();
 function gefRows(k){const out=[];for(const p of plaetzeOf(k.id))for(const h of p.hz||[]){const w=+h.w||0,s=+h.s||0;out.push({p,h,w,s,r:w*s,r2:(+h.w2||0)*(+h.s2||0),ms:(h.m||[]).filter(m=>m.on!==false)})}return out}
-function kGefTab(k){const all=gefRows(k);const ps=plaetzeOf(k.id);const f=S.gefF||(S.gefF={p:'',r:0,q:''});const q=(f.q||'').toLowerCase();
+function kGefTab(k){try{measures(k.id)}catch(e){}const all=gefRows(k);const ps=plaetzeOf(k.id);const f=S.gefF||(S.gefF={p:'',r:0,q:''});const q=(f.q||'').toLowerCase();
   const rows=all.filter(x=>(!f.p||x.p.id===f.p)&&x.r>=(+f.r||0)&&(!q||[x.h.n,x.h.f,x.p.name,...x.ms.map(m=>m.t)].join(' ').toLowerCase().includes(q)));
   const by=new Map();rows.forEach(x=>{if(!by.has(x.p.id))by.set(x.p.id,[]);by.get(x.p.id).push(x)});
   const hi=all.filter(x=>x.r>=15).length,mid=all.filter(x=>x.r>=8&&x.r<15).length,noM=all.filter(x=>x.r>=8&&!x.ms.length).length;
-  const mLine=m=>`<li class="gef-m ${openM(m)?'':'done'}"><span class="L ${m.l||'O'}">${m.l||'O'}</span><span>${esc(m.t||'')}</span><small>${esc(STL[m.st]||m.st||'')}${m.wer?' · '+esc(m.wer):''}${m.bis?' · bis '+fmtD(m.bis):''}</small></li>`;
+  const mLine=m=>`<li class="gef-m ${openM(m)?'':'done'}"><span class="L ${m.l||'O'}">${m.l||'O'}</span><textarea class="inp mt-ed gef-mt" rows="${Math.min(4,Math.max(1,Math.ceil(String(m.t||'').length/42)))}" data-mr="${m.id}|t" aria-label="Maßnahme">${esc(m.t||'')}</textarea><small>${esc(STL[m.st]||m.st||'')}${m.wer?' · '+esc(m.wer):''}${m.bis?' · bis '+fmtD(m.bis):''}</small></li>`;
   return `<div class="kpis"><div class="kpi"><b>${all.length}</b><span>Gefährdungen</span></div><div class="kpi ${hi?'bad':''}"><b>${hi}</b><span>Risiko hoch (ab 15)</span></div><div class="kpi"><b>${mid}</b><span>Risiko mittel (8–14)</span></div><div class="kpi ${noM?'bad':''}"><b>${noM}</b><span>ab 8 ohne Maßnahme</span></div></div>
-  <section class="card gef-card" style="margin-top:14px"><header><h3>Gefährdungen und Maßnahmen</h3>${B('gef-csv','Liste (CSV)',{c:'sm',i:'down'})}</header>
-   <p class="mut" style="margin-top:0"><b>S</b> = Schadensausmaß, <b>W</b> = Wahrscheinlichkeit, <b>R</b> = Risiko (S × W). Ein Klick auf eine Gefährdung öffnet die Beurteilung.</p>
+  <section class="card gef-card" style="margin-top:14px"><header><h3>Gefährdungen und Maßnahmen</h3><span class="acts">${B('gef-new','Neue Gefährdung',{c:'sm pri',i:'plus'})}${B('gef-csv','Liste (CSV)',{c:'sm',i:'down'})}</span></header>
+   <p class="mut" style="margin-top:0"><b>S</b> = Schadensausmaß, <b>W</b> = Wahrscheinlichkeit, <b>R</b> = Risiko (S × W). Alle Felder lassen sich direkt bearbeiten; „›“ öffnet die ausführliche Beurteilung.</p>
    <div class="gef-f"><label class="f">${sel('data-gef="p" aria-label="Arbeitsstätte"',[['','Alle Arbeitsstätten'],...ps.map(p=>[p.id,p.name||'Arbeitsplatz'])],f.p)}</label><label class="f">${sel('data-gef="r" aria-label="Risiko"',[['0','Alle Risiken'],['8','ab Risiko 8'],['15','ab Risiko 15']],String(f.r||0))}</label><input class="search" type="search" data-gef="q" value="${esc(f.q||'')}" placeholder="Gefährdung oder Maßnahme suchen" aria-label="Suchen"></div>
-   ${rows.length?`<div class="scroll"><table class="gef-t"><thead><tr><th>Arbeitsstätte</th><th>Gefährdung</th><th class="n" title="Schadensausmaß">S</th><th class="n" title="Wahrscheinlichkeit">W</th><th class="n" title="Risiko">R</th><th>Maßnahmen</th></tr></thead><tbody>
-   ${[...by.values()].map(xs=>xs.sort((a,b)=>b.r-a.r).map((x,j)=>`<tr class="${j===0?'gef-first':''}">${j===0?`<td class="gef-p" rowspan="${xs.length}"><button class="chip" data-act="platz" data-id="${x.p.id}">${esc(x.p.name||'Arbeitsplatz')}</button><small>${xs.length} Gefährdung${xs.length>1?'en':''}</small></td>`:''}
-     <td><button class="gef-h" data-act="gef-open" data-p="${x.p.id}" data-h="${x.h.id}"><b>${esc(x.h.n||'')}</b>${x.h.f?`<small>${esc(x.h.f)}</small>`:''}</button></td><td class="n" data-l="S ">${x.s||'–'}</td><td class="n" data-l="W ">${x.w||'–'}</td><td class="n" data-l="R ">${x.r?rbs(x.r):'<span class="mut">–</span>'}${x.r2&&x.r2!==x.r?`<small class="gef-r2" title="Restrisiko nach Maßnahmen">→ ${x.r2}</small>`:''}</td>
-     <td>${x.ms.length?`<ul class="gef-ml">${x.ms.map(mLine).join('')}</ul>`:`<span class="chip ${x.r>=8?'bad':''}">keine Maßnahme</span>`}</td></tr>`).join('')).join('')}</tbody></table></div>`:empty('Keine Gefährdungen gefunden',all.length?'Filter anpassen, um weitere Gefährdungen zu sehen.':'Gefährdungen entstehen aus der Auswahl von Arbeitsmitteln, Arbeitsstoffen und Gefahren in den Arbeitsstätten.','','GHS07')}</section>`}
+   ${rows.length?`<div class="scroll"><table class="gef-t"><thead><tr><th>Gefährdung</th><th class="n" title="Schadensausmaß">S</th><th class="n" title="Wahrscheinlichkeit">W</th><th class="n" title="Risiko">R</th><th>Maßnahmen</th></tr></thead><tbody>
+   ${[...by.values()].map(xs=>`<tr class="gef-grp"><td colspan="5"><span class="gef-gl">Arbeitsstätte</span><button class="chip" data-act="platz" data-id="${xs[0].p.id}">${esc(xs[0].p.name||'Arbeitsplatz')}</button><small>${xs.length} Gefährdung${xs.length>1?'en':''}</small></td></tr>`+xs.sort((a,b)=>b.r-a.r).map((x,j)=>`<tr>
+     <td class="gef-ed"><input class="inp gef-in b" data-gh="${x.p.id}|${x.h.id}|n" value="${esc(x.h.n||'')}" aria-label="Gefährdung" placeholder="Gefährdung"><input class="inp gef-in" data-gh="${x.p.id}|${x.h.id}|f" value="${esc(x.h.f||'')}" aria-label="Mögliche Folgen" placeholder="Mögliche Folgen"><span class="gef-tools"><button class="u2-b" data-act="gef-open" data-p="${x.p.id}" data-h="${x.h.id}" title="Beurteilung öffnen" aria-label="Beurteilung öffnen">›</button><button class="u2-b" data-act="gef-del" data-p="${x.p.id}" data-h="${x.h.id}" title="Gefährdung löschen" aria-label="Gefährdung löschen">${ic('trash')}</button></span></td><td class="n" data-l="S ">${gefSel(x,'s')}</td><td class="n" data-l="W ">${gefSel(x,'w')}</td><td class="n" data-l="R ">${x.r?rbs(x.r):'<span class="mut">–</span>'}${x.r2&&x.r2!==x.r?`<small class="gef-r2" title="Restrisiko nach Maßnahmen">→ ${x.r2}</small>`:''}</td>
+     <td>${x.ms.length?`<ul class="gef-ml">${x.ms.map(mLine).join('')}</ul>`:`<span class="chip ${x.r>=8?'bad':''}">keine Maßnahme</span>`}<button class="chip loc-add gef-madd" data-act="gef-madd" data-p="${x.p.id}" data-h="${x.h.id}">${ic('plus')} Maßnahme</button></td></tr>`).join('')).join('')}</tbody></table></div>`:empty('Keine Gefährdungen gefunden',all.length?'Filter anpassen, um weitere Gefährdungen zu sehen.':'Gefährdungen entstehen aus der Auswahl von Arbeitsmitteln, Arbeitsstoffen und Gefahren in den Arbeitsstätten.','','GHS07')}</section>`}
 KX_TABS.gef=()=>kGefTab;
 Object.assign(A,{
   'gef-open':d=>openPlatz(d.p,'beurt',d.h),
@@ -7695,6 +7811,126 @@ function d5Next(m){if(!m||m.querySelector('.as-next'))return;const R=m.querySele
   if(!as){as=document.createElement('section');as.className='card as-card d5-as';as.innerHTML='<header><h2>Assistent schlägt vor</h2></header>';R.prepend(as);try{d5Min(m)}catch(e){}}
   const h=as.querySelector(':scope > header');(h||as).insertAdjacentHTML(h?'afterend':'afterbegin',evgNextHTML())}
 const _d5Late1=d5Late;d5Late=function(m){_d5Late1(m);try{d5Next(m)}catch(e){}};
+
+/* Gefährdungen bearbeiten, hinzufügen, löschen */
+const gefSel=(x,f)=>`<select class="gef-sw" data-gh="${x.p.id}|${x.h.id}|${f}" aria-label="${f==='s'?'Schadensausmaß':'Wahrscheinlichkeit'}">${[1,2,3,4,5].map(n=>`<option value="${n}" ${(+x.h[f]||0)===n?'selected':''}>${n}</option>`).join('')}</select>`;
+document.addEventListener('input',e=>{const f=e.target.closest&&e.target.closest('[data-gh]');if(!f)return;const [pid,hid,k]=f.dataset.gh.split('|');const p=getP(pid);const h=p&&p.hz.find(x=>x.id===hid);if(!h)return;
+  if(k==='s'||k==='w'){h[k]=+f.value;savP(p);softRender()}else{h[k]=f.value;clearTimeout(gefSel._t);gefSel._t=setTimeout(()=>savP(p),300)}});
+document.addEventListener('change',e=>{const f=e.target.closest&&e.target.closest('select[data-gh]');if(f)f.dispatchEvent(new Event('input',{bubbles:true}))});
+Object.assign(A,{
+  'gef-del':d=>{const p=getP(d.p);if(!p)return;const i=p.hz.findIndex(x=>x.id===d.h);if(i<0)return;const h=p.hz[i];p.hz.splice(i,1);savP(p);softRender();toast('Gefährdung „'+(h.n||'')+'“ gelöscht',{act:'Rückgängig',fn:()=>{p.hz.splice(i,0,h);savP(p);softRender()}})},
+  'gef-new':()=>{const k=kunde();if(!k)return;const ps=plaetzeOf(k.id);if(!ps.length){toast('Zuerst eine Arbeitsstätte (Arbeitsplatz) anlegen.');return}const nums=[1,2,3,4,5].map(n=>[String(n),String(n)]);
+    modal(`<h2>Neue Gefährdung</h2><div class="form">${fsel('Arbeitsstätte','id="gn-p"',ps.map(p=>[p.id,p.name||'Arbeitsplatz']),(S.gefF&&S.gefF.p)||ps[0].id)}${fld('Gefährdung','id="gn-n" placeholder="z. B. Sturz von der Leiter"','')}${fld('Mögliche Folgen','id="gn-f" placeholder="z. B. Knochenbrüche"','','text','full')}
+     ${fsel('S – Schadensausmaß','id="gn-s"',nums,'3')}${fsel('W – Wahrscheinlichkeit','id="gn-w"',nums,'3')}<p class="full mut" id="gn-r" style="margin:0">Risiko R = 9</p>
+     ${fld('Erste Maßnahme (optional)','id="gn-m"','','textarea','full')}${fsel('STOP','id="gn-l"',[['S','S – Substitution'],['T','T – Technisch'],['O','O – Organisatorisch'],['P','P – Persönlich']],'T')}</div>
+     <div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" id="gn-ok">Hinzufügen</button></div>`,{label:'Neue Gefährdung'});
+    const upd=()=>{const r=(+$('#gn-s').value)*(+$('#gn-w').value);$('#gn-r').innerHTML='Risiko R = '+rbs(r)};$('#gn-s').onchange=upd;$('#gn-w').onchange=upd;upd();setTimeout(()=>$('#gn-n')?.focus(),60);
+    $('#gn-ok').onclick=()=>{const n=$('#gn-n').value.trim();if(!n){toast('Bitte die Gefährdung benennen.');return}const p=getP($('#gn-p').value);const mt=$('#gn-m').value.trim();
+      const h=mkH('own:'+uid(),'Eigene Ergänzung',n,$('#gn-f').value.trim(),+$('#gn-w').value,+$('#gn-s').value,mt?[mkM($('#gn-l').value,mt,true)]:[],[],'');p.hz.push(h);savP(p);closeModal();softRender();toast('Gefährdung hinzugefügt.')}},
+  'gef-madd':d=>{const p=getP(d.p);const h=p&&p.hz.find(x=>x.id===d.h);if(!h)return;const k=kBy(p.kundeId)||{};
+    modal(`<h2>Maßnahme hinzufügen</h2><p class="mut" style="margin-top:0">${esc(p.name||'')} · ${esc(h.n||'')}</p><div class="form">${fld('Maßnahme','id="gm-t"','','textarea','full')}${fsel('STOP','id="gm-l"',[['S','S – Substitution'],['T','T – Technisch'],['O','O – Organisatorisch'],['P','P – Persönlich']],'T')}${fld('Verantwortlich','id="gm-w" list="dl-wer"',k.ansprech||'')}${fld('Frist','id="gm-b"',autoBis((+h.w||3)*(+h.s||3)),'date')}</div>
+     <div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" id="gm-ok">Hinzufügen</button></div>`,{label:'Maßnahme hinzufügen'});setTimeout(()=>$('#gm-t')?.focus(),60);
+    $('#gm-ok').onclick=()=>{const t=$('#gm-t').value.trim();if(!t){toast('Bitte die Maßnahme beschreiben.');return}const m=mkM($('#gm-l').value,t,true);Object.assign(m,{wer:$('#gm-w').value,bis:$('#gm-b').value});h.m.push(m);savP(p);closeModal();softRender();toast('Maßnahme hinzugefügt.')}}
+});
+
+/* ================= Überfällige Fristen 2: Priorität, Eskalation, Zeitachse, Schnellaktionen, Tagesziel ================= */
+const UW={'Unfallmeldung':20,'Prüfung':12,'Unterweisung':10,'Untersuchung':10,'Erste-Hilfe-Auffrischung':8,'Evaluierung überprüfen':8,'PSA-Austausch':8,'Begehung':6,'Arbeitsschutzausschuss':6,'SDB-Aktualität':5,'Termin':5,'Zahlung fällig':3};
+const uKey=e=>[e.kind,e.title,e.kid||'',e.mid||'',(e.go&&e.go.id)||''].join('|');
+const uSnz=()=>{const s=(S.settings.urgSnz=S.settings.urgSnz||{});const t=today();for(const k in s)if(s[k]<=t)delete s[k];return s};
+function urgAll(){const t=today();const snz=uSnz();const ev=events().map(e=>{const k=uKey(e);const d=snz[k]&&snz[k]>e.date?snz[k]:e.date;return Object.assign({},e,{key:k,date:d,snz:!!snz[k]})});
+  const late=ev.filter(e=>e.date<t).map(e=>{const n=days(e.date,t);const w=e.kind==='Maßnahme'?(+e.r||9):(UW[e.kind]||6);return Object.assign(e,{n,w,prio:Math.round(w*(1+n/7))})}).sort((a,b)=>b.prio-a.prio);
+  const week=ev.filter(e=>e.date>=t&&e.date<=addD(t,7)).sort((a,b)=>a.date.localeCompare(b.date));const month=ev.filter(e=>e.date>addD(t,7)&&e.date<=addD(t,30));return {late,week,month,t}}
+const uGoal=()=>{const g=S.settings.urgDay||{};return g.d===today()?g:{d:today(),n:0}};
+const uDone=()=>{const g=uGoal();g.n++;S.settings.urgDay=g;try{Store.putSettings()}catch(e){}};
+const U2MON=['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'];
+function uCal(e,late){const d=new Date(e.date+'T12:00:00');return `<span class="u2-cal ${late?'bad':'warn'}" aria-hidden="true"><i>${U2MON[d.getMonth()]}</i><b>${d.getDate()}</b>${late?`<em>+${e.n} T</em>`:''}</span>`}
+function uRow(e,late){const kn=(kBy(e.kid)||{}).name||'';const esc2=Math.min(1,(e.n||0)/14);const eskal=late&&e.n>=14;const canDone=e.kind==='Maßnahme'&&e.mid||e.kind==='Termin';
+  return `<div class="u2-row ${late?'late':'soon'}">${uCal(e,late)}
+   <button class="u2-main" data-act="go-ev" data-g='${esc(JSON.stringify(e.go||{}))}' data-k="${esc(e.kid||'')}"><b>${esc(e.kind)}: ${esc(e.title||'')}</b><small>${esc(kn)}${late?` · seit ${fmtD(e.date)} überfällig`:` · fällig ${fmtD(e.date)}`}${e.snz?' · verschoben':''}</small>
+    ${late?`<span class="u2-esc" title="${e.n} von 14 Tagen bis zur Eskalation"><i style="width:${Math.round(esc2*100)}%"></i></span>`:''}</button>
+   <span class="u2-side">${late?`<span class="u2-prio" title="Priorität = Gewicht ${e.w} × Verzug">${e.prio}</span>`:''}${eskal?'<span class="u2-eskal">Eskaliert</span>':''}</span>
+   <span class="u2-act">${canDone?`<button class="u2-b ok" data-act="u2-done" data-key="${esc(e.key)}" data-mid="${esc(e.mid||'')}" data-tid="${esc(e.kind==='Termin'&&e.go?e.go.id:'')}" title="Erledigt" aria-label="Erledigt">✓</button>`:''}<button class="u2-b" data-act="u2-snz" data-key="${esc(e.key)}" data-mid="${esc(e.mid||'')}" title="Um eine Woche verschieben" aria-label="Um eine Woche verschieben">+1 W</button><button class="u2-b" data-act="u2-date" data-key="${esc(e.key)}" data-mid="${esc(e.mid||'')}" title="Neu terminieren" aria-label="Neu terminieren">${ic('cal')}</button></span></div>`}
+function uLine(late,t){if(!late.length)return '';const W=30;
+  return `<div class="u2-tl" aria-label="Zeitachse der überfälligen Punkte"><div class="u2-tl-a"><span>vor ${W}+ Tagen</span><span>vor 14 Tagen</span><span>heute</span></div><div class="u2-tl-b"><i class="u2-tl-14"></i>${late.slice(0,24).map(e=>{const x=100-Math.min(W,e.n)/W*100;return `<button class="u2-dot ${e.n>=14?'esc':''}" style="left:${Math.max(1.5,x).toFixed(1)}%" data-act="go-ev" data-g='${esc(JSON.stringify(e.go||{}))}' data-k="${esc(e.kid||'')}" title="${esc(e.kind+': '+(e.title||'')+' · '+e.n+' Tage')}" aria-label="${esc(e.kind+': '+(e.title||''))}"></button>`}).join('')}</div></div>`}
+urgCard=function(){const {late,week,month,t}=urgAll();if(!late.length&&!week.length&&!month.length)return '';const g=uGoal();const goal=Math.max(1,Math.min(5,g.n+late.length));const done=Math.min(g.n,goal);const pct=Math.round(done/goal*100);const view=S.settings.urgView||'prio';
+  const tiles=[['late','Überfällig',late],['week','Diese Woche',week],['month','Nächste 30 Tage',month]];
+  let list='';const L=late.slice(0,S._u2all?99:5),Wk=week.slice(0,S._u2all?99:Math.max(0,5-L.length));
+  if(view==='kunde'){const by=new Map();[...late,...week].forEach(e=>{const k=e.kid||'_';if(!by.has(k))by.set(k,[]);by.get(k).push(e)});
+    list=[...by.entries()].sort((a,b)=>b[1].filter(e=>e.n).length-a[1].filter(e=>e.n).length).map(([kid,xs])=>{const k=kBy(kid)||{name:'Ohne Kunde'};const nl=xs.filter(e=>e.date<t).length;
+      return `<div class="u2-grp"><div class="u2-gh"><span class="am4-av" style="--kc:${kid!=='_'?kColor(k):'#6B7A8C'}">${esc(kid!=='_'?kInit(k):'–')}</span><b>${esc(k.name)}</b><small>${nl?`<em>${nl} überfällig</em>`:''}${xs.length-nl?` · ${xs.length-nl} diese Woche`:''}</small></div>${xs.map(e=>uRow(e,e.date<t)).join('')}</div>`}).join('')}
+  else list=L.map(e=>uRow(e,1)).join('')+Wk.map(e=>uRow(e,0)).join('');
+  const more=view==='prio'&&!S._u2all&&late.length+week.length>L.length+Wk.length?`<button class="u2-more" data-act="u2-all">${late.length+week.length-L.length-Wk.length} weitere anzeigen</button>`:'';
+  return `<section class="urg u2 ${late.length?'has-late':''}" aria-label="Dringende Punkte"><header>
+    <span class="u2-ring" style="--p:${pct}" title="Tagesziel"><b>${done}<small>/${goal}</small></b></span>
+    <div class="u2-ht"><h2>${late.length?late.length+' überfällig':week.length?'Diese Woche fällig':'Fristen im Blick'}</h2><small>Heute ${done} von ${goal} erledigen${late.some(e=>e.n>=14)?` · <em>${late.filter(e=>e.n>=14).length} eskaliert</em>`:''}</small></div>
+    <span class="seg u2-seg" role="group" aria-label="Sortierung"><button class="${view==='prio'?'on':''}" data-act="u2-view" data-v="prio">Priorität</button><button class="${view==='kunde'?'on':''}" data-act="u2-view" data-v="kunde">Kunde</button></span><button class="btn sm ghost" data-act="go" data-v="fristen">Alle Fristen</button></header>
+   <div class="u2-tri">${tiles.map(([c,l,xs])=>`<button class="u2-tile ${c}" data-act="go" data-v="fristen"><b>${xs.length}</b><span>${l}</span><small>${xs[0]?esc(xs[0].kind+': '+(xs[0].title||'')):'–'}</small></button>`).join('')}</div>
+   ${uLine(late,t)}<div class="u2-list">${list}</div>${more}</section>`};
+const uShift=(d,date,label)=>{const snz=uSnz();const prev=snz[d.key];let undo;
+  if(d.mid&&S.mIdx[d.mid]){const r=S.mIdx[d.mid];const old=r.m.bis;r.m.bis=date;r.save();undo=()=>{r.m.bis=old;r.save();softRender()}}
+  else{snz[d.key]=date;undo=()=>{if(prev)snz[d.key]=prev;else delete snz[d.key];try{Store.putSettings()}catch(e){}softRender()}}
+  try{Store.putSettings()}catch(e){}uDone();softRender();toast(label,{act:'Rückgängig',fn:()=>{const g=uGoal();g.n=Math.max(0,g.n-1);S.settings.urgDay=g;undo()}})};
+Object.assign(A,{
+  'u2-view':d=>{S.settings.urgView=d.v;try{Store.putSettings()}catch(e){}softRender()},
+  'u2-all':()=>{S._u2all=true;softRender()},
+  'u2-snz':d=>uShift(d,addD(today(),7),'Um eine Woche verschoben'),
+  'u2-date':async d=>{const v=await new Promise(res=>{modal(`<h2>Neu terminieren</h2><div class="form">${fld('Neues Datum','id="u2-d"',addD(today(),7),'date')}</div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" id="u2-ok">Übernehmen</button></div>`,{label:'Neu terminieren'});const b=$('#u2-ok');if(b)b.onclick=()=>{const x=$('#u2-d').value;closeModal();res(x)}});if(v)uShift(d,v,'Neu terminiert auf '+fmtD(v))},
+  'u2-done':d=>{let undo=null;if(d.mid&&S.mIdx[d.mid]){const r=S.mIdx[d.mid];const old=r.m.st,oe=r.m.erledigt;r.m.st='erledigt';r.m.erledigt=today();r.save();undo=()=>{r.m.st=old;r.m.erledigt=oe;r.save();softRender()}}
+    else if(d.tid){const t=S.docs.find(x=>x.id===d.tid);if(t){t.done=true;Store.put('docs',t);undo=()=>{t.done=false;Store.put('docs',t);softRender()}}}
+    uDone();try{buzz(12)}catch(e){}softRender();toast('Erledigt',{act:'Rückgängig',fn:()=>{const g=uGoal();g.n=Math.max(0,g.n-1);S.settings.urgDay=g;if(undo)undo()}})}
+});
+
+/* ================= Stammdaten: Basis – Grundlagen für SFK und Arbeitnehmer:innenschutz ================= */
+function basisHTML(){
+  const chips=xs=>`<span class="bs-ex">${xs.map(x=>`<i>${esc(x)}</i>`).join('')}</span>`;
+  const lvl=(c,t,d,ex)=>`<div class="bs-lv ${c}"><b>${esc(t)}</b><small>${esc(d)}</small>${ex?chips(ex):''}</div>`;
+  const hier=`<section class="card bs-card"><header><h2>Stufenbau der Vorschriften</h2><small>vom Allgemeinen zum Einzelfall</small></header>
+   <div class="bs-h">
+    <div class="bs-eu">
+     <span class="bs-zone">Europäische Union</span>
+     ${lvl('eu','EU-Verordnungen','gelten unmittelbar in allen Mitgliedstaaten – ohne Umsetzung',['REACH (EG) 1907/2006','CLP (EG) 1272/2008','PSA (EU) 2016/425','Maschinen (EU) 2023/1230'])}
+     ${lvl('eu2','EU-Richtlinien','verbindliches Ziel – müssen in nationales Recht umgesetzt werden',null)}
+     <div class="bs-sub">${lvl('eu3','Rahmenrichtlinie','Grundsätze des Arbeitsschutzes',['89/391/EWG'])}${lvl('eu3','Einzelrichtlinien','einzelne Gefahren und Bereiche',['Arbeitsstätten 89/654/EWG','Arbeitsmittel 2009/104/EG','PSA-Benutzung 89/656/EWG','Bildschirm 90/270/EWG','Chem. Arbeitsstoffe 98/24/EG','Lärm 2003/10/EG','Vibrationen 2002/44/EG','Explosionsschutz 1999/92/EG','Mutterschutz 92/85/EWG'])}</div>
+     <div class="bs-arrow" aria-hidden="true"><span>Umsetzung in Gesetze und Verordnungen</span></div>
+    </div>
+    <div class="bs-at">
+     <span class="bs-zone">Österreich</span>
+     ${lvl('at1','Bundesverfassung','Arbeitnehmer:innenschutz ist Bundessache (Art. 10 B-VG)',['B-VG'])}
+     ${lvl('at2','Gesetze','vom Nationalrat beschlossen',['ASchG','ArbIG','MSchG','KJBG','AZG','ARG','ASVG'])}
+     ${lvl('at3','Verordnungen','konkretisieren die Gesetze',['AStV','AM-VO','GKV','VOLV','VEXAT','PSA-V','BS-V','ESV 2012','KennV','DOK-VO','VGÜ'])}
+     ${lvl('at4','Erlässe','Auslegung durch das Ministerium – bindend für die Behörde, nicht für Betriebe',null)}
+     ${lvl('at5','Regeln der Technik','Stand der Technik – verbindlich, wenn eine Vorschrift darauf verweist',['ÖNORM','TRVB','OIB-Richtlinien','ÖVE'])}
+     ${lvl('at6','Bescheid','individuelle Vorschreibung der Behörde für einen konkreten Betrieb',null)}
+    </div>
+   </div></section>`;
+  const GV=['Vermeiden von Risiken','Abschätzen nicht vermeidbarer Risiken','Gefahrenbekämpfung an der Quelle','Berücksichtigung Faktor Mensch','Berücksichtigung Stand der Technik','Ausschaltung oder Verringerung von Gefahren','Planung der Gefahrenverhütung','Kollektiver vor individuellem Schutz','Anweisungen an Arbeitnehmer:innen'];
+  const gv=`<section class="card bs-card"><header><h2>Grundsätze der Gefahrenverhütung</h2><small>§ 7 ASchG – in dieser Reihenfolge anwenden</small></header>
+   <ol class="bs-gv">${GV.map((t,i)=>`<li style="--o:${[1,2,3,6,5,4,7,8,9][i]}" class="${[3,4,5].includes(i)?'rev':''} ${i===2||i===5?'turn':''}"><span>${i+1}</span><b>${esc(t)}</b></li>`).join('')}</ol></section>`;
+  const vb=(t,d,rs,cls,adv)=>`<div class="bs-vb ${cls}"><div class="bs-vb-b"><b>${t}</b>${d?`<small>${d}</small>`:''}${adv?`<em>${adv}</em>`:''}</div><div class="bs-vb-r">${rs.map(r=>`<span class="${r==='keine'?'no':r==='nur fachliche Richtigkeit'?'fa':''}">${r}</span>`).join('')}</div></div>`;
+  const R3=['Verwaltungsstrafrecht','Strafrecht','Zivilrecht'];
+  const ver=`<section class="card bs-card"><header><h2>Innerbetriebliche Verantwortung</h2><small>rechts: Verantwortung nach außen</small></header>
+   <div class="bs-v"><div class="bs-vz ag"><span class="bs-zone">Arbeitgeberseite</span>
+     ${vb('Arbeitgeber:in','Hauptverantwortliche:r für Sicherheit im Betrieb',R3,'ag1')}
+     ${vb('Verantwortliche:r Beauftragte:r','nach § 9 VStG iVm § 23 ArbIG',R3,'ag2')}
+     ${vb('Präventivfachkräfte','Sicherheitsfachkraft, Arbeitsmediziner:in',['nur fachliche Richtigkeit'],'ag3','beraten Arbeitgeber:in und Beauftragte')}</div>
+    <div class="bs-vz an"><span class="bs-zone">Arbeitnehmerseite</span>
+     ${vb('Sicherheitsvertrauensperson','',['keine'],'an1','berät und unterstützt Arbeitnehmer:innen und Arbeitgeber:in')}
+     ${vb('Betriebsrat','',['keine'],'an2','vertritt die Arbeitnehmer:innen')}
+     ${vb('Arbeitnehmer:innen','Verwendung von Sicherheitseinrichtungen und persönlicher Schutzausrüstung',R3,'an3')}</div></div></section>`;
+  const SR=['Freischalten','Gegen Wiedereinschalten sichern','Spannungsfreiheit feststellen','Erden und kurzschließen','Benachbarte, unter Spannung stehende Teile abdecken oder abschranken'];
+  const sr=`<section class="card bs-card"><header><h2>5 Sicherheitsregeln</h2><small>vor Beginn von Arbeiten an elektrischen Anlagen</small></header>
+   <div class="bs-sign"><div class="bs-sign-i"><h3>5 Sicherheitsregeln</h3><p>Vor Beginn der Arbeiten:</p><ol>${SR.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div><svg class="bs-bolt" viewBox="0 0 60 140" aria-hidden="true"><path d="M38 2 8 74h22L14 138l40-84H32L46 2z" fill="#C4001F"/></svg></div></section>`;
+  const SP=[['S','Substitution','Ersetzen – Gefahr beseitigen oder durch Ungefährlicheres ersetzen','#0F7A53'],['T','Technische Maßnahmen','Schutzeinrichtungen, Absaugung, Abschirmung','#0A5BAD'],['O','Organisatorische Maßnahmen','Abläufe, Unterweisung, Prüfungen, Zeitbegrenzung','#8F5600'],['P','Persönliche Schutzausrüstung','erst wenn S, T und O nicht ausreichen','#A0154B']];
+  const stop=`<section class="card bs-card"><header><h2>STOP-Prinzip</h2><small>Prinzip der Gefahrenverhütung</small></header>
+   <div class="bs-stop">${SP.map(([l,t,d,c],i)=>`<div style="--c:${c};--i:${i}"><span>${l}</span><div><b>${t}</b><small>${d}</small></div></div>`).join('')}</div>
+   <p class="bs-note">Arbeitsverfahren so gestalten, dass keine PSA notwendig ist bzw. auf ein Minimum reduziert wird.</p></section>`;
+  return `<div class="bs">${hier}${gv}<div class="bs-2">${stop}${sr}</div>${ver}<p class="mut bs-disc">Übersicht zur Orientierung. Maßgeblich sind die jeweils geltenden Rechtsvorschriften (Rechtsinformationssystem des Bundes, RIS). Die Beispiele sind eine Auswahl.</p></div>`}
+const _vStammBS=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(<div class="tabs"[^>]*>)/,`$1<button class="tab" role="tab" aria-selected="${on}" data-act="tab" data-c="stamm" data-v="basis">Basis</button>`);
+  if(S.tab.stamm!=='basis')return addTab(_vStammBS(),false);
+  S.tab.stamm='pic';let h;try{h=_vStammBS()}finally{S.tab.stamm='basis'}
+  h=h.replace(/aria-selected="true"(\s+data-act="tab" data-c="stamm")/g,'aria-selected="false"$1');
+  const i=h.indexOf('<div class="signs">');if(i>=0)h=h.slice(0,i)+basisHTML();
+  return addTab(h,true)};
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */
