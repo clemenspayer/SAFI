@@ -33,6 +33,15 @@
 
 ---
 
+### Neu in v36
+- **Bedienung:** Favoriten ★, Kontextmenü (lange drücken bzw. rechte Maustaste), zuletzt verwendete Aktionen im Plus-Menü, Datum-Schnellwahl, Autovervollständigen, Warnung bei ungespeicherten Eingaben, Schriftart und große Tippflächen
+- **Evaluierung:** Evaluierungs-Check je Arbeitsplatz, Restrisiko-Vorschlag, Steckbrief (PDF), Arbeitsplatz in anderen Kunden kopieren, KJBG-Hinweis bei Jugendlichen
+- **Kunde:** Kontakt mit einem Tipp, Notfallkarte fürs Handy, Jahresvergleich, Unterweisungen je Person, Teilnehmer aus der Belegschaft, Belegschaft aus Excel, Dateiablage mit Ablaufdatum, Kunden einzeln exportieren, Ansprechperson je Standort
+- **Berichte:** eigene Kopfzeile, Wasserzeichen „ENTWURF“
+- **Zeit & Finanzen:** Stunden je Kunde, Jahresvergleich Stunden und Umsatz, Stundensatz-Rechner, Hinweis bei fast verbrauchter Präventionszeit; Diagramm erledigter Maßnahmen
+- **Daten:** Datenlücken finden, Sicherung zusätzlich in einen Ordner (PC), Papierkorb-Suche, automatische Sperre bei Inaktivität, Offline-Hinweis, Fehlerbericht
+- **Wissen:** „Was gilt hier?“, Abkürzungen im Text antippen, Neuigkeiten nach Updates, Übungsprofil
+
 ### Neu in v35
 - **Startseite anpassen** (Kacheln ein-/ausblenden, sortieren), **Seitenfenster am PC** (Maßnahmen, Fristen, Aufgaben oder Notizblock neben der Arbeit)
 - **Schnellerfassung** („Lager: Kabel Stolpergefahr → Kabelbrücke“), **Textbausteine** mit #Kürzel, erweiterte **Sprachbefehle**
