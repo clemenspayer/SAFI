@@ -33,6 +33,12 @@
 
 ---
 
+### Neu in v31: Kontext-Dock, flüssigere Wischgesten, neue Suche
+- **Kontext-Dock (Handy):** eine untere Leiste für alle Bereiche – aktueller Bereich mit Punkten bzw. Fortschritt (z. B. 3 / 6), Pfeile ‹ › für vor/zurück, Tipp auf die Mitte öffnet alle Bereiche, „+“ zum Anlegen, „⋯“ öffnet das Menü mit Zähler für Überfälliges
+- **Wischen ohne Ruckeln:** Seite gleitet hinaus, wird unsichtbar aufgebaut und gleitet wieder herein; lange Belegschaftslisten zeigen zuerst 25 Personen
+- **Suche überall:** findet Kunden, Arbeitsplätze, Gefährdungen (auch nach Branche und Arbeitsmittel), Maßnahmen, Dokumente, Stoffe, Basis, Recht, Abkürzungen, H/P-Sätze und Hilfe – Umlaute egal (ae = ä, ss = ß), Treffer hervorgehoben, nach Relevanz sortiert, mit Pfeiltasten bedienbar
+- **Wichtige Zahlen:** Texte passen jetzt in die Kacheln
+
 ### Neu: Basis-Wissen, Recht mit Paragraphen, Abkürzungen, Fristen-Kachel und Evaluierungs-Assistent
 - **Kundenseite neu gestaltet:** Kopfbereich mit Kennzahlen (Beschäftigte, Arbeitsplätze, Maßnahmen, Evaluierung, Präventionszeit, nächste Frist), Bereichskopf je Seite, übersichtliche Tabellen am PC und Handy
 - **Suche über alles:** auch Wissen (Basis), Paragraphen, Abkürzungen, H- und P-Sätze, Kennzeichnung und Hilfe; Gefährdungen werden zusätzlich über Branchen und Arbeitsmittel gefunden
