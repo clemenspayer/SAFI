@@ -819,7 +819,7 @@ kbd{display:inline-block;font:600 .7rem var(--fb);padding:1px 6px;border:1px sol
 @keyframes pxpulse{0%{transform:scale(.6);opacity:.5}100%{transform:scale(1.8);opacity:0}}.map-lg{display:flex;gap:12px;flex-wrap:wrap;font-size:.8rem;color:var(--mut);margin-top:8px}.map-lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 /* Grundriss */
 .gr-tb{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 8px}.gr-tb .map-lg{margin:0}.gr-tb select{max-width:220px}
-.grw{border:1px solid var(--line);border-radius:14px;background:var(--sf);overflow:auto;color:var(--ink)}#grsvg{display:block;width:100%;min-width:560px;height:auto;touch-action:none;user-select:none}
+.grw{border:1px solid var(--line);border-radius:14px;background:var(--sf);overflow:auto;color:var(--ink);max-height:78vh;position:relative}.grw.gr-full{position:fixed;inset:12px;z-index:60;max-height:none;box-shadow:0 30px 80px rgba(0,0,0,.35)}.gr-x{position:sticky;top:10px;left:10px;z-index:2;margin:10px}.gr-z{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:10px;padding:2px}.gr-z b{font-size:.78rem;min-width:44px;text-align:center}#grsvg{display:block;max-width:none;min-width:0;height:auto;touch-action:none;user-select:none}
 .gr-r{cursor:grab}.gr-r:active{cursor:grabbing}.gr-n{font:700 15px var(--fb);fill:var(--ink)}.gr-s{font:13px var(--fb);fill:var(--mut)}.gr-l{font:600 13px var(--fb);fill:var(--pri);cursor:pointer}.gr-h{fill:var(--mut);opacity:.5;cursor:nwse-resize}
 .gr-pu{animation:pl 1.2s infinite}@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
 /* Lärm */
@@ -1542,6 +1542,92 @@ select.gef-sw{min-width:0!important;width:56px;padding:6px 4px;font-weight:700;t
 .abk-g{padding:12px 14px!important;break-inside:avoid;margin:0 0 12px!important;display:block}.abk-g h3{margin:0 0 6px;font-size:1.05rem;color:light-dark(#C4001F,#FF8A9A)}
 .abk-g dl{margin:0;display:grid;gap:3px}.abk-g dl>div{display:grid;grid-template-columns:minmax(80px,auto) 1fr;gap:10px;font-size:.86rem;padding:3px 0;border-bottom:1px dashed var(--line)}.abk-g dl>div:last-child{border-bottom:0}
 .abk-g dt{font-weight:800}.abk-g dd{margin:0;color:var(--ink)}
+
+/* ===== Kundenseite – Premium-Layout ===== */
+.khead.kh2{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"av t" "av acts" "kpi kpi";gap:6px 20px;align-items:start;padding:22px 24px 18px;min-height:0;border:1px solid var(--line);border-radius:22px;
+ background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--kc) 14%,transparent),transparent 55%),var(--sf);box-shadow:0 1px 2px rgba(11,31,51,.05),0 18px 40px -18px rgba(11,31,51,.18);margin-bottom:22px}
+.khead.kh2:after{display:none}
+.khead.kh2 .kav{position:relative;left:auto;top:auto;grid-area:av;width:68px;height:68px;border-radius:20px;font-size:1.35rem;box-shadow:0 10px 24px -8px color-mix(in srgb,var(--kc) 70%,transparent),inset 0 0 0 1px rgba(255,255,255,.18)}
+.khead.kh2 .t{grid-area:t;min-width:0}.khead.kh2 .t h1{font-size:clamp(1.35rem,2.4vw,2rem);letter-spacing:-.02em;line-height:1.15;margin:2px 0 4px}
+.khead.kh2 .t>.mut{font-size:.9rem}
+.khead.kh2>.acts{grid-area:acts;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px;margin-top:12px}
+.khead.kh2>.acts .btn{min-height:38px;padding:7px 14px;font-size:.86rem;border-radius:11px}
+.kh-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.kh-meta span{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:99px;background:color-mix(in srgb,var(--ink) 5%,transparent);color:var(--ink)}
+.kh-meta svg{width:14px;height:14px;color:var(--mut)}
+.kh-kpi{grid-area:kpi;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.kh-kpi>div{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;padding:4px 14px;border-left:1px solid var(--line);min-width:0}
+.kh-kpi>div:first-child{border-left:0;padding-left:0}
+.kh-ki{grid-row:span 3;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:color-mix(in srgb,var(--kc) 12%,var(--sf));color:color-mix(in srgb,var(--kc) 75%,var(--ink))}.kh-ki svg{width:18px;height:18px}
+.kh-kpi b{font:800 1.18rem/1.1 var(--fh);letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kh-kl{font-size:.74rem;color:var(--mut);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kh-kpi small{font-size:.7rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kh-kpi .bad b,.kh-kpi .bad small{color:var(--bad)}.kh-kpi .bad .kh-ki{background:color-mix(in srgb,var(--bad) 12%,var(--sf));color:var(--bad)}
+.kh-kpi .warn small{color:light-dark(#8A5300,#FFC266)}
+@media(max-width:1280px){.kh-kpi{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}.kh-kpi>div:nth-child(4){border-left:0;padding-left:0}}
+@media(max-width:860px){.khead.kh2{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"av t" "kpi kpi";padding:16px;border-radius:18px;margin-bottom:14px}.khead.kh2 .kav{width:52px;height:52px;border-radius:15px;font-size:1.05rem}
+ .kh-kpi{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border-top:0;padding-top:4px}.kh-kpi>div{border:1px solid var(--line)!important;border-radius:12px;padding:8px 10px!important}.kh-ki{width:30px;height:30px}.kh-kpi b{font-size:1.02rem}}
+/* Bereichsnavigation */
+.kwrap{grid-template-columns:212px minmax(0,1fr);gap:22px}
+.kside{top:14px;max-height:calc(100vh - 28px);overflow:auto;scrollbar-width:thin;padding:8px;border-radius:18px;box-shadow:0 1px 2px rgba(11,31,51,.04)}
+.kli{min-height:36px;padding:6px 10px;font-size:.88rem;border-radius:9px;position:relative}
+.kli svg{width:17px;height:17px}
+.kli[aria-current]{background:color-mix(in srgb,var(--kc,var(--pri)) 12%,var(--sf));color:var(--ink)}
+.kli[aria-current] svg{color:color-mix(in srgb,var(--kc,var(--pri)) 80%,var(--ink))}
+.kli[aria-current]::before{content:'';position:absolute;left:-8px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--kc,var(--pri))}
+.kgh{margin:12px 10px 4px;font-size:.66rem}
+/* Kopf je Bereich */
+.kmain{container:kmain/inline-size}
+.ksec{display:flex;align-items:center;gap:14px;margin:0 0 16px;padding:0 2px}
+.ksec-i{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--kc,var(--pri)) 12%,var(--sf));color:color-mix(in srgb,var(--kc,var(--pri)) 80%,var(--ink));border:1px solid color-mix(in srgb,var(--kc,var(--pri)) 18%,var(--line))}.ksec-i svg{width:21px;height:21px}
+.ksec-t{flex:1;min-width:0}.ksec-t h2{margin:0;font-size:1.3rem;letter-spacing:-.015em;display:flex;align-items:center;gap:8px}.ksec-t p{margin:2px 0 0;color:var(--mut);font-size:.86rem}
+.ksec-n{font:700 .78rem var(--fb);padding:2px 9px;border-radius:99px;background:var(--sf2);color:var(--mut);border:1px solid var(--line)}
+.ksec-a{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.ksec-b{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:var(--bad);color:#fff;font-size:.72rem;font-weight:800;margin-left:2px}
+/* Karten und Tabellen innerhalb der Kundenseite */
+.kmain .card{border-radius:18px;box-shadow:0 1px 2px rgba(11,31,51,.04),0 10px 28px -16px rgba(11,31,51,.14)}
+.kmain .card>header h2,.kmain .card>header h3{font-size:1.02rem;letter-spacing:-.01em}
+.kmain table th{font-size:.7rem;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.kmain tbody tr{transition:background .15s}.kmain tbody tr:hover{background:color-mix(in srgb,var(--ink) 2.5%,transparent)}
+.kmain .list-card{border-radius:18px;overflow:hidden}
+.kmain .kpis .kpi{border-radius:14px}
+.kmain .item h3{font-size:.98rem}
+@container kmain (min-width:721px){.kmain table.stack:has(.mt-ed){table-layout:fixed;width:100%}.kmain table.stack:has(.mt-ed) th:nth-child(1){width:118px}.kmain table.stack:has(.mt-ed) th:nth-child(2){width:15%}.kmain table.stack:has(.mt-ed) th:nth-child(4){width:14%}.kmain table.stack:has(.mt-ed) th:nth-child(5){width:142px}.kmain table.stack:has(.mt-ed) th:nth-child(6){width:118px}.kmain table.stack:has(.mt-ed) .inp{width:100%;min-width:0}}
+@container kmain (max-width:720px){
+ .kmain .stack thead{display:none}.kmain .stack,.kmain .stack tbody{display:block}.kmain .stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+ .kmain .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}
+ .kmain .stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mut);font-size:.75rem}
+ .kmain .stack td:empty{display:none}.kmain .stack .inp{width:100%}}
+@media(max-width:640px){.kmain .stack td{padding-inline-start:0}.kmain .stack td::before{float:none;display:block;width:auto;margin:0 0 2px}.ksec{gap:10px}.ksec-i{width:38px;height:38px;border-radius:12px}.ksec-t h2{font-size:1.12rem}.ksec-t p{font-size:.8rem}.ksec{flex-wrap:wrap}.ksec-a{width:100%;justify-content:flex-start}}
+@media(max-width:640px){.evg-c{flex-wrap:wrap}.evg-c>.btn{flex:1 1 100%}}
+/* Auswahl und Papierkorb */
+.ksel-hide{display:none!important}
+.ksel{padding:0!important;overflow:hidden}
+.ksel-bar{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;background:color-mix(in srgb,var(--kc,var(--pri)) 7%,var(--sf));border-bottom:1px solid var(--line)}
+.ksel-all{font-weight:700;margin:0}.ksel-c{font-size:.84rem;color:var(--mut)}.ksel-sp{flex:1}.ksel-q{flex:1;min-width:140px;max-width:280px;min-height:36px}
+.ksel-l{display:grid}
+.ksel-r{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .12s}
+.ksel-r:hover{background:color-mix(in srgb,var(--ink) 3%,transparent)}.ksel-r.on{background:color-mix(in srgb,var(--kc,var(--pri)) 9%,var(--sf))}
+.ksel-r input,.kt-r input,.ksel-all input{width:20px;height:20px;accent-color:var(--kc,var(--pri))}
+.ksel-r span{display:grid;gap:1px;min-width:0}.ksel-r b{font-size:.92rem;font-weight:650;overflow-wrap:anywhere}.ksel-r small{color:var(--mut);font-size:.79rem}
+.ksel-1{opacity:.55}.ksel-r:hover .ksel-1,.ksel-1:focus-visible{opacity:1}
+.ksel-f{margin:0;padding:10px 16px;font-size:.8rem}
+.kt-l{display:grid;gap:6px;max-height:52vh;overflow:auto;margin-bottom:6px}
+.kt-r{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;cursor:pointer}
+.kt-r span{display:grid;min-width:0}.kt-r b{font-size:.9rem}.kt-r small{color:var(--mut);font-size:.78rem}.kt-r em{grid-column:2;font-style:normal;font-size:.74rem;color:var(--mut)}
+.kt-h{display:flex;align-items:center;gap:10px}.kt-h svg{flex:none}
+.chip.ok{color:light-dark(#0A6B50,#3ddcab)}.orgtop small{color:light-dark(#C7D6EA,var(--mut))!important}
+/* Belegschaft */
+.pst{display:grid;gap:14px;margin:10px 0 4px}
+.pst-bar{display:flex;height:12px;border-radius:99px;overflow:hidden;background:var(--sf2)}.pst-bar i{display:block;height:100%}
+.pst .w{background:#C2185B}.pst .m{background:#1565C0}.pst .d{background:#7B5BB6}
+.pst-lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:.8rem}.pst-lg span{display:inline-flex;align-items:center;gap:6px}.pst-lg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.pst-a{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;align-items:end;height:120px}
+.pst-a>div{display:grid;grid-template-rows:1fr auto auto;height:100%;text-align:center;gap:2px}
+.pst-a b{align-self:end;display:block;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,color-mix(in srgb,var(--kc,var(--pri)) 85%,#fff),var(--kc,var(--pri)));min-height:4px}
+.pst-a span{font-size:.8rem;font-weight:800}.pst-a small{font-size:.7rem;color:var(--mut)}
+.pst-k{display:flex;flex-wrap:wrap;gap:6px}.pst-k span{font-size:.78rem;padding:4px 10px;border-radius:99px;background:var(--sf2);border:1px solid var(--line)}
+.pst-k .warn{background:light-dark(#FFF4E0,rgba(255,170,0,.14));color:light-dark(#7A4A00,#FFC266);border-color:transparent}.pst-k .info{background:light-dark(#FCE8F1,rgba(194,24,91,.18));color:light-dark(#8E1245,#FF9CC4);border-color:transparent}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -6108,7 +6194,7 @@ const _vHilfeV=vHilfe;vHilfe=function(){const h=_vHilfeV();const m=h.match(/^\s*
 const _renderHV=render;render=function(){_renderHV();if(S.view==='hilfe'&&$('#hv')&&!$('#hv .hv-txt').innerHTML){HV2.play=false;hvShow2(0);hvBtn2()}else if(S.view!=='hilfe'&&HV2.play){HV2.play=false;clearTimeout(HV2.t)}};
 
 /* Echte Bildschirmfotos für das Einführungsvideo: Schritt → [Zielrechteck x,y,b,h (0–1), Aktion t=tippen/l=zeigen/y=eingeben, Text, Folgebild] */
-const HVSH={"0":[[0.041,0.0995,0.9179,0.1732],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5202,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5241,0.3548,0.0474],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.52,0.7641,0.0536],"l","",0],"6":[[0.0436,-0.3666,0.9128,1.8288],"l","",0],"7":[[0.1179,0.5218,0.5478,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6768,0.5742,0.2822,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.1437],"l","",0],"16":[[0.6503,0.5242,0.3458,0.0474],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5216,0.5383,0.0521],"t","",1],"20":[[0.0564,0.4604,0.9,0.1729],"t","",1],"21":[[0.2103,0.5202,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3161,0.6495,0.435,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.3708,0.5233,0.5549,0.0474],"y","20 l",1],"26":[[0.3708,0.5233,0.5549,0.0474],"l","",0],"27":[[0.0846,0.5233,0.5901,0.0474],"l","",0],"28":[[0.041,0.4743,0.666,0.0474],"l","",0],"29":[[0.4682,0.5241,0.1436,0.0474],"l","",0],"30":[[0.3708,0.5239,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3143,0.8513,0.4656],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4738,0.0521],"l","",0],"35":[[0.041,0.4913,0.5164,0.0474],"t","",1],"36":[[0.0846,0.5237,0.7522,0.0474],"l","",0],"37":[[0.0436,0.5186,0.9128,0.0569],"t","",1],"38":[[0.041,0.5218,0.4084,0.0521],"t","",1],"39":[[0.041,0.5183,0.9179,0.0592],"t","",1],"40":[[0.041,0.2788,0.9179,0.5364],"l","",0],"41":[[0.3161,0.6495,0.435,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4472,0.8308,0.2006],"l","",0],"44":[[0.0846,0.5243,0.4687,0.0474],"l","",0],"45":[[0.0359,0.3051,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2718,0.6498,0.1899,0.0521],"t","",1],"48":[[0.0462,0.6681,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.5214,0.4037,0.0521],"l","",0],"51":[[0.1179,0.5172,0.7641,0.0592],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
+const HVSH={"0":[[0.041,0.0995,0.9179,0.2349],"l","",0],"1":[[0.1923,0.9325,0.1692,0.0569],"t","",1],"2":[[0.0846,0.5202,0.8308,0.0545],"y","Clemens Payer",1],"3":[[0.1179,0.5241,0.3548,0.0474],"l","",0],"4":[[0.0436,0.3835,0.9128,0.0877],"t","",1],"5":[[0.1179,0.52,0.7641,0.0536],"l","",0],"6":[[0.0436,-0.3666,0.9128,1.8288],"l","",0],"7":[[0.1179,0.5218,0.5478,0.0521],"l","",0],"8":[[0.041,0.0972,0.9179,0.0569],"t","",1],"9":[[0.0846,0.3924,0.8308,0.0545],"y","Tischlerei Muster GmbH",1],"10":[[0.0846,0.3924,0.8308,0.0545],"y","Maria Muster",1],"11":[[0.0846,0.5198,0.8308,0.0545],"y","10",1],"12":[[0.0872,0.5079,0.8256,0.0796],"t","",1],"13":[[0.0846,0.3924,0.8308,0.0569],"l","",0],"14":[[0.6768,0.5742,0.2822,0.0521],"l","",0],"15":[[0.041,0.1043,0.9179,0.5957],"l","",0],"16":[[0.6503,0.5242,0.3458,0.0474],"t","",1],"17":[[0.1744,0.2377,0.6513,0.0569],"l","",0],"18":[[0.041,0.4632,0.9179,0.0569],"y","Hobel",1],"19":[[0.041,0.5216,0.5383,0.0521],"t","",1],"20":[[0.0564,0.4604,0.9,0.1729],"t","",1],"21":[[0.2103,0.5202,0.5513,0.0545],"l","",0],"22":[[0.0436,0.5187,0.9128,0.0569],"t","",1],"23":[[0.3161,0.65,0.435,0.0521],"l","",0],"24":[[0.0846,0.5186,0.8308,0.0569],"t","",1],"25":[[0.0744,0.5235,0.8513,0.0474],"y","20 l",1],"26":[[0.0744,0.5235,0.8513,0.0474],"l","",0],"27":[[0.0846,0.5233,0.5901,0.0474],"l","",0],"28":[[0.041,0.5238,0.666,0.0474],"l","",0],"29":[[0.4682,0.5241,0.1436,0.0474],"l","",0],"30":[[0.3708,0.5239,0.5549,0.0474],"y","Thomas Holz",1],"31":[[0.041,0.0972,0.9179,0.0569],"t","",1],"32":[[0.0744,0.3143,0.8513,0.4656],"l","",0],"33":[[0.3615,0.9325,0.1692,0.0569],"t","",1],"34":[[0.041,0.5211,0.4738,0.0521],"l","",0],"35":[[0.041,0.4913,0.5164,0.0474],"t","",1],"36":[[0.0846,0.5237,0.7522,0.0474],"l","",0],"37":[[0.0436,0.5186,0.9128,0.0569],"t","",1],"38":[[0.041,0.5218,0.4084,0.0521],"t","",1],"39":[[0.041,0.5183,0.9179,0.0592],"t","",1],"40":[[0.041,0.2796,0.9179,0.5352],"l","",0],"41":[[0.3161,0.65,0.435,0.0521],"t","",1],"42":[[0.7,0.9325,0.1692,0.0569],"t","",1],"43":[[0.0846,0.4473,0.8308,0.2006],"l","",0],"44":[[0.0846,0.5239,0.4687,0.0474],"l","",0],"45":[[0.0359,0.3051,0.9282,0.1498],"l","",0],"46":[[0.0795,0.4824,0.0769,0.0355],"t","",1],"47":[[0.2718,0.6498,0.1899,0.0521],"t","",1],"48":[[0.0462,0.6681,0.9077,0.0569],"l","",0],"49":[[0.041,0.2235,0.9179,0.106],"l","",0],"50":[[0.1179,0.5214,0.4037,0.0521],"l","",0],"51":[[0.1179,0.5172,0.7641,0.0592],"l","",0],"52":[[0.3615,0.9325,0.1692,0.0569],"l","",0]};
 
 /* ================= Einführungsvideo mit echten Bildschirmfotos und Mauszeiger ================= */
 const HV_IMG=(i,s)=>`video/s${String(i).padStart(2,'0')}${s}.jpg`;
@@ -7424,12 +7510,15 @@ const _vKundenPx=vKunden;vKunden=function(){const h=_vKundenPx.apply(this,argume
 /* ---------- Grundriss mit Ampel ---------- */
 const grLvl=p=>{const hz=(p.hz||[]);if(!hz.length)return 0;return Math.max(...hz.map(h=>lvl(rEff(h).r2)))};
 const GRC=['#A7B1BE','#2BA36B','#F2A900','#E86A33','#E4002B'];
-function grLayout(k){k.gr=k.gr||{};const ps=plaetzeOf(k.id);let i=0;for(const p of ps){if(!k.gr[p.id]){const c=i%3,r=Math.floor(i/3);k.gr[p.id]={x:20+c*250,y:20+r*150,w:230,h:130}}i++}return ps}
-function kGrund(k){const ps=grLayout(k);const pl=D('plan',k.id).find(x=>x.id===k.grBg)||null;const H=Math.max(360,...ps.map(p=>k.gr[p.id].y+k.gr[p.id].h+20));const plans=D('plan',k.id).filter(x=>x.bg);
-  return `${note('Arbeitsplätze als Räume anordnen: ziehen zum Verschieben, Ecke rechts unten zum Ändern der Größe. Die Farbe zeigt das höchste verbleibende Risiko.','','M001')}
+function grLayout(k){k.gr=k.gr||{};const hid=k.grHide||[];const ps=plaetzeOf(k.id).filter(p=>!hid.includes(p.id));let i=0;for(const p of ps){if(!k.gr[p.id]){const c=i%4,r=Math.floor(i/4);k.gr[p.id]={x:20+c*280,y:20+r*180,w:260,h:150}}i++}return ps}
+const grDim=k=>{const vs=Object.entries(k.gr||{}).filter(([id])=>!(k.grHide||[]).includes(id)).map(([,g])=>g);return {W:Math.max(k.grW||1200,...vs.map(g=>g.x+g.w+40)),H:Math.max(k.grH||640,...vs.map(g=>g.y+g.h+40))}};
+function kGrund(k){const ps=grLayout(k);const pl=D('plan',k.id).find(x=>x.id===k.grBg)||null;const {W,H}=grDim(k);const plans=D('plan',k.id).filter(x=>x.bg);const z=S.grZ||1;
+  return `${note('Arbeitsplätze als Räume anordnen: ziehen zum Verschieben, Ecke rechts unten zum Ändern der Größe. Die Farbe zeigt das höchste verbleibende Risiko. Mit „Breiter“ und „Höher“ wird die Fläche erweitert.','','M001')}
    <div class="gr-tb"><div class="map-lg">${['keine Beurteilung','gering','mittel','hoch','sehr hoch'].map((l,i)=>`<span><i style="background:${GRC[i]}"></i>${l}</span>`).join('')}</div>
-   <span class="acts">${plans.length?`<select class="inp" data-act-sel="gr-bg" aria-label="Plan als Hintergrund"><option value="">Kein Hintergrundplan</option>${plans.map(x=>`<option value="${x.id}"${k.grBg===x.id?' selected':''}>${esc(x.name||'Plan')}</option>`).join('')}</select>`:''}${B('gr-reset','Neu anordnen',{c:'sm ghost',i:'refresh'})}</span></div>
-   <div class="grw"><svg id="grsvg" viewBox="0 0 780 ${H}" data-kid="${k.id}" role="img" aria-label="Grundriss mit Arbeitsplätzen">${pl&&imgSrc(pl.bg)?`<image href="${imgSrc(pl.bg)}" x="0" y="0" width="780" height="${H}" preserveAspectRatio="xMidYMid meet" opacity=".45"/>`:`<defs><pattern id="grg" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="currentColor" stroke-opacity=".08"/></pattern></defs><rect width="780" height="${H}" fill="url(#grg)"/>`}
+   <span class="acts">${plans.length?`<select class="inp" data-act-sel="gr-bg" aria-label="Plan als Hintergrund"><option value="">Kein Hintergrundplan</option>${plans.map(x=>`<option value="${x.id}"${k.grBg===x.id?' selected':''}>${esc(x.name||'Plan')}</option>`).join('')}</select>`:''}
+    <span class="gr-z" role="group" aria-label="Zoom"><button class="btn sm ghost" data-act="gr-zoom" data-v="-1" aria-label="Verkleinern">−</button><b>${Math.round(z*100)} %</b><button class="btn sm ghost" data-act="gr-zoom" data-v="1" aria-label="Vergrößern">+</button></span>
+    ${B('gr-grow','Breiter',{c:'sm ghost',i:'plus',d:'data-v="w"'})}${B('gr-grow','Höher',{c:'sm ghost',i:'plus',d:'data-v="h"'})}${B('gr-full',S.grFull?'Vollbild beenden':'Vollbild',{c:'sm ghost',i:'map'})}${B('gr-reset','Neu anordnen',{c:'sm ghost',i:'refresh'})}</span></div>
+   <div class="grw${S.grFull?' gr-full':''}">${S.grFull?`<button class="btn sm gr-x" data-act="gr-full">${ic('x')} Vollbild beenden</button>`:''}<svg id="grsvg" viewBox="0 0 ${W} ${H}" style="width:${Math.round(W*z)}px" data-kid="${k.id}" role="img" aria-label="Grundriss mit Arbeitsplätzen">${pl&&imgSrc(pl.bg)?`<image href="${imgSrc(pl.bg)}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet" opacity=".45"/>`:`<defs><pattern id="grg" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="currentColor" stroke-opacity=".08"/></pattern></defs><rect width="${W}" height="${H}" fill="url(#grg)"/>`}
    ${ps.map(p=>{const g=k.gr[p.id],l=grLvl(p);const op=measures(k.id).filter(r=>openM(r.m)&&r.go&&r.go.a==='platz'&&r.go.id===p.id).length;return `<g class="gr-r" data-pid="${p.id}"><rect x="${g.x}" y="${g.y}" width="${g.w}" height="${g.h}" rx="10" fill="${GRC[l]}" fill-opacity=".2" stroke="${GRC[l]}" stroke-width="2.5" class="gr-b"/><text x="${g.x+12}" y="${g.y+24}" class="gr-n">${esc((p.name||'Arbeitsplatz').slice(0,26))}</text><text x="${g.x+12}" y="${g.y+44}" class="gr-s">${(p.hz||[]).length} Gefährdungen · ${op} offen</text><circle cx="${g.x+g.w-18}" cy="${g.y+20}" r="8" fill="${GRC[l]}"${l>=4?' class="gr-pu"':''}/><a href="#" data-act="gr-open" data-pid="${p.id}"><text x="${g.x+12}" y="${g.y+g.h-14}" class="gr-l">Öffnen ›</text></a><rect x="${g.x+g.w-16}" y="${g.y+g.h-16}" width="14" height="14" rx="3" class="gr-h"/></g>`}).join('')}</svg></div>`}
 KX_TABS.grund=()=>kGrund;
 try{const ev=KGRP.find(g=>g[0]==='Evaluierung');if(ev&&!ev[2].some(x=>x[0]==='grund'))ev[2].push(['grund','Grundriss','map'])}catch(e){}
@@ -7439,10 +7528,10 @@ let GRD=null;
 document.addEventListener('pointerdown',e=>{const svg=e.target.closest&&e.target.closest('#grsvg');if(!svg||e.target.closest('a'))return;const g=e.target.closest('.gr-r');if(!g)return;const k=kBy(svg.dataset.kid);if(!k)return;const pid=g.dataset.pid;const pt=svg.createSVGPoint();const loc=ev=>{pt.x=ev.clientX;pt.y=ev.clientY;return pt.matrixTransform(svg.getScreenCTM().inverse())};
   const p0=loc(e),o={...k.gr[pid]};GRD={k,pid,svg,mode:e.target.classList.contains('gr-h')?'rs':'mv',p0,o,loc,g};g.setPointerCapture?.(e.pointerId);e.preventDefault()});
 document.addEventListener('pointermove',e=>{if(!GRD)return;const p=GRD.loc(e),dx=p.x-GRD.p0.x,dy=p.y-GRD.p0.y,G=GRD.k.gr[GRD.pid],sn=v=>Math.round(v/10)*10;
-  if(GRD.mode==='mv'){G.x=Math.max(0,Math.min(780-G.w,sn(GRD.o.x+dx)));G.y=Math.max(0,sn(GRD.o.y+dy))}else{G.w=Math.max(120,sn(GRD.o.w+dx));G.h=Math.max(80,sn(GRD.o.h+dy))}
+  if(GRD.mode==='mv'){const VW=+GRD.svg.viewBox.baseVal.width||1200;G.x=Math.max(0,Math.min(VW-G.w,sn(GRD.o.x+dx)));G.y=Math.max(0,sn(GRD.o.y+dy))}else{G.w=Math.max(120,sn(GRD.o.w+dx));G.h=Math.max(80,sn(GRD.o.h+dy))}
   const r=GRD.g;const [b,t1,t2,c,a,h]=[r.querySelector('.gr-b'),r.querySelectorAll('text')[0],r.querySelectorAll('text')[1],r.querySelector('circle'),r.querySelector('.gr-l'),r.querySelector('.gr-h')];b.setAttribute('x',G.x);b.setAttribute('y',G.y);b.setAttribute('width',G.w);b.setAttribute('height',G.h);t1.setAttribute('x',G.x+12);t1.setAttribute('y',G.y+24);t2.setAttribute('x',G.x+12);t2.setAttribute('y',G.y+44);c.setAttribute('cx',G.x+G.w-18);c.setAttribute('cy',G.y+20);a.setAttribute('x',G.x+12);a.setAttribute('y',G.y+G.h-14);h.setAttribute('x',G.x+G.w-16);h.setAttribute('y',G.y+G.h-16)});
-document.addEventListener('pointerup',()=>{if(!GRD)return;const k=GRD.k;GRD=null;Store.put('kunden',k);const H=Math.max(360,...Object.values(k.gr).map(g=>g.y+g.h+20));const s=$('#grsvg');if(s)s.setAttribute('viewBox','0 0 780 '+H)});
-Object.assign(A,{'gr-open':d=>{S.pid=d.pid;S.tab.platz='beurt';go('platz')},'gr-reset':()=>{const k=kunde();if(!k)return;k.gr={};Store.put('kunden',k);softRender()},'gr-bg':d=>{const k=kunde();if(!k)return;k.grBg=d.value||'';Store.put('kunden',k);softRender()}});
+document.addEventListener('pointerup',()=>{if(!GRD)return;const k=GRD.k;GRD=null;Store.put('kunden',k);const {W,H}=grDim(k);const s=$('#grsvg');if(s){s.setAttribute('viewBox','0 0 '+W+' '+H);s.style.width=Math.round(W*(S.grZ||1))+'px'}});
+Object.assign(A,{'gr-zoom':d=>{const z=Math.round(((S.grZ||1)+(+d.v)*0.25)*100)/100;S.grZ=Math.min(2,Math.max(.5,z));softRender()},'gr-grow':d=>{const k=kunde();if(!k)return;const {W,H}=grDim(k);if(d.v==='w')k.grW=W+400;else k.grH=H+300;Store.put('kunden',k);softRender()},'gr-full':()=>{S.grFull=!S.grFull;softRender()},'gr-open':d=>{S.pid=d.pid;S.tab.platz='beurt';go('platz')},'gr-reset':()=>{const k=kunde();if(!k)return;k.gr={};k.grW=0;k.grH=0;Store.put('kunden',k);softRender()},'gr-bg':d=>{const k=kunde();if(!k)return;k.grBg=d.value||'';Store.put('kunden',k);softRender()}});
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.actSel==='gr-bg'){e.stopImmediatePropagation();A['gr-bg']({value:t.value})}},true);
 /* ---------- Monatsbericht ---------- */
 function mbOpen(){const k=kunde();if(!k){toast('Bitte zuerst einen Kunden öffnen.');return}const d=new Date();const opts=[];for(let i=0;i<12;i++){const x=new Date(d.getFullYear(),d.getMonth()-i,1);opts.push([x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0'),x.toLocaleDateString('de-AT',{month:'long',year:'numeric'})])}
@@ -8164,6 +8253,197 @@ const _vStammAB=vStamm;vStamm=function(){const addTab=(h,on)=>h.replace(/(data-c
   h=h.replace('aria-selected="true" data-act="tab" data-c="stamm" data-v="recht"','aria-selected="false" data-act="tab" data-c="stamm" data-v="recht"');
   return addTab(h,true).replace('<!--ABK-->',vAbk())};
 document.addEventListener('input',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.q==='abk'){S.q.abk=t.value;const r=$('#r-abk');if(r){const tmp=document.createElement('div');tmp.innerHTML=vAbk();const n=tmp.querySelector('#r-abk');if(n)r.innerHTML=n.innerHTML;e.stopImmediatePropagation()}}},true);
+
+/* ================= Test- und Beispielkunden: zufällige Größe, Belegschaft (Alter, Geschlecht) und Standort ================= */
+const TK_ORT=[['1100','Wien','Favoritenstraße'],['1210','Wien','Brünner Straße'],['8010','Graz','Annenstraße'],['8053','Graz','Kärntner Straße'],['4020','Linz','Wiener Straße'],['4600','Wels','Salzburger Straße'],['5020','Salzburg','Alpenstraße'],['6020','Innsbruck','Amraser Straße'],['9020','Klagenfurt','Rosentaler Straße'],['9500','Villach','Italiener Straße'],['3100','St. Pölten','Mariazeller Straße'],['2700','Wiener Neustadt','Neunkirchner Straße'],['6900','Bregenz','Rheinstraße'],['6850','Dornbirn','Bahnhofstraße'],['7000','Eisenstadt','Ruster Straße'],['4400','Steyr','Haratzmüllerstraße'],['8700','Leoben','Kärntner Straße'],['3500','Krems','Wiener Straße'],['6330','Kufstein','Salurner Straße'],['5700','Zell am See','Loferer Straße'],['4840','Vöcklabruck','Gmundner Straße'],['2340','Mödling','Hauptstraße'],['8200','Gleisdorf','Ludwig-Binder-Straße'],['9900','Lienz','Tiroler Straße'],['3300','Amstetten','Waidhofner Straße'],['2020','Hollabrunn','Wiener Straße'],['8530','Deutschlandsberg','Frauentaler Straße'],['4910','Ried im Innkreis','Braunauer Straße']];
+const TK_VW=['Anna','Maria','Laura','Sarah','Lena','Julia','Katharina','Sophie','Elena','Selin','Ayşe','Milica','Ana','Fatma','Petra','Sabine','Andrea','Monika','Ivana','Agnieszka','Nina','Theresa','Hannah','Leonie','Emina','Zeynep','Dragana','Claudia','Birgit','Elif'];
+const TK_VM=['Thomas','Michael','Lukas','David','Stefan','Florian','Markus','Daniel','Alexander','Tobias','Mehmet','Ahmet','Nikola','Marko','Jan','Tomasz','Christian','Andreas','Martin','Johann','Josef','Emir','Ivan','Luka','Elias','Jonas','Felix','Patrick','Dominik','Gerhard'];
+const TK_VD=['Alex','Kim','Robin','Sascha','Toni','Kai'];
+const TK_NN=['Gruber','Huber','Bauer','Wagner','Müller','Pichler','Steiner','Moser','Mayer','Hofer','Leitner','Berger','Fuchs','Eder','Fischer','Schmid','Winkler','Weber','Schwarz','Maier','Yılmaz','Kaya','Petrović','Jovanović','Horvat','Nowak','Kovács','Novak','Popescu','Lang','Wolf','Schneider','Brunner','Lechner','Aigner','Wallner','Holzer','Reiter','Koller','Haas'];
+const tkR=(a,b)=>a+Math.floor(Math.random()*(b-a+1));const tkP=xs=>xs[Math.floor(Math.random()*xs.length)];
+const tkIsB=p=>/büro|verwaltung|empfang|sekretariat|office/i.test((p.name||'')+' '+(p.bereich||''));
+/* Größenklasse zufällig: Kleinst-, Klein-, Mittel- und Großbetrieb */
+function tkSize(){const r=Math.random();return r<.28?tkR(2,9):r<.62?tkR(10,49):r<.9?tkR(50,249):tkR(250,420)}
+function tkPeople(n,frauen,lehre){const ps=[];const used=new Set();const y=new Date().getFullYear();
+  for(let i=0;i<n;i++){const r=Math.random();const g=r<.012?'d':r<frauen?'w':'m';
+    let vn=tkP(g==='w'?TK_VW:g==='m'?TK_VM:TK_VD),nn=tkP(TK_NN),nm=vn+' '+nn,t=0;while(used.has(nm)&&t++<8){nn=tkP(TK_NN);nm=vn+' '+nn}used.add(nm);
+    /* Altersverteilung: einige Lehrlinge, Schwerpunkt 25–55, einige 55+ */
+    const a=Math.random();const age=lehre&&a<.07?tkR(15,17):a<.18?tkR(18,24):a<.72?tkR(25,49):a<.93?tkR(50,59):tkR(60,64);
+    ps.push({id:uid(),n:nm,geschl:g,geb:String(y-age),fkt:'',psa:'',nw:[]})}
+  return ps}
+function tkRandom(k){if(!k||k.tkr)return;const ps=plaetzeOf(k.id);const ma=tkSize();
+  const nB0=ps.filter(tkIsB).length,nS0=ps.length-nB0;const bAnteil=nS0?(nB0?Math.min(.45,Math.max(.1,nB0/ps.length*.6)):0):1;
+  const nB=Math.round(ma*bAnteil),nS=ma-nB;
+  /* Mitarbeitende auf Arbeitsplätze verteilen */
+  const wB=ps.filter(tkIsB),wS=ps.filter(p=>!tkIsB(p));const spread=(xs,n)=>{if(!xs.length)return;const w=xs.map(()=>.5+Math.random());const s=w.reduce((a,b)=>a+b,0);let rest=n;xs.forEach((p,i)=>{const v=i===xs.length-1?rest:Math.max(1,Math.round(n*w[i]/s));p.ma=String(Math.max(xs.length>n?0:1,Math.min(rest,v)));rest-=+p.ma});};
+  spread(wB,nB);spread(wS,nS);ps.forEach(p=>Store.put('plaetze',p,true));
+  const o=tkP(TK_ORT);const frauen=Math.random()*.6+.12;const lehre=nS>0&&Math.random()<.7;
+  const pers=tkPeople(ma,frauen,lehre);const y=new Date().getFullYear();
+  const gf=pers.slice().sort((a,b)=>a.geb-b.geb)[Math.min(pers.length-1,tkR(0,2))];if(gf)gf.fkt='Geschäftsführung';
+  const svpN0=typeof svpN==='function'?svpN(ma):(ma>10?1:0);pers.filter(x=>!x.fkt&&y-x.geb>=18).slice(0,svpN0).forEach(x=>x.fkt='Sicherheitsvertrauensperson');
+  pers.filter(x=>y-x.geb<18).forEach(x=>x.fkt='Lehrling');
+  const ehN=typeof ersthelferN==='function'?ersthelferN(ma,k.buero):Math.max(1,Math.ceil(ma/20));
+  const eh=pers.filter(x=>!x.fkt&&y-x.geb>=18).slice(0,ehN);eh.forEach(x=>x.fkt='Ersthelfer:in');
+  Object.assign(k,{ort:o[0]+' '+o[1],adresse:o[2]+' '+tkR(1,140),ma:String(ma),maBuero:String(nB),maSonst:String(nS),maNacht:Math.random()<.2&&nS>4?String(tkR(1,Math.ceil(nS/4))):'0',buero:nS?'':'1',km:String(tkR(4,95)),
+    pers,ansprech:gf?gf.n:k.ansprech,svp:pers.filter(x=>x.fkt==='Sicherheitsvertrauensperson').map(x=>x.n).join(', '),
+    ersthelfer:eh.map(x=>({id:uid(),n:x.n,datum:addM(today(),-tkR(3,50)),art:Math.random()<.8?'8h':'4h'})),tkr:true});
+  Store.put('kunden',k,true)}
+/* Belegschaft auswerten (für Kundendaten und Überblick) */
+function persStats(k){const y=new Date().getFullYear();const ps=(k.pers||[]).filter(x=>x.geb||x.geschl);if(!ps.length)return null;const age=x=>x.geb?y-(+x.geb):null;
+  return {n:ps.length,w:ps.filter(x=>x.geschl==='w').length,m:ps.filter(x=>x.geschl==='m').length,d:ps.filter(x=>x.geschl==='d').length,jug:ps.filter(x=>age(x)!=null&&age(x)<18).length,
+    a50:ps.filter(x=>age(x)!=null&&age(x)>=50).length,avg:Math.round(ps.filter(x=>x.geb).reduce((s,x)=>s+age(x),0)/Math.max(1,ps.filter(x=>x.geb).length)),
+    grp:[['unter 18',0,17],['18–24',18,24],['25–34',25,34],['35–44',35,44],['45–54',45,54],['55+',55,99]].map(([l,a,b])=>[l,ps.filter(x=>{const v=age(x);return v!=null&&v>=a&&v<=b}).length])}}
+function persStatHTML(k){const s=persStats(k);if(!s)return '';const mx=Math.max(1,...s.grp.map(g=>g[1]));const pc=v=>Math.round(v/s.n*100);
+  return `<div class="pst"><div class="pst-g" role="img" aria-label="Geschlecht: ${s.w} Frauen, ${s.m} Männer, ${s.d} divers"><div class="pst-bar"><i class="w" style="width:${pc(s.w)}%"></i><i class="m" style="width:${pc(s.m)}%"></i><i class="d" style="width:${pc(s.d)}%"></i></div>
+   <div class="pst-lg"><span><i class="w"></i>Frauen ${s.w} (${pc(s.w)} %)</span><span><i class="m"></i>Männer ${s.m} (${pc(s.m)} %)</span>${s.d?`<span><i class="d"></i>divers ${s.d}</span>`:''}</div></div>
+   <div class="pst-a" role="img" aria-label="Altersverteilung">${s.grp.map(([l,v])=>`<div><b style="height:${Math.round(v/mx*100)}%"></b><span>${v}</span><small>${l}</small></div>`).join('')}</div>
+   <div class="pst-k"><span>Ø Alter <b>${s.avg}</b></span><span class="${s.jug?'warn':''}">Jugendliche <b>${s.jug}</b>${s.jug?' · KJBG beachten':''}</span><span class="${s.w?'info':''}">Frauen <b>${s.w}</b>${s.w?' · Mutterschutzevaluierung':''}</span><span>50+ <b>${s.a50}</b></span></div></div>`}
+/* Bestehende Erstellung erweitern */
+const _demoTK=demo;demo=function(){const before=new Set(S.kunden.map(k=>k.id));const r=_demoTK.apply(this,arguments);const k=S.kunden.find(x=>!before.has(x.id));if(k&&k.test){tkRandom(k);if(S.view==='kunde')render()}return r};
+const _demoBrTK=demoBranche;demoBranche=function(key){const before=new Set(S.kunden.map(k=>k.id));const r=_demoBrTK.apply(this,arguments);const k=S.kunden.find(x=>!before.has(x.id));if(k&&k.test){tkRandom(k);if(S.view==='kunde')render()}return r};
+if(A['k-basis-ok']){const _kbTK=A['k-basis-ok'];A['k-basis-ok']=d=>{const test=!!d.test;const before=new Set(S.kunden.map(k=>k.id));const ownMa=($('#kb-m')?.value||'').trim(),ownOrt=($('#kb-o')?.value||'').trim();const r=_kbTK(d);
+  const k=S.kunden.find(x=>!before.has(x.id));if(k&&test&&!k.tkr){const keep={ma:k.ma,ort:k.ort};tkRandom(k);if(ownMa){/* eigene Beschäftigtenzahl behalten */k.ma=ownMa;k.maBuero=String(Math.min(+k.maBuero||0,+ownMa||0));k.maSonst=String((+ownMa||0)-(+k.maBuero));k.pers=tkPeople(+ownMa||0,.4,true);Store.put('kunden',k,true)}if(ownOrt){k.ort=keep.ort;Store.put('kunden',k,true)}if(S.view==='kunde')render()}return r}}
+A.demo=()=>demo();
+/* Beschäftigtenliste: Geschlecht und Geburtsjahr */
+const _persCardTK=persCard;persCard=function(k){let h=_persCardTK(k);
+  h=h.replace('<th>Name</th><th>Funktion</th>','<th>Name</th><th>Geschlecht</th><th>Geb.-Jahr</th><th>Funktion</th>');
+  for(const x of k.pers||[]){const cell=`<td>${sel(`data-pef="${x.id}|geschl" aria-label="Geschlecht"`,[['','–'],['w','weiblich'],['m','männlich'],['d','divers']],x.geschl||'')}</td><td><input class="inp" data-pef="${x.id}|geb" value="${esc(x.geb||'')}" inputmode="numeric" maxlength="4" style="max-width:6.5em" aria-label="Geburtsjahr"></td>`;
+    h=h.replace(new RegExp(`(<input class="inp" data-pef="${x.id}\\|n"[^>]*></td>)`),'$1'+cell)}
+  const st=persStatHTML(k);if(st)h=h.replace(/(<\/p>)/,'$1'+st);return h};
+
+/* ================= Kundenbereiche: Auswahl, Mehrfach-Löschen und Papierkorb ================= */
+const KT_DAYS=typeof TRASH_DAYS!=='undefined'?TRASH_DAYS:30;
+const KTN={am:'Arbeitsmittel',stoffe:'Arbeitsstoffe',gef:'Gefährdungen',mass:'Maßnahmen',grund:'Grundriss',plan:'Pläne',psy:'Psych. Belastungen',mschg:'Mutterschutz',ex:'Explosionsschutz',beg:'Begehungen',uwl:'Unterweisungen',psa:'PSA',pruef:'Prüfungen',vgu:'Untersuchungen',unf:'Unfälle',sitz:'Sitzungen',zeit:'Zeiten',rech:'Rechnungen'};
+const ktD=d=>d?fmtD(d):'';
+const DOCL={
+ beg:d=>['Begehung '+ktD(d.datum),[d.anlass,(d.maengel||[]).length?(d.maengel.length+' Mängel'):''].filter(Boolean).join(' · ')],
+ pruef:d=>[d.bez||'Prüfgegenstand',[d.ort,typeof nextPruef==='function'&&nextPruef(d)?'nächste Prüfung '+ktD(nextPruef(d)):''].filter(Boolean).join(' · ')],
+ plan:d=>[d.name||'Plan',ktD(d.datum)],
+ psy:d=>['Psychische Belastungen'+(d.gruppe?' – '+d.gruppe:''),ktD(d.datum)],
+ mschg:d=>['Mutterschutzevaluierung'+((getP(d.platzId)||{}).name?' – '+getP(d.platzId).name:''),ktD(d.datum)],
+ ex:d=>[d.titel||d.bereich||d.anlage||'Explosionsschutzdokument',ktD(d.datum)],
+ psa:d=>['PSA-Ausgabe'+(d.person?' – '+d.person:''),ktD(d.datum)],
+ vgu:d=>[(d.person||'Untersuchung')+(d.art?' – '+d.art:''),d.letzte?'zuletzt '+ktD(d.letzte):''],
+ unf:d=>[(d.art==='beinahe'?'Beinaheunfall':'Unfall')+' '+ktD(d.datum),(d.hergang||'').slice(0,90)],
+ sitz:d=>[((typeof SITZ!=='undefined'&&SITZ[d.art])||'Sitzung')+' '+ktD(d.datum),(d.beschl||[]).length?d.beschl.length+' Beschlüsse':''],
+ zeit:d=>[ktD(d.datum)+' · '+fN(+d.h||0,1)+' h',[d.text,d.abger?'abgerechnet':''].filter(Boolean).join(' · ')],
+ rech:d=>['Rechnung '+(d.nr||'')+' · '+ktD(d.datum),d.bezahlt?'bezahlt':'offen']};
+const ktDocA=typ=>({
+ items:k=>D(typ,k.id).slice().sort((a,b)=>String(b.datum||b.letzte||'').localeCompare(String(a.datum||a.letzte||''))||(b.created||0)-(a.created||0)).map(d=>{const [t,s]=(DOCL[typ]||(x=>[x.titel||x.name||x.bez||'Eintrag',ktD(x.datum)]))(d);return {key:d.id,t,s}}),
+ del:(k,key)=>{const d=docBy(key);if(!d)return null;const p={d:JSON.parse(JSON.stringify(d))};if(d.typ==='rech'){p.z=D('zeit').filter(z=>z.rechId===d.id).map(z=>z.id);p.z.forEach(id=>{const z=docBy(id);if(z){z.abger=false;z.rechId='';putDoc(z)}})}Store.del('docs',d.id);return p},
+ res:(k,p)=>{if(docBy(p.d.id))return true;putDoc(p.d,true);(p.z||[]).forEach(id=>{const z=docBy(id);if(z){z.abger=true;z.rechId=p.d.id;putDoc(z)}});return true}});
+/* Arbeitsmittel und Arbeitsstoffe: aus allen Arbeitsplätzen des Kunden entfernen */
+const ktIdA=(fld,by,lbl)=>({
+ items:k=>[...new Set(plaetzeOf(k.id).flatMap(p=>p[fld]||[]))].map(id=>{const o=by(id);const wo=plaetzeOf(k.id).filter(p=>(p[fld]||[]).includes(id)).map(p=>p.name||'Arbeitsplatz');return o?{key:id,t:o.n,s:[o.k||'',wo.join(', ')].filter(Boolean).join(' · ')}:null}).filter(Boolean).sort((a,b)=>a.t.localeCompare(b.t,'de')),
+ del:(k,key)=>{const pids=[];plaetzeOf(k.id).forEach(p=>{if((p[fld]||[]).includes(key)){p[fld]=p[fld].filter(x=>x!==key);pids.push(p.id);savP(p)}});return pids.length?{id:key,pids}:null},
+ res:(k,p)=>{let n=0;p.pids.forEach(pid=>{const pl=getP(pid);if(pl){pl[fld]=pl[fld]||[];if(!pl[fld].includes(p.id))pl[fld].push(p.id);savP(pl);n++}});return n>0}});
+/* Gefährdungen */
+const ktGefA={items:k=>plaetzeOf(k.id).flatMap(p=>(p.hz||[]).map(h=>({key:p.id+'|'+h.id,t:h.n||'Gefährdung',s:(p.name||'Arbeitsplatz')+' · R '+((h.w||0)*(h.s||0)||'–')+' · '+(h.m||[]).length+' Maßnahmen'}))),
+ del:(k,key)=>{const [pid,hid]=key.split('|');const p=getP(pid);if(!p)return null;const i=p.hz.findIndex(h=>h.id===hid);if(i<0)return null;const h=p.hz.splice(i,1)[0];savP(p);return {pid,i,h}},
+ res:(k,x)=>{const p=getP(x.pid);if(!p)return false;if(!p.hz.some(h=>h.id===x.h.id))p.hz.splice(Math.min(x.i,p.hz.length),0,x.h);savP(p);return true}};
+/* Maßnahmen: aus Evaluierung, Begehung, Unfall, Sitzung, Psych. Belastungen, Mutterschutz */
+function ktFindM(k,m){for(const p of plaetzeOf(k.id))for(const h of p.hz||[]){const i=(h.m||[]).indexOf(m);if(i>=0)return {w:'hz',pid:p.id,hid:h.id,i}}
+  for(const d of S.docs.filter(d=>d.kundeId===k.id))for(const f of ['maengel','mass','beschl']){const i=(d[f]||[]).indexOf(m);if(i>=0)return {w:'doc',did:d.id,f,i}}return null}
+const ktMassA={items:k=>measures(k.id).map((r,i)=>({key:r.m.id||('i'+i),t:r.m.t||r.gef||'Maßnahme',s:[r.src,r.where,r.m.bis?'Frist '+ktD(r.m.bis):'',r.m.st||''].filter(Boolean).join(' · '),r})),
+ del:(k,key,it)=>{if(!it||!it.r)return null;const loc=ktFindM(k,it.r.m);if(!loc)return null;const m=JSON.parse(JSON.stringify(it.r.m));
+   if(loc.w==='hz'){const p=getP(loc.pid);const h=p.hz.find(x=>x.id===loc.hid);h.m.splice(loc.i,1);savP(p)}else{const d=docBy(loc.did);d[loc.f].splice(loc.i,1);putDoc(d)}return Object.assign(loc,{m})},
+ res:(k,x)=>{if(x.w==='hz'){const p=getP(x.pid);const h=p&&p.hz.find(y=>y.id===x.hid);if(!h)return false;h.m.splice(Math.min(x.i,h.m.length),0,x.m);savP(p);return true}const d=docBy(x.did);if(!d)return false;d[x.f]=d[x.f]||[];d[x.f].splice(Math.min(x.i,d[x.f].length),0,x.m);putDoc(d);return true}};
+/* Unterweisungen je Arbeitsplatz */
+const ktUwA={items:k=>plaetzeOf(k.id).flatMap(p=>(p.uw||[]).map(u=>({key:p.id+'|'+u.id,t:'Unterweisung '+ktD(u.datum)+' – '+(p.name||'Arbeitsplatz'),s:[(typeof UWART!=='undefined'&&UWART[u.art])||'',u.durch||'',String(u.tn||'').split('\n').filter(Boolean).length+' Teilnehmende'].filter(Boolean).join(' · '),d:u.datum||''}))).sort((a,b)=>b.d.localeCompare(a.d)),
+ del:(k,key)=>{const [pid,uid0]=key.split('|');const p=getP(pid);if(!p)return null;const i=(p.uw||[]).findIndex(u=>u.id===uid0);if(i<0)return null;const u=p.uw.splice(i,1)[0];savP(p);return {pid,i,u}},
+ res:(k,x)=>{const p=getP(x.pid);if(!p)return false;p.uw=p.uw||[];if(!p.uw.some(u=>u.id===x.u.id))p.uw.splice(Math.min(x.i,p.uw.length),0,x.u);savP(p);return true}};
+/* Grundriss: Raum aus dem Grundriss entfernen (Arbeitsplatz bleibt erhalten) */
+const ktGrA={items:k=>plaetzeOf(k.id).filter(p=>!(k.grHide||[]).includes(p.id)).map(p=>({key:p.id,t:p.name||'Arbeitsplatz',s:'Raum im Grundriss – der Arbeitsplatz selbst bleibt erhalten'})),
+ del:(k,key)=>{k.grHide=[...new Set([...(k.grHide||[]),key])];savK(k);return {pid:key}},
+ res:(k,x)=>{k.grHide=(k.grHide||[]).filter(id=>id!==x.pid);savK(k);return !!getP(x.pid)}};
+const KSA={am:ktIdA('am',id=>amBy(id),'Arbeitsmittel'),stoffe:ktIdA('st',id=>stBy(id),'Arbeitsstoff'),gef:ktGefA,mass:ktMassA,grund:ktGrA,uwl:ktUwA};
+['plan','psy','mschg','ex','beg','psa','pruef','vgu','unf','sitz','zeit','rech'].forEach(t=>KSA[t]=ktDocA(t));
+/* Papierkorb-Einträge als Dokumente vom Typ „ktrash“ */
+const ktList=(k,area)=>D('ktrash',k.id).filter(x=>!area||x.area===area).sort((a,b)=>b.at-a.at);
+const ktLeft=x=>Math.max(0,KT_DAYS-Math.floor((Date.now()-x.at)/864e5));
+function ktMove(k,area,keys){const A0=KSA[area];if(!A0)return [];const items=A0.items(k);const out=[];
+  for(const key of keys){const it=items.find(x=>x.key===key);if(!it)continue;let p=null;try{p=A0.del(k,key,it)}catch(e){console.error(e);p=null}if(!p)continue;
+    const t={id:uid(),typ:'ktrash',kundeId:k.id,area,t:it.t,s:it.s||'',at:Date.now(),p};putDoc(t,true);out.push(t.id)}
+  return out}
+function ktRestore(k,ids){let n=0,f=0;for(const id of ids){const t=docBy(id);if(!t||t.typ!=='ktrash')continue;let ok=false;try{ok=KSA[t.area].res(k,t.p)}catch(e){ok=false}if(ok){Store.del('docs',t.id);n++}else f++}return {n,f}}
+function ktPurge(){try{for(const t of S.docs.filter(d=>d.typ==='ktrash'&&ktLeft(d)<=0))Store.del('docs',t.id)}catch(e){}}
+/* ---------- Kopfzeile je Bereich mit „Auswählen“ und „Papierkorb“ ---------- */
+const KSD={am:'Arbeitsmittel aller Arbeitsstätten mit Betriebsanleitung und Prüfungen',stoffe:'Arbeitsstoffverzeichnis mit Sicherheitsdatenblättern und Standorten',gef:'Alle Gefährdungen mit Schadensausmaß, Wahrscheinlichkeit, Risiko und Maßnahmen',mass:'Maßnahmen aus Evaluierung, Begehungen, Unfällen und Sitzungen',grund:'Arbeitsplätze als Räume mit Risikofarbe',plan:'Pläne, Fluchtwegpläne und Skizzen',psy:'Evaluierung psychischer Belastungen',mschg:'Mutterschutzevaluierungen nach § 2a MSchG',ex:'Explosionsschutzdokumente nach VEXAT',beg:'Begehungen mit Mängeln und Fotos',uwl:'Unterweisungen aller Arbeitsplätze mit Nachweisen',psa:'Ausgabe persönlicher Schutzausrüstung',pruef:'Prüfverzeichnis mit Fristen',vgu:'Eignungs- und Folgeuntersuchungen',unf:'Unfälle und Beinaheunfälle',sitz:'Arbeitsschutzausschuss und Besprechungen',zeit:'Einsatzzeiten und Präventionszeit',rech:'Rechnungen und Zahlungsstand',ap:'Arbeitsplätze, Bereiche und Tätigkeitsgruppen',daten:'Betrieb, Beschäftigte, Organisation und Konditionen',doku:'Dokumente und Verzeichnisse zum Herunterladen',portal:'Kundenportal für den Betrieb',ueb:''};
+function kSecHead(k,t){const L=kLbl(t);const sa=KSA[t];const n=sa?sa.items(k).length:null;const tr=sa?ktList(k,t).length:0;
+  return `<div class="ksec"><span class="ksec-i">${ic(L[2]||'doc')}</span><div class="ksec-t"><h2>${esc(KTN[t]||L[1])}${n!=null?` <span class="ksec-n">${n}</span>`:''}</h2>${KSD[t]?`<p>${esc(KSD[t])}</p>`:''}</div>
+   ${sa?`<div class="ksec-a">${n?`<button class="btn sm ${S.ksel&&S.ksel.t===t?'pri':''}" data-act="ksel-on" aria-pressed="${!!(S.ksel&&S.ksel.t===t)}">${ic('check')} ${S.ksel&&S.ksel.t===t?'Auswahl beenden':'Auswählen'}</button>`:''}<button class="btn sm ghost" data-act="kt-open">${ic('trash')} Papierkorb${tr?` <span class="ksec-b">${tr}</span>`:''}</button></div>`:''}</div>`}
+function kSelHTML(k,t){const it=KSA[t].items(k);const q=(S.ksel.q||'').toLowerCase();const sel=S.ksel.keys;
+  return `<section class="card ksel"><div class="ksel-bar"><label class="ck ksel-all"><input type="checkbox" data-ksel-all ${it.length&&it.every(x=>sel.has(x.key))?'checked':''}> Alle auswählen</label><span class="ksel-c" aria-live="polite">${sel.size} von ${it.length} ausgewählt</span>
+   ${it.length>8?`<input class="inp ksel-q" type="search" placeholder="Filtern …" value="${esc(S.ksel.q||'')}" data-ksel-q aria-label="Liste filtern">`:'<span class="ksel-sp"></span>'}
+   <button class="btn sm dan" data-act="ksel-del" ${sel.size?'':'disabled'}>${ic('trash')} In den Papierkorb</button><button class="btn sm" data-act="ksel-on">Fertig</button></div>
+   <div class="ksel-l">${it.map(x=>`<label class="ksel-r${sel.has(x.key)?' on':''}" ${q&&!(x.t+' '+x.s).toLowerCase().includes(q)?'hidden':''}><input type="checkbox" data-ksel="${esc(x.key)}" ${sel.has(x.key)?'checked':''}><span><b>${esc(x.t)}</b>${x.s?`<small>${esc(x.s)}</small>`:''}</span><button class="ib ksel-1" data-act="ksel-one" data-k="${esc(x.key)}" aria-label="${esc(x.t)} in den Papierkorb" title="In den Papierkorb">${ic('trash')}</button></label>`).join('')||'<p class="mut">Keine Einträge.</p>'}</div>
+   <p class="mut ksel-f">Gelöschte Einträge kommen in den Papierkorb und können ${KT_DAYS} Tage lang wiederhergestellt werden.</p></section>`}
+/* Nach jedem Rendern in die Kundenseite einhängen */
+function kSecApply(){if(S.view!=='kunde')return;const k=kunde();const m=$('.kmain');if(!k||!m||m.querySelector(':scope>.ksec'))return;const t=S.tab.kunde||'ueb';
+  /* aktiven Bereich in Navigation und Chips korrekt markieren */
+  $$('.kside .kli,.kchips .kc').forEach(b=>{const on=b.dataset.v===t;b.classList.toggle('on',on&&b.classList.contains('kc'));if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+  if(t==='ueb')return;
+  const tmp=document.createElement('div');tmp.innerHTML=kSecHead(k,t);const head=tmp.firstElementChild;
+  const first=[...m.children].find(c=>!c.matches('.kchips,.kmob,nav.kchips'));m.insertBefore(head,first||null);
+  if(S.ksel&&S.ksel.t===t&&KSA[t]){[...m.children].forEach(c=>{if(c!==head&&!c.matches('.kchips,.kmob,.kpn'))c.classList.add('ksel-hide')});const s=document.createElement('div');s.innerHTML=kSelHTML(k,t);head.after(s.firstElementChild)}
+  else if(S.ksel&&S.ksel.t!==t)S.ksel=null;
+  /* Einzel-Löschen direkt in den Tabellen von Arbeitsmitteln und Arbeitsstoffen */
+  if(t==='am'||t==='stoffe')m.querySelectorAll(`[data-act="${t==='am'?'ba-am':'ba-st'}"]`).forEach(b=>{if(b.nextElementSibling&&b.nextElementSibling.dataset.act==='ksel-one')return;const x=document.createElement('button');x.className='ib';x.dataset.act='ksel-one';x.dataset.k=b.dataset.id;x.title='In den Papierkorb';x.setAttribute('aria-label','In den Papierkorb');x.innerHTML=ic('trash');b.after(x)})}
+const _renderKS=render;render=function(){const r=_renderKS.apply(this,arguments);try{kSecApply()}catch(e){console.error(e)}return r};
+function kselSync(){const L=$('.ksel');if(!L||!S.ksel)return;const n=S.ksel.keys.size;const all=[...L.querySelectorAll('[data-ksel]')];L.querySelector('.ksel-c').textContent=`${n} von ${all.length} ausgewählt`;
+  const vis=all.filter(c=>!c.closest('label').hidden);const a=L.querySelector('[data-ksel-all]');a.checked=vis.length>0&&vis.every(c=>c.checked);a.indeterminate=!a.checked&&vis.some(c=>c.checked);L.querySelector('[data-act="ksel-del"]').disabled=!n;all.forEach(c=>c.closest('label').classList.toggle('on',c.checked))}
+document.addEventListener('change',e=>{const t=e.target;if(!t.closest||!t.closest('.ksel')||!S.ksel)return;
+  if(t.dataset.ksel!=null){t.checked?S.ksel.keys.add(t.dataset.ksel):S.ksel.keys.delete(t.dataset.ksel);kselSync()}
+  else if(t.dataset.kselAll!=null){t.closest('.ksel').querySelectorAll('[data-ksel]').forEach(c=>{if(c.closest('label').hidden)return;c.checked=t.checked;t.checked?S.ksel.keys.add(c.dataset.ksel):S.ksel.keys.delete(c.dataset.ksel)});kselSync()}});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset&&t.dataset.kselQ!=null&&S.ksel){S.ksel.q=t.value;const q=t.value.toLowerCase();t.closest('.ksel').querySelectorAll('.ksel-r').forEach(r=>{r.hidden=!!q&&!r.textContent.toLowerCase().includes(q)});kselSync()}});
+function ktDone(k,t,ids){if(!ids.length){toast('Nichts gelöscht.');return}const n=ids.length;softRender();
+  toast(`${n} ${n===1?'Eintrag':'Einträge'} aus „${KTN[t]}“ im Papierkorb.`,{act:'Rückgängig',fn:()=>{const r=ktRestore(k,ids);softRender();toast(r.n+' wiederhergestellt.')}})}
+Object.assign(A,{
+ 'ksel-on':()=>{const t=S.tab.kunde;S.ksel=S.ksel&&S.ksel.t===t?null:{t,keys:new Set(),q:''};softRender()},
+ 'ksel-del':async()=>{const k=kunde();if(!k||!S.ksel)return;const t=S.ksel.t;const keys=[...S.ksel.keys];if(!keys.length)return;
+   if(keys.length>1&&!await ask('In den Papierkorb verschieben?',`${keys.length} Einträge aus „${KTN[t]}“ werden in den Papierkorb verschoben und können ${KT_DAYS} Tage lang wiederhergestellt werden.`,'In den Papierkorb'))return;
+   const ids=ktMove(k,t,keys);S.ksel.keys=new Set();if(!KSA[t].items(k).length)S.ksel=null;ktDone(k,t,ids)},
+ 'ksel-one':d=>{const k=kunde();if(!k)return;const t=S.tab.kunde;const ids=ktMove(k,t,[d.k]);if(S.ksel)S.ksel.keys.delete(d.k);ktDone(k,t,ids)},
+ 'kt-open':d=>{const k=kunde();if(!k)return;S.ktAll=d&&d.all!=null?d.all==='1':!!S.ktAll;const t=S.tab.kunde;const xs=ktList(k,S.ktAll?'':t);
+   modal(`<h2 class="kt-h">${ic('trash','width="22" height="22"')} Papierkorb</h2><p class="mut" style="margin-top:0">${esc(k.name||'')} · Einträge werden nach ${KT_DAYS} Tagen endgültig gelöscht.</p>
+    <div class="seg" role="group" aria-label="Bereich" style="margin-bottom:10px"><button aria-pressed="${!S.ktAll}" data-act="kt-open" data-all="0">${esc(KTN[t]||'Dieser Bereich')} (${ktList(k,t).length})</button><button aria-pressed="${!!S.ktAll}" data-act="kt-open" data-all="1">Alle Bereiche (${ktList(k).length})</button></div>
+    ${xs.length?`<label class="ck" style="margin:0 0 6px"><input type="checkbox" id="kt-all"> Alle auswählen</label><div class="kt-l">${xs.map(x=>`<label class="kt-r"><input type="checkbox" data-kt="${x.id}"><span><b>${esc(x.t)}</b><small>${S.ktAll?esc(KTN[x.area]||x.area)+' · ':''}${esc(x.s||'')}</small></span><em>gelöscht ${fmtD(iso(new Date(x.at)))} · noch ${ktLeft(x)} Tage</em></label>`).join('')}</div>`:'<p class="mut">Der Papierkorb ist leer.</p>'}
+    <div class="acts"><button class="btn" data-act="m-no">Schließen</button>${xs.length?`<button class="btn dan" data-act="kt-purge">${ic('trash')} Endgültig löschen</button><button class="btn pri" data-act="kt-res">${ic('refresh')} Wiederherstellen</button>`:''}</div>`,{label:'Papierkorb'});
+   const all=$('#kt-all');if(all)all.onchange=()=>$$('#layer [data-kt]').forEach(c=>c.checked=all.checked)},
+ 'kt-res':()=>{const k=kunde();const ids=$$('#layer [data-kt]:checked').map(c=>c.dataset.kt);if(!ids.length){toast('Bitte Einträge auswählen.');return}const r=ktRestore(k,ids);closeModal();softRender();toast(`${r.n} wiederhergestellt${r.f?` · ${r.f} nicht möglich (zugehöriger Arbeitsplatz oder Eintrag fehlt)`:''}.`)},
+ 'kt-purge':async()=>{const ids=$$('#layer [data-kt]:checked').map(c=>c.dataset.kt);if(!ids.length){toast('Bitte Einträge auswählen.');return}if(!await ask('Endgültig löschen?',`${ids.length} ${ids.length===1?'Eintrag wird':'Einträge werden'} unwiderruflich gelöscht.`,'Endgültig löschen',true))return;ids.forEach(id=>Store.del('docs',id));softRender();toast(ids.length+' endgültig gelöscht.')}});
+/* Bestehende Einzel-Löschungen landen ebenfalls im Papierkorb */
+const KTDOC={beg:'beg',pruef:'pruef',plan:'plan',psy:'psy',mschg:'mschg',ex:'ex',psa:'psa',vgu:'vgu',unf:'unf',sitz:'sitz',zeit:'zeit',rech:'rech'};
+const _docDelKT=A['doc-del'];A['doc-del']=async d=>{const x=docBy(d.id);if(!x||!KTDOC[x.typ])return _docDelKT(d);const k=kBy(x.kundeId);if(!k||!k.id)return _docDelKT(d);
+  if(!await ask('In den Papierkorb?',`„${(DOCL[x.typ]?DOCL[x.typ](x)[0]:'Eintrag')}“ wird in den Papierkorb verschoben und kann ${KT_DAYS} Tage lang wiederhergestellt werden.`,'In den Papierkorb'))return;
+  const ids=ktMove(k,KTDOC[x.typ],[x.id]);const back={beg:'beg',pruef:'pruef',unf:'unf',mschg:'mschg',psy:'psy',sitz:'sitz',rech:'zeit',psa:'psa',vgu:'vgu',ex:'ex',plan:'plan',zeit:'zeit'}[x.typ];
+  if(S.view==='doc')openKunde(x.kundeId,back);else render();toast('Im Papierkorb.',{act:'Rückgängig',fn:()=>{ktRestore(k,ids);softRender()}})};
+A['zeit-del']=async d=>{$('#layer').innerHTML='';const x=docBy(d.id);if(!x)return;const k=kBy(x.kundeId);if(!k||!k.id){Store.del('docs',d.id);render();return}const ids=ktMove(k,'zeit',[x.id]);render();toast('Zeiteintrag im Papierkorb.',{act:'Rückgängig',fn:()=>{ktRestore(k,ids);softRender()}})};
+A['gef-del']=d=>{const p=getP(d.p);if(!p)return;const k=kBy(p.kundeId);const ids=ktMove(k,'gef',[p.id+'|'+d.h]);softRender();toast('Gefährdung im Papierkorb.',{act:'Rückgängig',fn:()=>{ktRestore(k,ids);softRender()}})};
+A['uw-del']=d=>{const p=platz();if(!p)return;const k=kBy(p.kundeId);const ids=ktMove(k,'uwl',[p.id+'|'+d.u]);render();toast('Unterweisung im Papierkorb.',{act:'Rückgängig',fn:()=>{ktRestore(k,ids);softRender()}})};
+setTimeout(ktPurge,2500);
+
+/* ================= Kundenseite: hochwertiger Kopfbereich mit Kennzahlen, Belegschaft im Überblick ================= */
+function kHeroKpis(k){const ps=plaetzeOf(k.id);const om=measures(k.id).filter(r=>openM(r.m));const lt=om.filter(r=>late(r.m)).length;
+  let ev=null;try{if(typeof evgPct==='function')ev=evgPct(evgSteps(k))}catch(e){}let pz=null;try{const p=praev(k);if(p.set)pz=p.pct}catch(e){}
+  const nx=(()=>{try{const t=today();const e=events(k.id).find(x=>x.date>=t);return e?(e.date.slice(0,4)===String(year())?fmtD(e.date).replace(/\d{4}$/,''):fmtD(e.date)):''}catch(e){return ''}})();
+  const st=persStats(k);
+  const it=[[ic('users'),num(k.ma)||'–','Beschäftigte',st?`${st.w} w · ${st.m} m${st.d?' · '+st.d+' d':''}`:'' ,''],
+   [ic('wrench'),ps.length,'Arbeitsplätze',ps.filter(p=>p.evDat).length+' evaluiert',''],
+   [ic('list'),om.length,'offene Maßnahmen',lt?lt+' überfällig':'keine überfällig',lt?'bad':''],
+   [ic('check'),ev!=null?ev+' %':'–','Evaluierung','Stand der Schritte',''],
+   [ic('clock'),pz!=null?Math.round(pz*100)+' %':'–','Präventionszeit',pz!=null?'Jahr '+year():'Beschäftigte eintragen',pz!=null&&pz<.5?'warn':''],
+   [ic('cal'),nx||'–','nächste Frist','',''] ];
+  return `<div class="kh-kpi">${it.map(([i,v,l,s,c])=>`<div class="${c}"><span class="kh-ki">${i}</span><b>${v}</b><span class="kh-kl">${l}</span>${s?`<small>${esc(s)}</small>`:''}</div>`).join('')}</div>`}
+function kHeroApply(){if(S.view!=='kunde')return;const k=kunde();const h=$('.khead');if(!k||!h||h.querySelector('.kh-kpi'))return;
+  const t=h.querySelector('.t');if(t&&!t.querySelector('.kh-meta')){const m=document.createElement('div');m.className='kh-meta';
+    m.innerHTML=[k.branche?`<span>${ic('wrench')}${esc(k.branche)}</span>`:'',k.ort?`<span>${ic('map')}${esc(k.ort)}</span>`:'',k.ansprech?`<span>${ic('users')}${esc(k.ansprech)}</span>`:'',k.kdnr?`<span>Nr. ${esc(k.kdnr)}</span>`:''].join('');t.appendChild(m)}
+  const w=document.createElement('div');w.innerHTML=kHeroKpis(k);h.appendChild(w.firstElementChild);h.classList.add('kh2');const kc=h.style.getPropertyValue('--kc');const kw=$('.kwrap');if(kc&&kw)kw.style.setProperty('--kc',kc)}
+const _renderKD=render;render=function(){const r=_renderKD.apply(this,arguments);try{kHeroApply()}catch(e){console.error(e)}return r};
+/* Überblick: Belegschaft (Alter und Geschlecht) */
+const _kUebKD=kUeb;kUeb=function(k,ps){const h=_kUebKD(k,ps);const st=persStatHTML(k);if(!st)return h;
+  const card=`<section class="card"><header><h2>Belegschaft</h2>${B('tab','Beschäftigte',{c:'sm ghost',d:'data-c="kunde" data-v="daten"'})}</header>${st}</section>`;
+  const i=h.lastIndexOf('<section class="card"><h2 style="margin-bottom:8px">Stand</h2>');return i>0?h.slice(0,i)+card+h.slice(i):h+card};
 
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
 /* EKG-Linie läuft ins pochende Schild. Farbe und Takt zeigen die Lage: rot = überfällige Fristen, gelb = Fristen diese Woche, grün = alles im Plan. */

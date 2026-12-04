@@ -34,6 +34,10 @@
 ---
 
 ### Neu: Basis-Wissen, Recht mit Paragraphen, Abkürzungen, Fristen-Kachel und Evaluierungs-Assistent
+- **Kundenseite neu gestaltet:** Kopfbereich mit Kennzahlen (Beschäftigte, Arbeitsplätze, Maßnahmen, Evaluierung, Präventionszeit, nächste Frist), Bereichskopf je Seite, übersichtliche Tabellen am PC und Handy
+- **Auswählen und Papierkorb:** in allen Kundenbereichen einzeln oder mehrfach ("Alle auswählen") löschen, 30 Tage wiederherstellbar
+- **Grundriss:** größere, erweiterbare Fläche mit Zoom und Vollbild
+- **Test- und Beispielkunden:** zufällige Größe, Standort und Belegschaft mit Alter und Geschlecht; Auswertung der Belegschaft
 - **Stammdaten → Basis:** Stufenbau der Vorschriften, Prinzipien der Bundesverfassung, vier Grundfreiheiten des EU-Binnenmarkts, Grundsätze der Gefahrenverhütung (§ 7 ASchG), STOP-Prinzip, 5 Sicherheitsregeln, innerbetriebliche Verantwortung mit Verbindungspfeilen, Fürsorge-, Beratungs- und Treuepflicht, Rechtsfolgen (Verwaltungsstrafrecht, Strafrecht, Zivilrecht) und Verschuldensgrade
 - **Stammdaten → Recht:** Gesetze und Verordnungen mit den wichtigsten Paragraphen und Kurzinhalt, durchsuchbar bis auf Paragraphenebene
 - **Stammdaten → Abkürzungen:** Abkürzungsverzeichnis mit Suche
