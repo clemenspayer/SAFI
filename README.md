@@ -33,6 +33,12 @@
 
 ---
 
+**Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
+
+### Neu in v38
+- **Neues Design:** Kaltweiß, Nachtblau, Gebotszeichen-Blau für Aktionen, Signalrot nur für Gefahr; eingebettete Schrift Fira Sans (offline)
+- **Umbau:** Formulare Schritt für Schritt, Beurteilung nach Tätigkeit, Versionsvergleich, Reihenfolge von Maßnahmen, Mappe mit Reihenfolge, Sync-Konflikte, Fotos zuschneiden, PDFs mit Lesezeichen, zweisprachige Überschriften
+
 ### Neu in v37
 - **Assistent** jetzt über den Knopf neben der Suche (einmaliger Hinweis), die Karte auf der Übersicht entfällt
 - **Unterweisungen als Empfehlung:** zählen nicht mehr als Pflicht im Evaluierungsfortschritt und Pflichten-Check; eigene Unterweisungsthemen und allgemeine Unterweisung auch ohne Maßnahmen bzw. Arbeitsplätze
