@@ -35,6 +35,12 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v39
+- **Lernhilfe SFK:** eigener Fragenkatalog (Single Choice) nach Rechtsgrundlagen, Prüfungssimulation, Lernkartei, Lernpaket
+- **Tagestour und Wochenroute:** Kalender mit hervorgehobenen Terminen, Route ab der eigenen Anschrift und zurück – Vorschau mit km und Uhrzeiten, PDF, Google Maps
+- **Korrigiert:** Meldefrist bei Arbeitsunfällen (AUVA, Arbeitsinspektorat); MAK/TRK und SFK-Basiswissen ergänzt
+- **Bedienung:** schlankere Desktop-Navigation, lesbare Gefährdungstabelle, Erfolge ausblendbar, Linkshändig am Handy, Design-Einstellungen
+
 ### Neu in v38
 - **Neues Design:** Kaltweiß, Nachtblau, Gebotszeichen-Blau für Aktionen, Signalrot nur für Gefahr; eingebettete Schrift Fira Sans (offline)
 - **Umbau:** Formulare Schritt für Schritt, Beurteilung nach Tätigkeit, Versionsvergleich, Reihenfolge von Maßnahmen, Mappe mit Reihenfolge, Sync-Konflikte, Fotos zuschneiden, PDFs mit Lesezeichen, zweisprachige Überschriften
@@ -286,3 +292,8 @@ ASchG (insbesondere §§ 4, 14, 15, 33–35, 82a, 88), AStV (§§ 23–28, 33–
 © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer. Alle Rechte vorbehalten.
 
 <p align="center"><img src="docs/safi-icon.png" alt="" width="64"><br><b>SAFI</b> · Sicher arbeiten. Made in Austria.</p>
+
+
+## Lizenz
+
+© 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Details: [LICENSE.md](LICENSE.md).

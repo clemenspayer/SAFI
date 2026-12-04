@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. -->
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -115,8 +116,12 @@ if(P.info){const I=P.info;const box=(h,c)=>`<section class="card"><h2>${h}</h2>$
  const nf=I.nf||{};const nfl=[nf.sammel&&`<li><b>Sammelplatz:</b> ${esc(nf.sammel)}</li>`,(nf.eh||[]).length&&`<li><b>Ersthelfer:innen:</b> ${esc(nf.eh.join(', '))}</li>`,nf.bsb&&`<li><b>Brandschutz:</b> ${esc(nf.bsb)}</li>`,nf.intern&&`<li><b>Intern:</b> ${esc(nf.intern)}</li>`,nf.kh&&`<li><b>Krankenhaus:</b> ${esc(nf.kh)}</li>`].filter(Boolean);
  if(nfl.length)H+=box('Notfallorganisation',li(nfl));
  if((I.vp||[]).length)H+=box('Ansprechpersonen im Betrieb',li(I.vp.map(v=>`<li><b>${esc(v[0])}</b>${v[1]?' · '+esc(v[1]):''}${v[2]?` · <a href="tel:${esc(String(v[2]).replace(/[^\d+]/g,''))}">${esc(v[2])}</a>`:''}</li>`)));
+ const pd=I.pd||{};const pdl=[P.sfk&&P.sfk.name&&`<li><b>Sicherheitsfachkraft:</b> ${esc(P.sfk.name)}${P.sfk.firma?' · '+esc(P.sfk.firma):''}</li>`,pd.am&&`<li><b>Arbeitsmedizin:</b> ${esc(pd.am)}</li>`,pd.svp&&`<li><b>Sicherheitsvertrauensperson:</b> ${esc(pd.svp)}</li>`].filter(Boolean);
+ if(pdl.length)H+=box('Präventivdienste',li(pdl));
+ if((I.es||[]).length||(I.bg&&(I.bg[0]||I.bg[1])))H+=box('Evaluierung und Begehung',(I.bg&&(I.bg[0]||I.bg[1])?`<p style="margin:0 0 8px"><b>Begehung:</b> zuletzt ${I.bg[0]?fmtD(I.bg[0]):'–'}${I.bg[1]?` · nächste ${fmtD(I.bg[1])}`:''}</p>`:'')+li((I.es||[]).map(e=>`<li><b>${esc(e[0])}</b> · ${e[1]?'evaluiert '+fmtD(e[1]):'noch nicht evaluiert'}${e[2]?` · Überprüfung bis ${fmtD(e[2])}`:''}</li>`)));
  if((I.uw||[]).length&&!I.x)H+=box('Unterweisungen',li(I.uw.map(u=>`<li><b>${esc(u[0])}</b> · zuletzt ${u[1]?fmtD(u[1]):'–'}${u[2]?` · nächste bis ${fmtD(u[2])}`:''}</li>`)));
  const st0=document.createElement('style');st0.textContent='.kg{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.kg div{border:1px solid var(--line);border-radius:12px;padding:10px}.kg b{display:block;font-size:1.4rem}.kg span{font-size:.8rem;color:var(--mut)}.kg .bad b{color:var(--bad)}.nfb{display:grid;grid-template-columns:1fr 1fr;gap:6px}.nfb .c{margin:0}.il{margin:0;padding-left:0;list-style:none}.il li{padding:6px 0;border-bottom:1px solid var(--line)}.il li.ok{color:var(--ok)}summary{cursor:pointer;font-weight:600}';document.head.appendChild(st0);
+ H+='<p class="mut" style="font-size:.8rem;margin:4px 4px 14px">Dieses Portal zeigt nur Informationen für Ihren Betrieb: Maßnahmen, Fristen, Notfallorganisation, Unterweisungen und Ergebnisse der Evaluierung. Interne Notizen der Sicherheitsfachkraft, Abrechnung und Finanzdaten sind nicht enthalten.</p>';
  document.getElementById('kontakt').insertAdjacentHTML('afterend',H);
  if(I.x){const X=I.x;const LV=['','#43a047','#fbc02d','#f57c00','#d32f2f'];const lv=r=>r>=20?4:r>=10?3:r>=5?2:1;const LT=['','gering','mittel','hoch','sehr hoch'];
   const xs=(id,h,ico,c)=>`<section class="card xs" id="x-${id}" data-title="${esc(h)}"><div class="xs-h"><h2><span class="xs-i">${ico}</span>${esc(h)}</h2><button class="xs-pdf noprint" data-pdf="x-${id}" aria-label="${esc(h)} als PDF">📄 PDF</button></div>${c}</section>`;let X2='';

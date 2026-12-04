@@ -2,6 +2,30 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v39 – 4. Dezember 2026
+
+**Neu**
+- Lernhilfe SFK unter Wissen und Recht: 72 eigene Single-Choice-Fragen aus 10 Themen der Rechtsgrundlagen, Prüfungssimulation mit zufälligen Fragen in wählbarer Anzahl und Bestehensgrenze, Auswertung je Thema
+- Lernkartei mit fünf Fächern: falsch beantwortete Fragen je Thema gezielt wiederholen
+- Lernpaket: 20 Karten mit den wichtigsten Grundlagen zum schnellen Auffrischen, auch als PDF
+- Tagestour mit Kalender: Tag wählen, Kunden mit Termin an diesem Tag werden hervorgehoben und vorausgewählt
+- Wochenroute: Termine der Woche je Tag von der eigenen Anschrift (Stammdaten) zu den Kunden und zurück – Vorschau mit Kilometern und Uhrzeiten, als PDF oder als Route in Google Maps (Strecken sind Schätzungen)
+- Basis: MAK- und TRK-Werte mit Unterschied, neuer Abschnitt SFK-Basiswissen
+- Wichtige Zahlen auf einen Blick: zehn neue Kacheln (Unfallmeldung, Aufzeichnung, Aufteilung der Präventionszeit, SVP, Arbeitsschutzausschuss, Nachtarbeit, MAK/TRK)
+- Design-Einstellungen: Ecken, Dichte, Kartenstil, Hintergrund, Schrift, Breite der Seitenleiste, Bewegungen reduzieren, Links unterstreichen
+
+**Geändert**
+- Unfallmeldung korrigiert: an die AUVA binnen 5 Tagen bei Tod oder mehr als drei Tagen Arbeitsunfähigkeit (§ 363 ASVG); tödliche und schwere Unfälle zusätzlich sofort ans Arbeitsinspektorat, sofern keine Meldung an die Sicherheitsbehörde erfolgt ist
+- Gefährdungen: Texte brechen um und sind vollständig lesbar, Spalten neu verteilt, Mikrofon verdeckt keinen Text mehr
+- Kundenkarte: Papierkorb sitzt jetzt in der Karte statt darunter
+- Desktop-Navigation aufgeräumt: doppelte Suche entfernt, zwei Gruppen, Einstellungen, Hilfe, Hell/Dunkel und Einklappen als Symbolleiste unten
+- Erfolge beim Kunden ausblendbar (wieder einblenden unter Einstellungen → Darstellung)
+- Kundenportal: neue Bereiche Präventivdienste sowie Evaluierung und Begehung; Hinweis, dass interne Notizen und Finanzdaten nicht enthalten sind
+- Linkshändig am Handy: Dock gespiegelt (Menü und Plus links), Schaltflächen in Fenstern links
+
+**Lizenz**
+- Lizenzhinweis in allen Quelldateien, Builds, im Repository (LICENSE.md), in den Einstellungen, in der Hilfe und als LIZENZ.txt in jedem ZIP der App
+
 ## v38 – 4. Dezember 2026
 
 **Neues Design**
