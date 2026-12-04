@@ -2,6 +2,12 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v39.5 – 4. Dezember 2026
+- Alle 198 offenen Fragen gibt es jetzt zusätzlich als Single Choice mit plausiblen falschen Antworten – insgesamt 375 Single-Choice-Fragen
+- Fragetyp wählbar: Single Choice, offene Fragen oder gemischt; Lernkartei und Prüfung folgen der Auswahl
+- Fächer der Lernkartei (neu, Fach 1–5) sind anklickbar und starten eine Prüfung mit den Fragen aus diesem Fach – danach die falschen gezielt wiederholen
+- Kopfzeile von Seiten wie „Wissen und Recht“: Drucken, Seitenfenster, Favorit, CSV und Vorlesen stehen in einer Zeile
+
 ## v39.4 – 4. Dezember 2026
 - Fristen verschieben überall: jede Frist in Fristen, Übersicht und Kundenansicht mit „+1 W“, „+1 M“ und freiem Datum – beliebig oft, jeweils ab dem aktuellen Datum
 - Verschobene Fristen zeigen vorne das neue Datum (markiert) und „verschoben von …“ mit Anzahl; Kalender (Monat, Woche), „Heute: X Termine“, Tagesplan und Kundenportal verwenden überall das neue Datum

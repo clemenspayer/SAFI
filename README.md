@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v39.5
+- **Lernhilfe:** 375 Single-Choice-Fragen, Fragetyp wählbar, Prüfung je Lernkartei-Fach
+
 ### Neu in v39.4
 - **Fristen verschieben:** mehrfach, mit neuem Datum überall sichtbar und Kundeninformation
 
