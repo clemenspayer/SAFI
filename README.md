@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.5
+Schrift Kristall (Inter) eingebettet, auf allen Geräten gleich.
+
 ### Neu in v41.4
 Eigene Button-Farben (mischbar mit dem Designstil) und 14 Symbolstile.
 

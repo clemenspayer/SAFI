@@ -2,6 +2,10 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.5 – 5. Dezember 2026
+- Schrift „Kristall“ jetzt auf allen Geräten gleich: die freie Schrift Inter (SIL Open Font License) ist als „Inter SAFI“ in die App eingebettet und funktioniert auch offline; ebenso genutzt von den Stilen Fokus und Fintech
+- GitHub-Version neu gebaut: Die Änderungen aus v40 bis v41.4 sind jetzt auch hier und in der Offline-ZIP enthalten
+
 ## v41.4 – 5. Dezember 2026
 - Buttons und Symbole mit eigenen Farben je Stil; Umschalter „Farben vom Button-Stil“ oder „Farben vom Designstil“ – Designstil und Button-Farben frei mischbar
 - Neue Auswahl **Symbole** mit 14 Varianten: Fein, Kräftig, Extra kräftig, Eckig, Duoton, Flächig, Farbig, Bunt, Grau, Groß, Kompakt, Kachel, Kreis und Rahmen
