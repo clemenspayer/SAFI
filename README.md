@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.30
+
+- Paket 17: Tablet-Ansicht mit Kundenliste neben den Details, Grundriss im Querformat
+
 ### Neu in v41.29
 
 - Paket 16: Barrierefreiheits-Check, Screenreader-Beschriftungen, sichtbarer Fokus, Fotos nachträglich verkleinern

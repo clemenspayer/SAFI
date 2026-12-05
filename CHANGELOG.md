@@ -2,6 +2,11 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.30 – 5. Dezember 2026 (Paket 17 der 300 Vorschläge)
+
+- **Tablet-Ansicht:** Beim Kunden steht links eine Kundenliste mit Suche und Ampelpunkt (rot = überfällig, gelb = offen, grün = alles erledigt), rechts die Details. Das erleichtert den Wechsel zwischen Kunden. Unter Darstellung → Tablet-Ansicht lässt sich einstellen, ob die Liste automatisch (Tablets und große Bildschirme), immer bei genug Platz oder gar nicht erscheint.
+- **Grundriss im Querformat:** Am Handy im Querformat nutzt der Plan fast die ganze Bildschirmhöhe.
+
 ## v41.29 – 5. Dezember 2026 (Paket 16 der 300 Vorschläge)
 
 - **Barrierefreiheits-Check** (Einstellungen → App und Geräte → Qualität und Barrierefreiheit): durchsucht Übersicht, Kunden, Maßnahmen, Fristen, Zeit & Finanzen und Einstellungen nach Knöpfen und Feldern ohne Beschriftung und nach zu schwachem Farbkontrast (WCAG 2.2 AA).
