@@ -2,6 +2,11 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.7 – 5. Dezember 2026
+- Alle 20 Schriftstile sind jetzt in SAFI eingebettet und sehen auf jedem Gerät gleich aus, auch offline – mit freien Schriften, die den Originalen ähneln: Inter, Open Sans, Roboto, Roboto Condensed, Liberation Sans, Gelasio, Montserrat, TeX Gyre Adventor, DM Sans, Poppins, Anton, Carlito, Anonymous Pro, Crimson Text und Source Sans 3 (SIL Open Font License bzw. GUST Font License, Hinweise in der App-Datei)
+- Auch die Designstile nutzen jetzt diese eingebetteten Schriften
+- App-Datei dadurch rund 1 MB größer
+
 ## v41.6 – 5. Dezember 2026
 - Schrift „Fluss“ jetzt auf allen Geräten gleich: die freie Schrift Open Sans (SIL Open Font License) ist als „Open Sans SAFI“ eingebettet und funktioniert offline; ebenso genutzt von Messenger und vom Designstil Fluss
 

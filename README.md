@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.7
+Alle 20 Schriftstile eingebettet – auf jedem Gerät gleich, auch offline.
+
 ### Neu in v41.6
 Schrift Fluss (Open Sans) eingebettet.
 
