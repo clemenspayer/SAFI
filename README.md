@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.6
+Schrift Fluss (Open Sans) eingebettet.
+
 ### Neu in v41.5
 Schrift Kristall (Inter) eingebettet, auf allen Geräten gleich.
 

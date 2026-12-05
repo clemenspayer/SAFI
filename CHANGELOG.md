@@ -2,6 +2,9 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.6 – 5. Dezember 2026
+- Schrift „Fluss“ jetzt auf allen Geräten gleich: die freie Schrift Open Sans (SIL Open Font License) ist als „Open Sans SAFI“ eingebettet und funktioniert offline; ebenso genutzt von Messenger und vom Designstil Fluss
+
 ## v41.5 – 5. Dezember 2026
 - Schrift „Kristall“ jetzt auf allen Geräten gleich: die freie Schrift Inter (SIL Open Font License) ist als „Inter SAFI“ in die App eingebettet und funktioniert auch offline; ebenso genutzt von den Stilen Fokus und Fintech
 - GitHub-Version neu gebaut: Die Änderungen aus v40 bis v41.4 sind jetzt auch hier und in der Offline-ZIP enthalten
