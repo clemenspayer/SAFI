@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.12
+
+- Designstil überschreibt Schrift, Buttons und die anderen Stil-Listen nicht mehr
+
 ### Neu in v41.11
 
 - Header der Übersicht deutlich schmaler

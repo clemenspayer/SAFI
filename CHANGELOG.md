@@ -2,6 +2,10 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.12 – 5. Dezember 2026
+
+- **Designstil ändert nur noch das Erscheinungsbild:** Ein Designstil abseits von SAFI setzt Farben, Flächen und Kartenecken. Header, Buttons und Symbole, Schrift, Logo-Animation und Kachel-Stile bleiben so, wie du sie in ihren eigenen Listen gewählt hast.
+
 ## v41.11 – 5. Dezember 2026
 
 - **Schmalerer Header:** Der Header der Übersicht ist rund halb so hoch (etwa 140 statt 270 Pixel). Datum, Begrüßung, „Heute“, Buttons und Hinweis bleiben gut lesbar.
