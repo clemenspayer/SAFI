@@ -35,6 +35,12 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.11
+
+- Header der Übersicht deutlich schmaler
+- „Weniger anzeigen“ überall, wo „Mehr anzeigen“ steht
+- Je 20 Stile für Logo-Animation, Fristen-Kachel, Heute-Kachel und Kunden-Ampel unter „Designstil“
+
 ### Neu in v41.10
 
 - Passwort-Verschlüsselung (optional) für Sync-Datei und Offline-Download

@@ -2,6 +2,18 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.11 – 5. Dezember 2026
+
+- **Schmalerer Header:** Der Header der Übersicht ist rund halb so hoch (etwa 140 statt 270 Pixel). Datum, Begrüßung, „Heute“, Buttons und Hinweis bleiben gut lesbar.
+- **Weniger anzeigen:** Überall, wo „Mehr anzeigen“ oder „… weitere anzeigen“ steht, lässt sich die Liste wieder einklappen, z. B. bei den Fristen und den überfälligen Punkten auf der Übersicht.
+- **Fristen-Kachel:** Die Verschieben-Buttons stehen bei wenig Platz unter der Zeile; Titel und Kunde sind so besser lesbar.
+- **Neue Auswahl unter „Darstellung → Designstil“**, jeweils mit Vorschau:
+  - 20 Logo-Animationen für den Header
+  - 20 Stile für die Fristen-Kachel
+  - 20 Stile für die Heute-Kachel
+  - 20 Stile für die Kunden-Ampel
+- Die Logo-Animation bleibt ruhig, wenn „Bewegung reduzieren“ eingestellt ist.
+
 ## v41.10 – 5. Dezember 2026
 
 - **Verschlüsselung beim Export:** Beim Teilen der Sync-Datei, beim Anlegen einer Sync-Datei und beim Offline-Download fragt SAFI nach einem Passwort. Ohne Passwort wird die Datei wie bisher unverschlüsselt gespeichert. Verschlüsselt wird mit AES-GCM; beim Import oder Start fragt SAFI nach dem Passwort.

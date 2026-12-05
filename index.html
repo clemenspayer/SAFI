@@ -2169,6 +2169,35 @@ table{font-size:.85rem}
 .mangel{grid-template-columns:minmax(0,1fr)}
 .mangel .ph,.mangel .phbtn{aspect-ratio:16/10}
 }
+/* v41.11 Kompakter Header */
+html #main.d5on>.hero3{padding:14px 22px!important;padding-left:26px!important;gap:16px;min-height:0}
+html #main.d5on>.hero3 .hero-t{display:flex;flex-wrap:wrap;align-items:center;column-gap:12px;row-gap:6px}
+html #main.d5on>.hero3 .hero-d{flex-basis:100%;margin:0;font-size:.78rem}
+html #main.d5on>.hero3 h1{margin:0;font-size:clamp(1.25rem,1.7vw,1.55rem);line-height:1.15}
+html #main.d5on>.hero3 .hero-l{order:2;margin:0;max-width:none;flex:0 1 auto;min-width:0}
+html #main.d5on>.hero3 .hero-l button{padding:5px 10px;font-size:.84rem;border-radius:10px;gap:8px}
+html #main.d5on>.hero3 .hero-l svg{width:16px;height:16px}
+html #main.d5on>.hero3 .actbar{order:3;margin:0 0 0 auto;gap:8px}
+html #main.d5on>.hero3 .actbar .btn{min-height:36px;padding:6px 14px;font-size:.88rem}
+html #main.d5on>.hero3 .hero-s{order:4;flex-basis:100%;margin:0;font-size:.9rem;line-height:1.4;max-width:none}
+html #main.d5on>.hero3 .hvis .puls{width:64px;height:64px;position:relative}
+html #main.d5on>.hero3 .hvis .pl-sh{position:absolute;right:0;top:0;margin:0;width:64px;height:64px;--orb:40px}
+html #main.d5on>.hero3 .hvis .pl-sh svg{width:64px!important;height:64px!important;border-radius:16px}
+html #main.d5on>.hero3 .pl-ring{border-radius:19px}
+@media (max-width:760px){html #main.d5on>.hero3{padding:12px 16px!important;padding-left:18px!important}html #main.d5on>.hero3 .actbar{margin-left:0}html #main.d5on>.hero3 h1{font-size:1.3rem}html #main.d5on>.hero3 .hero-s{font-size:.86rem}}
+/* v41.11 Fristen-Kachel: Verschieben-Buttons unter die Zeile, wenn wenig Platz */
+#main .d5-fr{container-type:inline-size}
+@container (max-width:680px){#main .d5-fr .evw{flex-wrap:wrap;row-gap:4px}#main .d5-fr .evw>.ev{flex-basis:100%}#main .d5-fr .ev-sh{width:100%;justify-content:flex-end}#main .d5-fr .ev-sh .u2-b{height:30px;min-width:40px}html:not([data-frk]) #main .d5-fr .evw>.ev{border-bottom:0}html:not([data-frk]) #main .d5-fr .evw{border-bottom:1px solid var(--line);padding-bottom:6px}}
+/* v41.11 Kachel-Stile: Auswahl mit Vorschau */
+.lk-gw{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}.lk-gl{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.lkp{display:block;pointer-events:none;overflow:hidden;border-radius:10px;margin-bottom:4px}
+.lkp-w{zoom:.56;height:330px}.lkp-w[data-frk-p]{height:250px}.lkp-w[data-heu-p]{height:205px}.lkp-w[data-amp-p]{height:262px}.lkp-w[data-frk-p=grd]{height:330px}.lkp .card,.lkp .tl2-tr,.lkp .tl2-i{display:block}.lkp .card{margin:0;height:100%;box-sizing:border-box}
+.lkp header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px}.lkp-h{font-size:1.05rem;font-weight:700}
+.lkp .ev{cursor:default}.lkp .ev-sh .u2-b{display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.lkp-lg{height:110px;display:grid;place-items:center;background:linear-gradient(135deg,#0B1F33,#16324f);--orb:38px}
+.lkp-lg .puls{width:auto;height:auto;display:grid;place-items:center;position:relative}
+.lkp-lg .pl-sh{position:relative;right:auto;top:auto;margin:0;width:56px;height:56px}
+.lkp-lg .pl-sh svg{width:56px!important;height:56px!important;border-radius:14px}.lkp-lg .pl-ring{border-radius:16px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -8697,7 +8726,7 @@ urgCard=function(){const {late,week,month,t}=urgAll();if(!late.length&&!week.len
     list=[...by.entries()].sort((a,b)=>b[1].filter(e=>e.n).length-a[1].filter(e=>e.n).length).map(([kid,xs])=>{const k=kBy(kid)||{name:'Ohne Kunde'};const nl=xs.filter(e=>e.date<t).length;
       return `<div class="u2-grp"><div class="u2-gh"><span class="am4-av" style="--kc:${kid!=='_'?kColor(k):'#6B7A8C'}">${esc(kid!=='_'?kInit(k):'–')}</span><b>${esc(k.name)}</b><small>${nl?`<em>${nl} überfällig</em>`:''}${xs.length-nl?` · ${xs.length-nl} diese Woche`:''}</small></div>${xs.map(e=>uRow(e,e.date<t)).join('')}</div>`}).join('')}
   else list=L.map(e=>uRow(e,1)).join('')+Wk.map(e=>uRow(e,0)).join('');
-  const more=view==='prio'&&!S._u2all&&late.length+week.length>L.length+Wk.length?`<button class="u2-more" data-act="u2-all">${late.length+week.length-L.length-Wk.length} weitere anzeigen</button>`:'';
+  const more=view==='prio'&&!S._u2all&&late.length+week.length>L.length+Wk.length?`<button class="u2-more" data-act="u2-all">${late.length+week.length-L.length-Wk.length} weitere anzeigen</button>`:(view==='prio'&&S._u2all&&late.length+week.length>5?`<button class="u2-more" data-act="u2-less">Weniger anzeigen</button>`:'');
   return `<section class="urg u2 ${late.length?'has-late':''}" aria-label="Dringende Punkte"><header>
     <span class="u2-ring" style="--p:${pct}" title="Tagesziel"><b>${done}<small>/${goal}</small></b></span>
     <div class="u2-ht"><h2>${late.length?late.length+' überfällig':week.length?'Diese Woche fällig':'Fristen im Blick'}</h2><small>Heute ${done} von ${goal} erledigen${late.some(e=>e.n>=14)?` · <em>${late.filter(e=>e.n>=14).length} eskaliert</em>`:''}</small></div>
@@ -8711,6 +8740,7 @@ const uShift=(d,date,label)=>{const snz=uSnz();const prev=snz[d.key];let undo;
 Object.assign(A,{
   'u2-view':d=>{S.settings.urgView=d.v;try{Store.putSettings()}catch(e){}softRender()},
   'u2-all':()=>{S._u2all=true;softRender()},
+  'u2-less':()=>{S._u2all=false;softRender()},
   'u2-snz':d=>uShift(d,addD(today(),7),'Um eine Woche verschoben'),
   'u2-date':async d=>{const v=await new Promise(res=>{modal(`<h2>Neu terminieren</h2><div class="form">${fld('Neues Datum','id="u2-d"',addD(today(),7),'date')}</div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" id="u2-ok">Übernehmen</button></div>`,{label:'Neu terminieren'});const b=$('#u2-ok');if(b)b.onclick=()=>{const x=$('#u2-d').value;closeModal();res(x)}});if(v)uShift(d,v,'Neu terminiert auf '+fmtD(v))},
   'u2-done':d=>{let undo=null;if(d.mid&&S.mIdx[d.mid]){const r=S.mIdx[d.mid];const old=r.m.st,oe=r.m.erledigt;r.m.st='erledigt';r.m.erledigt=today();r.save();undo=()=>{r.m.st=old;r.m.erledigt=oe;r.save();softRender()}}
@@ -12490,6 +12520,150 @@ const _renderFS=render;render=function(){const x=_renderFS.apply(this,arguments)
 if(typeof softRender==='function'){const _softFS=softRender;softRender=function(){const x=_softFS.apply(this,arguments);try{if(S.view==='einst')document.querySelectorAll('#main [aria-label="Schriftgröße"]').forEach(g=>{const w=g.parentElement;if(w&&w.querySelector('b')?.textContent.trim()==='Schriftgröße')w.remove()})}catch(e){}return x}}
 document.addEventListener('toggle',e=>{const d=e.target;if(!(d instanceof HTMLDetailsElement)||!d.open||!d.classList.contains('egrp'))return;document.querySelectorAll('#main details.egrp[open]').forEach(x=>{if(x!==d&&!x.contains(d)&&!d.contains(x))x.open=false})},true);
 try{window.__lk={lkEncObj,lkDecObj,pwAsk}}catch(e){}
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer · Kontakt: clemenspayer@gmail.com */
+/* v41.11: Kachel-Stile (Fristen, Heute, Kunden-Ampel), Logo-Animation, „Weniger anzeigen“ */
+const FRK=[
+ ['kal','Kalenderblatt','Datum als Abreißblatt mit Farbkopf','$ .ev .d{background:var(--sf)!important;color:var(--ink)!important;border:1px solid var(--line);padding:0 0 6px!important;overflow:hidden}$ .ev .d::before{content:"";display:block;height:9px;margin-bottom:5px;background:var(--pri)}$ .ev.late .d::before{background:var(--bad)}$ .ev.soon .d::before{background:var(--warn)}'],
+ ['tl','Zeitleiste','Senkrechte Linie mit farbigen Punkten','$ .evw{position:relative;padding-left:24px}$ .evw::before{content:"";position:absolute;left:8px;top:-6px;bottom:-6px;width:2px;background:var(--line)}$ .evw::after{content:"";position:absolute;left:3px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--pri);box-shadow:0 0 0 3px var(--sf)}$ .evw:has(.ev.late)::after{background:var(--bad)}$ .evw:has(.ev.soon)::after{background:var(--warn)}$ .ev .d{background:none!important}'],
+ ['kmp','Kompakt','Mehr Fristen auf wenig Platz','$ .ev{padding:5px 4px;grid-template-columns:46px minmax(0,1fr) auto;gap:8px}$ .ev .d{font-size:.92rem;padding:3px 0}$ .ev .d small{font-size:.6rem}$ .ev .k{display:none}$ .evw{margin-bottom:2px}$ .ev-sh .u2-b{height:28px;min-width:34px;font-size:.7rem}'],
+ ['krt','Karten','Jede Frist als eigene Karte','$ .ev{border:1px solid var(--line);border-radius:14px;background:var(--sf);box-shadow:0 2px 10px rgba(11,31,51,.06);padding:10px 12px}$ .evw{margin-bottom:8px}'],
+ ['str','Farbstreifen','Status als Balken links','$ .ev{border-left:5px solid color-mix(in srgb,var(--mut) 35%,transparent);padding-left:12px;border-radius:4px}$ .ev.late{border-left-color:var(--bad)}$ .ev.soon{border-left-color:var(--warn)}$ .ev .d{background:none!important}'],
+ ['fl','Farbfläche','Ganze Zeile in der Statusfarbe','$ .ev{border:0;border-radius:12px;background:var(--sf2);padding:10px 12px}$ .ev.late{background:color-mix(in srgb,var(--bad) 11%,var(--sf))}$ .ev.soon{background:color-mix(in srgb,var(--warn) 13%,var(--sf))}$ .ev .d{background:color-mix(in srgb,var(--sf) 70%,transparent)!important}'],
+ ['cd','Countdown','Tage bis zur Frist groß','$ .ev{grid-template-columns:minmax(0,1fr) auto}$ .ev .d{display:none}$ .ev .chip{font-size:.95rem;font-weight:800;padding:7px 12px;border-radius:12px}'],
+ ['min','Minimal','Ruhig, ohne Flächen','$ .ev .d{background:none!important;color:var(--mut)!important;font-weight:650}$ .ev.late .d{color:var(--bad)!important}$ .ev .chip{background:none;border:0;padding:0;font-weight:650}$ .ev{border-bottom-style:dashed}'],
+ ['grd','Gitter','Fristen nebeneinander','${display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;align-items:start}$>:not(.evw){grid-column:1/-1}$ [hidden]{display:none!important}$ .evw{flex-direction:column;align-items:stretch;margin:0;border:1px solid var(--line);border-radius:14px;padding:6px;background:var(--sf)}$ .ev{border-bottom:0}$ .ev-sh{justify-content:flex-start}'],
+ ['tk','Ticket','Perforierte Karte','$ .ev{background:var(--sf);border:1.5px dashed var(--line);border-radius:10px;padding:8px 10px}$ .ev .d{background:none!important;border-right:2px dashed var(--line);border-radius:0}$ .evw{margin-bottom:8px}'],
+ ['pil','Pillen','Runde Zeilen mit Datumskreis','$ .ev{border:0;border-radius:999px;background:var(--sf2);padding:6px 14px 6px 6px;grid-template-columns:52px minmax(0,1fr) auto}$ .ev .d{border-radius:50%;width:52px;height:52px;padding:0;display:grid;place-content:center}$ .evw{margin-bottom:8px}'],
+ ['neo','Neon','Dunkel mit leuchtendem Datum','$ .ev{background:#0d1626;color:#e8f0ff;border:1px solid #1f3355;border-radius:12px;padding:9px 12px}$ .ev:hover{background:#13213a}$ .ev .k{color:#9fb3d1}$ .ev .d{background:#13213a!important;color:#5ee0ff!important;box-shadow:0 0 12px rgba(94,224,255,.35)}$ .ev .d small{color:#9fb3d1!important}$ .ev.late .d{color:#ff5c7a!important;box-shadow:0 0 12px rgba(255,92,122,.4)}$ .ev .chip{background:#13213a!important;color:#cfe0ff!important;border-color:#1f3355!important}$ .ev .chip.bad{color:#ff8a9e!important}$ .ev .chip.warn{color:#ffd166!important}$ .evw{margin-bottom:6px}'],
+ ['pap','Papier','Notizzettel mit Schatten','$ .ev{background:#fffdf5;color:#3a3326;border:1px solid #e9e1c9;box-shadow:3px 3px 0 #e9e1c9;border-radius:4px;padding:9px 12px}$ .ev:hover{background:#fff8e4}$ .ev .k{color:#7d725c}$ .ev b{font-family:Georgia,"Gelasio SAFI",serif}$ .ev .d{background:#f6eed6!important;color:#7a5b12!important}$ .ev .d small{color:#7a5b12!important}$ .evw{margin-bottom:9px}'],
+ ['big','Großes Datum','Tag in großer Schrift','$ .ev{grid-template-columns:72px minmax(0,1fr) auto}$ .ev .d{font-size:1.9rem;background:none!important;color:var(--pri)!important}$ .ev.late .d{color:var(--bad)!important}$ .ev.soon .d{color:var(--warn)!important}'],
+ ['tab','Tabelle','Zeilen im Wechsel hinterlegt','$ .evw:nth-of-type(even) .ev{background:var(--sf2)}$ .ev{padding:8px;grid-template-columns:96px minmax(0,1fr) auto}$ .ev .d{display:flex;gap:5px;align-items:baseline;justify-content:flex-start;background:none!important;font-size:.98rem;padding:0}$ .ev .d small{display:inline;margin:0}$ .evw{margin:0}'],
+ ['bdg','Abzeichen','Datum im Statusring','$ .ev{grid-template-columns:56px minmax(0,1fr) auto}$ .ev .d{border-radius:50%;width:54px;height:54px;padding:0;display:grid;place-content:center;background:var(--sf)!important;border:3px solid color-mix(in srgb,var(--mut) 35%,transparent)}$ .ev.late .d{border-color:var(--bad)}$ .ev.soon .d{border-color:var(--warn)}'],
+ ['gls','Glas','Milchglas auf Farbverlauf','${background:linear-gradient(135deg,color-mix(in srgb,var(--pri) 12%,var(--sf)),color-mix(in srgb,#1D9E75 8%,var(--sf)))}$ .ev{background:color-mix(in srgb,var(--sf) 62%,transparent);backdrop-filter:blur(10px);border:1px solid color-mix(in srgb,#fff 45%,var(--line));border-radius:16px;padding:9px 12px}$ .evw{margin-bottom:8px}'],
+ ['hl','Schlagzeile','Titel groß, Details darunter','$ .ev b{font-size:1.08rem;font-weight:750}$ .ev .k{display:block;margin-top:2px}$ .ev .d{font-size:.95rem}'],
+ ['kon','Kontrast','Kräftige Rahmen, gut lesbar','$ .ev{border:2px solid var(--ink);border-radius:8px;padding:8px 10px}$ .ev .d{background:var(--ink)!important;color:var(--sf)!important}$ .ev .d small{color:var(--sf)!important}$ .ev.late .d{background:var(--bad)!important;color:#fff!important}$ .ev .chip{font-weight:800}$ .evw{margin-bottom:8px}']
+];
+const HEU=[
+ ['grad','Tagesverlauf','Nacht, Morgen, Mittag, Abend','$ .tl2-tr{background:linear-gradient(90deg,#1b2a4a 0%,#3b4f7a 22%,#f6c26b 32%,#ffe9a8 50%,#f6a26b 72%,#3b4f7a 80%,#1b2a4a 100%)}$ .tl2-g{background:rgba(255,255,255,.35)}'],
+ ['seg','Segmente','Tag in Abschnitte geteilt','$ .tl2-tr{background:repeating-linear-gradient(90deg,var(--sf2) 0 calc(12.5% - 3px),transparent calc(12.5% - 3px) 12.5%)}$ .tl2-g{display:none}'],
+ ['dun','Schmal','Dünne Zeitleiste','$ .tl2-tr{height:10px;margin-top:26px;border-radius:99px}$ .tl2-b{top:0;bottom:0;border-radius:99px}$ .tl2-g{display:none}'],
+ ['dick','Kräftig','Hohe Leiste, große Blöcke','$ .tl2-tr{height:58px;border-radius:14px}$ .tl2-b{top:8px;bottom:8px;border-radius:10px}'],
+ ['neo','Neon','Dunkel mit Leuchtlinien','${background:#0b1220;border-color:#1f3a66;color:#e6efff}$ h2,$ header small,$ .tl2-i,$ .tl2-s{color:#cfe0ff}$ .tl2-tr{background:#111c33;box-shadow:inset 0 0 0 1px #1f3a66}$ .tl2-g{background:rgba(120,170,255,.18)}$ .tl2-b{background:#7c5cff;box-shadow:0 0 10px #7c5cff}$ .tl2-now,$ .tl2-now:after,$ .tl2-now b{background:#00e5ff!important;color:#001018}$ .tl2-now{box-shadow:0 0 10px #00e5ff}$ .tl2-e{background:#111c33;border-color:#1f3a66;color:#e6efff}'],
+ ['agd','Agenda','Termine als Liste, ohne Leiste','$ .tl2-tr,$ .tl2-s{display:none}$ .tl2-l{flex-direction:column}$ .tl2-e{border-radius:12px;padding:10px 12px;font-size:.92rem;width:100%}'],
+ ['uhr','Große Uhrzeit','Aktuelle Uhrzeit gut sichtbar','$ .tl2-tr{margin-top:34px}$ .tl2-now b{font-size:.95rem;padding:3px 9px;border-radius:8px;margin-bottom:5px}$ .tl2-now{width:3px}'],
+ ['pst','Pastell','Sanfte Farben','${background:linear-gradient(135deg,color-mix(in srgb,#8ab4ff 14%,var(--sf)),color-mix(in srgb,#c4a1ff 14%,var(--sf)))}$ .tl2-tr{background:color-mix(in srgb,var(--sf) 75%,transparent)}$ .tl2-b{background:#a78bfa}$ .tl2-b.now{background:#34d399}$ .tl2-now,$ .tl2-now:after,$ .tl2-now b{background:#f472b6!important}$ .tl2-e{background:color-mix(in srgb,var(--sf) 70%,transparent);border-color:transparent}'],
+ ['pkt','Punkte','Stunden als Punktraster','$ .tl2-tr{background:radial-gradient(circle,color-mix(in srgb,var(--mut) 45%,transparent) 1.6px,transparent 2.2px) 0 50%/calc(100% / 24) 100% repeat-x,var(--sf2)}$ .tl2-g{display:none}$ .tl2-b{border-radius:99px}'],
+ ['lin','Linie','Eine feine Linie statt Fläche','$ .tl2-tr{height:26px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 2px no-repeat}$ .tl2-g{top:8px;bottom:8px}$ .tl2-b{top:7px;bottom:7px;border-radius:99px}'],
+ ['krt','Kartenliste','Termine als Kärtchen','${border-top:4px solid var(--pri)}$ .tl2-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}$ .tl2-e{border-radius:12px;background:var(--sf2);border:0;padding:9px 12px}'],
+ ['glas','Glas','Milchglas auf Farbverlauf','${background:linear-gradient(135deg,color-mix(in srgb,var(--pri) 16%,var(--sf)),color-mix(in srgb,#1D9E75 12%,var(--sf)))}$ .tl2-tr{background:color-mix(in srgb,var(--sf) 55%,transparent);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px color-mix(in srgb,#fff 40%,transparent)}$ .tl2-e{background:color-mix(in srgb,var(--sf) 60%,transparent)}'],
+ ['son','Sonne','Jetzt als Sonne am Himmel','$ .tl2-tr{background:linear-gradient(180deg,color-mix(in srgb,#8ec5ff 30%,var(--sf)),var(--sf2))}$ .tl2-now{width:0;background:none!important}$ .tl2-now:after{width:18px;height:18px;margin-left:-9px;bottom:50%;transform:translateY(50%);background:#f5b700!important;box-shadow:0 0 0 6px rgba(245,183,0,.25),0 0 18px rgba(245,183,0,.6)}$ .tl2-now b{background:#b37a00!important}'],
+ ['mono','Monochrom','Nur Schwarz-Weiß-Töne','$ .tl2-b,$ .tl2-b.now{background:var(--ink)}$ .tl2-b.past{opacity:.35}$ .tl2-now,$ .tl2-now:after,$ .tl2-now b{background:var(--ink)!important;color:var(--sf)}$ .tl2-e b,$ .tl2-e.frist b,$ .tl2-e.now b{color:var(--ink)}'],
+ ['kmp','Kompakt','Weniger Höhe','$ .tl2-i,$ .tl2-s{display:none}$ .tl2-tr{height:22px;margin-top:20px}$ .tl2-b{top:4px;bottom:4px}$ .tl2-l{margin-top:8px}$ .tl2-e{font-size:.76rem;padding:3px 9px}'],
+ ['rnd','Rund','Alles abgerundet','$ .tl2-tr{border-radius:99px}$ .tl2-b{border-radius:99px}$ .tl2-e{background:color-mix(in srgb,var(--pri) 10%,var(--sf));border-color:transparent}'],
+ ['kon','Kontrast','Dunkle Leiste, gelbe Termine','$ .tl2-tr{background:#1a1a1a}$ .tl2-g{background:rgba(255,255,255,.22)}$ .tl2-b,$ .tl2-b.now{background:#ffd400}$ .tl2-now,$ .tl2-now:after,$ .tl2-now b{background:#ff3b30!important}$ .tl2-e{border:2px solid var(--ink);font-weight:600}'],
+ ['rah','Rahmen','Umrandet statt gefüllt','$ .tl2-tr{background:none;box-shadow:inset 0 0 0 2px var(--line)}$ .tl2-b{background:none;box-shadow:inset 0 0 0 2px #378ADD}$ .tl2-b.now{background:none;box-shadow:inset 0 0 0 2px #1D9E75}$ .tl2-e{background:none;border-width:2px}'],
+ ['farb','Farbig','Termine nach Art eingefärbt','$ .tl2-tr{background:color-mix(in srgb,var(--pri) 8%,var(--sf))}$ .tl2-e{background:color-mix(in srgb,#378ADD 12%,var(--sf));border-color:transparent}$ .tl2-e.frist{background:color-mix(in srgb,var(--warn) 16%,var(--sf))}$ .tl2-e.now{background:color-mix(in srgb,#1D9E75 15%,var(--sf))}']
+];
+const AMP=[
+ ['lic','Ampellichter','Drei große Lichter','$ .am4-bar{display:none}$ .am4-leg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}$ .am4-leg span{flex-direction:column;gap:4px;padding:8px 0;border-radius:14px;background:var(--sf2)}$ .am4-leg i{width:30px;height:30px}$ .am4-leg .bad i{box-shadow:0 0 14px var(--am-bad)}$ .am4-leg .warn i{box-shadow:0 0 14px #E59A00}$ .am4-leg .ok i{box-shadow:0 0 14px var(--am-ok)}$ .am4-leg b{font-size:1.2rem}'],
+ ['seg','Segmentbalken','Eckige Abschnitte','$ .am4-bar{height:14px;gap:4px;border-radius:4px;background:none}$ .am4-bar i{border-radius:4px}'],
+ ['dick','Dicker Balken','Verteilung groß','$ .am4-bar{height:22px;border-radius:8px}$ .am4-bar i{border-radius:0}'],
+ ['kach','Kacheln','Zahlen in Farbkacheln','$ .am4-leg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}$ .am4-leg span{flex-direction:column;align-items:flex-start;gap:0;padding:10px 12px;border-radius:12px}$ .am4-leg i{display:none}$ .am4-leg b{font-size:1.4rem}$ .am4-leg .bad{background:color-mix(in srgb,var(--am-bad) 11%,var(--sf));color:var(--am-bad)}$ .am4-leg .warn{background:color-mix(in srgb,#E59A00 14%,var(--sf));color:#9a5b00}$ .am4-leg .ok{background:color-mix(in srgb,var(--am-ok) 11%,var(--sf));color:var(--am-ok)}'],
+ ['kmp','Kompakt','Viele Kunden auf einen Blick','$ .am4-row{grid-template-columns:28px minmax(0,1fr) auto auto;padding:6px 10px;gap:8px;border-radius:10px}$ .am4-av{width:28px;height:28px;font-size:.66rem;border-radius:8px}$ .am4-n small{display:none}$ .am4-r{width:26px;height:26px}$ .am4-r b{font-size:.62rem}$ .am4-list{gap:5px}'],
+ ['flc','Farbfläche','Zeile in der Statusfarbe','$ .am4-row::before{display:none}$ .am4-row{background:color-mix(in srgb,var(--am-ok) 9%,var(--sf));border-color:color-mix(in srgb,var(--am-ok) 28%,transparent)}$ .am4-row.bad{background:color-mix(in srgb,var(--am-bad) 9%,var(--sf));border-color:color-mix(in srgb,var(--am-bad) 30%,transparent)}$ .am4-row.warn{background:color-mix(in srgb,#E59A00 11%,var(--sf));border-color:color-mix(in srgb,#E59A00 32%,transparent)}'],
+ ['brd','Breiter Streifen','Status als Balken links','$ .am4-row{padding-left:20px}$ .am4-row::before{width:7px;top:0;bottom:0;border-radius:14px 0 0 14px}'],
+ ['pkt','Statuspunkt','Leuchtender Punkt statt Text','$ .am4-row::before{display:none}$ .am4-s{font-size:0;padding:0!important;width:12px;height:12px;border-radius:50%;background:var(--am-ok)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--am-ok) 20%,transparent)!important}$ .am4-row.bad .am4-s{background:var(--am-bad)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--am-bad) 20%,transparent)!important}$ .am4-row.warn .am4-s{background:#E59A00!important;box-shadow:0 0 0 4px color-mix(in srgb,#E59A00 22%,transparent)!important}'],
+ ['chip','Status-Chips','Status als farbiges Etikett','$ .am4-s{padding:3px 10px;border-radius:99px;font-size:.74rem;font-weight:700;background:color-mix(in srgb,var(--am-ok) 14%,var(--sf))!important;color:var(--am-ok)!important}$ .am4-row.bad .am4-s{background:color-mix(in srgb,var(--am-bad) 13%,var(--sf))!important;color:var(--am-bad)!important}$ .am4-row.warn .am4-s{background:color-mix(in srgb,#E59A00 16%,var(--sf))!important;color:#9a5b00!important}'],
+ ['neo','Neon','Dunkel mit Leuchtstreifen','${background:#0b1220;border-color:#1f2d4a;color:#e6efff}$ h2,$ header small,$ .am4-leg,$ .am4-leg b{color:#cfe0ff}$ .am4-bar{background:#111a2e}$ .am4-row{background:#111a2e;border-color:#1f2d4a}$ .am4-row::before{box-shadow:0 0 10px var(--am-ok)}$ .am4-row.bad::before{box-shadow:0 0 10px var(--am-bad)}$ .am4-n b{color:#e6efff}$ .am4-n small{color:#9fb0cc}$ .am4-r .t{stroke:#1f2d4a}$ .am4-r b{color:#cfe0ff}$ .am4-row .am4-s{background:#1a2742!important;color:#cfe0ff!important}$ .am4-row.bad .am4-s{color:#ff8a9e!important}'],
+ ['pst','Pastell','Sanft getönt, runde Avatare','$ .am4-bar i{opacity:.55}$ .am4-av{border-radius:50%}$ .am4-row{background:color-mix(in srgb,var(--am-ok) 6%,var(--sf));border-color:transparent}$ .am4-row.bad{background:color-mix(in srgb,var(--am-bad) 6%,var(--sf))}$ .am4-row.warn{background:color-mix(in srgb,#E59A00 8%,var(--sf))}'],
+ ['rnd','Rund','Pillenform mit Statusrand','$ .am4-row::before{display:none}$ .am4-av{border-radius:50%}$ .am4-row{border-radius:999px;padding:6px 16px 6px 6px;border:2px solid var(--am-ok)}$ .am4-row.bad{border-color:var(--am-bad)}$ .am4-row.warn{border-color:#E59A00}'],
+ ['gr','Großzahl','Anzahl je Status groß','$ .am4-bar{display:none}$ .am4-leg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}$ .am4-leg span{flex-direction:column;align-items:flex-start;gap:0}$ .am4-leg i{display:none}$ .am4-leg b{font-size:1.8rem;line-height:1.1}$ .am4-leg .bad b{color:var(--am-bad)}$ .am4-leg .warn b{color:#B36B00}$ .am4-leg .ok b{color:var(--am-ok)}'],
+ ['sch','Schwebend','Zeilen mit weichem Schatten','$ .am4-row{border:0;box-shadow:0 6px 18px rgba(11,31,51,.10)}$ .am4-list{gap:10px}'],
+ ['umr','Umrandet','Rahmen in der Statusfarbe','$ .am4-row::before{display:none}$ .am4-row{border:2px solid var(--am-ok)}$ .am4-row.bad{border-color:var(--am-bad)}$ .am4-row.warn{border-color:#E59A00}'],
+ ['min','Minimal','Nur Linien, keine Flächen','$ .am4-bar{height:4px}$ .am4-row::before{display:none}$ .am4-row{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:8px 2px}$ .am4-row:hover{transform:none;box-shadow:none}$ .am4-av{border-radius:50%;width:32px;height:32px}$ .am4-list{gap:0}'],
+ ['glas','Glas','Milchglas auf Farbverlauf','${background:linear-gradient(135deg,color-mix(in srgb,var(--am-ok) 10%,var(--sf)),color-mix(in srgb,var(--am-bad) 8%,var(--sf)))}$ .am4-row{background:color-mix(in srgb,var(--sf) 60%,transparent);backdrop-filter:blur(10px);border-color:color-mix(in srgb,#fff 40%,var(--line))}'],
+ ['grid','Gitter','Kunden als Kacheln nebeneinander','$ .am4-list{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}$ .am4-row{grid-template-columns:40px minmax(0,1fr) auto;row-gap:6px}$ .am4-s{grid-column:2/-1;justify-self:start}'],
+ ['kon','Kontrast','Kräftig und gut lesbar','$ .am4-row{border:2px solid var(--ink)}$ .am4-av{background:var(--ink)!important;color:var(--sf)}$ .am4-s{font-weight:800;text-transform:uppercase;font-size:.72rem;letter-spacing:.04em}$ .am4-leg b{font-weight:800}$ .am4-bar{height:12px;box-shadow:inset 0 0 0 2px var(--ink)}']
+];
+const LOGA=[
+ ['off','Ruhig','Logo ohne Bewegung',''],
+ ['atm','Atmen','Langsam größer und kleiner','${animation:lgAtm 4s ease-in-out infinite}'],
+ ['glow','Leuchten','Pulsierender Lichtschein','$ svg{animation:lgGlow 2.6s ease-in-out infinite}'],
+ ['rot','Drehen','Dreht sich ab und zu einmal','${animation:lgRot 7s ease-in-out infinite;transform-style:preserve-3d}'],
+ ['sch','Schimmer','Lichtreflex gleitet darüber','${overflow:hidden;border-radius:24%}$::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-130%);animation:lgSch 3.6s ease-in-out infinite}'],
+ ['rad','Radar','Wellen breiten sich aus','$ .pl-ring{animation:lgRad 2.4s ease-out infinite;opacity:1}$ .pl-ring.b{animation-delay:1.2s}'],
+ ['hup','Hüpfen','Springt kurz hoch','${animation:lgHup 2.6s cubic-bezier(.3,.7,.4,1) infinite}'],
+ ['sw','Pendeln','Schwingt sanft hin und her','${animation:lgSw 3.2s ease-in-out infinite;transform-origin:50% 0}'],
+ ['wac','Alarm','Rüttelt kurz alle paar Sekunden','${animation:lgWac 4s ease-in-out infinite}'],
+ ['sb','Schweben','Schwebt leicht auf und ab','${animation:lgSb 4.2s ease-in-out infinite}'],
+ ['farb','Farbwechsel','Farbton wandert langsam','$ svg{animation:lgFarb 9s linear infinite}'],
+ ['flip','Wenden','Kippt einmal nach vorne','${animation:lgFlip 6s ease-in-out infinite}'],
+ ['zoom','Auftauchen','Erscheint einmal beim Öffnen','${animation:lgZoom .9s cubic-bezier(.2,1.4,.4,1) both}'],
+ ['orb','Umlaufbahn','Ein Punkt kreist um das Logo','$::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--pc);box-shadow:0 0 10px var(--pc);animation:lgOrb 3s linear infinite}'],
+ ['nei','Neigen','Neigt sich räumlich','${animation:lgNei 6s ease-in-out infinite}'],
+ ['blk','Blinken','Sanftes An und Aus','${animation:lgBlk 3s ease-in-out infinite}'],
+ ['glt','Glitch','Kurzes digitales Flackern','${animation:lgGlt 5s steps(1) infinite}'],
+ ['wel','Wellen','Weiche gefüllte Wellen','$ .pl-ring{animation:lgWel 3.4s ease-out infinite;opacity:1;background:color-mix(in srgb,var(--pc) 22%,transparent);border-width:0}$ .pl-ring.b{animation-delay:1.7s}'],
+ ['sp','Lichtkegel','Rotierender Lichtkranz','${isolation:isolate}$::before{content:"";position:absolute;inset:-10%;border-radius:50%;z-index:-1;background:conic-gradient(from 0deg,transparent 0 60%,var(--pc) 85%,transparent);animation:lgSp 3s linear infinite;filter:blur(2px)}']
+];
+const LOGA_KF=`@keyframes lgAtm{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes lgGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,77,106,0),0 10px 26px rgba(0,0,0,.28)}50%{box-shadow:0 0 28px 6px rgba(255,77,106,.55),0 10px 26px rgba(0,0,0,.28)}}
+@keyframes lgRot{0%,55%{transform:perspective(400px) rotateY(0)}80%,100%{transform:perspective(400px) rotateY(360deg)}}
+@keyframes lgSch{0%,45%{transform:translateX(-130%)}75%,100%{transform:translateX(130%)}}
+@keyframes lgRad{0%{transform:scale(.92);opacity:.85}100%{transform:scale(1.7);opacity:0}}
+@keyframes lgHup{0%,60%,100%{transform:translateY(0) scale(1)}70%{transform:translateY(-14px) scale(1.02,.98)}80%{transform:translateY(0) scale(1.06,.94)}88%{transform:translateY(-4px)}}
+@keyframes lgSw{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes lgWac{0%,82%,100%{transform:rotate(0)}85%{transform:rotate(-9deg)}88%{transform:rotate(8deg)}91%{transform:rotate(-6deg)}94%{transform:rotate(4deg)}97%{transform:rotate(-2deg)}}
+@keyframes lgSb{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes lgFarb{from{filter:hue-rotate(0)}to{filter:hue-rotate(360deg)}}
+@keyframes lgFlip{0%,60%{transform:perspective(400px) rotateX(0)}85%,100%{transform:perspective(400px) rotateX(360deg)}}
+@keyframes lgZoom{from{transform:scale(.3) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}
+@keyframes lgOrb{from{transform:rotate(0) translateX(var(--orb,58px)) rotate(0)}to{transform:rotate(360deg) translateX(var(--orb,58px)) rotate(-360deg)}}
+@keyframes lgNei{0%,100%{transform:perspective(500px) rotateX(0) rotateY(0)}25%{transform:perspective(500px) rotateX(12deg) rotateY(-14deg)}75%{transform:perspective(500px) rotateX(-10deg) rotateY(14deg)}}
+@keyframes lgBlk{0%,100%{opacity:1}50%{opacity:.5}}
+@keyframes lgGlt{0%,86%,100%{transform:none;filter:none}88%{transform:translate(-3px,1px);filter:hue-rotate(90deg)}90%{transform:translate(3px,-2px)}92%{transform:translate(-2px,2px);filter:hue-rotate(-60deg)}94%{transform:translate(1px,-1px);filter:none}}
+@keyframes lgWel{0%{transform:scale(.95);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+@keyframes lgSp{to{transform:rotate(360deg)}}`;
+function v41dCss(){
+  const sets=[[FRK,'frk','#main .d5-fr','.d5-fr'],[HEU,'heu','#main .tl2','.tl2'],[AMP,'amp','#main .am4','.am4'],[LOGA,'loga','.hero .pl-sh','.pl-sh']];
+  let out='';
+  sets.forEach(([L,k,sa,sb])=>L.forEach(([id,,,css])=>{
+    const ra=`html[data-${k}="${id}"] ${sa}`,rb=`.lkp[data-${k}-p="${id}"] ${sb}`;
+    if(k==='loga')css='${animation:none}$ .pl-ring{animation:none;opacity:0}'+css;
+    out+=css.replace(/([^{}]+)\{([^{}]*)\}/g,(m,sel,body)=>sel.split(',').map(s=>s.trim()).flatMap(s=>[s.replace(/\$/g,ra),s.replace(/\$/g,rb)]).join(',')+'{'+body+'}\n');
+  }));
+  out+=LOGA_KF+'\n@media(prefers-reduced-motion:reduce){html[data-loga] .hero .pl-sh,html[data-loga] .hero .pl-sh *,html[data-loga] .hero .pl-sh::before,html[data-loga] .hero .pl-sh::after,.lkp-lg .pl-sh,.lkp-lg .pl-sh *,.lkp-lg .pl-sh::before,.lkp-lg .pl-sh::after{animation:none!important}}';
+  return out}
+function v41dApply(){const r=document.documentElement;const s=S.settings||{};
+  [['frk',s.frkStyle],['heu',s.heuStyle],['amp',s.ampStyle],['loga',s.logoAnim]].forEach(([k,v])=>{if(v)r.setAttribute('data-'+k,v);else r.removeAttribute('data-'+k)});
+  if(!document.getElementById('v41d-css')){const st=document.createElement('style');st.id='v41d-css';st.textContent=v41dCss();document.head.appendChild(st)}}
+const _btnFontApplyD=btnFontApply;btnFontApply=function(){const x=_btnFontApplyD.apply(this,arguments);try{v41dApply()}catch(e){}return x};
+/* Vorschauen (Spans statt Buttons, weil die Kachel selbst ein Button ist) */
+const lkpFr=()=>`<span class="card d5-fr"><header><b class="lkp-h">Fristen</b></header>${[['late','5','Nov 26','Erste-Hilfe-Auffrischung','Tischlerei','bad','30 Tg. überfällig'],['soon','12','Dez 26','ASA-Sitzung','Bäckerei','warn','in 7 Tg.'],['','15','Jän 27','Aufzug-Prüfung','Hotel','','in 41 Tg.']].map(([c,d,m,t,k,ch,tx])=>`<span class="evw"><span class="ev ${c}"><span class="d">${d}<small>${m}</small></span><span><b>${t}</b><span class="k"> · ${k}</span></span><span class="chip ${ch}">${tx}</span></span><span class="ev-sh"><span class="u2-b">+1 W</span></span></span>`).join('')}</span>`;
+const lkpHeu=()=>`<span class="card tlc tl2"><header><b class="lkp-h">Heute</b><small>08:00–17:00 · 2 Einträge</small></header><span class="tl2-i">frei für Prävention</span><span class="tl2-tr">${[12.5,25,37.5,50,62.5,75,87.5].map(x=>`<i class="tl2-g" style="left:${x}%"></i>`).join('')}<span class="tl2-b past" style="left:14%;width:16%"></span><span class="tl2-b now" style="left:40%;width:22%"></span><i class="tl2-now" style="left:48%"><b>10:30</b></i></span><span class="tl2-s"><span>08:00</span><span>12:30</span><span>17:00</span></span><span class="tl2-l"><span class="tl2-e now"><b>●</b><span>Begehung Bäckerei</span></span><span class="tl2-e frist"><b>●</b><span>ASA-Sitzung</span></span></span></span>`;
+const lkpAmp=()=>{const ring=p=>`<span class="am4-r"><svg viewBox="0 0 36 36"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15" stroke-dasharray="${(p*.94).toFixed(1)} 100"/></svg><b>${p}</b></span>`;
+  return `<span class="card amp3 am4"><header><b class="lkp-h">Kunden-Ampel</b><small>3 Kunden</small></header><span class="am4-bar"><i class="bad" style="flex:1"></i><i class="warn" style="flex:1"></i><i class="ok" style="flex:1"></i></span><span class="am4-leg"><span class="bad"><i></i><b>1</b>Kritisch</span><span class="warn"><i></i><b>1</b>Beobachten</span><span class="ok"><i></i><b>1</b>Im Plan</span></span><span class="am4-list">${[['bad','TM','#4d7c0f','Tischlerei Muster','2 überfällig',20,'Kritisch'],['ok','BH','#1d4ed8','Bäckerei Huber','alles im Plan',85,'Im Plan']].map(([c,a,col,n,s,p,st])=>`<span class="am4-row ${c}" style="--kc:${col}"><span class="am4-av">${a}</span><span class="am4-n"><b>${n}</b><small>${s}</small></span>${ring(p)}<span class="am4-s">${st}</span></span>`).join('')}</span></span>`};
+const lkpLogo=()=>`<span class="puls r"><span class="pl-sh"><i class="pl-ring"></i><i class="pl-ring b"></i>${brandSvg(56)}</span></span>`;
+function v41dTile(kind,X,cur){const [id,n,d]=X||['','Standard',{frk:'Das SAFI-Design',heu:'Das SAFI-Design',amp:'Das SAFI-Design',loga:'Herzschlag mit Ringen'}[kind]];
+  const pv={frk:lkpFr,heu:lkpHeu,amp:lkpAmp,loga:lkpLogo}[kind]();
+  return `<button class="lk-t lk-tw ${cur===id?'on':''}" data-act="${kind}-set" data-v="${id}" aria-pressed="${cur===id}"><span class="lkp lkp-${kind==='loga'?'lg':'w'}" data-${kind}-p="${id}" aria-hidden="true">${pv}</span><span class="lk-n">${esc(n)}</span><small>${esc(d)}</small></button>`}
+function v41dSection(kind,ttl,txt,L,cur){return `<h3 class="syh" style="margin-top:18px">${ttl}</h3><p class="mut" style="margin:0">${txt}</p><div class="lk-g lk-gw${kind==='loga'?' lk-gl':''}">${v41dTile(kind,null,cur)}${L.map(X=>v41dTile(kind,X,cur)).join('')}</div>`}
+const _lookCardD=lookCard;lookCard=function(){const h=_lookCardD.apply(this,arguments);const s=S.settings;
+  const add=v41dSection('loga','Logo-Animation im Header','Wie sich das SAFI-Logo im Header der Übersicht bewegt. Bei „Bewegung reduzieren“ bleibt es ruhig.',LOGA,s.logoAnim||'')
+   +v41dSection('frk','Fristen-Kachel','Darstellung der Fristen auf der Übersicht.',FRK,s.frkStyle||'')
+   +v41dSection('heu','Heute-Kachel','Darstellung der Tagesleiste „Heute“ auf der Übersicht.',HEU,s.heuStyle||'')
+   +v41dSection('amp','Kunden-Ampel','Darstellung der Kunden-Ampel auf der Übersicht.',AMP,s.ampStyle||'');
+  const i=h.lastIndexOf('</section>');return i<0?h+add:h.slice(0,i)+add+h.slice(i)};
+[['frk','frkStyle',FRK,'Fristen-Kachel'],['heu','heuStyle',HEU,'Heute-Kachel'],['amp','ampStyle',AMP,'Kunden-Ampel'],['loga','logoAnim',LOGA,'Logo-Animation']].forEach(([k,key,L,lbl])=>{
+  A[k+'-set']=d=>{S.settings[key]=d.v||'';Store.putSettings(true);v41dApply();softRender();const X=L.find(x=>x[0]===d.v);toast(`${lbl}: „${X?X[1]:'Standard'}“ aktiv.`)}});
+try{v41dApply()}catch(e){}
+/* „Mehr anzeigen“ wieder einklappen: Aufklapp-Texte tauschen */
+document.addEventListener('toggle',e=>{const d=e.target;if(!(d instanceof HTMLDetailsElement)||d.classList.contains('egrp'))return;const s=d.querySelector(':scope>summary');if(!s)return;
+  const w=document.createTreeWalker(s,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){
+    if(d.open&&!n.__o&&/anzeigen/i.test(n.nodeValue)){n.__o=n.nodeValue;n.nodeValue=n.nodeValue.replace(/^(\s*).*?anzeigen/i,'$1Weniger anzeigen');break}
+    if(!d.open&&n.__o){n.nodeValue=n.__o;n.__o=null;break}}},true);
+window.__v41d={FRK,HEU,AMP,LOGA};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
