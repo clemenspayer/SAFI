@@ -2,6 +2,18 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.18 – 5. Dezember 2026 (Paket 5 der 300 Vorschläge)
+
+- **Überfällig-Kachel:** 20 Designs unter „Darstellung: Designstil“, z. B. Monochrom, Ruhig, Alarm, Minimal, Kompakt, Nur Liste, Zeitachse, Neon, Glas und Gitter.
+- **Monochrom überall:** neue Monochrom-Varianten bei Header (dunkel und hell), Buttons, Symbolen, Logo-Animation sowie bei Fristen-, Ampel- und Überfällig-Kachel (die Heute-Kachel hatte schon eine).
+- **Symbole:** 12 neue Formen statt nur Farben: Gestrichelt, Skizze, Leuchtend, Schatten, Schräg, Pille, Sprechblase, Invers, Doppelrand, Unterstrichen, Sticker und Monochrom.
+- **Fehlerbehebung Vorschauen:** Die gewählte Farbe von Buttons und Symbolen färbt die Vorschauen der anderen Optionen nicht mehr ein.
+- **Kundenstatus:** Interessent, aktiv, pausiert oder beendet; in der Kundenliste als Etikett und als Filter.
+- **Kündigungsfrist:** Vertrag seit, Kündigungsfrist in Monaten und der letzte Kündigungstag als Frist.
+- **Kontaktpersonen mit Rollen:** Geschäftsführung, SVP, Arbeitsmedizin, Ersthelfer:in, Brandschutz und weitere, mit Telefon und E-Mail zum Antippen.
+- **Mögliche Doppelte:** Die Kundenliste weist auf Kunden mit sehr ähnlichem Namen oder gleicher Adresse hin.
+- **Unterweisungsplan:** Der Kundenname springt jetzt direkt zu den Unterweisungen.
+
 ## v41.17 – 5. Dezember 2026 (Paket 4 der 300 Vorschläge)
 
 - **Fehlerbehebung Designstil:** Wählst du einen Header, Symbole, eine Logo-Animation oder einen Kachel-Stil aus, zeigen die Vorschauen der anderen Varianten wieder ihren eigenen Stil statt der gewählten Variante.

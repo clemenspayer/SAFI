@@ -2253,6 +2253,13 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .uwp-d{margin-top:10px}.uwp-d summary{cursor:pointer;font-weight:600}.uwp-st{font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--sf2)}
 .uwp-st.ok{color:#1D7A4E}.uwp-st.bald{color:#9a5b00;background:color-mix(in srgb,var(--warn) 14%,var(--sf))}.uwp-st.late,.uwp-st.nie{color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--sf))}
 .ffu .bad{color:var(--bad);font-weight:700}.ffu .warn{color:#9a5b00;font-weight:700}
+/* v41.18 */
+.lk-t{--bp:var(--pri);--bon:var(--on-pri,#fff);--bi:var(--pri);--bib:var(--pri)}
+.lkp-w[data-urg-p]{height:340px}.lkp .u2,.lkp .u2-tl,.lkp .u2-tl-b{display:block}.lkp .u2{padding:14px;border-radius:18px;border:1px solid var(--line)}.lkp .u2>header{display:flex;gap:12px;align-items:center;margin-bottom:10px}.lkp .u2-ht{display:grid}
+/* v41.18 Paket 5 */
+.k5f{margin:0 0 12px;flex-wrap:wrap}.k5c{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;font-size:.7rem;font-weight:700;vertical-align:middle;background:var(--sf2);color:var(--mut)}
+.k5c.interessent{background:color-mix(in srgb,#378ADD 14%,var(--sf));color:#1d5fa8}.k5c.pausiert{background:color-mix(in srgb,var(--warn) 16%,var(--sf));color:#9a5b00}.k5c.beendet{background:color-mix(in srgb,var(--bad) 10%,var(--sf));color:var(--bad)}
+.k5k a{color:var(--pri)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -12296,7 +12303,7 @@ A['look-set']=d=>{S.settings.look=d.v||'';if(d.v){S.settings.accent='';const L0=
 try{lookApply()}catch(e){}
 /* ================= Buttons und Symbole: 20 Varianten (Form und Behandlung, Farbe folgt dem Designstil) ================= */
 /* [id, Name, Vorbild-Beschreibung, Radius Button, Hauptbutton: solid|d3|bold, Zweitbutton: line|tint|gray|ghost|heavy, Großbuchstaben, Symbol: plain|circle|square|ring|box, Radius Symbol] */
-const BTNS=[['kristall','Kristall','Weich, gefüllt, ruhige Flächen',12,'solid','tint',0,'square',10],['fluss','Fluss','Kantig, feine Rahmen',4,'solid','line',0,'plain',4],['tonal','Tonal','Pillen und runde Symbolflächen',99,'solid','tint',0,'circle',99],
+const BTNS=[['mono','Monochrom','Schwarz-weiß, klare Rahmen',8,'solid','line',0,'plain',8],['kristall','Kristall','Weich, gefüllt, ruhige Flächen',12,'solid','tint',0,'square',10],['fluss','Fluss','Kantig, feine Rahmen',4,'solid','line',0,'plain',4],['tonal','Tonal','Pillen und runde Symbolflächen',99,'solid','tint',0,'circle',99],
  ['business','Business','Sachlich, klarer Rahmen',4,'solid','heavy',0,'plain',2],['notizbuch','Notizbuch','Zurückhaltend, kaum Rahmen',4,'solid','ghost',0,'plain',4],['elektro','Elektro','Schmal, technisch, Ring-Symbole',4,'solid','line',0,'ring',99],
  ['fintech','Fintech','Präzise, getönte Symbolkacheln',6,'solid','line',0,'square',8],['gastgeber','Gastgeber','Rund, kräftiger Kontrast',10,'solid','heavy',0,'circle',99],['fokus','Fokus','Kompakt, dunkle Kacheln',6,'solid','gray',0,'square',6],
  ['industrie','Industrie','Großbuchstaben, dicke Rahmen',2,'solid','heavy',1,'box',2],['rhythmus','Rhythmus','Pillen, runde Symbole',99,'solid','line',0,'circle',99],['kino','Kino','Flächig, grauer Zweitbutton',4,'solid','gray',0,'plain',4],
@@ -12354,7 +12361,7 @@ A['font-set']=d=>{S.settings.fontStyle=d.v||'';Store.putSettings(true);btnFontAp
 try{btnFontApply()}catch(e){}
 
 /* Eigene Farben je Button-Stil: [Hauptbutton, Text darauf, Symbolfarbe, Symbolfläche] */
-const BTN_COL={kristall:['#007AFF','#fff','#007AFF','#007AFF'],fluss:['#0F6CBD','#fff','#0F6CBD','#0F6CBD'],tonal:['#1F5AA6','#fff','#1F5AA6','#5B8DEF'],business:['#0A6ED1','#fff','#0A6ED1','#0A6ED1'],notizbuch:['var(--ink)','var(--sf)','var(--ink)','var(--ink)'],
+const BTN_COL={mono:['var(--ink)','var(--sf)','var(--ink)','var(--ink)'],kristall:['#007AFF','#fff','#007AFF','#007AFF'],fluss:['#0F6CBD','#fff','#0F6CBD','#0F6CBD'],tonal:['#1F5AA6','#fff','#1F5AA6','#5B8DEF'],business:['#0A6ED1','#fff','#0A6ED1','#0A6ED1'],notizbuch:['var(--ink)','var(--sf)','var(--ink)','var(--ink)'],
  elektro:['#E82127','#fff','#E82127','#E82127'],fintech:['#635BFF','#fff','#635BFF','#635BFF'],gastgeber:['#E61E4D','#fff','#E61E4D','#E61E4D'],fokus:['#5E6AD2','#fff','#5E6AD2','#5E6AD2'],industrie:['#FFCC00','#1F2328','#D9A800','#FFCC00'],
  rhythmus:['#1ED760','#121212','#16A84A','#1ED760'],kino:['#E50914','#fff','#E50914','#E50914'],skandinavisch:['#0058A3','#fff','#0058A3','#FFDB00'],teamraum:['#007A5A','#fff','#611F69','#611F69'],code:['#1F883D','#fff','#0969DA','#0969DA'],
  marktplatz:['#FFD814','#0F1111','#E47911','#FF9900'],luxus:['var(--ink)','var(--sf)','var(--ink)','var(--ink)'],messenger:['#008069','#fff','#008069','#25D366'],studio:['#1473E6','#fff','#1473E6','#1473E6'],lernspiel:['#58CC02','#fff','#1CB0F6','#1CB0F6']};
@@ -12362,7 +12369,7 @@ const BTN_COL={kristall:['#007AFF','#fff','#007AFF','#007AFF'],fluss:['#0F6CBD',
 /* ================= Symbolstile: Strichstärke, Ecken, Füllung, Farbe, Größe, Rahmen ================= */
 const ICS=[['fein','Fein','Dünne Linien, elegant'],['kraeftig','Kräftig','Dickere Linien, gut lesbar'],['extra','Extra kräftig','Sehr dick, für draußen und Handschuhe'],['eckig','Eckig','Gerade Enden und spitze Ecken'],
  ['duo','Duoton','Linie mit zarter Füllung'],['flaechig','Flächig','Kräftig gefüllte Formen'],['farbig','Farbig','Symbole in der Akzentfarbe'],['bunt','Bunt','Jeder Bereich mit eigener Farbe'],
- ['grau','Grau','Zurückhaltend einfarbig'],['gross','Groß','Größere Symbole, feine Linie'],['klein','Kompakt','Kleinere Symbole, mehr Platz'],['kachel','Kachel','Symbole auf getönten Quadraten'],['kreis','Kreis','Symbole auf getönten Kreisen'],['rahmen','Rahmen','Symbole in feinem Rahmen']];
+ ['grau','Grau','Zurückhaltend einfarbig'],['gross','Groß','Größere Symbole, feine Linie'],['klein','Kompakt','Kleinere Symbole, mehr Platz'],['kachel','Kachel','Symbole auf getönten Quadraten'],['kreis','Kreis','Symbole auf getönten Kreisen'],['rahmen','Rahmen','Symbole in feinem Rahmen'],['mono','Monochrom','Alle Symbole schwarz-weiß'],['strich','Gestrichelt','Linien aus kurzen Strichen'],['skizze','Skizze','Wie von Hand gezeichnet'],['neon','Leuchtend','Symbole mit Lichtschein'],['schatten','Schatten','Versetzter Schatten'],['schraeg','Schräg','Leicht kursiv gestellt'],['pille','Pille','Symbole in einer Pille'],['blase','Sprechblase','Symbole in einer Blase'],['invers','Invers','Hell auf farbiger Fläche'],['doppel','Doppelrand','Doppelter Rahmen'],['unter','Unterstrichen','Akzentlinie unter dem Symbol'],['sticker','Sticker','Wie ein aufgeklebter Aufkleber']];
 (()=>{const I=id=>`:root[data-ics="${id}"] svg[stroke="currentColor"]`;const N=id=>`:root[data-ics="${id}"] .nav svg`;const hues=['#0A84FF','#30B0C7','#34C759','#FF9F0A','#FF375F','#BF5AF2','#5E5CE6','#FFD60A','#64D2FF','#AC8E68'];
   let c=`${I('fein')}{stroke-width:1.35}${I('kraeftig')}{stroke-width:2.5}${I('extra')}{stroke-width:3.1}${I('eckig')}{stroke-linecap:square;stroke-linejoin:miter}
   ${I('duo')} :is(rect,circle,ellipse,polygon,path){fill:color-mix(in srgb,currentColor 20%,transparent)}${I('duo')}{stroke-width:1.8}
@@ -12372,7 +12379,19 @@ const ICS=[['fein','Fein','Dünne Linien, elegant'],['kraeftig','Kräftig','Dick
   ${N('gross')}{width:25px!important;height:25px!important}${I('gross')}{stroke-width:1.7}${N('klein')}{width:17px!important;height:17px!important}
   ${N('kachel')}{width:30px!important;height:30px!important;padding:5px;border-radius:8px;background:color-mix(in srgb,var(--bib,var(--pri)) 14%,transparent);color:var(--bi,var(--pri))}
   ${N('kreis')}{width:30px!important;height:30px!important;padding:5px;border-radius:99px;background:color-mix(in srgb,var(--bib,var(--pri)) 14%,transparent);color:var(--bi,var(--pri))}
-  ${N('rahmen')}{width:30px!important;height:30px!important;padding:5px;border-radius:8px;border:1px solid var(--line)}`;
+  ${N('rahmen')}{width:30px!important;height:30px!important;padding:5px;border-radius:8px;border:1px solid var(--line)}
+  ${N('mono')},${I('mono')}{color:var(--ink)!important;filter:grayscale(1)}
+  ${I('strich')}{stroke-dasharray:3 2;stroke-width:1.8}
+  ${I('skizze')}{stroke-dasharray:7 1.4;stroke-width:1.7;transform:rotate(-3deg)}
+  ${N('neon')},:root[data-ics="neon"] .ib svg{color:var(--bi,var(--pri));filter:drop-shadow(0 0 3px currentColor)}
+  ${I('schatten')}{filter:drop-shadow(1.5px 1.5px 0 color-mix(in srgb,currentColor 35%,transparent))}
+  ${I('schraeg')}{transform:skewX(-10deg)}
+  ${N('pille')}{width:40px!important;height:26px!important;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--bib,var(--pri)) 14%,transparent);color:var(--bi,var(--pri))}
+  ${N('blase')}{width:30px!important;height:30px!important;padding:5px;border-radius:50% 50% 50% 6px;background:color-mix(in srgb,var(--bib,var(--pri)) 16%,transparent);color:var(--bi,var(--pri))}
+  ${N('invers')}{width:30px!important;height:30px!important;padding:6px;border-radius:9px;background:var(--bib,var(--pri));color:var(--on-pri,#fff)!important}
+  ${N('doppel')}{width:32px!important;height:32px!important;padding:4px;border-radius:9px;border:3px double var(--bi,var(--pri));color:var(--bi,var(--pri))}
+  ${N('unter')}{padding-bottom:3px;border-bottom:2.5px solid var(--bi,var(--pri));border-radius:0;height:25px!important}
+  ${N('sticker')}{width:30px!important;height:30px!important;padding:5px;border-radius:8px;background:var(--sf);border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);transform:rotate(-4deg);color:var(--ink)}`;
   hues.forEach((h,k)=>{c+=`:root[data-ics="bunt"] .side .nav:nth-of-type(10n+${k+1}) svg,:root[data-ics="bunt"] .bnav .nav:nth-of-type(10n+${k+1}) svg{color:${h}}`});
   c+=c.replace(/:root\[data-ics="/g,'.lk-ip[data-ics-p="');hues.forEach((h,k)=>{c+=`.lk-ip[data-ics-p="bunt"] .nav:nth-of-type(${k+1}) svg{color:${h}}`});
   const st=document.createElement('style');st.id='safi-ics';st.textContent=c;document.head.appendChild(st)})();
@@ -12415,7 +12434,7 @@ const HFX={
  count:c=>`<div class="hx hxcnt" style="right:170px;top:calc(50% - 26px);font-size:2.6rem;font-weight:800;color:${c};opacity:.85">0 %</div>`,
  roll:c=>`<div class="hx" style="right:160px;top:calc(50% - 18px);height:36px;overflow:hidden;font-size:1.6rem;font-weight:700;color:${c};opacity:.85"><div style="animation:hxss 4s ease-in-out infinite"><div style="height:36px">Sicher.</div><div style="height:36px">Prüfbar.</div></div></div>`,
  grid:c=>`<span class="hx" style="right:160px;top:22px;display:grid;grid-template-columns:repeat(9,9px);gap:6px">${Array.from({length:54},(_,i)=>`<i style="width:9px;height:9px;border-radius:2px;background:${c};animation:hxtw ${1+(i%5)*.4}s ease-in-out ${(i%7)*.15}s infinite"></i>`).join('')}</span>`};
-const HDRS=[['kristall-hero','Kristall Hero','Großer Titel, sanftes Einblenden','#f5f5f7','#1d1d1f','#0071e3','fade'],['kristall-glas','Kristall Glas','Schwebende Kacheln','#ffffff','#1d1d1f','#0071e3','float'],['kristall-nacht','Kristall Nacht','Dunkel, langsamer Schimmer','#000000','#f5f5f7','#2997ff','shine'],
+const HDRS=[['mono','Monochrom','Schwarz-weiß, ruhig','#1c1c1e','#ffffff','#9a9a9e','fade'],['mono-hell','Monochrom hell','Weiß mit Grau, sachlich','#f2f2f2','#111111','#6b6b6b','fade'],['kristall-hero','Kristall Hero','Großer Titel, sanftes Einblenden','#f5f5f7','#1d1d1f','#0071e3','fade'],['kristall-glas','Kristall Glas','Schwebende Kacheln','#ffffff','#1d1d1f','#0071e3','float'],['kristall-nacht','Kristall Nacht','Dunkel, langsamer Schimmer','#000000','#f5f5f7','#2997ff','shine'],
  ['fluss-akzent','Fluss Akzent','Flächen gleiten ein','#f3f3f3','#242424','#0f6cbd','slide'],['fluss-mica','Fluss Mica','Ruhiges Glühen','#202020','#ffffff','#4cc2ff','zoom'],['fluss-kacheln','Fluss Kacheln','Kachelraster','#0f6cbd','#ffffff','#ffffff','grid'],
  ['tonal-willkommen','Tonal Willkommen','Wellenfläche','#e8f0fe','#1b1b1f','#1a73e8','wave'],['tonal-formen','Tonal Formen','Weiche Formen','#fff8e1','#1b1b1f','#fbbc04','blob'],['tonal-punkte','Tonal Punkte','Tanzende Kreise','#ffffff','#1b1b1f','#34a853','orbs'],
  ['business-shell','Business Shell','Kennzahl zählt hoch','#354a5f','#ffffff','#ffd54f','count'],['business-fortschritt','Business Fortschritt','Fortschrittsbalken','#edeff0','#32363a','#0a6ed1','prog'],
@@ -12579,6 +12598,7 @@ try{window.__lk={lkEncObj,lkDecObj,pwAsk}}catch(e){}
 /* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer · Kontakt: clemenspayer@gmail.com */
 /* v41.11: Kachel-Stile (Fristen, Heute, Kunden-Ampel), Logo-Animation, „Weniger anzeigen“ */
 const FRK=[
+ ['mono','Monochrom','Graustufen, ruhig','${filter:grayscale(1)}'],
  ['kal','Kalenderblatt','Datum als Abreißblatt mit Farbkopf','$ .ev .d{background:var(--sf)!important;color:var(--ink)!important;border:1px solid var(--line);padding:0 0 6px!important;overflow:hidden}$ .ev .d::before{content:"";display:block;height:9px;margin-bottom:5px;background:var(--pri)}$ .ev.late .d::before{background:var(--bad)}$ .ev.soon .d::before{background:var(--warn)}'],
  ['tl','Zeitleiste','Senkrechte Linie mit farbigen Punkten','$ .evw{position:relative;padding-left:24px}$ .evw::before{content:"";position:absolute;left:8px;top:-6px;bottom:-6px;width:2px;background:var(--line)}$ .evw::after{content:"";position:absolute;left:3px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--pri);box-shadow:0 0 0 3px var(--sf)}$ .evw:has(.ev.late)::after{background:var(--bad)}$ .evw:has(.ev.soon)::after{background:var(--warn)}$ .ev .d{background:none!important}'],
  ['kmp','Kompakt','Mehr Fristen auf wenig Platz','$ .ev{padding:5px 4px;grid-template-columns:46px minmax(0,1fr) auto;gap:8px}$ .ev .d{font-size:.92rem;padding:3px 0}$ .ev .d small{font-size:.6rem}$ .ev .k{display:none}$ .evw{margin-bottom:2px}$ .ev-sh .u2-b{height:28px;min-width:34px;font-size:.7rem}'],
@@ -12621,6 +12641,7 @@ const HEU=[
  ['farb','Farbig','Termine nach Art eingefärbt','$ .tl2-tr{background:color-mix(in srgb,var(--pri) 8%,var(--sf))}$ .tl2-e{background:color-mix(in srgb,#378ADD 12%,var(--sf));border-color:transparent}$ .tl2-e.frist{background:color-mix(in srgb,var(--warn) 16%,var(--sf))}$ .tl2-e.now{background:color-mix(in srgb,#1D9E75 15%,var(--sf))}']
 ];
 const AMP=[
+ ['mono','Monochrom','Graustufen mit Text-Status','${filter:grayscale(1)}$ .am4-s{font-weight:800}'],
  ['lic','Ampellichter','Drei große Lichter','$ .am4-bar{display:none}$ .am4-leg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}$ .am4-leg span{flex-direction:column;gap:4px;padding:8px 0;border-radius:14px;background:var(--sf2)}$ .am4-leg i{width:30px;height:30px}$ .am4-leg .bad i{box-shadow:0 0 14px var(--am-bad)}$ .am4-leg .warn i{box-shadow:0 0 14px #E59A00}$ .am4-leg .ok i{box-shadow:0 0 14px var(--am-ok)}$ .am4-leg b{font-size:1.2rem}'],
  ['seg','Segmentbalken','Eckige Abschnitte','$ .am4-bar{height:14px;gap:4px;border-radius:4px;background:none}$ .am4-bar i{border-radius:4px}'],
  ['dick','Dicker Balken','Verteilung groß','$ .am4-bar{height:22px;border-radius:8px}$ .am4-bar i{border-radius:0}'],
@@ -12642,6 +12663,7 @@ const AMP=[
  ['kon','Kontrast','Kräftig und gut lesbar','$ .am4-row{border:2px solid var(--ink)}$ .am4-av{background:var(--ink)!important;color:var(--sf)}$ .am4-s{font-weight:800;text-transform:uppercase;font-size:.72rem;letter-spacing:.04em}$ .am4-leg b{font-weight:800}$ .am4-bar{height:12px;box-shadow:inset 0 0 0 2px var(--ink)}']
 ];
 const LOGA=[
+ ['mono','Monochrom','Logo in Graustufen','$ svg{filter:grayscale(1) contrast(1.1)}'],
  ['off','Ruhig','Logo ohne Bewegung',''],
  ['atm','Atmen','Langsam größer und kleiner','${animation:lgAtm 4s ease-in-out infinite}'],
  ['glow','Leuchten','Pulsierender Lichtschein','$ svg{animation:lgGlow 2.6s ease-in-out infinite}'],
@@ -12662,6 +12684,27 @@ const LOGA=[
  ['wel','Wellen','Weiche gefüllte Wellen','$ .pl-ring{animation:lgWel 3.4s ease-out infinite;opacity:1;background:color-mix(in srgb,var(--pc) 22%,transparent);border-width:0}$ .pl-ring.b{animation-delay:1.7s}'],
  ['sp','Lichtkegel','Rotierender Lichtkranz','${isolation:isolate}$::before{content:"";position:absolute;inset:-10%;border-radius:50%;z-index:-1;background:conic-gradient(from 0deg,transparent 0 60%,var(--pc) 85%,transparent);animation:lgSp 3s linear infinite;filter:blur(2px)}']
 ];
+const URG=[
+ ['mono','Monochrom','Graustufen, sachlich','${filter:grayscale(1)}'],
+ ['ruhig','Ruhig','Ohne rote Fläche, nur Akzente','${background:var(--sf)!important;border-color:var(--line)!important}$ .u2-row{background:var(--sf)}'],
+ ['alarm','Alarm','Kräftige Warnfläche','${background:linear-gradient(135deg,#B3001B,#7A0014)!important;color:#fff;border-color:#7A0014!important}$ h2,$ .u2-ht small,$ .u2-ht em,$ header>.btn{color:#fff!important}$ .u2-row,$ .u2-tile,$ .u2-tl{background:rgba(255,255,255,.95);color:#0C1A2B}$ .u2-tile span,$ .u2-tile small,$ .u2-tl-a{color:#4F5E70!important}$ .u2-ring{background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.25) 0)}$ .u2-ring b{color:#fff}'],
+ ['krt','Karten','Zeilen als schwebende Karten','$ .u2-row{border:0;box-shadow:0 6px 18px rgba(11,31,51,.10)}$ .u2-tile{border:0;box-shadow:0 4px 14px rgba(11,31,51,.08)}'],
+ ['min','Minimal','Nur Linien, kaum Flächen','${background:var(--sf)!important;border-color:var(--line)!important}$ .u2-tri,$ .u2-tl{display:none}$ .u2-row{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:10px 4px}$ .u2-cal{box-shadow:none;transform:none}'],
+ ['kmp','Kompakt','Viele Punkte auf wenig Platz','$ .u2-tl{display:none}$ .u2-tile{padding:8px 10px}$ .u2-tile small{display:none}$ .u2-row{padding:8px 10px;gap:8px}$ .u2-main small,$ .u2-esc{display:none}$ .u2-cal{transform:none;width:42px}'],
+ ['liste','Nur Liste','Ohne Kacheln und Zeitachse','$ .u2-tri,$ .u2-tl{display:none}'],
+ ['kach','Große Zahlen','Kennzahlen im Vordergrund','$ .u2-tile b{font-size:2.2rem}$ .u2-tile{padding:16px}$ .u2-tl{display:none}'],
+ ['zeit','Zeitachse','Große Zeitachse statt Kacheln','$ .u2-tri{display:none}$ .u2-tl-b{height:34px}$ .u2-dot{width:18px;height:18px}'],
+ ['str','Farbstreifen','Status als Balken links','$ .u2-row{border-left:6px solid var(--bad)}$ .u2-row:not(.late){border-left-color:#E59A00}$ .u2-cal{transform:none;box-shadow:none}'],
+ ['flc','Farbfläche','Zeilen rot getönt','$ .u2-row{background:color-mix(in srgb,var(--bad) 8%,var(--sf));border-color:color-mix(in srgb,var(--bad) 25%,transparent)}'],
+ ['neo','Neon','Dunkel mit Leuchtakzenten','${background:#0b1220!important;border-color:#1f2d4a!important;color:#e6efff}$ h2,$ .u2-ht small,$ .u2-tl-a,$ .u2-main b{color:#e6efff!important}$ .u2-main small{color:#9fb0cc}$ .u2-row,$ .u2-tile,$ .u2-tl{background:#111a2e;border-color:#1f2d4a}$ .u2-tile b{color:#ff5c7a}$ .u2-b{background:#1a2742;color:#e6efff;border-color:#1f2d4a}'],
+ ['pap','Papier','Notizzettel-Optik','${background:#fffdf5!important;border-color:#e9e1c9!important}$ .u2-row,$ .u2-tile,$ .u2-tl{background:#fffaf0;border-color:#e9e1c9;box-shadow:2px 2px 0 #e9e1c9;color:#3a3326}$ .u2-main b{font-family:Georgia,"Gelasio SAFI",serif}'],
+ ['gls','Glas','Milchglas auf Verlauf','${background:linear-gradient(135deg,color-mix(in srgb,var(--bad) 14%,var(--sf)),color-mix(in srgb,var(--pri) 10%,var(--sf)))!important}$ .u2-row,$ .u2-tile,$ .u2-tl{background:color-mix(in srgb,var(--sf) 60%,transparent);backdrop-filter:blur(10px);border-color:color-mix(in srgb,#fff 40%,var(--line))}'],
+ ['kon','Kontrast','Kräftige Rahmen, gut lesbar','$ .u2-row,$ .u2-tile{border:2px solid var(--ink)}$ .u2-cal{box-shadow:none;border:2px solid var(--ink);transform:none}$ h2{font-weight:900}'],
+ ['pst','Pastell','Sanfte Farben','${background:linear-gradient(135deg,color-mix(in srgb,#ffb3c1 18%,var(--sf)),color-mix(in srgb,#ffd6a5 18%,var(--sf)))!important;border-color:transparent!important}$ .u2-row,$ .u2-tile,$ .u2-tl{border-color:transparent;background:color-mix(in srgb,var(--sf) 75%,transparent)}'],
+ ['rnd','Rund','Pillenförmige Zeilen','$ .u2-row{border-radius:999px;padding:8px 14px 8px 8px}$ .u2-cal{border-radius:50%;width:46px;height:46px;transform:none;overflow:hidden}$ .u2-cal em{display:none}$ .u2-tile{border-radius:999px;text-align:center}'],
+ ['tk','Ticket','Perforierte Karten','$ .u2-row{border:1.5px dashed var(--line);background:var(--sf)}$ .u2-cal{border-right:2px dashed var(--line);border-radius:0;box-shadow:none;transform:none}'],
+ ['grd','Gitter','Punkte nebeneinander','$ .u2-list{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}$ .u2-row{grid-template-columns:48px minmax(0,1fr)}$ .u2-side,$ .u2-act{grid-column:1/-1;flex-direction:row;justify-content:flex-start}']
+];
 const LOGA_KF=`@keyframes lgAtm{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
 @keyframes lgGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,77,106,0),0 10px 26px rgba(0,0,0,.28)}50%{box-shadow:0 0 28px 6px rgba(255,77,106,.55),0 10px 26px rgba(0,0,0,.28)}}
 @keyframes lgRot{0%,55%{transform:perspective(400px) rotateY(0)}80%,100%{transform:perspective(400px) rotateY(360deg)}}
@@ -12681,7 +12724,7 @@ const LOGA_KF=`@keyframes lgAtm{0%,100%{transform:scale(1)}50%{transform:scale(1
 @keyframes lgWel{0%{transform:scale(.95);opacity:.9}100%{transform:scale(1.8);opacity:0}}
 @keyframes lgSp{to{transform:rotate(360deg)}}`;
 function v41dCss(){
-  const sets=[[FRK,'frk','#main .d5-fr','.d5-fr'],[HEU,'heu','#main .tl2','.tl2'],[AMP,'amp','#main .am4','.am4'],[LOGA,'loga','.hero .pl-sh','.pl-sh']];
+  const sets=[[URG,'urg','#main .u2','.u2'],[FRK,'frk','#main .d5-fr','.d5-fr'],[HEU,'heu','#main .tl2','.tl2'],[AMP,'amp','#main .am4','.am4'],[LOGA,'loga','.hero .pl-sh','.pl-sh']];
   let out='';
   sets.forEach(([L,k,sa,sb])=>L.forEach(([id,,,css])=>{
     const ra=`html[data-${k}="${id}"] ${sa}`,rb=`.lkp[data-${k}-p="${id}"] ${sb}`;
@@ -12691,7 +12734,7 @@ function v41dCss(){
   out+=LOGA_KF+'\n@media(prefers-reduced-motion:reduce){html[data-loga] .hero .pl-sh,html[data-loga] .hero .pl-sh *,html[data-loga] .hero .pl-sh::before,html[data-loga] .hero .pl-sh::after,.lkp-lg .pl-sh,.lkp-lg .pl-sh *,.lkp-lg .pl-sh::before,.lkp-lg .pl-sh::after{animation:none!important}}';
   return out}
 function v41dApply(){const r=document.documentElement;const s=S.settings||{};
-  [['frk',s.frkStyle],['heu',s.heuStyle],['amp',s.ampStyle],['loga',s.logoAnim]].forEach(([k,v])=>{if(v)r.setAttribute('data-'+k,v);else r.removeAttribute('data-'+k)});
+  [['urg',s.urgStyle],['frk',s.frkStyle],['heu',s.heuStyle],['amp',s.ampStyle],['loga',s.logoAnim]].forEach(([k,v])=>{if(v)r.setAttribute('data-'+k,v);else r.removeAttribute('data-'+k)});
   if(!document.getElementById('v41d-css')){const st=document.createElement('style');st.id='v41d-css';st.textContent=v41dCss();document.head.appendChild(st)}}
 const _btnFontApplyD=btnFontApply;btnFontApply=function(){const x=_btnFontApplyD.apply(this,arguments);try{v41dApply()}catch(e){}return x};
 /* Vorschauen (Spans statt Buttons, weil die Kachel selbst ein Button ist) */
@@ -12699,18 +12742,20 @@ const lkpFr=()=>`<span class="card d5-fr"><header><b class="lkp-h">Fristen</b></
 const lkpHeu=()=>`<span class="card tlc tl2"><header><b class="lkp-h">Heute</b><small>08:00–17:00 · 2 Einträge</small></header><span class="tl2-i">frei für Prävention</span><span class="tl2-tr">${[12.5,25,37.5,50,62.5,75,87.5].map(x=>`<i class="tl2-g" style="left:${x}%"></i>`).join('')}<span class="tl2-b past" style="left:14%;width:16%"></span><span class="tl2-b now" style="left:40%;width:22%"></span><i class="tl2-now" style="left:48%"><b>10:30</b></i></span><span class="tl2-s"><span>08:00</span><span>12:30</span><span>17:00</span></span><span class="tl2-l"><span class="tl2-e now"><b>●</b><span>Begehung Bäckerei</span></span><span class="tl2-e frist"><b>●</b><span>ASA-Sitzung</span></span></span></span>`;
 const lkpAmp=()=>{const ring=p=>`<span class="am4-r"><svg viewBox="0 0 36 36"><circle class="t" cx="18" cy="18" r="15"/><circle class="v" cx="18" cy="18" r="15" stroke-dasharray="${(p*.94).toFixed(1)} 100"/></svg><b>${p}</b></span>`;
   return `<span class="card amp3 am4"><header><b class="lkp-h">Kunden-Ampel</b><small>3 Kunden</small></header><span class="am4-bar"><i class="bad" style="flex:1"></i><i class="warn" style="flex:1"></i><i class="ok" style="flex:1"></i></span><span class="am4-leg"><span class="bad"><i></i><b>1</b>Kritisch</span><span class="warn"><i></i><b>1</b>Beobachten</span><span class="ok"><i></i><b>1</b>Im Plan</span></span><span class="am4-list">${[['bad','TM','#4d7c0f','Tischlerei Muster','2 überfällig',20,'Kritisch'],['ok','BH','#1d4ed8','Bäckerei Huber','alles im Plan',85,'Im Plan']].map(([c,a,col,n,s,p,st])=>`<span class="am4-row ${c}" style="--kc:${col}"><span class="am4-av">${a}</span><span class="am4-n"><b>${n}</b><small>${s}</small></span>${ring(p)}<span class="am4-s">${st}</span></span>`).join('')}</span></span>`};
+const lkpUrg=()=>`<span class="urg u2 has-late"><header><span class="u2-ring" style="--p:25"><b>1<small>/4</small></b></span><span class="u2-ht"><b class="lkp-h">4 überfällig</b><small>Heute 1 von 4 erledigen · <em>2 eskaliert</em></small></span></header><span class="u2-tri"><span class="u2-tile late"><b>4</b><span>Überfällig</span></span><span class="u2-tile week"><b>2</b><span>Diese Woche</span></span><span class="u2-tile month"><b>5</b><span>30 Tage</span></span></span><span class="u2-tl"><span class="u2-tl-b"><i class="u2-dot esc" style="left:12%"></i><i class="u2-dot" style="left:70%"></i></span></span><span class="u2-list">${[['late','Nov','5','Prüfung Leitern','Tischlerei · 30 Tage überfällig','Eskaliert'],['','Dez','2','Erste-Hilfe-Kurs','Bäckerei · 3 Tage überfällig','']].map(([c,m,d,t,s,e])=>`<span class="u2-row ${c}"><span class="u2-cal bad"><i>${m}</i><b>${d}</b></span><span class="u2-main"><b>${t}</b><small>${s}</small></span><span class="u2-side">${e?`<span class="u2-eskal">${e}</span>`:'<span class="u2-prio">21</span>'}</span></span>`).join('')}</span></span>`;
 const lkpLogo=()=>`<span class="puls r"><span class="pl-sh"><i class="pl-ring"></i><i class="pl-ring b"></i>${brandSvg(56)}</span></span>`;
-function v41dTile(kind,X,cur){const [id,n,d]=X||['','Standard',{frk:'Das SAFI-Design',heu:'Das SAFI-Design',amp:'Das SAFI-Design',loga:'Herzschlag mit Ringen'}[kind]];
-  const pv={frk:lkpFr,heu:lkpHeu,amp:lkpAmp,loga:lkpLogo}[kind]();
+function v41dTile(kind,X,cur){const [id,n,d]=X||['','Standard',{urg:'Das SAFI-Design',frk:'Das SAFI-Design',heu:'Das SAFI-Design',amp:'Das SAFI-Design',loga:'Herzschlag mit Ringen'}[kind]];
+  const pv={urg:lkpUrg,frk:lkpFr,heu:lkpHeu,amp:lkpAmp,loga:lkpLogo}[kind]();
   return `<button class="lk-t lk-tw ${cur===id?'on':''}" data-act="${kind}-set" data-v="${id}" aria-pressed="${cur===id}"><span class="lkp lkp-${kind==='loga'?'lg':'w'}" data-${kind}-p="${id}" aria-hidden="true">${pv}</span><span class="lk-n">${esc(n)}</span><small>${esc(d)}</small></button>`}
 function v41dSection(kind,ttl,txt,L,cur){return `<h3 class="syh" style="margin-top:18px">${ttl}</h3><p class="mut" style="margin:0">${txt}</p><div class="lk-g lk-gw${kind==='loga'?' lk-gl':''}">${v41dTile(kind,null,cur)}${L.map(X=>v41dTile(kind,X,cur)).join('')}</div>`}
 const _lookCardD=lookCard;lookCard=function(){const h=_lookCardD.apply(this,arguments);const s=S.settings;
   const add=v41dSection('loga','Logo-Animation im Header','Wie sich das SAFI-Logo im Header der Übersicht bewegt. Bei „Bewegung reduzieren“ bleibt es ruhig.',LOGA,s.logoAnim||'')
+   +v41dSection('urg','Überfällig-Kachel','Darstellung der Kachel mit den überfälligen Punkten auf der Übersicht.',URG,s.urgStyle||'')
    +v41dSection('frk','Fristen-Kachel','Darstellung der Fristen auf der Übersicht.',FRK,s.frkStyle||'')
    +v41dSection('heu','Heute-Kachel','Darstellung der Tagesleiste „Heute“ auf der Übersicht.',HEU,s.heuStyle||'')
    +v41dSection('amp','Kunden-Ampel','Darstellung der Kunden-Ampel auf der Übersicht.',AMP,s.ampStyle||'');
   const i=h.lastIndexOf('</section>');return i<0?h+add:h.slice(0,i)+add+h.slice(i)};
-[['frk','frkStyle',FRK,'Fristen-Kachel'],['heu','heuStyle',HEU,'Heute-Kachel'],['amp','ampStyle',AMP,'Kunden-Ampel'],['loga','logoAnim',LOGA,'Logo-Animation']].forEach(([k,key,L,lbl])=>{
+[['urg','urgStyle',URG,'Überfällig-Kachel'],['frk','frkStyle',FRK,'Fristen-Kachel'],['heu','heuStyle',HEU,'Heute-Kachel'],['amp','ampStyle',AMP,'Kunden-Ampel'],['loga','logoAnim',LOGA,'Logo-Animation']].forEach(([k,key,L,lbl])=>{
   A[k+'-set']=d=>{S.settings[key]=d.v||'';Store.putSettings(true);v41dApply();softRender();const X=L.find(x=>x[0]===d.v);toast(`${lbl}: „${X?X[1]:'Standard'}“ aktiv.`)}});
 try{v41dApply()}catch(e){}
 /* „Mehr anzeigen“ wieder einklappen: Aufklapp-Texte tauschen */
@@ -12718,7 +12763,7 @@ document.addEventListener('toggle',e=>{const d=e.target;if(!(d instanceof HTMLDe
   const w=document.createTreeWalker(s,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode())){
     if(d.open&&!n.__o&&/anzeigen/i.test(n.nodeValue)){n.__o=n.nodeValue;n.nodeValue=n.nodeValue.replace(/^(\s*).*?anzeigen/i,'$1Weniger anzeigen');break}
     if(!d.open&&n.__o){n.nodeValue=n.__o;n.__o=null;break}}},true);
-window.__v41d={FRK,HEU,AMP,LOGA};
+window.__v41d={FRK,HEU,AMP,LOGA,URG};
 
 /* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer · Kontakt: clemenspayer@gmail.com */
 /* v41.13: mobile Verbesserungen – Logo, Suche, Mikrofon, Grundriss mit Touch */
@@ -12973,7 +13018,7 @@ A['bg-galf']=A['bg-galf']||(()=>{});
 
 /* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
 /* v41.17: Vorschau-Kacheln zeigen immer ihren eigenen Stil; „Schrift“ aus Darstellung und Barrierefreiheit entfernt */
-const PV_ATTR=/\[data-(hdr|ics|btn|btncol|font|frk|heu|amp|loga)[=\]]/;
+const PV_ATTR=/\[data-(hdr|ics|btn|btncol|font|frk|heu|amp|loga|urg)[=\]]/;
 function pvScopeRule(r){if(r.cssRules&&!(r instanceof CSSStyleRule)){[...r.cssRules].forEach(pvScopeRule);return}
   if(!(r instanceof CSSStyleRule)||!PV_ATTR.test(r.selectorText)||r.selectorText.includes(':not(.lk-t *)'))return;
   const parts=r.selectorText.split(/,(?![^()]*\))/).map(s=>s.trim());
@@ -12997,7 +13042,7 @@ function uwStatJ(kid){const t=today(),t30=addD(t,30);const ps=plaetzeOf(kid);con
 function uwPlanCard(){const ks=S.kunden.filter(k=>!k.del&&!k.archiv);if(!ks.length)return '';const rows=ks.map(k=>({k,s:uwStatJ(k.id)})).filter(x=>x.s.n);if(!rows.length)return '';
   const tot=rows.reduce((a,x)=>{['ok','bald','late','nie'].forEach(k=>a[k]+=x.s[k]);return a},{ok:0,bald:0,late:0,nie:0});const ST={ok:'aktuell',bald:'in 30 Tagen fällig',late:'überfällig',nie:'noch nie unterwiesen'};
   return `<section class="card uwp"><header><h2>Unterweisungsplan</h2><small>${tot.ok} aktuell · ${tot.bald} bald · ${tot.late} überfällig · ${tot.nie} nie</small></header>
-   <div class="scroll"><table class="uwp-t"><thead><tr><th>Kunde</th><th>Arbeitsplätze</th><th>aktuell</th><th>bald</th><th>überfällig</th><th>nie</th></tr></thead><tbody>${rows.map(({k,s})=>`<tr><td><button class="lnk" data-act="kunde" data-id="${k.id}" data-t="uwl">${esc(k.name||'Kunde')}</button></td><td>${s.n}</td><td class="ok">${s.ok}</td><td class="${s.bald?'warn':''}">${s.bald}</td><td class="${s.late?'bad':''}">${s.late}</td><td class="${s.nie?'bad':''}">${s.nie}</td></tr>`).join('')}</tbody></table></div>
+   <div class="scroll"><table class="uwp-t"><thead><tr><th>Kunde</th><th>Arbeitsplätze</th><th>aktuell</th><th>bald</th><th>überfällig</th><th>nie</th></tr></thead><tbody>${rows.map(({k,s})=>`<tr><td><button class="lnk" data-act="uwp-go" data-id="${k.id}">${esc(k.name||'Kunde')}</button></td><td>${s.n}</td><td class="ok">${s.ok}</td><td class="${s.bald?'warn':''}">${s.bald}</td><td class="${s.late?'bad':''}">${s.late}</td><td class="${s.nie?'bad':''}">${s.nie}</td></tr>`).join('')}</tbody></table></div>
    <details class="uwp-d"><summary>Fälligkeiten je Arbeitsplatz anzeigen</summary>${rows.map(({k,s})=>`<h3>${esc(k.name||'Kunde')}</h3><div class="mc-l">${s.ps.sort((a,b)=>(a.d||'0').localeCompare(b.d||'0')).map(x=>`<div class="mc-r"><div><b>${esc(x.p.name||'Arbeitsplatz')}</b><small>${x.l?'zuletzt '+fmtD(x.l)+' · fällig '+fmtD(x.d):'noch keine Unterweisung erfasst'}</small></div><span class="uwp-st ${x.st}">${ST[x.st]}</span></div>`).join('')}</div>`).join('')}</details></section>`}
 const _vFristenJ=vFristen;vFristen=function(){const h=_vFristenJ.apply(this,arguments);try{return h+uwPlanCard()}catch(e){return h}};
 /* A68: Fremdfirmen-Unterweisung mit Ablaufdatum */
@@ -13027,6 +13072,40 @@ A['jb-print']=()=>{const k=kunde();if(!k)return;const y=+($('#jb-y')?.value||yea
    <h2>Offene Punkte</h2><p>${d.offen} offene Maßnahmen${d.late?`, davon ${d.late} überfällig`:''}. ${d.uw.late+d.uw.nie?`${d.uw.late+d.uw.nie} Arbeitsplätze brauchen eine Unterweisung.`:'Alle Unterweisungen sind aktuell.'}</p>`)};
 function jbCard(k){const y=year();return `<section class="card"><h2>Jahresbericht</h2><p class="mut" style="margin-top:0">Kennzahlen des Jahres mit Diagramm: Begehungen, Maßnahmen, Unfälle, Unterweisungen und Präventionszeit.</p><div class="acts"><select class="inp" id="jb-y" aria-label="Jahr">${[y,y-1,y-2].map(v=>`<option>${v}</option>`).join('')}</select><button class="btn" data-act="jb-print">Jahresbericht drucken</button></div></section>`}
 const _kDokuJ=kDoku;kDoku=function(k,ps){const h=_kDokuJ.apply(this,arguments);try{return jbCard(k)+h}catch(e){return h}};
+A['uwp-go']=d=>{openKunde(d.id);setTimeout(()=>{try{A.ktab({v:'uwl'})}catch(e){const b=document.querySelector('[data-act=ktab][data-v=uwl]');b&&b.click()}},60)};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.18 – Paket 5: Kundenstatus, Kündigungsfrist, Kontaktpersonen mit Rollen, Dubletten-Prüfung, Statusfilter */
+const KST={interessent:'Interessent',aktiv:'Aktiv',pausiert:'Pausiert',beendet:'Beendet'};
+const KROL=['Geschäftsführung','Sicherheitsvertrauensperson','Arbeitsmedizin','Ersthelfer:in','Brandschutzbeauftragte:r','Personalabteilung','Betriebsrat','Sonstige'];
+function k5Card(k){const kt=k.kontakte||[];
+  return `<section class="card k5"><h2 style="margin-bottom:6px">Status und Kündigung</h2><div class="form f3">
+   <label class="f">Status<select class="inp" data-v8k="status">${Object.entries(KST).map(([v,l])=>`<option value="${v}"${(k.status||'aktiv')===v?' selected':''}>${l}</option>`).join('')}</select></label>
+   ${fld('Vertrag seit','data-v8k="vertragVon"',k.vertragVon||'','date')}${fld('Kündigungsfrist (Monate)','data-v8k="kuendM" inputmode="numeric"',k.kuendM||'','number')}</div>
+   ${k.vertragBis&&k.kuendM?`<p class="mut" style="margin:6px 0 0">Kündigung spätestens am <b>${fmtD(addM(k.vertragBis,-(+k.kuendM||0)))}</b> (Vertrag bis ${fmtD(k.vertragBis)}). Die Frist erscheint bei den Fristen.</p>`:'<p class="mut" style="margin:6px 0 0">Mit „Vertrag gültig bis“ und Kündigungsfrist erinnert SAFI rechtzeitig an den letzten Kündigungstag.</p>'}</section>
+  <section class="card k5k"><header><h2>Kontaktpersonen</h2><button class="btn sm" data-act="k5-add">Kontakt hinzufügen</button></header>
+   ${kt.length?`<div class="mc-l">${kt.map(c=>`<div class="mc-r"><div><b>${esc(c.name)}</b><small>${esc(c.rolle||'')}${c.tel?` · <a href="tel:${esc(c.tel.replace(/[^+\d]/g,''))}">${esc(c.tel)}</a>`:''}${c.mail?` · <a href="mailto:${esc(c.mail)}">${esc(c.mail)}</a>`:''}</small></div><button class="btn sm ghost" data-act="k5-del" data-id="${c.id}" aria-label="Kontakt löschen">${ic('trash')}</button></div>`).join('')}</div>`:'<p class="mut" style="margin:0">Geschäftsführung, SVP, Arbeitsmedizin, Ersthelfer:innen und weitere Ansprechpersonen mit Rolle erfassen.</p>'}</section>`}
+A['k5-add']=()=>modal(`<h2>Kontaktperson</h2><div class="form">${fld('Name','id="k5-n"','')}<label class="f">Rolle<select class="inp" id="k5-r">${KROL.map(r=>`<option>${r}</option>`).join('')}</select></label>${fld('Telefon','id="k5-t" inputmode="tel" autocomplete="tel"','','tel')}${fld('E-Mail','id="k5-m" inputmode="email" autocomplete="email"','','email')}</div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="k5-save">Speichern</button></div>`,{label:'Kontaktperson'});
+A['k5-save']=()=>{const k=kunde();if(!k)return;const n=$('#k5-n').value.trim();if(!n){toast('Bitte einen Namen eingeben.');return}(k.kontakte=k.kontakte||[]).push({id:uid(),name:n,rolle:$('#k5-r').value,tel:$('#k5-t').value.trim(),mail:$('#k5-m').value.trim()});savK(k);closeModal();softRender();toast('Kontakt gespeichert.')};
+A['k5-del']=d=>{const k=kunde();if(!k)return;const i=(k.kontakte||[]).findIndex(c=>c.id===d.id);if(i<0)return;const [x]=k.kontakte.splice(i,1);savK(k);softRender();toast('Kontakt gelöscht.',{act:'Rückgängig',fn:()=>{k.kontakte.splice(i,0,x);savK(k);softRender()}})};
+const _kDatenK5=kDaten;kDaten=function(k){const h=_kDatenK5.apply(this,arguments);try{return h+k5Card(k)}catch(e){return h}};
+document.addEventListener('change',e=>{if(e.target.matches?.('.k5 [data-v8k]'))setTimeout(()=>softRender(),30)});
+const _eventsK5=events;events=function(kid){const E=_eventsK5.apply(this,arguments);try{for(const k of kid?[kBy(kid)]:S.kunden)if(k&&!k.del&&!k.archiv&&k.vertragBis&&+k.kuendM>0)E.push({date:addM(k.vertragBis,-(+k.kuendM)),kind:'Letzter Kündigungstag',title:'Vertrag '+(k.name||''),kid:k.id,go:{a:'kunde',id:k.id,t:'daten'}})}catch(e){}return E};
+/* A3: Dubletten erkennen */
+const k5Norm=s=>String(s||'').toLowerCase().replace(/\(beispiel\)/g,'').replace(/\b(gmbh|gesmbh|og|kg|ag|e\.?u\.?|co|und|&)\b/g,'').replace(/[^a-z0-9äöüß]/g,'');
+function k5Dups(){const ks=S.kunden.filter(k=>!k.del);const by={};ks.forEach(k=>{const a=k5Norm(k.name);if(a.length>2)(by['n:'+a]=by['n:'+a]||[]).push(k);const ad=k5Norm((k.strasse||k.adresse||'')+(k.plz||''));if(ad.length>6)(by['a:'+ad]=by['a:'+ad]||[]).push(k)});
+  const seen=new Set(),out=[];Object.entries(by).forEach(([key,L])=>{if(L.length<2)return;const id=L.map(k=>k.id).sort().join('|');if(seen.has(id))return;seen.add(id);out.push({why:key[0]==='n'?'gleicher Name':'gleiche Adresse',L})});return out}
+function k5DupCard(){const D_=k5Dups();if(!D_.length)return '';return `<section class="card k5d"><header><h2>Mögliche Doppelte</h2><small>${D_.length}</small></header><p class="mut" style="margin-top:0">Diese Kunden sehen sich sehr ähnlich. Prüfe, ob sie zusammengehören.</p>
+  <div class="mc-l">${D_.map(g=>`<div class="mc-r"><div><b>${g.L.map(k=>esc(k.name||'Kunde')).join(' · ')}</b><small>${g.why}</small></div><div class="acts">${g.L.map((k,i)=>`<button class="btn sm" data-act="kunde" data-id="${k.id}">Öffnen ${i+1}</button>`).join('')}</div></div>`).join('')}</div></section>`}
+/* A8: Status in der Kundenliste und Filter */
+function k5StatFilter(){const f=S._kst||'';const n=s=>S.kunden.filter(k=>!k.del&&(k.status||'aktiv')===s).length;
+  return `<div class="k5f seg" role="group" aria-label="Nach Status filtern"><button aria-pressed="${!f}" data-act="k5-f" data-v="">Alle</button>${Object.entries(KST).map(([v,l])=>`<button aria-pressed="${f===v}" data-act="k5-f" data-v="${v}">${l} (${n(v)})</button>`).join('')}</div>`}
+A['k5-f']=d=>{S._kst=d.v||'';softRender()};
+const _vKundenK5=vKunden;vKunden=function(){const all=S.kunden;let h;if(S._kst){S.kunden=all.filter(k=>k.del||(k.status||'aktiv')===S._kst);try{h=_vKundenK5.apply(this,arguments)}finally{S.kunden=all}}else h=_vKundenK5.apply(this,arguments);
+  try{const i=h.indexOf('<section');const add=k5StatFilter()+k5DupCard();return i>0?h.slice(0,i)+add+h.slice(i):add+h}catch(e){return h}};
+function k5Chips(){if(S.view!=='kunden')return;document.querySelectorAll('#main [data-act="kunde"][data-id]').forEach(b=>{if(b.querySelector('.k5c')||b.closest('.k5d'))return;const k=kBy(b.dataset.id);const st=k&&k.status;if(!st||st==='aktiv')return;const c=document.createElement('span');c.className='k5c '+st;c.textContent=KST[st];(b.querySelector('b')||b).appendChild(c)})}
+const _renderK5=render;render=function(){const x=_renderK5.apply(this,arguments);try{k5Chips()}catch(e){}return x};
+const _softK5=softRender;softRender=function(){const x=_softK5.apply(this,arguments);try{k5Chips()}catch(e){}return x};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

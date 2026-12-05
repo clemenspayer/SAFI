@@ -35,6 +35,11 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.18
+
+- 20 Designs für die Überfällig-Kachel, Monochrom bei allen Stil-Listen, 12 neue Symbolformen
+- Paket 5: Kundenstatus mit Filter, Kündigungsfrist, Kontaktpersonen mit Rollen, Dubletten-Hinweis
+
 ### Neu in v41.17
 
 - Vorschauen im Designstil zeigen wieder ihre eigene Variante; „Schrift“ aus „Darstellung und Barrierefreiheit“ entfernt
