@@ -2260,6 +2260,14 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .k5f{margin:0 0 12px;flex-wrap:wrap}.k5c{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;font-size:.7rem;font-weight:700;vertical-align:middle;background:var(--sf2);color:var(--mut)}
 .k5c.interessent{background:color-mix(in srgb,#378ADD 14%,var(--sf));color:#1d5fa8}.k5c.pausiert{background:color-mix(in srgb,var(--warn) 16%,var(--sf));color:#9a5b00}.k5c.beendet{background:color-mix(in srgb,var(--bad) 10%,var(--sf));color:var(--bad)}
 .k5k a{color:var(--pri)}
+/* v41.19 Paket 6 */
+.si-l{display:grid;gap:8px}.si-r{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 160px auto;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--sf)}
+.si-n{display:grid;min-width:0}.si-n small{color:var(--mut)}.si-b{position:relative;height:10px;border-radius:99px;background:var(--sf2)}.si-b i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:#1D9E75}.si-b em{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.si-s{font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--sf2)}.si-r.unter .si-s{color:#9a5b00;background:color-mix(in srgb,var(--warn) 15%,var(--sf))}.si-r.unter .si-b i{background:#E59A00}.si-r.ueber .si-s{color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--sf))}.si-r.ueber .si-b i{background:var(--bad)}
+@media (max-width:640px){.si-r{grid-template-columns:1fr auto}.si-b{grid-column:1/-1;order:3}}
+.sz-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.sz-c{border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:8px}.sz-c.best{border-color:#1D9E75;box-shadow:0 0 0 2px color-mix(in srgb,#1D9E75 25%,transparent)}
+.sz-t{font-weight:700}.sz-c dl{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:4px 0 0}.sz-c dt{color:var(--mut)}.sz-c dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}.sz-c .big{font-weight:800;color:var(--ink);font-size:1.05rem}
+.wn-tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -13106,6 +13114,47 @@ const _vKundenK5=vKunden;vKunden=function(){const all=S.kunden;let h;if(S._kst){
 function k5Chips(){if(S.view!=='kunden')return;document.querySelectorAll('#main [data-act="kunde"][data-id]').forEach(b=>{if(b.querySelector('.k5c')||b.closest('.k5d'))return;const k=kBy(b.dataset.id);const st=k&&k.status;if(!st||st==='aktiv')return;const c=document.createElement('span');c.className='k5c '+st;c.textContent=KST[st];(b.querySelector('b')||b).appendChild(c)})}
 const _renderK5=render;render=function(){const x=_renderK5.apply(this,arguments);try{k5Chips()}catch(e){}return x};
 const _softK5=softRender;softRender=function(){const x=_softK5.apply(this,arguments);try{k5Chips()}catch(e){}return x};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.19 – Paket 6: Einsatzzeit Soll-Ist, Stundensatz-Szenarien, eigene Wissensnotizen */
+/* A98: Einsatzzeit Soll-Ist pro Kunde mit Warnung bei Unter- und Überschreitung */
+function sollIst(){const y=year(),ys=String(y);const t=today();const doy=Math.max(1,Math.round((dObj(t)-new Date(y,0,1))/864e5)+1);const ant=Math.min(1,doy/365);
+  return S.kunden.filter(k=>!k.del&&!k.archiv&&(k.status||'aktiv')==='aktiv').map(k=>{const ist=D('zeit',k.id).filter(z=>String(z.datum).startsWith(ys)).reduce((a,z)=>a+num(z.h),0);
+    const pv=praev(k,y);const soll=num(k.kontingent)||(pv.set?pv.sfk:0);if(!soll)return null;const erw=soll*ant;const st=ist>soll?'ueber':ist<erw*.8?'unter':'ok';return {k,soll,ist,erw,st,src:num(k.kontingent)?'Kontingent':'Präventionszeit SFK'}}).filter(Boolean)}
+function sollIstCard(){const L=sollIst();if(!L.length)return '';const ST={ok:'im Plan',unter:'unter Plan',ueber:'überschritten'};
+  return `<section class="card si"><header><h2>Einsatzzeit Soll-Ist ${year()}</h2><small>${L.filter(x=>x.st==='unter').length} unter Plan · ${L.filter(x=>x.st==='ueber').length} überschritten</small></header>
+   <p class="mut" style="margin-top:0">Soll aus dem Stundenkontingent oder, wenn keines eingetragen ist, aus der Präventionszeit für die Sicherheitsfachkraft. „Erwartet“ ist der Anteil, der bis heute erreicht sein sollte.</p>
+   <div class="si-l">${L.sort((a,b)=>(a.ist/a.erw)-(b.ist/b.erw)).map(x=>`<button class="si-r ${x.st}" data-act="kunde" data-id="${x.k.id}"><span class="si-n"><b>${esc(x.k.name||'Kunde')}</b><small>${x.src}: ${fN(x.ist,1)} von ${fN(x.soll,1)} h · erwartet ${fN(x.erw,1)} h</small></span>
+     <span class="si-b" aria-hidden="true"><i style="width:${Math.min(100,x.ist/x.soll*100).toFixed(1)}%"></i><em style="left:${Math.min(100,x.erw/x.soll*100).toFixed(1)}%"></em></span><span class="si-s">${ST[x.st]}</span></button>`).join('')}</div></section>`}
+const _vZeitL=vZeit;vZeit=function(){const h=_vZeitL.apply(this,arguments);try{const c=sollIstCard();const i=h.indexOf('<section');return c?(i>0?h.slice(0,i)+c+h.slice(i):h+c):h}catch(e){return h}};
+/* A101: Stundensatz-Szenarien vergleichen */
+const SZ_DEF=[{n:'Szenario A',s:90,h:1000},{n:'Szenario B',s:100,h:900},{n:'Szenario C',s:110,h:800}];
+function szCalc(x){const c=kCalc();const ums=Math.max(0,num(x.s))*Math.max(0,num(x.h));const G=Math.max(0,ums-c.ausg);const f=kFrei(G);return {ums,G,net:f.net,netM:f.net/12,est:f.est,svs:f.svs,ku:ums<=K26.ku}}
+function szCard(){const L=(S.settings.kalkSz||SZ_DEF).slice(0,3);const R=L.map(szCalc);const best=R.reduce((b,r,i)=>r.net>R[b].net?i:b,0);
+  return `<section class="card sz"><h2>Szenarien vergleichen</h2><p class="mut" style="margin-top:0">Was bleibt netto bei anderem Stundensatz oder anderen verrechenbaren Stunden? Betriebsausgaben und Versicherungen kommen aus der Kalkulation oben.</p>
+   <div class="sz-g">${L.map((x,i)=>`<div class="sz-c ${i===best?'best':''}"><input class="inp sz-t" data-sz="${i}|n" value="${esc(x.n)}" aria-label="Name des Szenarios" data-nomic>
+    <label class="f">Stundensatz netto<span class="v41-in"><input class="inp" inputmode="decimal" data-sz="${i}|s" value="${esc(String(x.s))}"><i>€</i></span></label>
+    <label class="f">Verrechenbare Stunden pro Jahr<span class="v41-in"><input class="inp" inputmode="decimal" data-sz="${i}|h" value="${esc(String(x.h))}"><i>h</i></span></label>
+    <dl><dt>Umsatz</dt><dd>${eur(R[i].ums)}</dd><dt>Gewinn</dt><dd>${eur(R[i].G)}</dd><dt>SVS und Steuer</dt><dd>−${eur(R[i].svs+R[i].est)}</dd><dt class="big">Netto pro Monat</dt><dd class="big">${eur(R[i].netM)}</dd></dl>
+    ${R[i].ku?'':'<small class="mut">über der Kleinunternehmergrenze: zzgl. USt verrechnen</small>'}</div>`).join('')}</div>
+   <p class="mut v41-sm">Vereinfachte Schätzung ohne Gewähr; maßgeblich sind die tatsächlichen Bescheide.</p></section>`}
+document.addEventListener('change',e=>{const t=e.target;if(!t.matches?.('[data-sz]'))return;const [i,k]=t.dataset.sz.split('|');const L=(S.settings.kalkSz||SZ_DEF).map(x=>({...x}));L[+i][k]=k==='n'?t.value:num(t.value);S.settings.kalkSz=L;Store.putSettings(true);softRender()});
+const _vKalkL=vKalk;vKalk=function(){const h=_vKalkL.apply(this,arguments);try{return h+szCard()}catch(e){return h}};
+/* A104: eigene Wissensnotizen mit Schlagworten */
+function wnCard(){const L=(S.settings.wnotes||[]).slice().sort((a,b)=>(b.d||'').localeCompare(a.d||''));const q=(S._wnq||'').toLowerCase();const tags=[...new Set(L.flatMap(n=>n.tags||[]))].sort();
+  const F=L.filter(n=>!q||(n.t+' '+n.x+' '+(n.tags||[]).join(' ')).toLowerCase().includes(q));
+  return `<section class="card wn"><header><h2>Meine Wissensnotizen</h2><button class="btn sm" data-act="wn-neu">Notiz anlegen</button></header>
+   ${L.length?`<input class="inp" type="search" id="wn-q" placeholder="Notizen durchsuchen …" value="${esc(S._wnq||'')}" data-nomic>${tags.length?`<div class="wn-tags">${tags.map(t=>`<button class="chip" data-act="wn-tag" data-v="${esc(t)}">#${esc(t)}</button>`).join('')}</div>`:''}
+   <div class="mc-l">${F.map(n=>`<div class="mc-r"><div><b>${esc(n.t)}</b><small>${esc(n.x).slice(0,220)}${(n.tags||[]).length?' · '+n.tags.map(t=>'#'+esc(t)).join(' '):''}</small></div><div class="acts"><button class="btn sm" data-act="wn-edit" data-id="${n.id}">Bearbeiten</button><button class="btn sm ghost" data-act="wn-del" data-id="${n.id}" aria-label="Notiz löschen">${ic('trash')}</button></div></div>`).join('')||'<p class="mut">Keine Treffer.</p>'}</div>`:'<p class="mut" style="margin:0">Eigene Merksätze, Auslegungen und Erfahrungen mit Schlagworten sammeln, z. B. #Leitern #AM-VO.</p>'}</section>`}
+const wnModal=n=>modal(`<h2>${n?'Notiz bearbeiten':'Neue Wissensnotiz'}</h2><div class="form">${fld('Titel','id="wn-t"',n?n.t:'')}<label class="f">Notiz<textarea class="inp" id="wn-x" rows="6">${esc(n?n.x:'')}</textarea></label>${fld('Schlagworte (mit Komma getrennt)','id="wn-g"',n?(n.tags||[]).join(', '):'')}</div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="wn-save" data-id="${n?n.id:''}">Speichern</button></div>`,{label:'Wissensnotiz'});
+A['wn-neu']=()=>wnModal(null);
+A['wn-edit']=d=>wnModal((S.settings.wnotes||[]).find(n=>n.id===d.id));
+A['wn-save']=d=>{const t=$('#wn-t').value.trim();if(!t){toast('Bitte einen Titel eingeben.');return}const L=S.settings.wnotes=S.settings.wnotes||[];const tags=$('#wn-g').value.split(',').map(x=>x.trim().replace(/^#/,'')).filter(Boolean);
+  const n=d.id&&L.find(x=>x.id===d.id);if(n)Object.assign(n,{t,x:$('#wn-x').value,tags,d:today()});else L.push({id:uid(),t,x:$('#wn-x').value,tags,d:today()});Store.putSettings(true);closeModal();softRender();toast('Notiz gespeichert.')};
+A['wn-del']=d=>{const L=S.settings.wnotes||[];const i=L.findIndex(n=>n.id===d.id);if(i<0)return;const [x]=L.splice(i,1);Store.putSettings(true);softRender();toast('Notiz gelöscht.',{act:'Rückgängig',fn:()=>{L.splice(i,0,x);Store.putSettings(true);softRender()}})};
+A['wn-tag']=d=>{S._wnq=d.v;softRender()};
+document.addEventListener('input',e=>{if(e.target.id!=='wn-q')return;S._wnq=e.target.value;clearTimeout(S._wnT);S._wnT=setTimeout(()=>{softRender();const i=$('#wn-q');if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}},250)});
+const _vStammL=vStamm;vStamm=function(){const h=_vStammL.apply(this,arguments);try{const t=(S.tab&&S.tab.stamm)||'';return t==='st'?h:h+wnCard()}catch(e){return h}};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

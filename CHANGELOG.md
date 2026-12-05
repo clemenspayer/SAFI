@@ -2,6 +2,12 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.19 – 5. Dezember 2026 (Paket 6 der 300 Vorschläge)
+
+- **Einsatzzeit Soll-Ist** (unter Zeit & Finanzen): pro aktivem Kunde die geleisteten Stunden des Jahres gegen das Soll, das aus dem Stundenkontingent oder der Präventionszeit stammt. Dazu kommt eine Markierung, wie viel bis heute erreicht sein sollte. Kunden unter Plan oder mit überschrittenem Soll sind hervorgehoben.
+- **Stundensatz-Szenarien** (unter Kalkulation): drei Szenarien mit Stundensatz und verrechenbaren Stunden nebeneinander, jeweils mit Umsatz, Gewinn, SVS und Steuer sowie Netto pro Monat. Das beste Szenario ist markiert.
+- **Meine Wissensnotizen** (unter Wissen und Recht): eigene Merksätze und Auslegungen mit Schlagworten, durchsuchbar und nach Schlagwort filterbar.
+
 ## v41.18 – 5. Dezember 2026 (Paket 5 der 300 Vorschläge)
 
 - **Überfällig-Kachel:** 20 Designs unter „Darstellung: Designstil“, z. B. Monochrom, Ruhig, Alarm, Minimal, Kompakt, Nur Liste, Zeitachse, Neon, Glas und Gitter.

@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.19
+
+- Paket 6: Einsatzzeit Soll-Ist, Stundensatz-Szenarien, eigene Wissensnotizen
+
 ### Neu in v41.18
 
 - 20 Designs für die Überfällig-Kachel, Monochrom bei allen Stil-Listen, 12 neue Symbolformen
