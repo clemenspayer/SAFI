@@ -2232,6 +2232,21 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .mc-l{display:grid;gap:8px;max-height:60vh;overflow:auto;margin:8px 0}.mc-r{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border:1px solid var(--line);border-radius:12px;flex-wrap:wrap}
 .mc-r>div:first-child{display:grid;gap:2px;min-width:0;flex:1 1 220px}.mc-r small{color:var(--mut)}
 .mc-wk{display:flex;gap:6px;flex-wrap:wrap;align-items:center;flex:1 1 100%}.mc-wk .inp{flex:1 1 140px;min-width:0}.mc-ph{cursor:pointer}
+/* v41.16 Paket 3 */
+.bg-cmp-g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.bg-cmp-g>div{display:grid;padding:10px 12px;border-radius:12px;background:var(--sf2)}.bg-cmp-g b{font-size:1.5rem}.bg-cmp-g span{font-size:.85rem;color:var(--mut)}
+.bg-cmp-g .ok b{color:#1D7A4E}.bg-cmp-g .bad b{color:var(--bad)}.bg-od{margin-top:10px}.bg-od summary{cursor:pointer;font-weight:600}
+.vn{position:relative;overflow:hidden;border-radius:12px;background:#000;max-height:60vh}.vn img{display:block;width:100%;max-height:60vh;object-fit:contain}
+.vn-a{position:absolute;inset:0;clip-path:inset(0 0 0 var(--vn))}.vn-a img{width:100%;height:100%}.vn::after{content:"";position:absolute;top:0;bottom:0;left:var(--vn);width:3px;background:#fff;box-shadow:0 0 6px rgba(0,0,0,.5)}
+.vn-l,.vn-r{position:absolute;top:8px;padding:2px 8px;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;font-size:.75rem}.vn-l{left:8px}.vn-r{right:8px}.vn-s{width:100%;margin:10px 0}
+.gal{margin:10px 0}.gal img{display:block;width:100%;max-height:60vh;object-fit:contain;border-radius:12px;background:#000}.gal figcaption{display:grid;margin-top:6px}.gal small{color:var(--mut)}
+#vo{position:fixed;inset:0;z-index:80;background:var(--bg);overflow:auto;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px));display:grid;gap:14px;align-content:start;max-width:760px;margin:0 auto}
+.vo-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.vo-top>div{display:grid}.vo-top small{color:var(--mut)}
+.vo-cnt{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.vo-cnt b{font-size:2.4rem;line-height:1}.vo-prev{margin-left:auto;font-size:.85rem;color:var(--bad);font-weight:600}
+.vo-big{display:grid;gap:10px}.vo-b{min-height:72px;border-radius:18px;border:2px solid var(--line);background:var(--sf);color:var(--ink);font:inherit;font-size:1.15rem;font-weight:700;cursor:pointer}.vo-b.pri{background:var(--pri);color:var(--on-pri,#fff);border-color:var(--pri)}
+.vo-ar{display:grid;gap:8px}.vo-ar label{display:flex;gap:10px;align-items:center;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--sf);min-height:48px;font-weight:600}.vo-ar label.on{background:color-mix(in srgb,#1D9E75 10%,var(--sf));text-decoration:line-through;color:var(--mut)}.vo-ar input{width:22px;height:22px}
+.vo-po{display:grid;gap:8px}.vo-po>div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:var(--sf2)}
+.vo-tools{display:flex;gap:8px;flex-wrap:wrap}#vo h3{margin:4px 0 0}
+#vo.glove .vo-b{min-height:96px;font-size:1.35rem}#vo.glove .btn{min-height:56px;font-size:1.05rem;padding:10px 18px}#vo.glove .vo-ar label{min-height:64px;font-size:1.1rem}#vo.glove .vo-ar input{width:30px;height:30px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -12882,6 +12897,73 @@ A['fr-note']=async()=>{if(!('Notification' in window)){toast('Dieser Browser unt
   const p=await Notification.requestPermission();if(p!=='granted'){toast('Benachrichtigungen wurden nicht erlaubt.');return}S.settings.frNote=true;S.settings.frNoteDay='';Store.putSettings(true);softRender();toast('Erinnerung an: beim Öffnen von SAFI für Fristen heute und morgen.');frNotify()};
 const _frRepCardG=frRepCard;frRepCard=function(){const h=_frRepCardG();return h.replace('</section>',`<div class="acts" style="margin-top:8px"><button class="btn sm ${S.settings.frNote?'pri':''}" data-act="fr-note" aria-pressed="${!!S.settings.frNote}">${S.settings.frNote?'Erinnerung beim Öffnen: an':'Erinnerung beim Öffnen einschalten'}</button></div><p class="mut" style="font-size:.85rem">SAFI erinnert einmal täglich beim Öffnen. Bei geschlossener App ist das ohne eigenen Server nicht möglich.</p></section>`)};
 setTimeout(frNotify,4000);
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.16 – Paket 3: Vor-Ort-Modus für Begehungen, Vergleich mit letzter Begehung, Vorher-Nachher, Fotogalerie */
+const curBeg=()=>{if(S.view!=='doc'||!S.did)return null;const b=docBy(S.did);return b&&b.typ==='beg'?b:null};
+const prevBeg=b=>D('beg',b.kundeId).filter(x=>x.id!==b.id&&(x.datum||'')<(b.datum||'9')).sort((a,c)=>(c.datum||'').localeCompare(a.datum||''))[0]||null;
+const begAreas=b=>String(b.bereiche||'').split(/[,;\n]+/).map(s=>s.trim()).filter(Boolean);
+const mgDone=m=>m.st==='umgesetzt'||m.st==='erledigt';
+/* A54: Vergleich mit letzter Begehung */
+function begCmp(b){const p=prevBeg(b);if(!p)return null;const pm=(p.maengel||[]);const open=pm.filter(m=>!mgDone(m)),done=pm.filter(mgDone);
+  const pTexts=new Set(pm.map(m=>String(m.text||'').trim().toLowerCase()).filter(Boolean));const neu=(b.maengel||[]).filter(m=>!pTexts.has(String(m.text||'').trim().toLowerCase()));return {p,open,done,neu}}
+function begCmpCard(b){const c=begCmp(b);if(!c)return '';
+  return `<section class="card bg-cmp" id="bg-cmp"><header><h2>Vergleich mit der letzten Begehung</h2><small>${fmtD(c.p.datum)}</small></header>
+   <div class="bg-cmp-g"><div class="ok"><b>${c.done.length}</b><span>behoben</span></div><div class="${c.open.length?'bad':'ok'}"><b>${c.open.length}</b><span>noch offen</span></div><div><b>${c.neu.length}</b><span>neu bei dieser Begehung</span></div></div>
+   ${c.open.length?`<details class="bg-od"><summary>Noch offene Mängel anzeigen</summary><div class="mc-l">${c.open.map(m=>`<div class="mc-r"><div><b>${esc(m.text||'Mangel')}</b><small>${esc(m.ort||'')}${m.bis?' · Frist '+fmtD(m.bis):''}</small></div><div class="acts">${m.foto?`<button class="btn sm" data-act="bg-nach" data-p="${c.p.id}" data-id="${m.id}">${m.fotoN?'Nachher-Foto ersetzen':'Nachher-Foto'}</button>`:''}<button class="btn sm" data-act="bg-fix" data-p="${c.p.id}" data-id="${m.id}">Behoben</button></div></div>`).join('')}</div></details>`:''}
+   <div class="acts" style="margin-top:10px"><button class="btn sm" data-act="bg-gal" data-k="${b.kundeId}">Fotogalerie des Kunden</button></div></section>`}
+A['bg-fix']=d=>{const p=docBy(d.p);const m=p&&(p.maengel||[]).find(x=>x.id===d.id);if(!m)return;m.st='umgesetzt';m.erl=today();putDoc(p,true);softRender();toast('Als behoben markiert.')};
+A['bg-nach']=async d=>{const p=docBy(d.p);const m=p&&(p.maengel||[]).find(x=>x.id===d.id);if(!m)return;const f=await pickPhoto();if(!f)return;busy('Foto wird gespeichert …');
+  try{m.fotoN=await storeImg(f,'img');putDoc(p,true);$('#layer').innerHTML='';softRender();A['bg-vn']({p:d.p,id:d.id})}catch(e){$('#layer').innerHTML='';toast('Foto konnte nicht verarbeitet werden.')}};
+/* M57: Vorher-Nachher mit Schieberegler */
+A['bg-vn']=d=>{const p=docBy(d.p);const m=p&&(p.maengel||[]).find(x=>x.id===d.id);if(!m||!m.foto||!m.fotoN)return;
+  modal(`<h2>Vorher – nachher</h2><p class="mut">${esc(m.text||'Mangel')}</p><div class="vn" style="--vn:50%"><img src="${imgSrc(m.foto)}" alt="Vorher"><div class="vn-a"><img src="${imgSrc(m.fotoN)}" alt="Nachher"></div><span class="vn-l">vorher</span><span class="vn-r">nachher</span></div>
+   <input type="range" min="0" max="100" value="50" class="vn-s" aria-label="Vorher und nachher vergleichen" oninput="this.previousElementSibling.style.setProperty('--vn',this.value+'%')"><div class="acts"><button class="btn" data-act="m-no">Schließen</button></div>`,{label:'Vorher und nachher'})};
+/* M58, M59: Fotogalerie pro Kunde mit Wischen */
+function galFotos(kid){const L=[];D('beg',kid).sort((a,b)=>(b.datum||'').localeCompare(a.datum||'')).forEach(b=>(b.maengel||[]).forEach(m=>{if(m.foto)L.push({src:imgSrc(m.foto),t:m.text||'Mangel',s:'Begehung '+fmtD(b.datum)+(m.ort?' · '+m.ort:''),beg:b.id});if(m.fotoN)L.push({src:imgSrc(m.fotoN),t:(m.text||'Mangel')+' (nachher)',s:'Begehung '+fmtD(b.datum),beg:b.id})}));
+  try{measures(kid,true).forEach(r=>{if(r.m.wk&&r.m.wk.foto)L.push({src:imgSrc(r.m.wk.foto),t:(r.m.t||'Maßnahme')+' (Nachweis)',s:'Wirksamkeitskontrolle '+fmtD(r.m.wk.d)})})}catch(e){}return L.filter(x=>x.src)}
+A['bg-gal']=d=>{const L=galFotos(d.k||S.kid);S._gal={L,i:0,f:''};if(!L.length){toast('Noch keine Fotos bei diesem Kunden.');return}galShow()};
+function galShow(){const g=S._gal;const begs=[...new Set(g.L.map(x=>x.s.split(' · ')[0]))];const L=g.f?g.L.filter(x=>x.s.startsWith(g.f)):g.L;const i=Math.min(g.i,L.length-1);const x=L[i];
+  modal(`<h2>Fotogalerie</h2><div class="acts"><select class="inp" data-act-sel="bg-galf" aria-label="Nach Begehung filtern"><option value="">Alle Fotos (${g.L.length})</option>${begs.map(b=>`<option value="${esc(b)}"${g.f===b?' selected':''}>${esc(b)}</option>`).join('')}</select></div>
+   <figure class="gal" id="gal-f"><img src="${x.src}" alt="${esc(x.t)}"><figcaption><b>${esc(x.t)}</b><small>${esc(x.s)} · ${i+1} von ${L.length}</small></figcaption></figure>
+   <div class="acts"><button class="btn" data-act="bg-galm" data-v="-1" ${i<=0?'disabled':''}>Zurück</button><button class="btn" data-act="bg-galm" data-v="1" ${i>=L.length-1?'disabled':''}>Weiter</button><button class="btn" data-act="m-no">Schließen</button></div>`,{label:'Fotogalerie'});
+  const f=$('#gal-f');if(f){let x0=null;f.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});f.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)A['bg-galm']({v:dx<0?1:-1})})}}
+A['bg-galm']=d=>{const g=S._gal;if(!g)return;const n=(g.f?g.L.filter(x=>x.s.startsWith(g.f)):g.L).length;g.i=Math.max(0,Math.min(n-1,g.i+(+d.v)));galShow()};
+document.addEventListener('change',e=>{const s=e.target.closest&&e.target.closest('[data-act-sel="bg-galf"]');if(!s||!S._gal)return;S._gal.f=s.value;S._gal.i=0;galShow()});
+document.addEventListener('keydown',e=>{if(!S._gal||!$('#gal-f'))return;if(e.key==='ArrowRight')A['bg-galm']({v:1});if(e.key==='ArrowLeft')A['bg-galm']({v:-1})});
+/* M37–M51: Vor-Ort-Modus */
+function vorOrt(){const b=curBeg();if(!b)return;if(!b.voStart){b.voStart=Date.now();b.voPause=0;putDoc(b)}
+  const ar=begAreas(b);const ok=b.bereicheOk||[];const c=begCmp(b);const n=(b.maengel||[]).length;const on=!!(S.settings&&S.settings.voGlove);
+  let w=$('#vo');if(!w){w=document.createElement('div');w.id='vo';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-label','Begehung vor Ort');document.body.appendChild(w)}
+  w.className=on?'glove':'';
+  w.innerHTML=`<div class="vo-top"><div><b>${esc(kBy(b.kundeId)?.name||'Begehung')}</b><small>Begehung ${fmtD(b.datum)} · <span id="vo-t">0 min</span> · ${navigator.onLine?'online':'offline – alles wird lokal gespeichert'}</small></div><button class="btn" data-act="vo-x">Fertig</button></div>
+   <div class="vo-cnt"><b>${n}</b><span>${n===1?'Mangel':'Mängel'} erfasst</span>${c?`<span class="vo-prev">${c.open.length} offen aus ${fmtD(c.p.datum)}</span>`:''}</div>
+   <div class="vo-big"><button class="vo-b pri" data-act="vo-foto">Mangel mit Foto</button><button class="vo-b" data-act="vo-neu">Mangel ohne Foto</button><button class="vo-b" data-act="vo-voice">Sprachnotiz</button></div>
+   ${ar.length?`<h3>Bereiche</h3><div class="vo-ar">${ar.map((a,i)=>`<label class="${ok.includes(a)?'on':''}"><input type="checkbox" data-voa="${i}" ${ok.includes(a)?'checked':''}> ${esc(a)}</label>`).join('')}</div><p class="mut">${ok.filter(x=>ar.includes(x)).length} von ${ar.length} Bereichen begangen</p>`:''}
+   ${c&&c.open.length?`<h3>Noch offen aus der letzten Begehung</h3><div class="vo-po">${c.open.slice(0,8).map(m=>`<div><span>${esc(m.text||'Mangel')}${m.ort?' <small>· '+esc(m.ort)+'</small>':''}</span><button class="btn sm" data-act="bg-fix" data-p="${c.p.id}" data-id="${m.id}">Behoben</button></div>`).join('')}</div>`:''}
+   <div class="vo-tools"><button class="btn sm ${S.settings.wakeOn?'pri':''}" data-act="wake-tg">${S.settings.wakeOn?'Bildschirm bleibt an':'Bildschirm anlassen'}</button><button class="btn sm" data-act="torch-tg">Taschenlampe</button><button class="btn sm ${on?'pri':''}" data-act="vo-glove" aria-pressed="${on}">Handschuh-Modus</button><button class="btn sm" data-act="vo-pause">${b.voPauseAt?'Fortsetzen':'Pause'}</button></div>`;
+  voTick()}
+let VOT=null;function voTick(){clearInterval(VOT);const upd=()=>{const b=curBeg();const el=$('#vo-t');if(!b||!el){clearInterval(VOT);return}const now=b.voPauseAt||Date.now();const ms=now-b.voStart-(b.voPause||0);el.textContent=Math.max(0,Math.round(ms/60000))+' min'+(b.voPauseAt?' (Pause)':'')};upd();VOT=setInterval(upd,30000)}
+const voClose=()=>{const w=$('#vo');if(w)w.remove();clearInterval(VOT)};
+A['vo-open']=()=>vorOrt();
+A['vo-x']=()=>{voClose();softRender()};
+A['vo-foto']=async()=>{voClose();await A['mangel-foto']();setTimeout(()=>{if(curBeg())vorOrtBtnHint()},100)};
+A['vo-neu']=()=>{voClose();A['mangel-neu']()};
+A['vo-voice']=()=>{voClose();A['beg-voice']()};
+A['vo-glove']=()=>{S.settings.voGlove=!S.settings.voGlove;Store.putSettings(true);vorOrt()};
+A['vo-pause']=()=>{const b=curBeg();if(!b)return;if(b.voPauseAt){b.voPause=(b.voPause||0)+(Date.now()-b.voPauseAt);b.voPauseAt=0}else b.voPauseAt=Date.now();putDoc(b);vorOrt()};
+function vorOrtBtnHint(){}
+document.addEventListener('change',e=>{const i=e.target;if(!i.matches||!i.matches('#vo [data-voa]'))return;const b=curBeg();if(!b)return;const a=begAreas(b)[+i.dataset.voa];const s=new Set(b.bereicheOk||[]);i.checked?s.add(a):s.delete(a);b.bereicheOk=[...s];putDoc(b);vorOrt()});
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('#vo [data-act]');if(!t)return;const a=t.dataset.act;if(a==='bg-fix'){setTimeout(vorOrt,50)}if(a==='wake-tg'||a==='torch-tg')setTimeout(()=>{if($('#vo'))vorOrt()},400)});
+/* In die Begehungsseite einhängen */
+function begDom(){const b=curBeg();const m=$('#main');if(!b||!m)return;
+  if(!m.querySelector('.vo-open')){const btn=document.createElement('button');btn.className='btn pri vo-open';btn.dataset.act='vo-open';btn.textContent='Vor-Ort-Modus';const t=m.querySelector('.top .acts, .top')||m.firstElementChild;if(t)t.appendChild(btn)}
+  if(!m.querySelector('#bg-cmp')){const h=begCmpCard(b);if(h){const t=m.querySelector('.top');(t||m.firstElementChild).insertAdjacentHTML('afterend',h)}}
+  m.querySelectorAll('[data-dx$="|text"]').forEach(el=>{const id=(el.dataset.dx||'').split('|')[1];const mg=(b.maengel||[]).find(x=>x.id===id);if(!mg||!mg.foto||!mg.fotoN||el.parentElement.querySelector('.vn-b'))return;
+    const x=document.createElement('button');x.type='button';x.className='btn sm vn-b';x.dataset.act='bg-vn';x.dataset.p=b.id;x.dataset.id=id;x.textContent='Vorher – nachher';el.insertAdjacentElement('afterend',x)})}
+const _renderV41h=render;render=function(){const x=_renderV41h.apply(this,arguments);try{begDom()}catch(e){}return x};
+const _softV41h=softRender;softRender=function(){const x=_softV41h.apply(this,arguments);try{begDom()}catch(e){}return x};
+A['bg-galf']=A['bg-galf']||(()=>{});
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

@@ -2,6 +2,13 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.16 – 5. Dezember 2026 (Paket 3 der 300 Vorschläge)
+
+- **Vor-Ort-Modus für Begehungen:** Großer Vollbild-Modus mit den Knöpfen „Mangel mit Foto“, „Mangel ohne Foto“ und „Sprachnotiz“. Dazu kommen ein Mängel-Zähler, die Dauer der Begehung (mit Pause), die Bereiche zum Abhaken und ein Offline-Hinweis. Der Handschuh-Modus macht alle Tippflächen noch größer. „Bildschirm anlassen“ und „Taschenlampe“ sind direkt erreichbar.
+- **Vergleich mit der letzten Begehung:** Zeigt, wie viele Mängel seitdem behoben, noch offen und neu sind. Offene Mängel lassen sich direkt als behoben markieren.
+- **Vorher-Nachher:** Für offene Mängel mit Foto kann ein Nachher-Foto ergänzt werden. Ein Schieberegler vergleicht beide Bilder.
+- **Fotogalerie pro Kunde:** Alle Fotos aus Begehungen und Wirksamkeitskontrollen, filterbar nach Begehung. Durchblättern per Wischen oder mit den Pfeiltasten.
+
 ## v41.15 – 5. Dezember 2026 (Paket 2 der 300 Vorschläge)
 
 - **Maßnahmen-Check** oben in der Maßnahmen-Übersicht: offene Maßnahmen ohne Frist, ohne Verantwortliche, umgesetzte Maßnahmen ohne Wirksamkeitskontrolle und Gefährdungen ab Risiko 8, die nur PSA-Maßnahmen haben (STOP-Prinzip). Ein Tipp öffnet die Liste mit Sprung zur jeweiligen Stelle.

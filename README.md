@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.16
+
+- Paket 3: Vor-Ort-Modus mit Handschuh-Modus, Vergleich mit letzter Begehung, Vorher-Nachher-Fotos, Fotogalerie pro Kunde
+
 ### Neu in v41.15
 
 - Paket 2: Maßnahmen-Check, STOP-Prüfung, Wirksamkeitskontrolle mit Foto, CSV- und Druck-Export, Fristen-Bericht, Erinnerung beim Öffnen
