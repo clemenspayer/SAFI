@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.20
+
+- Paket 7: Datenschutz-Auskunft, Aufbewahrungs-Check, Was ist neu, Nutzungsstatistik, Fehlerprotokoll, Gerätewechsel-Assistent
+
 ### Neu in v41.19
 
 - Paket 6: Einsatzzeit Soll-Ist, Stundensatz-Szenarien, eigene Wissensnotizen

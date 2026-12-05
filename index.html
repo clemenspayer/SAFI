@@ -2268,6 +2268,9 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .sz-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.sz-c{border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;gap:8px}.sz-c.best{border-color:#1D9E75;box-shadow:0 0 0 2px color-mix(in srgb,#1D9E75 25%,transparent)}
 .sz-t{font-weight:700}.sz-c dl{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:4px 0 0}.sz-c dt{color:var(--mut)}.sz-c dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}.sz-c .big{font-weight:800;color:var(--ink);font-size:1.05rem}
 .wn-tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+/* v41.20 Paket 7 */
+.aufb-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.us-l{margin:0;padding-left:20px;display:grid;gap:4px}.us-l li{display:flex;justify-content:space-between;gap:10px}.us-l span{font-family:ui-monospace,monospace;font-size:.85rem}
+.dw{display:grid;gap:10px;padding-left:20px}.ds .acts .inp{flex:1 1 220px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -13155,6 +13158,64 @@ A['wn-del']=d=>{const L=S.settings.wnotes||[];const i=L.findIndex(n=>n.id===d.id
 A['wn-tag']=d=>{S._wnq=d.v;softRender()};
 document.addEventListener('input',e=>{if(e.target.id!=='wn-q')return;S._wnq=e.target.value;clearTimeout(S._wnT);S._wnT=setTimeout(()=>{softRender();const i=$('#wn-q');if(i){i.focus();i.setSelectionRange(i.value.length,i.value.length)}},250)});
 const _vStammL=vStamm;vStamm=function(){const h=_vStammL.apply(this,arguments);try{const t=(S.tab&&S.tab.stamm)||'';return t==='st'?h:h+wnCard()}catch(e){return h}};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.20 – Paket 7: Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Was ist neu, Fehlerprotokoll, Nutzungsstatistik, Gerätewechsel-Assistent */
+/* A117: Datenschutz-Auskunft – alle Stellen, an denen eine Person vorkommt */
+const DOCN={beg:'Begehung',unf:'Unfall',uw:'Unterweisung',sitz:'Sitzung',psy:'Psychische Belastungen',mschg:'Mutterschutz',rech:'Rechnung',zeit:'Zeiteintrag',datei:'Datei',pruef:'Prüfung',psa:'PSA',ex:'Explosionsschutz',ang:'Angebot',ausg:'Ausgabe',vgu:'Untersuchung'};
+function dsFind(q){q=String(q||'').trim().toLowerCase();if(q.length<3)return [];const out=[];
+  const walk=(o,path,hit)=>{if(o==null)return;if(typeof o==='string'){if(o.toLowerCase().includes(q)&&!/^(d:data:|a:|data:)/.test(o))hit(path,o);return}if(typeof o!=='object')return;
+    if(Array.isArray(o))o.forEach((x,i)=>walk(x,path,hit));else for(const [k,v] of Object.entries(o))if(!/^(data|foto|fotoN|sig[A-Za-z]*|bg)$/.test(k))walk(v,path?path+' › '+k:k,hit)};
+  const add=(where,kid,go)=>(path,val)=>out.push({where,kid,go,path,val:val.length>140?val.slice(0,140)+' …':val});
+  S.kunden.filter(k=>!k.del).forEach(k=>walk(k,'',add('Kundendaten: '+(k.name||''),k.id,{a:'kunde',id:k.id,t:'daten'})));
+  S.plaetze.forEach(p=>walk(p,'',add('Arbeitsplatz: '+(p.name||''),p.kundeId,{a:'platz',id:p.id})));
+  S.docs.forEach(d=>walk(d,'',add((DOCN[d.typ]||'Dokument')+(d.datum?' '+fmtD(d.datum):'')+(d.titel?': '+d.titel:''),d.kundeId,{a:'doc',id:d.id})));
+  return out}
+function dsCard(){return `<section class="card ds"><h2>Datenschutz-Auskunft</h2><p class="mut" style="margin-top:0">Findet alle Stellen, an denen eine Person vorkommt – für eine Auskunft nach Art. 15 DSGVO oder vor dem Löschen.</p>
+  <div class="acts"><input class="inp" id="ds-q" placeholder="Name der Person, mindestens 3 Zeichen" data-nomic><button class="btn" data-act="ds-go">Suchen</button></div></section>`}
+A['ds-go']=()=>{const q=$('#ds-q')?.value||'';const L=dsFind(q);S._ds={q,L};if(q.trim().length<3){toast('Bitte mindestens 3 Zeichen eingeben.');return}
+  modal(`<h2>Auskunft: „${esc(q)}“</h2><p class="mut">${L.length} Fundstellen in ${new Set(L.map(x=>x.where)).size} Einträgen.</p>${L.length?`<div class="mc-l">${L.map(x=>`<div class="mc-r"><div><b>${esc(x.where)}</b><small>${esc(mcKName(x.kid))}${x.path?' · '+esc(x.path):''}: ${esc(x.val)}</small></div><button class="btn sm" data-act="mc-go" data-g='${esc(JSON.stringify(x.go))}' data-k="${esc(x.kid||'')}">Öffnen</button></div>`).join('')}</div>`:'<p>Keine Fundstellen.</p>'}
+   <div class="acts">${L.length?'<button class="btn" data-act="ds-print">Auskunft drucken</button><button class="btn" data-act="ds-json">Als Datei (JSON)</button>':''}<button class="btn" data-act="m-no">Schließen</button></div>`,{label:'Datenschutz-Auskunft'})};
+A['ds-print']=()=>{const d=S._ds;if(!d)return;printHtml('Datenschutz-Auskunft: '+d.q,`<p>Gespeicherte Angaben zu „${esc(d.q)}“ (${d.L.length} Fundstellen).</p><table><thead><tr><th>Eintrag</th><th>Kunde</th><th>Feld</th><th>Inhalt</th></tr></thead><tbody>${d.L.map(x=>`<tr><td>${esc(x.where)}</td><td>${esc(mcKName(x.kid))}</td><td>${esc(x.path)}</td><td>${esc(x.val)}</td></tr>`).join('')}</tbody></table>`)};
+A['ds-json']=()=>{const d=S._ds;if(!d)return;const blob=new Blob([JSON.stringify({person:d.q,erstellt:today(),fundstellen:d.L.map(x=>({eintrag:x.where,kunde:mcKName(x.kid),feld:x.path,inhalt:x.val}))},null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Auskunft_'+d.q.replace(/[^\wäöüÄÖÜß-]+/g,'_')+'_'+today()+'.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
+/* A118: Aufbewahrungs-Check mit selbst festgelegten Fristen */
+const AUFB=[['beg','Begehungen'],['unf','Unfälle'],['uw','Unterweisungen'],['sitz','Sitzungen'],['rech','Rechnungen'],['zeit','Zeiteinträge'],['datei','Dateien']];
+function aufbCard(){const y=S.settings.aufb||{};const t=today();const old=AUFB.flatMap(([k,n])=>{const j=+y[k];if(!j)return [];const lim=addM(t,-12*j);return S.docs.filter(d=>d.typ===k&&d.datum&&d.datum<lim).map(d=>({d,n}))});
+  return `<section class="card aufb"><h2>Aufbewahrung</h2><p class="mut" style="margin-top:0">Lege fest, wie viele Jahre du Einträge aufbewahrst. SAFI zeigt dann, was älter ist. Die gesetzlichen Fristen hängen vom Einzelfall ab; prüfe sie, bevor du etwas löschst.</p>
+   <div class="aufb-g">${AUFB.map(([k,n])=>`<label class="f">${n}<span class="v41-in"><input class="inp" inputmode="numeric" data-aufb="${k}" value="${esc(String(y[k]||''))}" placeholder="–"><i>Jahre</i></span></label>`).join('')}</div>
+   ${old.length?`<p style="margin:10px 0 4px"><b>${old.length} Einträge</b> sind älter als die festgelegte Frist.</p><div class="mc-l">${old.slice(0,50).map(({d,n})=>`<div class="mc-r"><div><b>${n} vom ${fmtD(d.datum)}</b><small>${esc(mcKName(d.kundeId))}${d.titel?' · '+esc(d.titel):''}</small></div><button class="btn sm" data-act="mc-go" data-g='${esc(JSON.stringify({a:'doc',id:d.id}))}' data-k="${esc(d.kundeId||'')}">Öffnen</button></div>`).join('')}</div>`:Object.values(y).some(Boolean)?'<p class="mut" style="margin:10px 0 0">Keine Einträge älter als die festgelegten Fristen.</p>':''}</section>`}
+document.addEventListener('change',e=>{const t=e.target;if(!t.matches?.('[data-aufb]'))return;const y=S.settings.aufb=S.settings.aufb||{};const v=parseInt(t.value,10);if(v>0)y[t.dataset.aufb]=v;else delete y[t.dataset.aufb];Store.putSettings(true);softRender()});
+/* A137: Fehlerprotokoll */
+const ERRS=[];addEventListener('error',e=>{ERRS.push({t:new Date().toISOString(),m:String(e.message||e.error||'Fehler'),s:(e.filename||'').split('/').pop()+':'+(e.lineno||'')});if(ERRS.length>50)ERRS.shift()});
+addEventListener('unhandledrejection',e=>{ERRS.push({t:new Date().toISOString(),m:'Promise: '+String(e.reason&&e.reason.message||e.reason)});if(ERRS.length>50)ERRS.shift()});
+A['err-copy']=async()=>{const txt=`SAFI Fehlerprotokoll\n${navigator.userAgent}\n\n`+(ERRS.length?ERRS.map(x=>`${x.t} ${x.m} ${x.s||''}`).join('\n'):'Keine Fehler in dieser Sitzung.');try{await navigator.clipboard.writeText(txt);toast('Fehlerprotokoll kopiert – du kannst es in eine E-Mail einfügen.')}catch(e){modal(`<h2>Fehlerprotokoll</h2><textarea class="inp" rows="10" readonly data-nomic>${esc(txt)}</textarea><div class="acts"><button class="btn" data-act="m-no">Schließen</button></div>`)}};
+/* A150: Nutzungsstatistik, nur auf diesem Gerät */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-act]');if(!b||!S.settings)return;const a=b.dataset.act;if(/^(m-no|ov|go-ev|mc-go)$/.test(a))return;const u=S.settings.usage=S.settings.usage||{};u[a]=(u[a]||0)+1;clearTimeout(S._usT);S._usT=setTimeout(()=>{try{Store.putSettings(true)}catch(x){}},4000)},true);
+function usageCard(){const u=Object.entries(S.settings.usage||{}).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  return `<section class="card us"><h2>Nutzung auf diesem Gerät</h2><p class="mut" style="margin-top:0">Welche Funktionen du am häufigsten verwendest. Die Zählung bleibt auf diesem Gerät und wird nicht übertragen.</p>
+   ${u.length?`<ol class="us-l">${u.map(([a,n])=>`<li><span>${esc(a)}</span><b>${n}×</b></li>`).join('')}</ol><div class="acts"><button class="btn sm ghost" data-act="us-reset">Zählung zurücksetzen</button></div>`:'<p class="mut">Noch keine Daten.</p>'}
+   <div class="acts" style="margin-top:8px"><button class="btn sm" data-act="err-copy">Fehlerprotokoll kopieren</button><button class="btn sm" data-act="dw-open">Gerätewechsel-Assistent</button></div></section>`}
+A['us-reset']=()=>{S.settings.usage={};Store.putSettings(true);softRender()};
+/* A148: Gerätewechsel-Assistent */
+A['dw-open']=()=>modal(`<h2>Auf ein neues Gerät umziehen</h2><ol class="dw">
+  <li><b>Sicherung erstellen.</b> Auf dem alten Gerät unter Einstellungen → Daten, Sync und Export eine Sicherung oder Sync-Datei speichern. Mit Passwort, wenn die Datei per E-Mail oder Cloud reist.</li>
+  <li><b>Datei übertragen.</b> Per Cloud-Ordner, USB-Kabel, AirDrop oder Nearby Share auf das neue Gerät bringen.</li>
+  <li><b>SAFI öffnen.</b> Auf dem neuen Gerät SAFI öffnen und als App installieren (Einstellungen → App und Geräte).</li>
+  <li><b>Sicherung einspielen.</b> Unter Daten, Sync und Export die Datei importieren und das Passwort eingeben.</li>
+  <li><b>Prüfen.</b> Kundenanzahl und letzte Einträge vergleichen. Erst dann die Daten am alten Gerät löschen.</li></ol>
+  <p class="mut">Aktuell gespeichert: ${S.kunden.filter(k=>!k.del).length} Kunden, ${S.plaetze.length} Arbeitsplätze, ${S.docs.length} Einträge.</p><div class="acts"><button class="btn pri" data-act="m-no">Verstanden</button></div>`,{label:'Gerätewechsel'});
+const _vEinstM=vEinst;vEinst=function(){const h=_vEinstM.apply(this,arguments);if(typeof h!=='string'||h.includes('class="card ds"'))return h;return h+dsCard()+aufbCard()+usageCard()};
+try{const g=EGRP.find(x=>x[0]==='daten');if(g)g[2]=new RegExp(g[2].source+'|^Datenschutz-Auskunft$|^Aufbewahrung$|^Nutzung auf diesem Gerät$')}catch(e){}
+/* A144: Was ist neu – einmal nach jedem Update */
+const WHATSNEW=[['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
+ ['v41.19','Einsatzzeit Soll-Ist, Stundensatz-Szenarien und eigene Wissensnotizen.'],['v41.18','Überfällig-Kachel mit 20 Designs, Monochrom überall, neue Symbolformen; Kundenstatus, Kündigungsfrist, Kontaktpersonen und Dubletten-Hinweis.'],
+ ['v41.17','Unterweisungsplan, Fremdfirmen-Unterweisungen und Jahresbericht pro Kunde.'],['v41.16','Vor-Ort-Modus für Begehungen, Vergleich mit der letzten Begehung, Vorher-Nachher und Fotogalerie.']];
+function wnShow(force){const cur=WHATSNEW[0][0];if(!force&&(!S.settings||S.settings.seenVer===cur))return;if(!force&&!S.settings.seenVer){S.settings.seenVer=cur;Store.putSettings(true);return}
+  const seen=S.settings.seenVer;const L=force?WHATSNEW:WHATSNEW.slice(0,Math.max(1,WHATSNEW.findIndex(x=>x[0]===seen)<0?WHATSNEW.length:WHATSNEW.findIndex(x=>x[0]===seen)));
+  S.settings.seenVer=cur;Store.putSettings(true);modal(`<h2>Neu in SAFI</h2><div class="mc-l">${L.map(([v,t])=>`<div class="mc-r"><div><b>${v}</b><small>${esc(t)}</small></div></div>`).join('')}</div><p class="mut">Alle Änderungen stehen in der Hilfe und im CHANGELOG.</p><div class="acts"><button class="btn pri" data-act="m-no">Los geht's</button></div>`,{label:'Neu in SAFI'})}
+A['wn-show']=()=>wnShow(true);
+setTimeout(()=>{try{if(!$('#layer')?.childElementCount&&!document.querySelector('.onb'))wnShow(false)}catch(e){}},2500);
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

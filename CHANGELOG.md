@@ -2,6 +2,15 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.20 – 5. Dezember 2026 (Paket 7 der 300 Vorschläge)
+
+- **Datenschutz-Auskunft** (Einstellungen → Daten): findet alle Stellen, an denen eine Person vorkommt, in Kundendaten, Arbeitsplätzen und allen Einträgen. Die Auskunft lässt sich drucken oder als Datei speichern, z. B. für eine Anfrage nach Art. 15 DSGVO.
+- **Aufbewahrung:** Pro Datenart legst du fest, wie viele Jahre du Einträge aufbewahrst. SAFI listet dann die älteren auf. Gesetzliche Fristen sind nicht vorgegeben; sie hängen vom Einzelfall ab.
+- **Was ist neu:** Nach einem Update zeigt SAFI einmal kurz die Neuerungen.
+- **Nutzung auf diesem Gerät:** die meistverwendeten Funktionen. Die Zählung bleibt lokal.
+- **Fehlerprotokoll kopieren:** Fehler der aktuellen Sitzung lassen sich für eine Rückmeldung kopieren.
+- **Gerätewechsel-Assistent:** Schritt für Schritt auf ein neues Gerät umziehen.
+
 ## v41.19 – 5. Dezember 2026 (Paket 6 der 300 Vorschläge)
 
 - **Einsatzzeit Soll-Ist** (unter Zeit & Finanzen): pro aktivem Kunde die geleisteten Stunden des Jahres gegen das Soll, das aus dem Stundenkontingent oder der Präventionszeit stammt. Dazu kommt eine Markierung, wie viel bis heute erreicht sein sollte. Kunden unter Plan oder mit überschrittenem Soll sind hervorgehoben.
