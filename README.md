@@ -35,6 +35,11 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.26
+
+- Heute-Kachel am Handy ohne überlagerten Text
+- Paket 13: große Auswahlknöpfe, „Gespeichert“-Hinweis, Vollbild-Editor
+
 ### Neu in v41.25
 
 - Grundriss mit Bearbeiten-Modus oben, gesperrte Ansicht öffnet Räume, Mini-Karte oben rechts

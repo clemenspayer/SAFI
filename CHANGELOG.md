@@ -2,6 +2,13 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.26 – 5. Dezember 2026 (Paket 13 der 300 Vorschläge)
+
+- **Fehlerbehebung Heute-Kachel (Handy):** Der Titel „Heute“ überlagerte die Zeitangabe. Ursache war ein doppelter Einklapp-Pfeil. Kacheln mit eigenem Minimieren-Knopf bekommen keinen zweiten mehr, und der Kopf bricht bei wenig Platz sauber um.
+- **Große Auswahlknöpfe (Handy):** Kurze Auswahllisten, z. B. der Status von Maßnahmen, erscheinen als große Knöpfe zum Antippen.
+- **„Gespeichert“:** Nach jeder Änderung bestätigt oben rechts kurz ein Hinweis, dass automatisch gespeichert wurde.
+- **Vollbild-Editor:** Neben dem Mikrofon in Textfeldern öffnet ein Knopf den Text bildschirmfüllend, mit Wortzähler.
+
 ## v41.25 – 5. Dezember 2026 (Paket 12 der 300 Vorschläge)
 
 - **Grundriss: Bearbeiten oder gesperrt.** Oben steht ein Knopf „Bearbeiten“.

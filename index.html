@@ -2298,6 +2298,19 @@ fieldset.f{border:0;padding:0;margin:0}fieldset.f legend{font-weight:600;margin-
 .gr-mode .btn{flex:none;min-width:120px}.grw.gr-edit{outline:3px solid color-mix(in srgb,var(--pri) 55%,transparent);outline-offset:-3px}.grw.gr-edit .gr-r{cursor:move}.grw:not(.gr-edit) .gr-h{display:none}.grw:not(.gr-edit) .gr-r{cursor:pointer}
 .gr-mini{top:10px;bottom:auto!important}
 .tips-all{display:block;margin:-4px 0 12px auto;font-size:.85rem}
+/* v41.26 Heute-Kachel Kopf am Handy */
+#main .tl2>header{flex-wrap:wrap;row-gap:2px;min-width:0}#main .tl2>header h2{flex:none}#main .tl2>header>small{min-width:0;flex:1 1 160px;overflow:hidden;text-overflow:ellipsis}
+#main section.card>header h2{flex-shrink:0}
+/* v41.26 Paket 13 */
+.selseg-src{position:absolute!important;width:1px!important;height:1px!important;opacity:0;pointer-events:none}
+.selseg{display:flex;flex-wrap:wrap;gap:6px}.selseg button{min-width:44px;min-height:44px;padding:6px 12px;border-radius:12px;border:1px solid var(--line);background:var(--sf);color:var(--ink);font:inherit;font-weight:650;cursor:pointer}
+.selseg button.on{background:var(--pri);border-color:var(--pri);color:var(--on-pri,#fff)}.selseg button:disabled{opacity:.5}
+.savepill{position:fixed;right:14px;top:calc(10px + env(safe-area-inset-top,0px));z-index:94;padding:5px 12px;border-radius:999px;background:#1D7A4E;color:#fff;font-size:.78rem;font-weight:700;opacity:0;transform:translateY(-6px);transition:opacity .2s,transform .2s;pointer-events:none}
+.savepill.on{opacity:.95;transform:none}
+.micw>.fsb{position:absolute;right:46px;bottom:7px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--sf);color:var(--mut);display:grid;place-items:center;cursor:pointer;z-index:2}
+.micw>textarea{padding-right:88px!important}
+.fsed{position:fixed;inset:0;z-index:99;background:var(--bg);display:grid;grid-template-rows:auto 1fr;gap:10px;padding:calc(12px + env(safe-area-inset-top,0px)) 14px calc(14px + env(safe-area-inset-bottom,0px))}
+.fsed-top{display:flex;align-items:center;gap:10px}.fsed-top b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fsed textarea{width:100%;height:100%;resize:none;font-size:17px!important;line-height:1.5}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -12916,7 +12929,7 @@ function ftMark(root){root.querySelectorAll('.ev:not([data-ft])').forEach(ev=>{e
 function lazyImg(root){root.querySelectorAll('img:not([loading])').forEach(i=>{i.loading='lazy';i.decoding='async'})}
 /* M15: Kacheln der Übersicht einklappen */
 function dashCollapse(){const m=document.getElementById('main');if(!m||S.view!=='dash')return;const col=S.settings.dashCol||{};
-  m.querySelectorAll(':scope section.card>header, :scope .d5-mg section.card>header, :scope .d3top section.card>header').forEach(hd=>{const c=hd.parentElement;if(hd.querySelector('.dc-t'))return;
+  m.querySelectorAll(':scope section.card>header, :scope .d5-mg section.card>header, :scope .d3top section.card>header').forEach(hd=>{const c=hd.parentElement;if(hd.querySelector('.dc-t,.d5-min'))return;
     const key=(hd.querySelector('h2,b,h3')?.textContent||'').trim().slice(0,40);if(!key)return;const b=document.createElement('button');b.type='button';b.className='dc-t';b.setAttribute('aria-label',key+' ein- oder ausklappen');
     b.setAttribute('aria-expanded',String(!col[key]));b.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>';
     b.onclick=e=>{e.stopPropagation();const c2=S.settings.dashCol=S.settings.dashCol||{};c2[key]=!c2[key];if(!c2[key])delete c2[key];Store.putSettings(true);c.classList.toggle('dc-off',!!c2[key]);b.setAttribute('aria-expanded',String(!c2[key]))};
@@ -13238,7 +13251,7 @@ A['dw-open']=()=>modal(`<h2>Auf ein neues Gerät umziehen</h2><ol class="dw">
 const _vEinstM=vEinst;vEinst=function(){const h=_vEinstM.apply(this,arguments);if(typeof h!=='string'||h.includes('class="card ds"'))return h;return h+dsCard()+aufbCard()+usageCard()};
 try{const g=EGRP.find(x=>x[0]==='daten');if(g)g[2]=new RegExp(g[2].source+'|^Datenschutz-Auskunft$|^Aufbewahrung$|^Nutzung auf diesem Gerät$')}catch(e){}
 /* A144: Was ist neu – einmal nach jedem Update */
-const WHATSNEW=[['v41.25','Grundriss mit Knopf „Bearbeiten“ oben: Räume nur im Bearbeiten-Modus verschieben, in der gesperrten Ansicht öffnet ein Tipp die Gefährdungen. Mini-Karte oben rechts. Neue Stile: Fristen als Wischkarten, Kunden-Ampel als Leiste.'],['v41.24','Fehlerbehebungen (Weitere Auswertungen, Grundriss-Öffnen, Mini-Karte). Neu: mehrere Fotos auf einmal, Sprachnotiz aufnehmen, Dokument scannen, Verpixeln im Foto, eigene Wörter fürs Diktat und markierten Text vorlesen.'],['v41.23','Grundriss: Raum antippen zeigt Gefährdungen und Maßnahmen, Doppeltipp zoomt, Sicherheits-Symbole (Feuerlöscher, Erste Hilfe, Notausgang …), Mini-Karte und Plan als Bild teilen.'],['v41.22','Am Handy: Zeilen in Überfällig und Fristen wischen (links = eine Woche verschieben, rechts = öffnen), Tabellen als Karten, Teilen-Menü für Dateien und Vorschläge aus zuletzt eingegebenen Werten.'],['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
+const WHATSNEW=[['v41.26','Heute-Kachel am Handy ohne überlagerten Text. Neu: große Auswahlknöpfe am Handy, Hinweis „Gespeichert“ und Vollbild-Editor für lange Texte.'],['v41.25','Grundriss mit Knopf „Bearbeiten“ oben: Räume nur im Bearbeiten-Modus verschieben, in der gesperrten Ansicht öffnet ein Tipp die Gefährdungen. Mini-Karte oben rechts. Neue Stile: Fristen als Wischkarten, Kunden-Ampel als Leiste.'],['v41.24','Fehlerbehebungen (Weitere Auswertungen, Grundriss-Öffnen, Mini-Karte). Neu: mehrere Fotos auf einmal, Sprachnotiz aufnehmen, Dokument scannen, Verpixeln im Foto, eigene Wörter fürs Diktat und markierten Text vorlesen.'],['v41.23','Grundriss: Raum antippen zeigt Gefährdungen und Maßnahmen, Doppeltipp zoomt, Sicherheits-Symbole (Feuerlöscher, Erste Hilfe, Notausgang …), Mini-Karte und Plan als Bild teilen.'],['v41.22','Am Handy: Zeilen in Überfällig und Fristen wischen (links = eine Woche verschieben, rechts = öffnen), Tabellen als Karten, Teilen-Menü für Dateien und Vorschläge aus zuletzt eingegebenen Werten.'],['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
  ['v41.19','Einsatzzeit Soll-Ist, Stundensatz-Szenarien und eigene Wissensnotizen.'],['v41.18','Überfällig-Kachel mit 20 Designs, Monochrom überall, neue Symbolformen; Kundenstatus, Kündigungsfrist, Kontaktpersonen und Dubletten-Hinweis.'],
  ['v41.17','Unterweisungsplan, Fremdfirmen-Unterweisungen und Jahresbericht pro Kunde.'],['v41.16','Vor-Ort-Modus für Begehungen, Vergleich mit der letzten Begehung, Vorher-Nachher und Fotogalerie.']];
 function wnShow(force){const cur=WHATSNEW[0][0];if(!force&&(!S.settings||S.settings.seenVer===cur))return;if(!force&&!S.settings.seenVer){S.settings.seenVer=cur;Store.putSettings(true);return}
@@ -13459,6 +13472,36 @@ function tipsAll(){if(S.view!=='dash')return;const m=$('#main');if(!m||m.querySe
   const first=bs[0].closest('.note,.tip,section,div');first&&first.before(a)}
 const _renderV41r2=render;render=function(){const x=_renderV41r2.apply(this,arguments);try{tipsAll()}catch(e){}return x};
 const _softV41r2=softRender;softRender=function(){const x=_softV41r2.apply(this,arguments);try{tipsAll()}catch(e){}return x};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.26 – Paket 13: große Auswahlknöpfe am Handy, „Gespeichert“-Hinweis, Vollbild-Editor für lange Texte */
+const tUI=()=>matchMedia('(max-width: 760px), (pointer: coarse)').matches;
+/* M24: kurze Auswahllisten am Handy als große Knöpfe */
+function selSeg(root){if(!tUI())return;root.querySelectorAll('select:not([data-seg]):not([multiple])').forEach(sel=>{sel.dataset.seg='0';if(sel.closest('.lkp,.dq,#vo')||sel.offsetParent===null&&!sel.closest('details'))return;
+  const os=[...sel.options];if(os.length<2||os.length>6||os.some(o=>!o.text.trim()||o.text.trim().length>12)||os.reduce((a,o)=>a+o.text.trim().length,0)>40)return;if(sel.closest('table')&&os.every(o=>/^\d+$/.test(o.text.trim())))return;sel.dataset.seg='1';
+  const g=document.createElement('div');g.className='selseg';g.setAttribute('role','radiogroup');if(sel.getAttribute('aria-label'))g.setAttribute('aria-label',sel.getAttribute('aria-label'));
+  const paint=()=>g.querySelectorAll('button').forEach(b=>{const on=b.dataset.v===sel.value;b.setAttribute('aria-checked',on);b.classList.toggle('on',on)});
+  os.forEach(o=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','radio');b.dataset.v=o.value;b.textContent=o.text.trim();b.disabled=o.disabled||sel.disabled;
+    b.onclick=()=>{if(sel.value===o.value)return;sel.value=o.value;sel.dispatchEvent(new Event('input',{bubbles:true}));sel.dispatchEvent(new Event('change',{bubbles:true}));paint()};g.appendChild(b)});
+  sel.classList.add('selseg-src');sel.after(g);paint();sel.addEventListener('change',paint)})}
+/* M26: sichtbarer Hinweis, dass automatisch gespeichert wurde */
+(()=>{const p=document.createElement('div');p.className='savepill';p.setAttribute('role','status');p.setAttribute('aria-live','polite');p.textContent='Gespeichert';document.body.appendChild(p);let t=null,ready=false;setTimeout(()=>ready=true,2500);
+  const show=()=>{if(!ready)return;p.classList.add('on');clearTimeout(t);t=setTimeout(()=>p.classList.remove('on'),1200)};
+  const _put=Store.put.bind(Store);Store.put=function(c,o,now){const r=_put(c,o,now);if(c!=='meta')show();return r};
+  const _del=Store.del&&Store.del.bind(Store);if(_del)Store.del=function(){const r=_del.apply(null,arguments);show();return r}})();
+/* M34: lange Texte im Vollbild bearbeiten */
+function fsBtns(root){root.querySelectorAll('.micw>textarea').forEach(ta=>{const w=ta.parentElement;if(w.querySelector('.fsb'))return;const b=document.createElement('button');b.type='button';b.className='fsb';b.setAttribute('aria-label','Im Vollbild bearbeiten');b.title='Vollbild';
+  b.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';b.onclick=e=>{e.preventDefault();fsOpen(ta)};w.appendChild(b)})}
+function fsOpen(ta){const lbl=ta.getAttribute('aria-label')||ta.closest('label')?.childNodes[0]?.textContent?.trim()||ta.placeholder||'Text';const fromLayer=!!ta.closest('#layer');
+  const ov=document.createElement('div');ov.className='fsed';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label',lbl);
+  ov.innerHTML=`<div class="fsed-top"><b>${esc(lbl)}</b><span class="mut fsed-n"></span><button type="button" class="btn pri">Fertig</button></div><textarea class="inp"></textarea>`;document.body.appendChild(ov);
+  const t=ov.querySelector('textarea'),n=ov.querySelector('.fsed-n');t.value=ta.value;const cnt=()=>n.textContent=t.value.trim()?t.value.trim().split(/\s+/).length+' Wörter':'';cnt();t.addEventListener('input',cnt);setTimeout(()=>t.focus(),30);
+  const done=()=>{if(t.value!==ta.value){ta.value=t.value;ta.dispatchEvent(new Event('input',{bubbles:true}));ta.dispatchEvent(new Event('change',{bubbles:true}))}ov.remove();if(!fromLayer)try{ta.focus({preventScroll:true})}catch(e){}};
+  ov.querySelector('.btn').onclick=done;ov.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();done()}})}
+function v41sDom(){const m=$('#main');if(m){selSeg(m);fsBtns(m)}const l=$('#layer');if(l&&l.childElementCount){selSeg(l);fsBtns(l)}}
+const _renderS=render;render=function(){const x=_renderS.apply(this,arguments);try{setTimeout(v41sDom,0)}catch(e){}return x};
+const _softS=softRender;softRender=function(){const x=_softS.apply(this,arguments);try{setTimeout(v41sDom,0)}catch(e){}return x};
+try{new MutationObserver(()=>{const l=$('#layer');if(l&&l.childElementCount)setTimeout(()=>{selSeg(l);fsBtns(l)},0)}).observe(document.getElementById('layer')||document.body,{childList:true})}catch(e){}
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
