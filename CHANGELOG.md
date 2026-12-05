@@ -2,6 +2,10 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.2 – 5. Dezember 2026
+- Designstile bleiben beim Umschalten auf hell, dunkel oder automatisch erhalten – jeder der 20 Stile hat jetzt eine helle und eine dunkle Variante
+- Zurück zum SAFI-Design nur über Einstellungen → Darstellung → Designstil → „Standard“
+
 ## v41.1 – 5. Dezember 2026
 - Einstellungen → Darstellung → **Designstil**: 20 Erscheinungsbilder zur Auswahl mit Vorschau – Kristall, Fluss, Tonal, Business, Notizbuch, Elektro, Fintech, Gastgeber, Fokus, Industrie, Rhythmus, Kino, Skandinavisch, Teamraum, Code, Marktplatz, Luxus, Messenger, Studio und Lernspiel; „Standard“ stellt das SAFI-Design wieder her
 - Jeder Stil ändert Farben, Schrift, Rundungen und Helligkeit der ganzen App; Dokumente und Kundenportal bleiben unverändert

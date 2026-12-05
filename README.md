@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.2
+Designstile in heller und dunkler Variante, bleiben beim Umschalten erhalten.
+
 ### Neu in v41.1
 20 Designstile unter Einstellungen → Darstellung.
 
