@@ -2,6 +2,18 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.24 – 5. Dezember 2026 (Fehlerbehebungen und Paket 11 der 300 Vorschläge)
+
+- **Fehlerbehebung Übersicht:** War „Weitere Auswertungen“ aufgeklappt, konnte die Übersicht sich ständig neu aufbauen und ließ sich nicht mehr scrollen. Behoben.
+- **Fehlerbehebung Grundriss:** „Öffnen“ in einem Raum führt wieder zu den Gefährdungen dieses Raums, statt zur Übersicht zu springen.
+- **Fehlerbehebung Mini-Karte:** Sie liegt jetzt innerhalb des Plans und nicht mehr über dem Button „Pläne“.
+- **Mehrere Fotos auf einmal:** Im Vor-Ort-Modus lassen sich mehrere Fotos auswählen; für jedes legt SAFI einen Mangel an.
+- **Sprachnotiz aufnehmen:** Im Vor-Ort-Modus und bei den Dateien des Kunden. Die Aufnahme wird beim Kunden abgelegt und lässt sich direkt abspielen.
+- **Dokument scannen:** Bei den Dateien des Kunden. Das Foto wird aufgehellt, in Graustufen umgewandelt und im Kontrast verstärkt, dann als Datei gespeichert.
+- **Verpixeln:** Im Foto-Editor gibt es das neue Werkzeug „Verpixeln“ für Gesichter, Kennzeichen oder Namen.
+- **Diktat: eigene Wörter** (Einstellungen → App und Geräte): Fachbegriffe wie ASA, SVP, ASchG oder PSA werden richtig geschrieben. „Punkt“, „Komma“, „Fragezeichen“ und „neue Zeile“ werden umgesetzt.
+- **Vorlesen:** Markierst du Text, erscheint „Vorlesen“.
+
 ## v41.23 – 5. Dezember 2026 (Paket 10 der 300 Vorschläge)
 
 - **Raum antippen:** Im Grundriss zeigt ein Tipp auf einen Raum (am Desktop ein Doppelklick) die Gefährdungen nach Risiko und die offenen Maßnahmen, mit Sprung zum Arbeitsplatz.

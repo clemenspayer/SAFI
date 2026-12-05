@@ -35,6 +35,11 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.24
+
+- Fehlerbehebungen: Weitere Auswertungen, Grundriss-Öffnen, Mini-Karte
+- Paket 11: mehrere Fotos, Sprachnotiz, Dokument scannen, Verpixeln, eigene Diktat-Wörter, Vorlesen
+
 ### Neu in v41.23
 
 - Paket 10: Grundriss mit Raum-Blatt, Doppeltipp-Zoom, Sicherheits-Symbolen, Mini-Karte, lesbaren Namen und Bild-Export

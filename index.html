@@ -2289,6 +2289,9 @@ fieldset.f{border:0;padding:0;margin:0}fieldset.f legend{font-weight:600;margin-
 .gr-mkb{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}.gr-mki{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:4px;color:#fff;font-style:normal;font-weight:800;font-size:.7rem;margin-right:4px}
 .gr-mk{cursor:pointer}.grw.gr-mk-on{cursor:crosshair;outline:3px dashed var(--pri);outline-offset:-3px}
 .gr-mini{position:absolute;right:10px;bottom:10px;border-radius:8px;background:color-mix(in srgb,var(--sf) 88%,transparent);border:1px solid var(--line);box-shadow:0 4px 12px rgba(0,0,0,.15);pointer-events:none;z-index:3;overflow:hidden}
+/* v41.24 */
+.gr-wrap{position:relative}.fl-au{height:36px;max-width:220px}
+.tts{position:fixed;z-index:96;padding:7px 14px;border-radius:999px;border:0;background:var(--ink);color:var(--sf);font:inherit;font-size:.85rem;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -4526,11 +4529,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('.micb');if(!b)re
   if(dictBtn){if(DICT)DICT.stop().catch(()=>{});else if(S._sr)S._sr.stop();dictOff()}
   dictBtn=b;dictTa=ta;dictBase=ta.value.trim();b.classList.add('rec');b.setAttribute('aria-pressed','true');
   if(DICT){DICT.start().catch(er=>{dictOff();toast(String(er&&er.message||er).includes('not_granted')?'Mikrofon nicht freigegeben – bitte tippen.':'Diktieren nicht möglich.')});return}
-  try{const r=new SR();r.lang='de-AT';r.interimResults=true;r.continuous=true;S._sr=r;r.onresult=ev=>{let fin='',part='';for(let i=ev.resultIndex;i<ev.results.length;i++){const t=ev.results[i][0].transcript;if(ev.results[i].isFinal)fin+=t;else part+=t}if(fin){dictBase=(dictBase+' '+fin.trim()).trim()}ta.value=(dictBase+' '+part).trim();if(fin)ta.dispatchEvent(new Event('input',{bubbles:true}))};r.onend=()=>{if(dictBtn===b)dictOff()};r.onerror=()=>{dictOff()};r.start()}catch(er){dictOff();toast('Diktieren wird von diesem Browser nicht unterstützt.')}},true);
+  try{const r=new SR();r.lang='de-AT';r.interimResults=true;r.continuous=true;S._sr=r;r.onresult=ev=>{let fin='',part='';for(let i=ev.resultIndex;i<ev.results.length;i++){const t=ev.results[i][0].transcript;if(ev.results[i].isFinal)fin+=t;else part+=t}if(fin){if(typeof dictFix==='function')fin=dictFix(fin);dictBase=(dictBase+' '+fin.trim()).trim()}ta.value=(dictBase+' '+part).trim();if(fin)ta.dispatchEvent(new Event('input',{bubbles:true}))};r.onend=()=>{if(dictBtn===b)dictOff()};r.onerror=()=>{dictOff()};r.start()}catch(er){dictOff();toast('Diktieren wird von diesem Browser nicht unterstützt.')}},true);
 
 /* ================= 2. Fotos markieren ================= */
 function markEditor(src,onSave){let shapes=[],tool='arrow',color='#e53935',cur=null;const img=new Image();img.crossOrigin='anonymous';
-  modal(`<h2>Foto markieren</h2><div class="seg" role="group" aria-label="Werkzeug" id="mk-t">${[['arrow','Pfeil'],['circle','Kreis'],['rect','Rahmen'],['pen','Stift'],['text','Text']].map(([k,l])=>`<button aria-pressed="${k==='arrow'}" data-mk="${k}">${l}</button>`).join('')}</div>
+  modal(`<h2>Foto markieren</h2><div class="seg" role="group" aria-label="Werkzeug" id="mk-t">${[['arrow','Pfeil'],['circle','Kreis'],['rect','Rahmen'],['pen','Stift'],['text','Text'],['blur','Verpixeln']].map(([k,l])=>`<button aria-pressed="${k==='arrow'}" data-mk="${k}">${l}</button>`).join('')}</div>
    <div class="seg" role="group" aria-label="Farbe" id="mk-c" style="margin-top:6px">${[['#e53935','Rot'],['#fdd835','Gelb'],['#ffffff','Weiß'],['#1e88e5','Blau']].map(([c,l])=>`<button aria-pressed="${c==='#e53935'}" data-mc="${c}"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${c};border:1px solid #888;vertical-align:-2px"></span> ${l}</button>`).join('')}</div>
    <input class="inp" id="mk-txt" placeholder="Text für das Werkzeug „Text“, dann ins Bild tippen" style="margin-top:8px" data-nomic>
    <div style="margin:10px 0;touch-action:none"><canvas id="mk-cv" style="width:100%;border-radius:12px;display:block;touch-action:none;background:#222"></canvas></div>
@@ -4538,6 +4541,7 @@ function markEditor(src,onSave){let shapes=[],tool='arrow',color='#e53935',cur=n
   const cv=$('#mk-cv'),cx=cv.getContext('2d');
   const draw=()=>{cx.drawImage(img,0,0,cv.width,cv.height);const lw=Math.max(4,cv.width/180);for(const s of [...shapes,cur].filter(Boolean)){cx.strokeStyle=cx.fillStyle=s.c;cx.lineWidth=lw;cx.lineCap='round';cx.lineJoin='round';cx.shadowColor='rgba(0,0,0,.5)';cx.shadowBlur=lw;
     if(s.t==='pen'){cx.beginPath();s.p.forEach(([x,y],i)=>i?cx.lineTo(x,y):cx.moveTo(x,y));cx.stroke()}
+    else if(s.t==='blur'){const x0=Math.round(Math.min(s.x,s.x2)),y0=Math.round(Math.min(s.y,s.y2)),w=Math.round(Math.abs(s.x2-s.x)),h=Math.round(Math.abs(s.y2-s.y));if(w>2&&h>2){const px=Math.max(8,Math.round(cv.width/60));const tc=document.createElement('canvas');tc.width=Math.max(1,Math.ceil(w/px));tc.height=Math.max(1,Math.ceil(h/px));const tx=tc.getContext('2d');tx.drawImage(cv,x0,y0,w,h,0,0,tc.width,tc.height);cx.save();cx.shadowBlur=0;cx.imageSmoothingEnabled=false;cx.drawImage(tc,0,0,tc.width,tc.height,x0,y0,w,h);cx.restore()}}
     else if(s.t==='rect'){cx.strokeRect(Math.min(s.x,s.x2),Math.min(s.y,s.y2),Math.abs(s.x2-s.x),Math.abs(s.y2-s.y))}
     else if(s.t==='circle'){cx.beginPath();cx.ellipse((s.x+s.x2)/2,(s.y+s.y2)/2,Math.abs(s.x2-s.x)/2||1,Math.abs(s.y2-s.y)/2||1,0,0,Math.PI*2);cx.stroke()}
     else if(s.t==='arrow'){const a=Math.atan2(s.y2-s.y,s.x2-s.x),h=lw*5;cx.beginPath();cx.moveTo(s.x,s.y);cx.lineTo(s.x2,s.y2);cx.stroke();cx.beginPath();cx.moveTo(s.x2,s.y2);cx.lineTo(s.x2-h*Math.cos(a-.45),s.y2-h*Math.sin(a-.45));cx.lineTo(s.x2-h*Math.cos(a+.45),s.y2-h*Math.sin(a+.45));cx.closePath();cx.fill()}
@@ -8606,7 +8610,7 @@ function dashClean(m){
   if(more.length){const d=document.createElement('details');d.className='d5-more';if(S.settings.d5more)d.open=true;
     d.innerHTML=`<summary><span><b>Weitere Auswertungen</b><small>Wochenvergleich, Risikoprofil, Unfallgeschehen, Schnellzugriff</small></span><i aria-hidden="true">›</i></summary><div class="d5-mg"></div>`;
     const mg=d.querySelector('.d5-mg');more.forEach(x=>mg.appendChild(x));
-    d.addEventListener('toggle',()=>{S.settings.d5more=d.open;try{Store.putSettings()}catch(e){}});
+    d.addEventListener('toggle',()=>{if(!!S.settings.d5more===d.open)return;S.settings.d5more=d.open;try{Store.putSettings()}catch(e){}});
     lay.after(d)}
   /* Hinweis zur Offline-Version: schmal am Ende */
   [...m.querySelectorAll(':scope > .note')].forEach(n=>{if((n.textContent||'').indexOf('Offline-Version')>=0){n.classList.add('d5-hint');(m.querySelector(':scope > .d5-more')||lay).after(n)}});
@@ -13226,7 +13230,7 @@ A['dw-open']=()=>modal(`<h2>Auf ein neues Gerät umziehen</h2><ol class="dw">
 const _vEinstM=vEinst;vEinst=function(){const h=_vEinstM.apply(this,arguments);if(typeof h!=='string'||h.includes('class="card ds"'))return h;return h+dsCard()+aufbCard()+usageCard()};
 try{const g=EGRP.find(x=>x[0]==='daten');if(g)g[2]=new RegExp(g[2].source+'|^Datenschutz-Auskunft$|^Aufbewahrung$|^Nutzung auf diesem Gerät$')}catch(e){}
 /* A144: Was ist neu – einmal nach jedem Update */
-const WHATSNEW=[['v41.23','Grundriss: Raum antippen zeigt Gefährdungen und Maßnahmen, Doppeltipp zoomt, Sicherheits-Symbole (Feuerlöscher, Erste Hilfe, Notausgang …), Mini-Karte und Plan als Bild teilen.'],['v41.22','Am Handy: Zeilen in Überfällig und Fristen wischen (links = eine Woche verschieben, rechts = öffnen), Tabellen als Karten, Teilen-Menü für Dateien und Vorschläge aus zuletzt eingegebenen Werten.'],['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
+const WHATSNEW=[['v41.24','Fehlerbehebungen (Weitere Auswertungen, Grundriss-Öffnen, Mini-Karte). Neu: mehrere Fotos auf einmal, Sprachnotiz aufnehmen, Dokument scannen, Verpixeln im Foto, eigene Wörter fürs Diktat und markierten Text vorlesen.'],['v41.23','Grundriss: Raum antippen zeigt Gefährdungen und Maßnahmen, Doppeltipp zoomt, Sicherheits-Symbole (Feuerlöscher, Erste Hilfe, Notausgang …), Mini-Karte und Plan als Bild teilen.'],['v41.22','Am Handy: Zeilen in Überfällig und Fristen wischen (links = eine Woche verschieben, rechts = öffnen), Tabellen als Karten, Teilen-Menü für Dateien und Vorschläge aus zuletzt eingegebenen Werten.'],['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
  ['v41.19','Einsatzzeit Soll-Ist, Stundensatz-Szenarien und eigene Wissensnotizen.'],['v41.18','Überfällig-Kachel mit 20 Designs, Monochrom überall, neue Symbolformen; Kundenstatus, Kündigungsfrist, Kontaktpersonen und Dubletten-Hinweis.'],
  ['v41.17','Unterweisungsplan, Fremdfirmen-Unterweisungen und Jahresbericht pro Kunde.'],['v41.16','Vor-Ort-Modus für Begehungen, Vergleich mit der letzten Begehung, Vorher-Nachher und Fotogalerie.']];
 function wnShow(force){const cur=WHATSNEW[0][0];if(!force&&(!S.settings||S.settings.seenVer===cur))return;if(!force&&!S.settings.seenVer){S.settings.seenVer=cur;Store.putSettings(true);return}
@@ -13366,6 +13370,64 @@ const _kGrundP=kGrund;kGrund=function(k){let h=_kGrundP.apply(this,arguments);
   return h.replace(/(<div class="grw)/,bar+'$1')};
 const _renderP=render;render=function(){const x=_renderP.apply(this,arguments);try{grMkDraw();const s=document.getElementById('grsvg');if(s){s.style.setProperty('--grz',Math.max(.55,Math.min(1,S.grZ||1)));s.closest('.grw')?.classList.toggle('gr-mk-on',!!S.grMk);setTimeout(grMini,50)}}catch(e){}return x};
 const _softP=softRender;softRender=function(){const x=_softP.apply(this,arguments);try{grMkDraw();const s=document.getElementById('grsvg');if(s){s.style.setProperty('--grz',Math.max(.55,Math.min(1,S.grZ||1)));s.closest('.grw')?.classList.toggle('gr-mk-on',!!S.grMk);setTimeout(grMini,50)}}catch(e){}return x};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.24 – Fehlerbehebungen Grundriss; Paket 11: Serienfotos, Sprachnotiz, Dokument scannen, Fachwörter im Diktat, Vorlesen */
+/* Grundriss: „Öffnen“ im Raum darf die Seite nicht über den Link „#“ zur Übersicht schicken */
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('#grsvg a');if(a)e.preventDefault()},true);
+/* Mini-Karte im eigenen Rahmen, damit sie nicht über den Buttons darunter liegt */
+const _grMiniQ=grMini;grMini=function(){const s=document.getElementById('grsvg'),w=s&&s.closest('.grw');if(w&&!w.parentElement.classList.contains('gr-wrap')){const wr=document.createElement('div');wr.className='gr-wrap';w.before(wr);wr.appendChild(w);w.parentElement.parentElement.querySelectorAll(':scope>.gr-mini').forEach(x=>x.remove())}return _grMiniQ.apply(this,arguments)};
+/* M53 + M62: mehrere Fotos auf einmal – je Foto ein Mangel */
+A['mangel-serie']=()=>{const b=typeof curBeg==='function'&&curBeg();if(!b){toast('Bitte zuerst eine Begehung öffnen.');return}const i=document.createElement('input');i.type='file';i.accept='image/*';i.multiple=true;
+  i.onchange=async()=>{const fs=[...(i.files||[])];if(!fs.length)return;busy(`${fs.length} Fotos werden gespeichert …`);let n=0;const k=kBy(b.kundeId)||{};
+    for(const f of fs){try{const ref=await storeImg(f,'img');b.maengel.push({id:uid(),foto:ref,text:'',ort:'',w:3,s:3,l:'',t:'',wer:k.ansprech||'',bis:autoBis(9),bisAuto:true,st:'offen'});n++}catch(e){}}
+    putDoc(b,true);$('#layer').innerHTML='';render();toast(`${n} ${n===1?'Mangel':'Mängel'} mit Foto angelegt – Text und Ort ergänzen.`)};i.click()};
+/* M65: Sprachnotiz aufnehmen und beim Kunden ablegen */
+let REC=null;
+A['rec-tg']=async()=>{if(REC){REC.r.stop();return}const kid=(typeof curBeg==='function'&&curBeg()?.kundeId)||S.kid;if(!kid){toast('Bitte zuerst einen Kunden öffnen.');return}
+  if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){toast('Aufnehmen wird von diesem Browser nicht unterstützt.');return}
+  let st;try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){toast('Mikrofon nicht freigegeben.');return}
+  const r=new MediaRecorder(st);const ch=[];const t0=Date.now();REC={r,kid};r.ondataavailable=e=>e.data.size&&ch.push(e.data);
+  r.onstop=()=>{st.getTracks().forEach(t=>t.stop());const sec=Math.round((Date.now()-t0)/1000);const blob=new Blob(ch,{type:r.mimeType||'audio/webm'});REC=null;
+    const fr=new FileReader();fr.onload=()=>{const ext=/mp4/.test(blob.type)?'m4a':/ogg/.test(blob.type)?'ogg':'webm';const now=new Date();
+      putDoc(newDoc('datei',kid,{titel:`Sprachnotiz ${fmtD(today())} ${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')} (${sec} s)`,datei:`Sprachnotiz_${today()}.${ext}`,mime:blob.type,data:fr.result,ablauf:'',notiz:'',datum:today()}),true);
+      softRender();if($('#vo'))vorOrt();toast('Sprachnotiz beim Kunden unter Dateien gespeichert.')};fr.readAsDataURL(blob)};
+  r.start();softRender();if($('#vo'))vorOrt();toast('Aufnahme läuft – erneut tippen zum Beenden.')};
+/* M60: Dokument scannen – Foto aufhellen, Kontrast verstärken, als Datei ablegen */
+A['scan-doc']=async()=>{const k=kunde();if(!k)return;const f=await pickPhoto();if(!f)return;busy('Dokument wird aufbereitet …');
+  try{const url=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(f)});const im=new Image();await new Promise((res,rej)=>{im.onload=res;im.onerror=rej;im.src=url});
+    const sc=Math.min(1,2000/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);const x=c.getContext('2d');x.drawImage(im,0,0,c.width,c.height);
+    const d=x.getImageData(0,0,c.width,c.height),p=d.data;let mn=255,mx=0;for(let i=0;i<p.length;i+=16){const g=.299*p[i]+.587*p[i+1]+.114*p[i+2];if(g<mn)mn=g;if(g>mx)mx=g}const rg=Math.max(40,mx-mn);
+    for(let i=0;i<p.length;i+=4){let g=.299*p[i]+.587*p[i+1]+.114*p[i+2];g=(g-mn)/rg*255;g=g>200?255:g<60?g*.7:g;p[i]=p[i+1]=p[i+2]=Math.max(0,Math.min(255,g))}x.putImageData(d,0,0);
+    const out=c.toDataURL('image/jpeg',.82);$('#layer').innerHTML='';
+    modal(`<h2>Gescanntes Dokument</h2><img src="${out}" alt="Scan" style="width:100%;border-radius:10px;border:1px solid var(--line)"><div class="form">${fld('Bezeichnung','id="sc-n"','Scan '+fmtD(today()))}${fld('Gültig bis (optional)','id="sc-a"','','date')}</div><div class="acts"><button class="btn" data-act="m-no">Verwerfen</button><button class="btn pri" data-act="scan-save">Speichern</button></div>`,{label:'Gescanntes Dokument'});S._scan=out}
+  catch(e){$('#layer').innerHTML='';toast('Das Foto konnte nicht verarbeitet werden.')}};
+A['scan-save']=()=>{const k=kunde();if(!k||!S._scan)return;const n=($('#sc-n').value||'Scan').trim();putDoc(newDoc('datei',k.id,{titel:n,datei:n.replace(/[^\wäöüÄÖÜß-]+/g,'_')+'.jpg',mime:'image/jpeg',data:S._scan,ablauf:$('#sc-a').value||'',notiz:'Scan',datum:today()}),true);S._scan=null;closeModal();softRender();toast('Scan unter Dateien gespeichert.')};
+/* Audio direkt abspielen und Scan-Knopf bei den Dateien */
+function filesDom(){const c=document.querySelector('#main .v7-files');if(!c)return;if(!c.querySelector('[data-act=scan-doc]')){const h=c.querySelector('header');if(h)h.insertAdjacentHTML('beforeend','<button class="btn sm" data-act="scan-doc">Dokument scannen</button><button class="btn sm" data-act="rec-tg">'+(REC?'Aufnahme beenden':'Sprachnotiz')+'</button>')}
+  c.querySelectorAll('[data-act="v7-file-open"][data-id]').forEach(b=>{const x=docBy(b.dataset.id);if(!x||!/^audio\//.test(x.mime||'')||b.parentElement.querySelector('audio'))return;const a=document.createElement('audio');a.controls=true;a.preload='none';a.src=x.data;a.className='fl-au';b.before(a)})}
+/* M67: eigene Fachwörter für das Diktat */
+const DICT_DEF='a s a = ASA\ns v p = SVP\nsvp = SVP\nasch g = ASchG\naschg = ASchG\np s a = PSA\npsa = PSA\nam vo = AM-VO\nauva = AUVA';
+function dictPairs(){return String(S.settings&&S.settings.dictWords!=null?S.settings.dictWords:DICT_DEF).split('\n').map(l=>l.split('=').map(x=>x.trim())).filter(x=>x.length===2&&x[0]&&x[1])}
+function dictFix(t){let s=' '+t+' ';for(const [a,b] of dictPairs()){const re=new RegExp('(^|[\\s,.;:!?])'+a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?=[\\s,.;:!?]|$)','gi');s=s.replace(re,'$1'+b)}
+  s=s.replace(/\s+(punkt)\b/gi,'.').replace(/\s+(komma|beistrich)\b/gi,',').replace(/\s+fragezeichen\b/gi,'?').replace(/\s+neue zeile\b/gi,'\n');return s.trim()}
+function dictCard(){return `<section class="card dw2"><h2>Diktat: eigene Wörter</h2><p class="mut" style="margin-top:0">Fachbegriffe, die beim Diktieren oft falsch erkannt werden. Eine Zeile pro Wort: <i>gehört = geschrieben</i>. Außerdem werden „Punkt“, „Komma“, „Fragezeichen“ und „neue Zeile“ umgesetzt.</p>
+  <textarea class="inp" id="dict-w" rows="6" data-nomic>${esc(S.settings.dictWords!=null?S.settings.dictWords:DICT_DEF)}</textarea><div class="acts" style="margin-top:8px"><button class="btn sm" data-act="dict-save">Speichern</button><button class="btn sm ghost" data-act="dict-reset">Standard</button></div></section>`}
+A['dict-save']=()=>{S.settings.dictWords=$('#dict-w').value;Store.putSettings(true);toast('Wörter gespeichert.')};
+A['dict-reset']=()=>{delete S.settings.dictWords;Store.putSettings(true);softRender()};
+const _vEinstQ=vEinst;vEinst=function(){const h=_vEinstQ.apply(this,arguments);if(typeof h!=='string'||h.includes('class="card dw2"'))return h;return h+dictCard()};
+try{const g=EGRP.find(x=>x[0]==='app');if(g)g[2]=new RegExp(g[2].source+'|^Diktat: eigene Wörter$')}catch(e){}
+/* M70: markierten Text vorlesen */
+(()=>{if(!('speechSynthesis' in window))return;const b=document.createElement('button');b.type='button';b.className='tts';b.textContent='Vorlesen';b.hidden=true;document.body.appendChild(b);let txt='';
+  b.addEventListener('mousedown',e=>e.preventDefault());b.onclick=()=>{if(speechSynthesis.speaking){speechSynthesis.cancel();b.textContent='Vorlesen';return}const u=new SpeechSynthesisUtterance(txt);u.lang='de-AT';u.onend=()=>{b.textContent='Vorlesen';b.hidden=true};b.textContent='Stopp';speechSynthesis.speak(u)};
+  document.addEventListener('selectionchange',()=>{const sel=getSelection();const t=sel&&String(sel).trim();if(!t||t.length<12||sel.anchorNode&&sel.anchorNode.parentElement&&sel.anchorNode.parentElement.closest('input,textarea')){if(!speechSynthesis.speaking)b.hidden=true;return}
+    txt=t.slice(0,3000);try{const r=sel.getRangeAt(0).getBoundingClientRect();b.style.left=Math.max(8,Math.min(innerWidth-110,r.left+r.width/2-45))+'px';b.style.top=Math.max(8,r.top-44)+'px';b.hidden=false}catch(e){}})})();
+/* Vor-Ort-Modus um Serienfotos und Sprachnotiz ergänzen */
+const _vorOrtQ=vorOrt;vorOrt=function(){_vorOrtQ.apply(this,arguments);const g=document.querySelector('#vo .vo-big');if(g&&!g.querySelector('[data-act=mangel-serie]'))g.insertAdjacentHTML('beforeend',`<button class="vo-b" data-act="mangel-serie">Mehrere Fotos</button><button class="vo-b ${REC?'pri':''}" data-act="rec-tg">${REC?'Aufnahme beenden':'Sprachnotiz aufnehmen'}</button>`)};
+const _vbQ=A['vo-voice'];
+const _renderQ=render;render=function(){const x=_renderQ.apply(this,arguments);try{filesDom()}catch(e){}return x};
+const _softQ=softRender;softRender=function(){const x=_softQ.apply(this,arguments);try{filesDom()}catch(e){}return x};
+window.__dict={dictFix};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
