@@ -35,6 +35,11 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.28
+
+- Logo im Header am Handy sichtbar
+- Paket 15: Übergabe eines Kunden mit Protokoll und ZIP, leichter Modus für Akku
+
 ### Neu in v41.27
 
 - Paket 14: Freigabe mit Unterschrift und Zeitstempel, Wasserzeichen „Entwurf“, Aushänge Alarmplan und Brandschutzordnung

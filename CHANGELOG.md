@@ -2,6 +2,12 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.28 – 5. Dezember 2026 (Paket 15 der 300 Vorschläge)
+
+- **Logo im Header am Handy:** Das SAFI-Logo samt Animation ist jetzt auch in der mobilen Übersicht sichtbar, rechts oben im Header.
+- **Übergabe eines Kunden** (beim Kunden unter Dokumentation): Name der Nachfolge, Datum und Notiz eintragen. Daraus entsteht ein Übergabeprotokoll mit Kontakten, Fristen, offenen Maßnahmen und Unterschriftsfeldern. Danach lassen sich alle Daten des Kunden als ZIP packen. Die Übergabe wird beim Kunden vermerkt.
+- **Leichter Modus** (Einstellungen → App und Geräte → Leistung und Akku): ohne Animationen, Header-Effekte und Schatten. Wahlweise automatisch bei Akku unter 20 %, immer an oder aus.
+
 ## v41.27 – 5. Dezember 2026 (Paket 14 der 300 Vorschläge)
 
 - **Freigabe von Dokumenten:** Begehungen, Sitzungen, Unfälle, Prüfungen und weitere Einträge lassen sich freigeben, z. B. durch die Geschäftsführung, mit Unterschrift, Datum und Uhrzeit. Die Freigabe lässt sich zurücknehmen.
