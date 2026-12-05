@@ -2,6 +2,15 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.27 – 5. Dezember 2026 (Paket 14 der 300 Vorschläge)
+
+- **Freigabe von Dokumenten:** Begehungen, Sitzungen, Unfälle, Prüfungen und weitere Einträge lassen sich freigeben, z. B. durch die Geschäftsführung, mit Unterschrift, Datum und Uhrzeit. Die Freigabe lässt sich zurücknehmen.
+- **Wasserzeichen „Entwurf“:** Solange ein solches Dokument nicht freigegeben ist, tragen seine PDFs ein dezentes Wasserzeichen. Nach der Freigabe steht stattdessen ein Freigabevermerk auf der letzten Seite.
+- **Aushänge** (beim Kunden unter Dokumentation):
+  - Alarmplan mit Notrufnummern, Meldeschema, Ersthelfer:innen und Standorten aus dem Grundriss.
+  - Brandschutzordnung (Aushang) mit Verhaltensregeln sowie Brandschutzbeauftragter, Feuerlöschern und Sammelplatz.
+  - Beide sind Vorlagen zum Prüfen und Anpassen.
+
 ## v41.26 – 5. Dezember 2026 (Paket 13 der 300 Vorschläge)
 
 - **Fehlerbehebung Heute-Kachel (Handy):** Der Titel „Heute“ überlagerte die Zeitangabe. Ursache war ein doppelter Einklapp-Pfeil. Kacheln mit eigenem Minimieren-Knopf bekommen keinen zweiten mehr, und der Kopf bricht bei wenig Platz sauber um.

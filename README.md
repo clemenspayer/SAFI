@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.27
+
+- Paket 14: Freigabe mit Unterschrift und Zeitstempel, Wasserzeichen „Entwurf“, Aushänge Alarmplan und Brandschutzordnung
+
 ### Neu in v41.26
 
 - Heute-Kachel am Handy ohne überlagerten Text
