@@ -2,6 +2,10 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.1 – 5. Dezember 2026
+- Einstellungen → Darstellung → **Designstil**: 20 Erscheinungsbilder zur Auswahl mit Vorschau – Kristall, Fluss, Tonal, Business, Notizbuch, Elektro, Fintech, Gastgeber, Fokus, Industrie, Rhythmus, Kino, Skandinavisch, Teamraum, Code, Marktplatz, Luxus, Messenger, Studio und Lernspiel; „Standard“ stellt das SAFI-Design wieder her
+- Jeder Stil ändert Farben, Schrift, Rundungen und Helligkeit der ganzen App; Dokumente und Kundenportal bleiben unverändert
+
 ## v41 – 5. Dezember 2026
 - Kunde → Betrieb → **Zertifizierungen**: Zertifikate (z. B. ISO 45001, ISO 9001, SCC) als PDF oder Bild hinterlegen, mit Stelle, Nummer, Gültigkeit und Überwachungsaudit; Erinnerung vor Ablauf (30–180 Tage) unter Fristen, im Kalender und in „Nächste Schritte“ mit Hinweis auf das Rezertifizierungsaudit; Anzeige auch im Kundenportal
 - Grundriss: „Öffnen“ bei einer Arbeitsstätte zeigt jetzt die Gefährdungsliste mit Maßnahmen dieser Arbeitsstätte
