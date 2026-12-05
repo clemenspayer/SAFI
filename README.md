@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.32
+
+- Paket 19: Maßnahmen mit Kosten, Wiederholung und Abhängigkeit; Kostenübersicht
+
 ### Neu in v41.31
 
 - Paket 18: Kunden aus Excel/CSV importieren, Kundenvergleich, Filter nach Kundengruppe

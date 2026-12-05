@@ -2,6 +2,14 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.32 – 5. Dezember 2026 (Paket 19 der 300 Vorschläge)
+
+- **Maßnahmen-Details:** Neben dem Papierkorb jeder Maßnahme öffnet „…“ die Details:
+  - **Kosten** (geschätzt, in Euro)
+  - **Wiederholen** (alle 3 oder 6 Monate, jährlich, alle 2, 3 oder 5 Jahre): Nach dem Umsetzen öffnet sich die Maßnahme automatisch wieder, mit der nächsten Frist. Die bisherigen Umsetzungen bleiben als Verlauf erhalten.
+  - **Erst nach:** Abhängigkeit von einer anderen Maßnahme. Solange diese offen ist, steht bei der Maßnahme „wartet auf …“.
+- **Kostenübersicht:** Im Maßnahmen-Check zeigt „Kosten“ die geschätzten Kosten offener und umgesetzter Maßnahmen pro Kunde.
+
 ## v41.31 – 5. Dezember 2026 (Paket 18 der 300 Vorschläge)
 
 - **Kunden importieren** (Kundenliste): Excel- (.xlsx) oder CSV-Datei wählen. SAFI erkennt Spalten wie Firma, Straße, PLZ, Ort, Ansprechperson, Telefon, E-Mail und Beschäftigte automatisch. Die Zuordnung lässt sich anpassen, mit Vorschau. Bereits vorhandene Kunden werden auf Wunsch übersprungen.
