@@ -2271,6 +2271,12 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 /* v41.20 Paket 7 */
 .aufb-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.us-l{margin:0;padding-left:20px;display:grid;gap:4px}.us-l li{display:flex;justify-content:space-between;gap:10px}.us-l span{font-family:ui-monospace,monospace;font-size:.85rem}
 .dw{display:grid;gap:10px;padding-left:20px}.ds .acts .inp{flex:1 1 220px}
+/* v41.21 Paket 8 */
+.evb label.mc-r{cursor:pointer;justify-content:flex-start}.evb input{width:20px;height:20px;flex:none}
+.evt{display:grid;gap:8px}.evt-r{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(80px,1fr) auto;gap:10px;align-items:center}.evt-n{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.evt-b{height:10px;border-radius:99px;background:var(--sf2);position:relative}.evt-b i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:var(--pri)}.evt-c{font-size:.8rem;color:var(--mut);white-space:nowrap}
+@media (max-width:640px){.evt-r{grid-template-columns:1fr auto}.evt-b{grid-column:1/-1;order:3}}
+fieldset.f{border:0;padding:0;margin:0}fieldset.f legend{font-weight:600;margin-bottom:6px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -13208,7 +13214,7 @@ A['dw-open']=()=>modal(`<h2>Auf ein neues Gerät umziehen</h2><ol class="dw">
 const _vEinstM=vEinst;vEinst=function(){const h=_vEinstM.apply(this,arguments);if(typeof h!=='string'||h.includes('class="card ds"'))return h;return h+dsCard()+aufbCard()+usageCard()};
 try{const g=EGRP.find(x=>x[0]==='daten');if(g)g[2]=new RegExp(g[2].source+'|^Datenschutz-Auskunft$|^Aufbewahrung$|^Nutzung auf diesem Gerät$')}catch(e){}
 /* A144: Was ist neu – einmal nach jedem Update */
-const WHATSNEW=[['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
+const WHATSNEW=[['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
  ['v41.19','Einsatzzeit Soll-Ist, Stundensatz-Szenarien und eigene Wissensnotizen.'],['v41.18','Überfällig-Kachel mit 20 Designs, Monochrom überall, neue Symbolformen; Kundenstatus, Kündigungsfrist, Kontaktpersonen und Dubletten-Hinweis.'],
  ['v41.17','Unterweisungsplan, Fremdfirmen-Unterweisungen und Jahresbericht pro Kunde.'],['v41.16','Vor-Ort-Modus für Begehungen, Vergleich mit der letzten Begehung, Vorher-Nachher und Fotogalerie.']];
 function wnShow(force){const cur=WHATSNEW[0][0];if(!force&&(!S.settings||S.settings.seenVer===cur))return;if(!force&&!S.settings.seenVer){S.settings.seenVer=cur;Store.putSettings(true);return}
@@ -13216,6 +13222,49 @@ function wnShow(force){const cur=WHATSNEW[0][0];if(!force&&(!S.settings||S.setti
   S.settings.seenVer=cur;Store.putSettings(true);modal(`<h2>Neu in SAFI</h2><div class="mc-l">${L.map(([v,t])=>`<div class="mc-r"><div><b>${v}</b><small>${esc(t)}</small></div></div>`).join('')}</div><p class="mut">Alle Änderungen stehen in der Hilfe und im CHANGELOG.</p><div class="acts"><button class="btn pri" data-act="m-no">Los geht's</button></div>`,{label:'Neu in SAFI'})}
 A['wn-show']=()=>wnShow(true);
 setTimeout(()=>{try{if(!$('#layer')?.childElementCount&&!document.querySelector('.onb'))wnShow(false)}catch(e){}},2500);
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.21 – Paket 8: Evaluierungs-Check, Sammelbearbeitung S/W, häufigste Gefährdungen, anlassbezogene Re-Evaluierung */
+const RE_ANL=['Arbeitsunfall oder Beinaheunfall','Neues Arbeitsmittel oder neuer Arbeitsstoff','Geänderte Arbeitsabläufe','Neue Erkenntnisse oder Rechtsänderung','Beschwerde oder Hinweis von Beschäftigten','Arbeitsmedizinischer Befund','Sonstiger Anlass'];
+function evChk(kid){const ps=plaetzeOf(kid);const r={noHz:[],noRate:[],noM:[],noDat:[],re:[]};
+  ps.forEach(p=>{if(!(p.hz||[]).length)r.noHz.push({p});if(!p.evDat)r.noDat.push({p});if(p.reeval&&p.reeval.offen)r.re.push({p});
+    (p.hz||[]).forEach(h=>{if(!h.w||!h.s)r.noRate.push({p,h});else if(h.w*h.s>=8&&!(h.m||[]).some(m=>m.on))r.noM.push({p,h})})});return r}
+const EVK={noRate:'Gefährdungen ohne Bewertung (S oder W fehlt)',noM:'Gefährdungen ab Risiko 8 ohne Maßnahme',noHz:'Arbeitsplätze ohne Gefährdungen',noDat:'Arbeitsplätze ohne Evaluierungsdatum',re:'Offene anlassbezogene Re-Evaluierungen'};
+function evChkCard(k){const r=evChk(k.id);const n=Object.values(r).reduce((a,L)=>a+L.length,0);
+  const it=(key,c)=>`<button class="mc-i ${r[key].length?c:'ok'}" data-act="ev-list" data-k="${key}"><b>${r[key].length}</b><span>${EVK[key]}</span></button>`;
+  return `<section class="card evc"><header><h2>Evaluierungs-Check</h2><small>${n?n+' offene Punkte':'vollständig'}</small></header>
+   <div class="mc-g">${it('noRate','warn')}${it('noM','bad')}${it('noHz','warn')}${it('noDat','info')}${it('re','bad')}</div>
+   <div class="acts" style="margin-top:10px"><button class="btn sm" data-act="ev-bulk">S und W für mehrere ändern</button><button class="btn sm" data-act="re-neu">Anlass für Re-Evaluierung erfassen</button><button class="btn sm" data-act="ev-top">Häufigste Gefährdungen aller Kunden</button></div></section>`}
+const pgo=(p,h)=>`<button class="btn sm" data-act="mc-go" data-g='${esc(JSON.stringify({a:'platz',id:p.id,h:h?h.id:undefined}))}' data-k="${esc(p.kundeId||'')}">Öffnen</button>`;
+A['ev-list']=d=>{const k=kunde();if(!k)return;const L=evChk(k.id)[d.k]||[];
+  modal(`<h2>${EVK[d.k]}</h2>${L.length?`<div class="mc-l">${L.map(({p,h})=>`<div class="mc-r"><div><b>${esc(h?h.n:(p.name||'Arbeitsplatz'))}</b><small>${h?esc(p.name||'')+(h.w&&h.s?' · Risiko '+h.w*h.s:''):d.k==='re'?esc(p.reeval.anlass)+' · seit '+fmtD(p.reeval.datum):''}</small></div><div class="acts">${d.k==='re'?`<button class="btn sm pri" data-act="re-done" data-id="${p.id}">Erledigt</button>`:''}${pgo(p,h)}</div></div>`).join('')}</div>`:'<p>Alles in Ordnung.</p>'}<div class="acts"><button class="btn" data-act="m-no">Schließen</button></div>`,{label:EVK[d.k]})};
+/* A26: Sammelbearbeitung S und W */
+A['ev-bulk']=()=>{const k=kunde();if(!k)return;const ps=plaetzeOf(k.id);const rows=ps.flatMap(p=>(p.hz||[]).map(h=>({p,h})));if(!rows.length){toast('Noch keine Gefährdungen erfasst.');return}
+  modal(`<h2>S und W für mehrere Gefährdungen</h2><p class="mut">Gefährdungen auswählen und einen neuen Wert für Schadensausmaß (S) oder Wahrscheinlichkeit (W) setzen.</p>
+   <div class="acts"><button class="btn sm" data-act="evb-all" data-v="1">Alle auswählen</button><button class="btn sm" data-act="evb-all" data-v="0">Keine</button></div>
+   <div class="mc-l evb">${rows.map(({p,h},i)=>`<label class="mc-r"><input type="checkbox" data-evb="${p.id}|${h.id}"><div><b>${esc(h.n||'Gefährdung')}</b><small>${esc(p.name||'')} · S ${h.s||'–'} · W ${h.w||'–'}${h.w&&h.s?' · R '+h.w*h.s:''}</small></div></label>`).join('')}</div>
+   <div class="form f3"><label class="f">Wert ändern<select class="inp" id="evb-k"><option value="s">Schadensausmaß (S)</option><option value="w">Wahrscheinlichkeit (W)</option></select></label><label class="f">Neuer Wert<select class="inp" id="evb-v">${[1,2,3,4,5].map(v=>`<option${v===3?' selected':''}>${v}</option>`).join('')}</select></label></div>
+   <div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="evb-save">Übernehmen</button></div>`,{label:'Sammelbearbeitung'})};
+A['evb-all']=d=>document.querySelectorAll('#layer [data-evb]').forEach(c=>c.checked=d.v==='1');
+A['evb-save']=()=>{const sel=[...document.querySelectorAll('#layer [data-evb]:checked')].map(c=>c.dataset.evb.split('|'));if(!sel.length){toast('Bitte mindestens eine Gefährdung auswählen.');return}
+  const key=$('#evb-k').value,val=+$('#evb-v').value;const prev=[];const touched=new Set();
+  sel.forEach(([pid,hid])=>{const p=getP(pid);const h=p&&(p.hz||[]).find(x=>x.id===hid);if(!h)return;prev.push([p,h,h[key]]);h[key]=val;touched.add(p)});touched.forEach(p=>savP(p));closeModal();softRender();
+  toast(`${prev.length} Gefährdungen geändert.`,{act:'Rückgängig',fn:()=>{prev.forEach(([p,h,v])=>{h[key]=v});touched.forEach(p=>savP(p));softRender()}})};
+/* A23: häufigste Gefährdungen über alle Kunden */
+A['ev-top']=()=>{const m={};allP().forEach(p=>{const k=kBy(p.kundeId);if(!k||k.del)return;(p.hz||[]).forEach(h=>{const n=String(h.n||'').trim();if(!n)return;const x=m[n]=m[n]||{n,c:0,ks:new Set(),r:0};x.c++;x.ks.add(p.kundeId);x.r=Math.max(x.r,(h.w||0)*(h.s||0))})});
+  const L=Object.values(m).sort((a,b)=>b.ks.size-a.ks.size||b.c-a.c).slice(0,20);const mx=Math.max(1,...L.map(x=>x.ks.size));
+  modal(`<h2>Häufigste Gefährdungen</h2><p class="mut">Über alle Kunden, nach Anzahl der Kunden.</p>${L.length?`<div class="evt">${L.map(x=>`<div class="evt-r"><span class="evt-n">${esc(x.n)}</span><span class="evt-b"><i style="width:${(x.ks.size/mx*100).toFixed(1)}%"></i></span><span class="evt-c">${x.ks.size} ${x.ks.size===1?'Kunde':'Kunden'}${x.r?' · max. R '+x.r:''}</span></div>`).join('')}</div>`:'<p>Noch keine Gefährdungen erfasst.</p>'}<div class="acts"><button class="btn" data-act="m-no">Schließen</button></div>`,{label:'Häufigste Gefährdungen'})};
+/* A25: anlassbezogene Re-Evaluierung */
+A['re-neu']=()=>{const k=kunde();if(!k)return;const ps=plaetzeOf(k.id);if(!ps.length){toast('Noch keine Arbeitsplätze erfasst.');return}
+  modal(`<h2>Anlass für Re-Evaluierung</h2><p class="mut">Nach einem Anlass muss die Evaluierung überprüft und bei Bedarf angepasst werden (§ 4 ASchG). SAFI legt dafür eine Frist an.</p><div class="form">
+   <label class="f">Anlass<select class="inp" id="re-a">${RE_ANL.map(a=>`<option>${a}</option>`).join('')}</select></label>${fld('Beschreibung','id="re-t"','')}
+   <fieldset class="f"><legend>Betroffene Arbeitsplätze</legend><div class="mc-l">${ps.map(p=>`<label class="mc-r"><input type="checkbox" data-rep="${p.id}"${ps.length===1?' checked':''}><div><b>${esc(p.name||'Arbeitsplatz')}</b></div></label>`).join('')}</div></fieldset>
+   ${fld('Überprüfen bis','id="re-bis"',addD(today(),30),'date')}</div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="re-save">Speichern</button></div>`,{label:'Re-Evaluierung'})};
+A['re-save']=()=>{const ids=[...document.querySelectorAll('#layer [data-rep]:checked')].map(c=>c.dataset.rep);if(!ids.length){toast('Bitte mindestens einen Arbeitsplatz auswählen.');return}
+  const re={anlass:$('#re-a').value,text:$('#re-t').value.trim(),datum:today(),bis:$('#re-bis').value||addD(today(),30),offen:true};ids.forEach(id=>{const p=getP(id);if(!p)return;p.reeval=Object.assign({},re);(p.reHist=p.reHist||[]).push(Object.assign({},re));savP(p)});closeModal();softRender();toast('Re-Evaluierung angelegt – sie erscheint bei den Fristen.')};
+A['re-done']=d=>{const p=getP(d.id);if(!p||!p.reeval)return;p.reeval.offen=false;p.reeval.erl=today();const h=(p.reHist||[]).slice(-1)[0];if(h){h.offen=false;h.erl=today()}p.evDat=today();savP(p);closeModal();softRender();toast('Re-Evaluierung erledigt, Evaluierungsdatum aktualisiert.')};
+const _eventsN=events;events=function(kid){const E=_eventsN.apply(this,arguments);try{for(const p of kid?plaetzeOf(kid):allP())if(p.reeval&&p.reeval.offen){const k=kBy(p.kundeId);if(!k||k.del||k.archiv)continue;E.push({date:p.reeval.bis,kind:'Re-Evaluierung',title:(p.name||'Arbeitsplatz')+': '+p.reeval.anlass,kid:p.kundeId,go:{a:'platz',id:p.id}})}}catch(e){}return E};
+const _kGefTabN=kGefTab;kGefTab=function(k){const h=_kGefTabN.apply(this,arguments);try{const c=evChkCard(k||kunde());const i=h.indexOf('<section');return i>=0?h.slice(0,i)+c+h.slice(i):c+h}catch(e){return h}};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.21
+
+- Paket 8: Evaluierungs-Check, Sammelbearbeitung S/W, häufigste Gefährdungen, anlassbezogene Re-Evaluierung
+
 ### Neu in v41.20
 
 - Paket 7: Datenschutz-Auskunft, Aufbewahrungs-Check, Was ist neu, Nutzungsstatistik, Fehlerprotokoll, Gerätewechsel-Assistent

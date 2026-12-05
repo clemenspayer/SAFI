@@ -2,6 +2,18 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.21 – 5. Dezember 2026 (Paket 8 der 300 Vorschläge)
+
+- **Evaluierungs-Check** (beim Kunden unter Gefährdungen) mit fünf Prüfpunkten, die direkt zur Stelle springen:
+  - Gefährdungen ohne Bewertung
+  - Gefährdungen ab Risiko 8 ohne Maßnahme
+  - Arbeitsplätze ohne Gefährdungen
+  - Arbeitsplätze ohne Evaluierungsdatum
+  - offene Re-Evaluierungen
+- **Sammelbearbeitung:** Schadensausmaß oder Wahrscheinlichkeit für mehrere Gefährdungen auf einmal ändern, mit Rückgängig.
+- **Häufigste Gefährdungen** über alle Kunden mit Balkendiagramm.
+- **Anlassbezogene Re-Evaluierung:** Anlass (z. B. Unfall, neues Arbeitsmittel, Rechtsänderung) und betroffene Arbeitsplätze erfassen. SAFI legt eine Frist an. Beim Erledigen wird das Evaluierungsdatum aktualisiert.
+
 ## v41.20 – 5. Dezember 2026 (Paket 7 der 300 Vorschläge)
 
 - **Datenschutz-Auskunft** (Einstellungen → Daten): findet alle Stellen, an denen eine Person vorkommt, in Kundendaten, Arbeitsplätzen und allen Einträgen. Die Auskunft lässt sich drucken oder als Datei speichern, z. B. für eine Anfrage nach Art. 15 DSGVO.
