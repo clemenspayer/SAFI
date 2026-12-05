@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.9
+50 Header-Stile, Logo als Startknopf, Zurück zum Kunden, eigene Fristen, Löschen von Maßnahmen und Fristen, Darstellung im Onboarding.
+
 ### Neu in v41.8
 Einheitlicher Abstand von 16 px zwischen allen Kacheln.
 

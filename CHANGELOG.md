@@ -2,6 +2,14 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.9 – 5. Dezember 2026
+- Einstellungen → Darstellung → Designstil: neue Auswahl **Header** mit 50 animierten Begrüßungsbereichen (plus Standard), Buttons im Header passen sich den Farben an; bei „Bewegung reduzieren“ ohne Animation
+- SAFI-Logo in der Seitenleiste führt immer zurück zur Übersicht
+- Zurück-Knopf in einem Kundenbereich (z. B. Maßnahmen) führt zum Überblick dieses Kunden statt zur Kundenliste
+- Maßnahmen löschen: Papierkorb in jeder Zeile der Maßnahmenliste und auf den Board-Karten (mit Rückgängig)
+- Fristen: neuer Knopf „Eigene Frist“ (mit Kunde, Datum, Wiederholung und Notiz); Papierkorb in jeder Fristzeile – eigene Fristen und Termine werden gelöscht, automatisch berechnete Fristen ausgeblendet (mit Rückgängig)
+- Onboarding: nach Profil und Daten werden der Reihe nach Header, Design sowie Buttons und Symbole gewählt
+
 ## v41.8 – 5. Dezember 2026
 - Einheitliche Abstände: zwischen allen Kacheln und Karten bleiben jetzt überall 16 px frei – Übersicht, Kunden, Zeit & Finanzen, Fristen, Maßnahmen, Einstellungen und alle Kundenbereiche, am Desktop wie am Handy (vorher teils 0, 10, 12, 14 oder 20 px)
 

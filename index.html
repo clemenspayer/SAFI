@@ -2043,6 +2043,9 @@ html #main>.top{display:flex!important;flex-wrap:wrap;align-items:center;column-
 #main .d5-mg{column-gap:var(--tile-gap)!important}#main .d5-mg > *{margin:0 0 var(--tile-gap)!important;break-inside:avoid}
 :is(#main,.vin,.kmain,.kwrap) > :is(.grid,.actbar){margin-bottom:var(--tile-gap)!important}
 :is(#main,.vin,.kmain,.kwrap) > .grid:last-child{margin-bottom:0!important}
+.lk-hp{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:9px 10px;border-radius:12px;height:76px;margin-bottom:4px;overflow:hidden}.lk-hp>small,.lk-hp>b{position:relative;z-index:1}.lk-hp>small{font-size:.58rem;opacity:.75;letter-spacing:.04em}.lk-hp>b{font-size:.95rem;line-height:1.1}.lk-hp>.hdrfx{transform:scale(.55);transform-origin:100% 0;width:182%!important;left:auto!important;opacity:.9}.lk-hp .hxmq{font-size:.6rem}
+#side .brand{cursor:pointer}#side .brand:hover .brandm{transform:scale(1.04)}#side .brandm{transition:transform .15s}
+.u2-b.fr-del{color:var(--bad)}.u2-b.fr-del svg{width:15px;height:15px}.ib.m-del{color:var(--mut);width:36px;height:36px}.ib.m-del:hover{color:var(--bad)}.bcard{position:relative}.bcard .bdel{position:absolute;top:4px;right:4px;width:28px;height:28px;opacity:.6}.bcard .bdel:hover{opacity:1}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}
@@ -12301,6 +12304,125 @@ const _lookCardIC=lookCard;lookCard=function(){let h=_lookCardIC.apply(this,argu
 A['btncol-set']=d=>{S.settings.btnColor=d.v;Store.putSettings(true);btnFontApply();softRender()};
 A['ics-set']=d=>{S.settings.iconStyle=d.v||'';Store.putSettings(true);btnFontApply();softRender();const X=ICS.find(x=>x[0]===d.v);toast(X?`Symbolstil „${X[1]}“ aktiv.`:'Standard-Symbole aktiv.')};
 try{btnFontApply()}catch(e){}
+
+/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. */
+/* ================= v41.9: Header-Stile, Logo als Startknopf, Zurück zum Kunden, eigene Fristen, Löschen von Maßnahmen und Fristen, Onboarding mit Darstellung ================= */
+
+/* ---------- 1. Header-Stile (50) ---------- */
+const HFX={
+ fade:()=>'',type:()=>'',
+ ecg:c=>`<svg class="hx" style="right:150px;top:30%" width="160" height="60" viewBox="0 0 90 40"><polyline points="0,22 22,22 28,8 34,34 40,14 46,22 90,22" fill="none" stroke="${c}" stroke-width="2.4" stroke-dasharray="300" style="animation:hxda 2.6s ease-out infinite"/></svg>`,
+ orbs:c=>[0,1,2].map(i=>`<i class="hx" style="width:${90-i*24}px;height:${90-i*24}px;border-radius:50%;background:${c};opacity:${.45-i*.1};right:${140+i*80}px;top:${20+i*26}px;animation:hxdr ${5+i}s ease-in-out infinite"></i>`).join(''),
+ shine:c=>`<i class="hx" style="top:0;bottom:0;left:0;width:22%;background:${c};opacity:.16;transform:skewX(-20deg);animation:hxsw 4s linear infinite"></i>`,
+ eq:c=>`<span class="hx" style="right:160px;bottom:24px;height:80px;display:flex;gap:5px;align-items:flex-end">${[0,1,2,3,4,5,6,7].map(i=>`<i style="width:7px;background:${c};border-radius:3px;opacity:.75;animation:hxeq ${.9+i*.13}s ease-in-out infinite"></i>`).join('')}</span>`,
+ ring:c=>`<i class="hx" style="right:150px;top:22px;width:110px;height:110px;border-radius:50%;border:3px dashed ${c};opacity:.6;animation:hxro 12s linear infinite"></i>`,
+ blob:c=>`<i class="hx" style="right:120px;top:-20px;width:200px;height:200px;background:${c};opacity:.35;animation:hxbl 7s ease-in-out infinite"></i>`,
+ stars:c=>Array.from({length:26},(_,i)=>`<i class="hx" style="width:3px;height:3px;border-radius:50%;background:${c};left:${(i*37)%100}%;top:${(i*53)%95}%;animation:hxtw ${1.5+(i%4)*.6}s ease-in-out ${i*.2}s infinite"></i>`).join(''),
+ ticker:c=>`<div class="hx" style="left:0;right:0;bottom:6px;overflow:hidden;white-space:nowrap;font-size:.78rem;color:${c};opacity:.85"><span class="hxmq">${'◆ Sicher arbeiten  ◆ Fristen im Blick  ◆ Evaluierung aktuell  ◆ Gemeinsam unfallfrei  '.repeat(4)}</span></div>`,
+ prog:c=>`<div class="hx" style="left:24px;right:24px;bottom:12px;height:5px;border-radius:3px;background:rgba(127,127,127,.25)"><i style="display:block;height:100%;border-radius:3px;background:${c};animation:hxpr 3.5s ease-out infinite"></i></div>`,
+ pulse:c=>`<span class="hx" style="right:170px;top:calc(50% - 30px);width:60px;height:60px"><i style="position:absolute;inset:0;border-radius:50%;border:2px solid ${c};animation:hxpu 2.2s ease-out infinite"></i><i style="position:absolute;inset:0;border-radius:50%;border:2px solid ${c};animation:hxpu 2.2s ease-out 1.1s infinite"></i></span>`,
+ slide:c=>`<i class="hx" style="right:150px;top:24px;width:120px;height:90px;border-radius:16px;background:${c};opacity:.35;animation:hxsl 5s cubic-bezier(.2,.8,.2,1) infinite"></i>`,
+ float:c=>`<div class="hx" style="right:160px;top:28px;display:grid;gap:8px;animation:hxfl 3.4s ease-in-out infinite">${[110,80,96].map(w=>`<i style="display:block;width:${w}px;height:18px;border-radius:7px;background:${c};opacity:.45"></i>`).join('')}</div>`,
+ wave:c=>`<svg class="hx" style="left:0;bottom:0;width:200%;height:48px" viewBox="0 0 600 48" preserveAspectRatio="none"><path d="M0 28 Q25 12 50 28 T100 28 T150 28 T200 28 T250 28 T300 28 T350 28 T400 28 T450 28 T500 28 T550 28 T600 28 V48 H0Z" fill="${c}" opacity=".3" style="animation:hxwv 6s linear infinite"/></svg>`,
+ fan:c=>`<span class="hx" style="right:180px;top:30px;width:70px;height:90px">${[-14,0,14].map((r,i)=>`<i style="position:absolute;inset:0;border-radius:10px;background:${c};opacity:${.25+i*.15};transform-origin:50% 100%;--r:${r}deg;animation:hxfa 3.5s ease-in-out infinite alternate"></i>`).join('')}</span>`,
+ zoom:c=>`<i class="hx" style="right:120px;top:-30px;width:240px;height:240px;border-radius:50%;background:${c};opacity:.22;animation:hxzo 6s ease-out infinite alternate"></i>`,
+ radar:c=>`<span class="hx" style="right:160px;top:calc(50% - 50px);width:100px;height:100px;border-radius:50%;border:1.5px solid ${c};opacity:.8"><i style="position:absolute;left:50%;top:50%;width:50px;height:2px;background:${c};transform-origin:0 50%;animation:hxro 2.4s linear infinite"></i></span>`,
+ count:c=>`<div class="hx hxcnt" style="right:170px;top:calc(50% - 26px);font-size:2.6rem;font-weight:800;color:${c};opacity:.85">0 %</div>`,
+ roll:c=>`<div class="hx" style="right:160px;top:calc(50% - 18px);height:36px;overflow:hidden;font-size:1.6rem;font-weight:700;color:${c};opacity:.85"><div style="animation:hxss 4s ease-in-out infinite"><div style="height:36px">Sicher.</div><div style="height:36px">Prüfbar.</div></div></div>`,
+ grid:c=>`<span class="hx" style="right:160px;top:22px;display:grid;grid-template-columns:repeat(9,9px);gap:6px">${Array.from({length:54},(_,i)=>`<i style="width:9px;height:9px;border-radius:2px;background:${c};animation:hxtw ${1+(i%5)*.4}s ease-in-out ${(i%7)*.15}s infinite"></i>`).join('')}</span>`};
+const HDRS=[['kristall-hero','Kristall Hero','Großer Titel, sanftes Einblenden','#f5f5f7','#1d1d1f','#0071e3','fade'],['kristall-glas','Kristall Glas','Schwebende Kacheln','#ffffff','#1d1d1f','#0071e3','float'],['kristall-nacht','Kristall Nacht','Dunkel, langsamer Schimmer','#000000','#f5f5f7','#2997ff','shine'],
+ ['fluss-akzent','Fluss Akzent','Flächen gleiten ein','#f3f3f3','#242424','#0f6cbd','slide'],['fluss-mica','Fluss Mica','Ruhiges Glühen','#202020','#ffffff','#4cc2ff','zoom'],['fluss-kacheln','Fluss Kacheln','Kachelraster','#0f6cbd','#ffffff','#ffffff','grid'],
+ ['tonal-willkommen','Tonal Willkommen','Wellenfläche','#e8f0fe','#1b1b1f','#1a73e8','wave'],['tonal-formen','Tonal Formen','Weiche Formen','#fff8e1','#1b1b1f','#fbbc04','blob'],['tonal-punkte','Tonal Punkte','Tanzende Kreise','#ffffff','#1b1b1f','#34a853','orbs'],
+ ['business-shell','Business Shell','Kennzahl zählt hoch','#354a5f','#ffffff','#ffd54f','count'],['business-fortschritt','Business Fortschritt','Fortschrittsbalken','#edeff0','#32363a','#0a6ed1','prog'],
+ ['notizbuch-ruhe','Notizbuch Ruhe','Schreibmaschine','#ffffff','#37352f','#37352f','type'],['notizbuch-karten','Notizbuch Karten','Karten fächern auf','#fbfbfa','#37352f','#2383e2','fan'],
+ ['elektro-live','Elektro Live','Laufband mit Status','#000000','#ffffff','#e82127','ticker'],['elektro-radar','Elektro Radar','Radar-Sweep','#111111','#ffffff','#e82127','radar'],['elektro-puls','Elektro Puls','Equalizer','#0d0d0f','#ffffff','#e82127','eq'],
+ ['fintech-glanz','Fintech Glanz','Lichtkante','#0a2540','#ffffff','#635bff','shine'],['fintech-ring','Fintech Ring','Rotierender Ring','#f6f9fc','#0a2540','#635bff','ring'],['fintech-blob','Fintech Form','Fließende Form','#ffffff','#0a2540','#635bff','blob'],
+ ['gastgeber-warm','Gastgeber Warm','Kreis zoomt sanft','#ffffff','#222222','#ff385c','zoom'],['gastgeber-karten','Gastgeber Karten','Karten gleiten','#fff7f8','#222222','#ff385c','slide'],
+ ['fokus-sterne','Fokus Sterne','Funkelnde Punkte','#08090a','#f7f8f8','#5e6ad2','stars'],['fokus-raster','Fokus Raster','Raster pulsiert','#101113','#e6e6e6','#5e6ad2','grid'],
+ ['industrie-warnung','Industrie Warnung','Pulsierende Ringe','#1f2328','#ffffff','#ffcc00','pulse'],['industrie-laufband','Industrie Laufband','Statuszeile','#ffcc00','#1f2328','#1f2328','ticker'],['industrie-takt','Industrie Takt','Maschinentakt','#2b3038','#ffffff','#ffcc00','eq'],
+ ['rhythmus-beat','Rhythmus Beat','Equalizer','#121212','#ffffff','#1ed760','eq'],['rhythmus-welle','Rhythmus Welle','Klangwelle','#191414','#ffffff','#1ed760','wave'],
+ ['kino-intro','Kino Intro','Kreis zoomt','#141414','#ffffff','#e50914','zoom'],['kino-wechsel','Kino Wechsel','Wörter rollen','#000000','#ffffff','#e50914','roll'],
+ ['skandinavisch-klar','Skandinavisch Klar','Blöcke schweben','#0058a3','#ffffff','#ffdb00','float'],['skandinavisch-punkt','Skandinavisch Punkt','Fortschritt gelb','#ffdb00','#111111','#0058a3','prog'],
+ ['teamraum-hallo','Teamraum Hallo','Formen tanzen','#4a154b','#ffffff','#ecb22e','orbs'],['teamraum-kanal','Teamraum Kanal','Karten fächern','#ffffff','#1d1c1d','#611f69','fan'],
+ ['code-konsole','Code Konsole','Schreibmaschine','#0d1117','#e6edf3','#3fb950','type'],['code-beitraege','Code Beiträge','Aktivitätsraster','#ffffff','#24292f','#2da44e','grid'],
+ ['marktplatz-angebot','Marktplatz Angebot','Laufband','#131921','#ffffff','#ff9900','ticker'],['marktplatz-lieferung','Marktplatz Lieferung','Fortschritt','#eaeded','#0f1111','#ff9900','prog'],
+ ['luxus-linie','Luxus Linie','Feine Lichtkante','#000000','#ffffff','#d5001c','shine'],['luxus-ruhe','Luxus Ruhe','Wörter rollen','#ffffff','#010205','#010205','roll'],
+ ['messenger-puls','Messenger Puls','Herzschlag-Linie','#075e54','#ffffff','#25d366','ecg'],['messenger-blasen','Messenger Blasen','Blasen schweben','#efeae2','#111b21','#25d366','orbs'],
+ ['studio-formen','Studio Formen','Fließende Form','#1e1e1e','#ffffff','#ff4f3f','blob'],['studio-werkzeug','Studio Werkzeug','Ring rotiert','#2d2d30','#ffffff','#4f9dff','ring'],
+ ['lernspiel-huepfen','Lernspiel Hüpfen','Kacheln hüpfen','#58cc02','#ffffff','#ffffff','float'],['lernspiel-zaehler','Lernspiel Zähler','Zahl zählt hoch','#ffffff','#3c3c3c','#58cc02','count'],
+ ['safi-herzschlag','SAFI Herzschlag','EKG-Linie','#0b1b2c','#ffffff','#ff3b4e','ecg'],['safi-schild','SAFI Schild','Pulsierende Ringe','#0057a8','#ffffff','#ffffff','pulse'],['safi-sternbild','SAFI Sternbild','Funkelnde Punkte','#0a1422','#e8eef5','#7db6ff','stars'],['safi-radar','SAFI Radar','Gefahren-Radar','#0c1a2b','#e8eef5','#4fd6a8','radar']];
+(()=>{let c=`@keyframes hxfu{0%{opacity:0;transform:translateY(10px)}20%,100%{opacity:1;transform:none}}@keyframes hxda{0%{stroke-dashoffset:300}60%,100%{stroke-dashoffset:0}}@keyframes hxdr{0%,100%{transform:translate(0,0)}50%{transform:translate(26px,-14px)}}@keyframes hxsw{0%{transform:translateX(-150%) skewX(-20deg)}100%{transform:translateX(600%) skewX(-20deg)}}@keyframes hxeq{0%,100%{height:20%}50%{height:95%}}@keyframes hxro{to{transform:rotate(360deg)}}@keyframes hxbl{0%,100%{border-radius:42% 58% 63% 37%/41% 44% 56% 59%}50%{border-radius:63% 37% 41% 59%/58% 62% 38% 42%}}@keyframes hxtw{0%,100%{opacity:.15}50%{opacity:1}}@keyframes hxmq{to{transform:translateX(-50%)}}@keyframes hxpr{0%{width:0}70%,100%{width:72%}}@keyframes hxpu{0%{transform:scale(.7);opacity:.8}100%{transform:scale(2.2);opacity:0}}@keyframes hxsl{0%{transform:translateX(160%)}25%,100%{transform:none}}@keyframes hxfl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes hxwv{to{transform:translateX(-50%)}}@keyframes hxfa{0%,15%{transform:rotate(0)}40%,100%{transform:rotate(var(--r))}}@keyframes hxzo{0%{transform:scale(1.2)}100%{transform:scale(1)}}@keyframes hxss{0%,100%{transform:translateY(0)}50%{transform:translateY(-50%)}}@keyframes hxty{0%{clip-path:inset(0 100% 0 0)}45%,100%{clip-path:inset(0 0 0 0)}}
+  .hdrfx,.hero>.hdrfx,.lk-hp>.hdrfx{position:absolute!important;inset:0!important;pointer-events:none;overflow:hidden;z-index:0!important;display:block!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important}.hdrfx .hx{position:absolute}.hxmq{display:inline-block;animation:hxmq 30s linear infinite}
+  :root[data-hdr] .hero>canvas.pnet{display:none!important}:root[data-hdr] .hero>.hero-t,:root[data-hdr] .hero>.hvis{z-index:1}
+  @media (prefers-reduced-motion:reduce){.hdrfx *,.hero h1{animation:none!important}}@media(max-width:700px){.hdrfx .hx[style*="right:1"]{right:14px!important;opacity:.35}}`;
+  for(const [id,,,bg,fg,ac,an] of HDRS){const S_=`:root[data-hdr="${id}"] .hero`;c+=`${S_}{background:${bg}!important;color:${fg}!important;--hx:${ac}}${S_} :is(h1,.hero-d,.hero-s,p,small,b){color:${fg}!important}${S_} button:not(.hvis *){background:color-mix(in srgb,${fg} 8%,transparent)!important;color:${fg}!important;border:1px solid color-mix(in srgb,${fg} 28%,transparent)!important;box-shadow:none!important}${S_} button:not(.hvis *):first-of-type{background:${fg}!important;color:${bg}!important;border-color:${fg}!important}${S_} button:not(.hvis *) svg{color:inherit!important}${S_} button:not(.hvis *):first-of-type b,${S_} button:not(.hvis *):first-of-type span{color:${bg}!important}`;
+    if(an==='fade')c+=`${S_} h1{animation:hxfu 5s ease-out infinite}`;if(an==='type')c+=`${S_} h1{animation:hxty 5s steps(18) infinite}`}
+  const st=document.createElement('style');st.id='safi-hdrs';st.textContent=c;document.head.appendChild(st)})();
+function hdrApply(){const r=document.documentElement;const id=S.settings&&S.settings.hdr;const H=HDRS.find(x=>x[0]===id);if(!H){delete r.dataset.hdr;document.querySelectorAll('.hero>.hdrfx').forEach(e=>e.remove());return}
+  r.dataset.hdr=id;const hero=document.querySelector('#main .hero');if(!hero)return;let fx=hero.querySelector(':scope>.hdrfx');if(fx&&fx.dataset.h===id)return;if(fx)fx.remove();
+  fx=document.createElement('div');fx.className='hdrfx';fx.dataset.h=id;fx.setAttribute('aria-hidden','true');fx.innerHTML=(HFX[H[6]]||HFX.fade)(H[5]);hero.prepend(fx)}
+setInterval(()=>{document.querySelectorAll('.hxcnt').forEach(el=>{const v=(parseInt(el.textContent)||0);el.textContent=(v>=92?0:v+4)+' %'})},140);
+const _renderHX=render;render=function(){const x=_renderHX.apply(this,arguments);try{hdrApply()}catch(e){}return x};
+if(typeof softRender==='function'){const _softHX=softRender;softRender=function(){const x=_softHX.apply(this,arguments);try{hdrApply()}catch(e){}return x}}
+function hdrTile(H){const cur=S.settings.hdr||'';const [id,n,d,bg,fg,ac,an]=H||['','Standard','Das SAFI-Design','#0B1F33','#ffffff','#ff3b4e','stars'];const mini=(HFX[an]||HFX.fade)(ac).replace(/right:1[0-9]{2}px/g,'right:8px').replace(/width:(\d{3})px;height:(\d{3})px/g,'width:60px;height:60px');
+  return `<button class="lk-t ${cur===id?'on':''}" data-act="hdr-set" data-v="${id}" aria-pressed="${cur===id}"><span class="lk-hp" style="background:${bg};color:${fg}" aria-hidden="true"><span class="hdrfx">${mini}</span><small>SA., 5. DEZ.</small><b>Guten Morgen</b></span><span class="lk-n">${esc(n)}</span><small>${esc(d)}</small></button>`}
+A['hdr-set']=d=>{S.settings.hdr=d.v||'';Store.putSettings(true);hdrApply();softRender();const H=HDRS.find(x=>x[0]===d.v);toast(H?`Header „${H[1]}“ aktiv.`:'Standard-Header aktiv.')};
+const hdrGrid=()=>`<div class="lk-g">${hdrTile(null)}${HDRS.map(hdrTile).join('')}</div>`;
+const _lookCardHX=lookCard;lookCard=function(){const h=_lookCardHX.apply(this,arguments);const add=`<h3 class="syh" style="margin-top:6px">Header</h3><p class="mut" style="margin:0">Begrüßungsbereich der Übersicht mit Farbe und Animation.</p>${hdrGrid()}<h3 class="syh" style="margin-top:18px">Designstil</h3>`;
+  const i=h.indexOf('<div class="lk-g">');return i<0?h:h.slice(0,i)+add+h.slice(i)};
+
+/* ---------- 2. SAFI-Logo führt immer zur Übersicht ---------- */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#side .brand, .mtop .brand, header .brand, .brand');if(!b||b.closest('#layer')||b.closest('.onb'))return;e.preventDefault();S.kid=null;go('dash');window.scrollTo(0,0)});
+
+/* ---------- 3. Zurück im Kunden: zum Überblick dieses Kunden statt zur Kundenliste ---------- */
+const _vKundeBK=vKunde;vKunde=function(){let h=_vKundeBK.apply(this,arguments);try{const t=S.tab.kunde||'ueb';const k=kunde();if(typeof h==='string'&&k&&t!=='ueb')h=h.replace(/<button class="crumb" data-act="go" data-v="kunden">([\s\S]*?)Alle Kunden<\/button>/,(m,svg)=>`<button class="crumb" data-act="ktab" data-v="ueb">${svg}${esc(k.name||'Kunde')}</button>`)}catch(e){}return h};
+
+/* ---------- 4. Eigene Fristen anlegen, Fristen und Maßnahmen löschen ---------- */
+function ownFristModal(kid,f){const ks=S.kunden.filter(k=>!k.deleted);if(!ks.length){toast('Lege zuerst einen Kunden an.');return}S._of={id:f?f.id:'',kid:f?f.kid:''};
+  modal(`<h2>${f?'Frist bearbeiten':'Eigene Frist hinzufügen'}</h2><div class="form">${fsel('Kunde','id="of-k"',ks.map(k=>[k.id,k.name||'Ohne Namen']),f?f.kid:(kid||S.kid||ks[0].id),'full')}
+   ${fld('Bezeichnung *','id="of-t"',f?.t||'','text','full','z. B. Brandschutzübung, Evaluierung Lager prüfen')}${fld('Fällig am *','id="of-d"',f?.d||addD(today(),30),'date')}
+   ${fsel('Wiederholen','id="of-w"',[['','nicht wiederholen'],['12','jährlich'],['6','halbjährlich'],['3','vierteljährlich'],['24','alle 2 Jahre']],f?.w||'')}${fld('Notiz','id="of-x"',f?.x||'','textarea','full')}</div>
+   <div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="of-save">Speichern</button></div>`,{label:'Eigene Frist'});setTimeout(()=>$('#of-t')?.focus(),60)}
+A['of-neu']=d=>ownFristModal(d&&d.kid);
+A['of-save']=()=>{const t=($('#of-t').value||'').trim(),dt=$('#of-d').value;if(!t||!dt){toast('Bitte Bezeichnung und Datum angeben.');return}const kid=$('#of-k').value;const old=S._of.id?S.kunden.find(k=>(k.fristen||[]).some(x=>x.id===S._of.id)):null;
+  if(old){old.fristen=old.fristen.filter(x=>x.id!==S._of.id);Store.put('kunden',old)}const k=kBy(kid);(k.fristen=k.fristen||[]).push({id:S._of.id||uid(),t,d:dt,w:$('#of-w').value,x:$('#of-x').value.trim()});Store.put('kunden',k);closeModal();softRender();toast('Frist gespeichert.')};
+const _eventsOF=events;events=function(kid){const xs=_eventsOF.apply(this,arguments);try{for(const k of (kid?[kBy(kid)]:S.kunden)){if(!k||k.deleted)continue;for(const f of k.fristen||[])if(f.d)xs.push({date:f.d,kind:'Eigene Frist',title:f.t,kid:k.id,go:{a:'kunde',id:k.id,t:'ueb'},own:f.id})}
+  const hid=S.settings.frHide||{};const out=xs.filter(e=>{try{return !hid[uKey(e)]}catch(er){return true}});return out.sort((a,b)=>String(a.date).localeCompare(String(b.date)))}catch(e){return xs}};
+A['fr-del']=async d=>{const e=events().find(x=>{try{return uKey(x)===d.key}catch(er){return false}});if(!e){toast('Frist nicht gefunden.');return}
+  if(e.own){const k=kBy(e.kid);const f=(k.fristen||[]).find(x=>x.id===e.own);if(!await ask('Frist löschen?',`„${e.title}“ wird gelöscht.`,'Löschen',true))return;
+    if(f&&f.w){const nd=addM(f.d,+f.w);if(await ask('Wiederkehrende Frist','Soll die nächste Frist am '+fmtD(nd)+' angelegt werden?','Ja, nächste anlegen')){f.d=nd;Store.put('kunden',k);softRender();toast('Nächste Frist am '+fmtD(nd)+' angelegt.');return}}
+    k.fristen=k.fristen.filter(x=>x.id!==e.own);Store.put('kunden',k);softRender();toast('Frist gelöscht.');return}
+  if(e.go&&e.go.a==='termin'){const t=docBy(e.go.id);if(!await ask('Termin löschen?',`„${e.title}“ am ${fmtD(e.date)} wird gelöscht.`,'Löschen',true))return;if(t)Store.del('docs',t.id);softRender();toast('Termin gelöscht.');return}
+  if(!await ask('Frist entfernen?',`„${e.kind}: ${e.title}“ wird aus Fristen, Kalender und „Nächste Schritte“ entfernt. Die zugrunde liegenden Daten (z. B. Prüfung oder Unterweisung) bleiben erhalten.`,'Entfernen',true))return;
+  const H=(S.settings.frHide=S.settings.frHide||{});H[d.key]=today();Store.putSettings(true);softRender();toast('Frist entfernt.',{act:'Rückgängig',fn:()=>{delete S.settings.frHide[d.key];Store.putSettings(true);softRender()}})};
+/* Papierkorb in jeder Fristzeile */
+const _frEnhanceDel=frEnhance;frEnhance=function(){_frEnhanceDel.apply(this,arguments);document.querySelectorAll('#main .ev-sh').forEach(g=>{if(g.querySelector('[data-act="fr-del"]'))return;const k=g.querySelector('[data-key]')?.dataset.key;if(!k)return;g.insertAdjacentHTML('beforeend',`<button class="u2-b fr-del" data-act="fr-del" data-key="${esc(k)}" title="Frist löschen" aria-label="Frist löschen">${ic('trash')}</button>`)})};
+/* Knopf „Eigene Frist“ in Fristen und beim Kunden */
+const _vFristenOF=vFristen;vFristen=function(){const h=_vFristenOF.apply(this,arguments);if(typeof h!=='string'||h.includes('data-act="of-neu"'))return h;return h.replace(/(<div class="acts hide-m">)/,`$1${B('of-neu','Eigene Frist',{i:'plus'})}`)};
+/* Maßnahmen löschen */
+A['m-del']=async d=>{const r=(S.mIdx||{})[d.id]||measures(null,true).find(x=>x.m.id===d.id);if(!r)return;if(!await ask('Maßnahme löschen?',`„${(r.m.t||r.gef||'Maßnahme').slice(0,90)}“ wird entfernt.`,'Löschen',true))return;
+  let undo=null;if(r.src==='Evaluierung'){r.m.on=false;undo=()=>{r.m.on=true;r.save();softRender()}}else{for(const doc of S.docs){for(const key of ['maengel','mass','beschl']){const arr=doc[key];if(Array.isArray(arr)){const i=arr.indexOf(r.m);if(i>=0){arr.splice(i,1);undo=()=>{arr.splice(i,0,r.m);r.save();softRender()};break}}}if(undo)break}}
+  r.save();softRender();toast('Maßnahme gelöscht.',undo?{act:'Rückgängig',fn:undo}:undefined)};
+const _rMassDel=rMass;rMass=function(rows,withK){let h=_rMassDel.apply(this,arguments);if(typeof h!=='string')return h;
+  h=h.replace('<th>Status</th></tr>','<th>Status</th><th><span class="sr-only">Löschen</span></th></tr>');
+  h=h.replace(/(<td>[^]*?data-mr="([^"|]+)\|st"[^]*?<\/select><\/td>)<\/tr>/g,(m,a,id)=>`${a}<td><button class="ib m-del" data-act="m-del" data-id="${esc(id)}" title="Maßnahme löschen" aria-label="Maßnahme löschen">${ic('trash')}</button></td></tr>`);
+  return h.replace(/(<article class="bcard[^"]*" draggable="true" data-bm="([^"]+)">)/g,(m,a,id)=>`${a}<button class="ib m-del bdel" data-act="m-del" data-id="${esc(id)}" aria-label="Maßnahme löschen">${ic('trash')}</button>`)};
+
+/* ---------- 5. Onboarding: Header, Designstil und Buttons nacheinander wählen ---------- */
+const ONB_LOOK=[['hdr','Header','Wähle den Begrüßungsbereich deiner Übersicht – mit Farbe und dezenter Animation.'],['look','Design','Wähle das Erscheinungsbild der ganzen App. Hell oder dunkel kannst du später jederzeit umschalten.'],['btn','Buttons und Symbole','Wähle Form und Farbe der Buttons und Symbole.']];
+const _vOnbLK=vOnb;vOnb=function(){const st=S._onb||1;if(st<3||st>5)return _vOnbLK.apply(this,arguments).replace(/<ol class="onb-s"[\s\S]*?<\/ol>/,onbSteps(st===6?6:st));
+  const [key,ttl,txt]=ONB_LOOK[st-3];const lc=lookCard();const grids=lc.match(/<div class="lk-g">[\s\S]*?<\/button><\/div>/g)||[];
+  const body=key==='hdr'?hdrGrid():key==='look'?(grids[1]||''):(lc.split('<h3 class="syh" style="margin-top:18px">Buttons und Symbole</h3>')[1]||'').split('<h3 class="syh" style="margin-top:18px">Symbole</h3>')[0];
+  return `<section class="onb v41-onb"><div class="onb-h">${brandSvg(56)}<div><p class="onb-k">Darstellung · Schritt ${st-2} von 3</p><h1>${ttl}</h1><p>${txt} „Standard“ ist das gewohnte SAFI-Design. Alles lässt sich später unter Einstellungen → Darstellung ändern.</p></div></div>${onbSteps(st)}</section>
+   <section class="card">${body}<div class="acts onb-a">${B('onb2-step','Zurück',{c:'ghost',d:`data-s="${st-1}"`})}${B('onb2-step','Weiter',{c:'pri',i:'check',d:`data-s="${st+1}"`})}${B('onb2-step','Überspringen',{c:'ghost sm',d:'data-s="6"'})}</div></section>`};
+function onbSteps(st){const L=['Profil','Daten','Header','Design','Buttons','Loslegen'];return `<ol class="onb-s" aria-label="Fortschritt">${L.map((l,i)=>`<li class="${i+1===st?'cur':i+1<st?'done':''}"><span>${i+1<st?'✓':i+1}</span>${l}</li>`).join('')}</ol>`}
+/* Schritt 3 der bisherigen Reihenfolge („Loslegen“) wird zu Schritt 6 */
+const _onbStepLK=A['onb2-step'];A['onb2-step']=async d=>{const to=+d.s;const cur=S._onb||1;
+  if(cur===2&&to===3&&!(S.settings.name||'').trim()){toast('Bitte deinen Namen eintragen.');$('#onb-name')?.focus();return}
+  if(to===6){S._onb=3;await _onbStepLK({s:'3'});S._onb=6;render();return}
+  if(to>=3&&to<=5){if(cur<=2)await _onbStepLK({s:String(Math.min(to,3))});S._onb=to;render();window.scrollTo(0,0);return}
+  return _onbStepLK(d)};
+const _vOnbLK2=vOnb;vOnb=function(){if((S._onb||1)===6){const s=S._onb;S._onb=3;let h=_vOnbLK.apply(this,arguments);S._onb=s;return h.replace(/<ol class="onb-s"[\s\S]*?<\/ol>/,onbSteps(6)).replace(/data-act="onb2-step" data-s="2"/g,'data-act="onb2-step" data-s="5"')}return _vOnbLK2.apply(this,arguments)};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
