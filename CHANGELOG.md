@@ -2,6 +2,18 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41 – 5. Dezember 2026
+- Kunde → Betrieb → **Zertifizierungen**: Zertifikate (z. B. ISO 45001, ISO 9001, SCC) als PDF oder Bild hinterlegen, mit Stelle, Nummer, Gültigkeit und Überwachungsaudit; Erinnerung vor Ablauf (30–180 Tage) unter Fristen, im Kalender und in „Nächste Schritte“ mit Hinweis auf das Rezertifizierungsaudit; Anzeige auch im Kundenportal
+- Grundriss: „Öffnen“ bei einer Arbeitsstätte zeigt jetzt die Gefährdungsliste mit Maßnahmen dieser Arbeitsstätte
+- Übersicht (Desktop): Verschieben-Buttons ausgeblendeter Fristen erscheinen erst nach „weitere anzeigen“
+- Onboarding neu in drei Schritten: Profil wählen (Freiberuflich oder Angestellt, beide Profile gleichzeitig anlegbar), Daten, Loslegen
+- Angestellt: Rechnungen, Ausgaben, Jahresabschluss, Honorar- und Stundensatzfelder, Pauschalen und Euro-Kennzahlen konsequent ausgeblendet
+- Zeit & Finanzen → **Kalkulation**: Stundensatz netto/brutto und Tagessatz aus Wunsch-Netto, Arbeitstagen, verrechenbarem Anteil, Betriebsausgaben und Versicherungen; Einkommensteuer 2026, SVS 2026 und Grundfreibetrag; Monats- und Jahresübersicht; Gewinn-Netto-Rechner; Gehaltsrechner brutto–netto für Angestellte; Versicherungs-Richtwerte (Berufshaftpflicht u. a.) als Schätzwerte
+- Beispielbetrieb laden erzeugt jetzt einen zufälligen Betrieb (Branche, Größe, Belegschaft) wie bei Testkunden
+- Papierkorb leeren funktioniert in einem Durchgang (gelöschte Kunden kamen über die Synchronisierung zurück)
+- Lernhilfe SFK: Antwortmöglichkeiten von über 300 Fragen überarbeitet – falsche Antworten sind jetzt gleich lang und plausibel, die richtige Antwort ist nicht mehr an der Länge erkennbar
+- Aus v40: Wiederholungsplan mit fälligen Fragen, Prüfungsmodus mit Zeitlimit, Fallbeispiele mit Musterlösung, Lernstatistik und Prüfungs-Countdown, Gliederung von AStV und AM-VO, Lernfragen je Paragraph, kommende Rechtsänderungen, Hitzeschutzplan, Maschinen-Check beim Kauf, Prüffristen nach ESV/AStV, Unfallmeldung als Ablauf, Mangel diktieren, Fotos platzsparend speichern
+
 ## v39.7 – 4. Dezember 2026
 - Lernkartei auf doppelte Fragen geprüft: 79 inhaltlich gleiche Fragen herausgenommen (71 Single-Choice-Fragen, die eine offene Frage mit Antwort bereits abdeckt, und 8 doppelte offene Fragen, z. B. „Stufenbau“ und „Stufenaufbau“ der Rechtsordnung)
 - Jetzt 296 Single-Choice-Fragen in 18 Themen, 190 davon auch als offene Frage; der bisherige Lernstand bleibt erhalten

@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41
+Zertifizierungen je Kunde mit Erinnerung und Portal-Anzeige, Onboarding mit Profilen, Kalkulation (Stundensatz, Steuer und SVS 2026, Gehalt, Versicherungen), Grundriss → Gefährdungsliste, Zufalls-Beispielbetrieb, überarbeitete Lernfragen sowie das Lern- und Praxispaket aus v40.
+
 ### Neu in v39.7
 - **Lernkartei:** doppelte Fragen entfernt – 296 Single-Choice-Fragen, 190 offene Fragen
 
