@@ -2,6 +2,15 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.34 – 5. Dezember 2026 (Paket 21 der 300 Vorschläge)
+
+- **Fotos an Gefährdungen** (Kunde → Gefährdungen): Kamera-Knopf bei jeder Gefährdung, Vorschaubilder in der Liste, Foto ansehen, markieren oder löschen (mit Rückgängig).
+- **Besondere Personengruppen**: pro Gefährdung antippen, ob Jugendliche, Schwangere bzw. Stillende oder Menschen mit Behinderung betroffen sind; eigener Filter mit Anzahl und Hinweis auf die besonderen Vorschriften (KJBG, MSchG, § 6 ASchG).
+- **Psychische Belastungen als Diagramm**: Netzdiagramm der vier Bereiche mit bis zu drei Befragungen im Vergleich, Tabelle mit Einstufung und Veränderung zur vorigen Befragung (nur ab 5 Antworten).
+- **Teilnehmerliste der Begehung**: Name, Funktion (Vorschläge) und Anwesenheit, Übernahme aus den Kontaktpersonen, Anwesenheitsliste mit Unterschriftsspalte zum Drucken; das Protokoll übernimmt die anwesenden Personen.
+- **Begehungs-Checklisten je Branche**: Büro, Gastronomie, Bau, Handel und Lager, Werkstatt und Produktion, Kfz-Werkstatt, Gesundheit und Pflege – passend zur eingetragenen Branche vorgeschlagen. In jeder Checkliste lassen sich Prüfpunkte ergänzen, auf Wunsch dauerhaft in der Vorlage.
+- **Seite Basis als PDF**: neuer Knopf „Als PDF drucken“ mit Inhaltsverzeichnis, hellem Druckbild und sauberen Seitenumbrüchen.
+
 ## v41.33 – 5. Dezember 2026 (Paket 20 der 300 Vorschläge)
 
 - **Notizen** (beim Kunden unter Kundendaten): Telefonate, Absprachen und Beobachtungen mit Datum und Verfasser:in festhalten.

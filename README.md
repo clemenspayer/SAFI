@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.34
+
+- Paket 21: Fotos und Personengruppen an Gefährdungen, psychische Belastungen als Diagramm, Teilnehmerliste der Begehung, Branchen-Checklisten (erweiterbar), Basis als PDF
+
 ### Neu in v41.33
 
 - Paket 20: Notizen mit Datum, Kundenhistorie, Begehungsplan für das Jahr
