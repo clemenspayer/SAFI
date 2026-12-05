@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.33
+
+- Paket 20: Notizen mit Datum, Kundenhistorie, Begehungsplan für das Jahr
+
 ### Neu in v41.32
 
 - Paket 19: Maßnahmen mit Kosten, Wiederholung und Abhängigkeit; Kostenübersicht

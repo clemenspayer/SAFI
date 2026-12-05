@@ -2,6 +2,13 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.33 – 5. Dezember 2026 (Paket 20 der 300 Vorschläge)
+
+- **Notizen** (beim Kunden unter Kundendaten): Telefonate, Absprachen und Beobachtungen mit Datum und Verfasser:in festhalten.
+- **Kundenhistorie** (ebenda): eine Zeitleiste mit Begehungen, Unfällen, Sitzungen, Unterweisungen, Rechnungen, Dateien, umgesetzten Maßnahmen, Re-Evaluierungen, Notizen und Übergaben, nach Jahren gegliedert, mit Sprung zum Eintrag.
+- **Begehungsplan** (unter Fristen): pro Kunde zeigt eine Jahresübersicht, in welchem Monat eine Begehung laut Intervall geplant ist (●), welche durchgeführt wurde (✓) und welche überfällig ist (!).
+- Die frei einstellbare Risikomatrix entfällt wie gewünscht; die 5×5-Bewertung bleibt.
+
 ## v41.32 – 5. Dezember 2026 (Paket 19 der 300 Vorschläge)
 
 - **Maßnahmen-Details:** Neben dem Papierkorb jeder Maßnahme öffnet „…“ die Details:
