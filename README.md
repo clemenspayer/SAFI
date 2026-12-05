@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.29
+
+- Paket 16: Barrierefreiheits-Check, Screenreader-Beschriftungen, sichtbarer Fokus, Fotos nachträglich verkleinern
+
 ### Neu in v41.28
 
 - Logo im Header am Handy sichtbar

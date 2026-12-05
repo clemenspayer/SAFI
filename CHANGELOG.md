@@ -2,6 +2,14 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.29 – 5. Dezember 2026 (Paket 16 der 300 Vorschläge)
+
+- **Barrierefreiheits-Check** (Einstellungen → App und Geräte → Qualität und Barrierefreiheit): durchsucht Übersicht, Kunden, Maßnahmen, Fristen, Zeit & Finanzen und Einstellungen nach Knöpfen und Feldern ohne Beschriftung und nach zu schwachem Farbkontrast (WCAG 2.2 AA).
+- **Screenreader:** Knöpfe, die nur ein Symbol zeigen, bekommen automatisch eine Beschriftung, z. B. „Löschen“ oder „Neu terminieren“.
+- **Sichtbarer Fokus:** Bei Bedienung mit Tastatur ist das aktive Element überall deutlich umrandet.
+- **Große Fotos verkleinern:** Bereits gespeicherte große Fotos lassen sich nachträglich verkleinern, um Speicher zu sparen.
+- **Startzeit:** Die Karte zeigt, nach wie vielen Sekunden SAFI beim Öffnen bereit war.
+
 ## v41.28 – 5. Dezember 2026 (Paket 15 der 300 Vorschläge)
 
 - **Logo im Header am Handy:** Das SAFI-Logo samt Animation ist jetzt auch in der mobilen Übersicht sichtbar, rechts oben im Header.
