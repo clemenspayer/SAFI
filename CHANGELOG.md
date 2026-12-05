@@ -2,6 +2,14 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.17 – 5. Dezember 2026 (Paket 4 der 300 Vorschläge)
+
+- **Fehlerbehebung Designstil:** Wählst du einen Header, Symbole, eine Logo-Animation oder einen Kachel-Stil aus, zeigen die Vorschauen der anderen Varianten wieder ihren eigenen Stil statt der gewählten Variante.
+- **Darstellung und Barrierefreiheit:** Die Auswahl „Schrift“ (Fira Sans, System, Serifen) ist entfernt. Die Schrift wählst du unter „Darstellung: Designstil“; eine früher gewählte Einstellung wird zurückgesetzt.
+- **Unterweisungsplan** (unter Fristen): Pro Kunde zeigt er, wie viele Arbeitsplätze aktuell unterwiesen, bald fällig, überfällig oder noch nie unterwiesen sind. Aufgeklappt stehen die Fälligkeiten je Arbeitsplatz.
+- **Fremdfirmen-Unterweisungen** (beim Kunden unter Unterweisungen): Personen anderer Firmen mit Unterweisungsdatum und Gültigkeit erfassen, mit „Erneut unterwiesen“ verlängern. Ablaufende Unterweisungen erscheinen bei den Fristen.
+- **Jahresbericht pro Kunde** (beim Kunden unter Dokumentation): Kennzahlen des Jahres (Begehungen, Mängel, Maßnahmen, Unfälle, Unterweisungen, Präventionszeit) mit Monatsdiagramm der Einsatzzeit, zum Drucken oder als PDF.
+
 ## v41.16 – 5. Dezember 2026 (Paket 3 der 300 Vorschläge)
 
 - **Vor-Ort-Modus für Begehungen:** Großer Vollbild-Modus mit den Knöpfen „Mangel mit Foto“, „Mangel ohne Foto“ und „Sprachnotiz“. Dazu kommen ein Mängel-Zähler, die Dauer der Begehung (mit Pause), die Bereiche zum Abhaken und ein Offline-Hinweis. Der Handschuh-Modus macht alle Tippflächen noch größer. „Bildschirm anlassen“ und „Taschenlampe“ sind direkt erreichbar.

@@ -2247,6 +2247,12 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .vo-po{display:grid;gap:8px}.vo-po>div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:var(--sf2)}
 .vo-tools{display:flex;gap:8px;flex-wrap:wrap}#vo h3{margin:4px 0 0}
 #vo.glove .vo-b{min-height:96px;font-size:1.35rem}#vo.glove .btn{min-height:56px;font-size:1.05rem;padding:10px 18px}#vo.glove .vo-ar label{min-height:64px;font-size:1.1rem}#vo.glove .vo-ar input{width:30px;height:30px}
+/* v41.17 Paket 4 */
+.uwp-t{width:100%;border-collapse:collapse}.uwp-t th,.uwp-t td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}.uwp-t td:not(:first-child),.uwp-t th:not(:first-child){text-align:center}
+.uwp-t .ok{color:#1D7A4E;font-weight:700}.uwp-t .warn{color:#9a5b00;font-weight:700}.uwp-t .bad{color:var(--bad);font-weight:700}.uwp-t .lnk{all:unset;cursor:pointer;color:var(--pri);font-weight:600}
+.uwp-d{margin-top:10px}.uwp-d summary{cursor:pointer;font-weight:600}.uwp-st{font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--sf2)}
+.uwp-st.ok{color:#1D7A4E}.uwp-st.bald{color:#9a5b00;background:color-mix(in srgb,var(--warn) 14%,var(--sf))}.uwp-st.late,.uwp-st.nie{color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--sf))}
+.ffu .bad{color:var(--bad);font-weight:700}.ffu .warn{color:#9a5b00;font-weight:700}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -12964,6 +12970,63 @@ function begDom(){const b=curBeg();const m=$('#main');if(!b||!m)return;
 const _renderV41h=render;render=function(){const x=_renderV41h.apply(this,arguments);try{begDom()}catch(e){}return x};
 const _softV41h=softRender;softRender=function(){const x=_softV41h.apply(this,arguments);try{begDom()}catch(e){}return x};
 A['bg-galf']=A['bg-galf']||(()=>{});
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.17: Vorschau-Kacheln zeigen immer ihren eigenen Stil; „Schrift“ aus Darstellung und Barrierefreiheit entfernt */
+const PV_ATTR=/\[data-(hdr|ics|btn|btncol|font|frk|heu|amp|loga)[=\]]/;
+function pvScopeRule(r){if(r.cssRules&&!(r instanceof CSSStyleRule)){[...r.cssRules].forEach(pvScopeRule);return}
+  if(!(r instanceof CSSStyleRule)||!PV_ATTR.test(r.selectorText)||r.selectorText.includes(':not(.lk-t *)'))return;
+  const parts=r.selectorText.split(/,(?![^()]*\))/).map(s=>s.trim());
+  const out=parts.map(s=>{if(!PV_ATTR.test(s))return s;const m=s.match(/^(\S*\[data-[^\]]+\]\S*)\s+(.+)$/);if(!m)return s;
+    const pe=s.match(/(::?(before|after|placeholder|marker|selection))$/);return pe?s.slice(0,-pe[1].length)+':not(.lk-t *)'+pe[1]:s+':not(.lk-t *)'});
+  const ns=out.join(', ');if(ns!==r.selectorText){try{r.selectorText=ns}catch(e){}}}
+function pvScopeAll(){for(const sh of document.styleSheets){let rs;try{rs=sh.cssRules}catch(e){continue}if(!rs||sh.__pv===rs.length)continue;[...rs].forEach(pvScopeRule);sh.__pv=rs.length}}
+const _v41dApplyI=v41dApply;v41dApply=function(){const x=_v41dApplyI.apply(this,arguments);try{pvScopeAll()}catch(e){}return x};
+try{pvScopeAll()}catch(e){}setTimeout(()=>{try{pvScopeAll()}catch(e){}},300);
+/* „Schrift“ (Fira Sans / System / Serifen) aus „Darstellung und Barrierefreiheit“ entfernen – die Schrift wählt man unter „Designstil“ */
+try{if(prefs().ff){setPref('ff','');render()}}catch(e){}
+function rmFontSeg(){document.querySelectorAll('#main .seg[aria-label="Schrift"]').forEach(s=>{const row=s.parentElement;if(row&&row.querySelector(':scope>b')?.textContent.trim()==='Schrift')row.remove();else s.remove()})}
+const _renderV41i=render;render=function(){const x=_renderV41i.apply(this,arguments);try{rmFontSeg()}catch(e){}return x};
+const _softV41i=softRender;softRender=function(){const x=_softV41i.apply(this,arguments);try{rmFontSeg()}catch(e){}return x};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.17 – Paket 4: Unterweisungsplan und -statistik, Fremdfirmen-Unterweisung mit Ablauf, Jahresbericht pro Kunde */
+/* A60 + A69: Unterweisungsplan je Arbeitsplatz und Statistik je Kunde */
+function uwStatJ(kid){const t=today(),t30=addD(t,30);const ps=plaetzeOf(kid);const r={n:ps.length,ok:0,bald:0,late:0,nie:0,ps:[]};
+  ps.forEach(p=>{const l=lastU(p),d=dueU(p);let st='ok';if(!l)st='nie';else if(d<t)st='late';else if(d<=t30)st='bald';r[st]++;r.ps.push({p,l,d,st})});return r}
+function uwPlanCard(){const ks=S.kunden.filter(k=>!k.del&&!k.archiv);if(!ks.length)return '';const rows=ks.map(k=>({k,s:uwStatJ(k.id)})).filter(x=>x.s.n);if(!rows.length)return '';
+  const tot=rows.reduce((a,x)=>{['ok','bald','late','nie'].forEach(k=>a[k]+=x.s[k]);return a},{ok:0,bald:0,late:0,nie:0});const ST={ok:'aktuell',bald:'in 30 Tagen fällig',late:'überfällig',nie:'noch nie unterwiesen'};
+  return `<section class="card uwp"><header><h2>Unterweisungsplan</h2><small>${tot.ok} aktuell · ${tot.bald} bald · ${tot.late} überfällig · ${tot.nie} nie</small></header>
+   <div class="scroll"><table class="uwp-t"><thead><tr><th>Kunde</th><th>Arbeitsplätze</th><th>aktuell</th><th>bald</th><th>überfällig</th><th>nie</th></tr></thead><tbody>${rows.map(({k,s})=>`<tr><td><button class="lnk" data-act="kunde" data-id="${k.id}" data-t="uwl">${esc(k.name||'Kunde')}</button></td><td>${s.n}</td><td class="ok">${s.ok}</td><td class="${s.bald?'warn':''}">${s.bald}</td><td class="${s.late?'bad':''}">${s.late}</td><td class="${s.nie?'bad':''}">${s.nie}</td></tr>`).join('')}</tbody></table></div>
+   <details class="uwp-d"><summary>Fälligkeiten je Arbeitsplatz anzeigen</summary>${rows.map(({k,s})=>`<h3>${esc(k.name||'Kunde')}</h3><div class="mc-l">${s.ps.sort((a,b)=>(a.d||'0').localeCompare(b.d||'0')).map(x=>`<div class="mc-r"><div><b>${esc(x.p.name||'Arbeitsplatz')}</b><small>${x.l?'zuletzt '+fmtD(x.l)+' · fällig '+fmtD(x.d):'noch keine Unterweisung erfasst'}</small></div><span class="uwp-st ${x.st}">${ST[x.st]}</span></div>`).join('')}</div>`).join('')}</details></section>`}
+const _vFristenJ=vFristen;vFristen=function(){const h=_vFristenJ.apply(this,arguments);try{return h+uwPlanCard()}catch(e){return h}};
+/* A68: Fremdfirmen-Unterweisung mit Ablaufdatum */
+function ffuCard(k){const L=(k.ffu||[]).slice().sort((a,b)=>(a.bis||'').localeCompare(b.bis||''));const t=today();
+  return `<section class="card ffu"><header><h2>Fremdfirmen-Unterweisungen</h2><button class="btn sm" data-act="ffu-neu">Person erfassen</button></header>
+  ${L.length?`<div class="mc-l">${L.map(x=>`<div class="mc-r"><div><b>${esc(x.name)}</b><small>${esc(x.firma||'')} · unterwiesen ${fmtD(x.datum)} · <span class="${x.bis<t?'bad':x.bis<addD(t,30)?'warn':''}">gültig bis ${fmtD(x.bis)}</span></small></div><div class="acts"><button class="btn sm" data-act="ffu-renew" data-id="${x.id}">Erneut unterwiesen</button><button class="btn sm ghost" data-act="ffu-del" data-id="${x.id}" aria-label="Eintrag löschen">${ic('trash')}</button></div></div>`).join('')}</div>`:'<p class="mut" style="margin:0">Unterweisungen von Mitarbeiter:innen anderer Firmen (z. B. Reinigung, Handwerk) mit Ablaufdatum. Abgelaufene erscheinen bei den Fristen.</p>'}</section>`}
+A['ffu-neu']=()=>{modal(`<h2>Fremdfirmen-Unterweisung</h2><div class="form">${fld('Name','id="ffu-n"','')}${fld('Firma','id="ffu-f"','')}${fld('Unterwiesen am','id="ffu-d"',today(),'date')}${fld('Gültig (Monate)','id="ffu-m" inputmode="numeric"','12')}</div><div class="acts"><button class="btn" data-act="m-no">Abbrechen</button><button class="btn pri" data-act="ffu-save">Speichern</button></div>`,{label:'Fremdfirmen-Unterweisung'})};
+A['ffu-save']=()=>{const k=kunde();if(!k)return;const n=$('#ffu-n').value.trim();if(!n){toast('Bitte einen Namen eingeben.');return}const d=$('#ffu-d').value||today(),m=Math.max(1,parseInt($('#ffu-m').value,10)||12);
+  (k.ffu=k.ffu||[]).push({id:uid(),name:n,firma:$('#ffu-f').value.trim(),datum:d,mon:m,bis:addM(d,m)});Store.put('kunden',k,true);closeModal();softRender();toast('Gespeichert.')};
+A['ffu-renew']=d=>{const k=kunde();const x=k&&(k.ffu||[]).find(y=>y.id===d.id);if(!x)return;x.datum=today();x.bis=addM(x.datum,x.mon||12);Store.put('kunden',k,true);softRender();toast('Gültig bis '+fmtD(x.bis)+'.')};
+A['ffu-del']=d=>{const k=kunde();if(!k)return;const i=(k.ffu||[]).findIndex(y=>y.id===d.id);if(i<0)return;const [x]=k.ffu.splice(i,1);Store.put('kunden',k,true);softRender();
+  toast('Gelöscht.',{act:'Rückgängig',fn:()=>{k.ffu.splice(i,0,x);Store.put('kunden',k,true);softRender()}})};
+const _kUwTabJ=kUwTab;kUwTab=function(k,ps){const h=_kUwTabJ.apply(this,arguments);try{return h+ffuCard(k)}catch(e){return h}};
+const _eventsJ=events;events=function(kid){const E=_eventsJ.apply(this,arguments);try{for(const k of S.kunden)if(!k.del&&!k.archiv&&(!kid||k.id===kid))for(const x of k.ffu||[])if(x.bis)E.push({date:x.bis,kind:'Fremdfirmen-Unterweisung',title:x.name+(x.firma?' ('+x.firma+')':''),kid:k.id,go:{a:'kunde',id:k.id,t:'uwl'}})}catch(e){}return E};
+/* A72: Jahresbericht pro Kunde */
+function jbData(k,y){const ys=String(y);const inY=d=>String(d||'').startsWith(ys);const beg=D('beg',k.id).filter(b=>inY(b.datum));const mg=beg.reduce((a,b)=>a+(b.maengel||[]).length,0);
+  const ms=measures(k.id,true);const erl=ms.filter(r=>r.m.st==='umgesetzt'&&inY(r.m.erl||r.m.done||'')).length,offen=ms.filter(r=>openM(r.m)).length,late_=ms.filter(r=>late(r.m)).length;
+  const unf=D('unf',k.id).filter(u=>inY(u.datum));const pv=praev(k,y);const uw=uwStatJ(k.id);
+  const mon=Array.from({length:12},(_,i)=>{const p=ys+'-'+String(i+1).padStart(2,'0');return D('zeit',k.id).filter(z=>String(z.datum).startsWith(p)).reduce((a,z)=>a+num(z.h),0)});
+  return {beg,mg,erl,offen,late:late_,unf:unf.filter(u=>u.art!=='beinahe').length,bei:unf.filter(u=>u.art==='beinahe').length,pv,uw,mon}}
+A['jb-print']=()=>{const k=kunde();if(!k)return;const y=+($('#jb-y')?.value||year());const d=jbData(k,y);const mx=Math.max(1,...d.mon);const MN='JFMAMJJASOND';
+  const kp=(n,l,c)=>`<div class="kp"><b style="color:${c||'#0B1F33'}">${n}</b><span>${l}</span></div>`;
+  printHtml(`Jahresbericht ${y}: ${k.name||''}`,`<style>.kps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 18px}.kp{border:1px solid #ddd;border-radius:8px;padding:8px}.kp b{display:block;font-size:18pt}.kp span{font-size:8.5pt;color:#555}.bars{display:flex;gap:6px;align-items:flex-end;height:110px;border-bottom:1px solid #999;padding:0 4px}.bars div{flex:1;background:#0B1F33;border-radius:3px 3px 0 0;position:relative}.bars small{position:absolute;bottom:-16px;left:0;right:0;text-align:center;font-size:7.5pt}h2{font-size:12pt;margin:18px 0 6px}</style>
+   <div class="kps">${kp(d.beg.length,'Begehungen')}${kp(d.mg,'Mängel erfasst')}${kp(d.erl,'Maßnahmen umgesetzt','#1D7A4E')}${kp(d.offen,'Maßnahmen offen',d.late?'#b00020':'')}${kp(d.unf,'Arbeitsunfälle',d.unf?'#b00020':'')}${kp(d.bei,'Beinaheunfälle')}${kp(d.uw.ok+' / '+d.uw.n,'Arbeitsplätze aktuell unterwiesen')}${kp(d.pv.set?Math.round(d.pv.pct*100)+' %':'–','Präventionszeit SFK erreicht')}</div>
+   <h2>Einsatzzeit je Monat (Stunden)</h2><div class="bars">${d.mon.map((v,i)=>`<div style="height:${Math.max(2,v/mx*100)}%" title="${v}"><small>${MN[i]}</small></div>`).join('')}</div><p style="margin-top:22px;font-size:9pt">Summe: ${fN(d.mon.reduce((a,b)=>a+b,0),1)} Stunden${d.pv.set?` · Präventionszeit SFK: ${fN(d.pv.ist,1)} von ${fN(d.pv.sfk,1)} Stunden`:''}</p>
+   ${d.beg.length?`<h2>Begehungen</h2><table><thead><tr><th>Datum</th><th>Anlass</th><th>Mängel</th></tr></thead><tbody>${d.beg.sort((a,b)=>a.datum.localeCompare(b.datum)).map(b=>`<tr><td>${fmtD(b.datum)}</td><td>${esc(b.anlass||'')}</td><td>${(b.maengel||[]).length}</td></tr>`).join('')}</tbody></table>`:''}
+   <h2>Offene Punkte</h2><p>${d.offen} offene Maßnahmen${d.late?`, davon ${d.late} überfällig`:''}. ${d.uw.late+d.uw.nie?`${d.uw.late+d.uw.nie} Arbeitsplätze brauchen eine Unterweisung.`:'Alle Unterweisungen sind aktuell.'}</p>`)};
+function jbCard(k){const y=year();return `<section class="card"><h2>Jahresbericht</h2><p class="mut" style="margin-top:0">Kennzahlen des Jahres mit Diagramm: Begehungen, Maßnahmen, Unfälle, Unterweisungen und Präventionszeit.</p><div class="acts"><select class="inp" id="jb-y" aria-label="Jahr">${[y,y-1,y-2].map(v=>`<option>${v}</option>`).join('')}</select><button class="btn" data-act="jb-print">Jahresbericht drucken</button></div></section>`}
+const _kDokuJ=kDoku;kDoku=function(k,ps){const h=_kDokuJ.apply(this,arguments);try{return jbCard(k)+h}catch(e){return h}};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

@@ -35,6 +35,11 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.17
+
+- Vorschauen im Designstil zeigen wieder ihre eigene Variante; „Schrift“ aus „Darstellung und Barrierefreiheit“ entfernt
+- Paket 4: Unterweisungsplan, Fremdfirmen-Unterweisungen mit Ablauf, Jahresbericht pro Kunde
+
 ### Neu in v41.16
 
 - Paket 3: Vor-Ort-Modus mit Handschuh-Modus, Vergleich mit letzter Begehung, Vorher-Nachher-Fotos, Fotogalerie pro Kunde
