@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.4
+Eigene Button-Farben (mischbar mit dem Designstil) und 14 Symbolstile.
+
 ### Neu in v41.3
 20 Button- und Symbolstile sowie 20 Schriftstile unter Darstellung, frei kombinierbar.
 

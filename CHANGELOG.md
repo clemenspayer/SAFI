@@ -2,6 +2,10 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.4 – 5. Dezember 2026
+- Buttons und Symbole mit eigenen Farben je Stil; Umschalter „Farben vom Button-Stil“ oder „Farben vom Designstil“ – Designstil und Button-Farben frei mischbar
+- Neue Auswahl **Symbole** mit 14 Varianten: Fein, Kräftig, Extra kräftig, Eckig, Duoton, Flächig, Farbig, Bunt, Grau, Groß, Kompakt, Kachel, Kreis und Rahmen
+
 ## v41.3 – 5. Dezember 2026
 - Einstellungen → Darstellung → Designstil: neue Auswahl **Buttons und Symbole** mit 20 Varianten (Form, Rahmen, Großbuchstaben, 3D-Tasten, Symbolflächen) – frei kombinierbar mit dem Designstil
 - Neue Auswahl **Schrift** mit 20 Schriftstilen passend zu den Designstilen (nicht installierte Schriften werden durch die ähnlichste vorhandene ersetzt)
