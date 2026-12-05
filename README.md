@@ -35,6 +35,13 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.10
+
+- Passwort-Verschlüsselung (optional) für Sync-Datei und Offline-Download
+- Kontakt clemenspayer@gmail.com in Lizenz, Einstellungen und Hilfe
+- Einstellungen: immer nur eine Gruppe offen
+- „Schrift“ aus „Darstellung und Barrierefreiheit“ entfernt
+
 ### Neu in v41.9
 50 Header-Stile, Logo als Startknopf, Zurück zum Kunden, eigene Fristen, Löschen von Maßnahmen und Fristen, Darstellung im Onboarding.
 
@@ -334,11 +341,11 @@ ASchG (insbesondere §§ 4, 14, 15, 33–35, 82a, 88), AStV (§§ 23–28, 33–
 
 ## Copyright und Lizenz
 
-© 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer. Alle Rechte vorbehalten.
+© 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer · Kontakt: clemenspayer@gmail.com. Alle Rechte vorbehalten.
 
 <p align="center"><img src="docs/safi-icon.png" alt="" width="64"><br><b>SAFI</b> · Sicher arbeiten. Made in Austria.</p>
 
 
 ## Lizenz
 
-© 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Details: [LICENSE.md](LICENSE.md).
+© 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com. Details: [LICENSE.md](LICENSE.md).

@@ -2,6 +2,15 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.10 – 5. Dezember 2026
+
+- **Verschlüsselung beim Export:** Beim Teilen der Sync-Datei, beim Anlegen einer Sync-Datei und beim Offline-Download fragt SAFI nach einem Passwort. Ohne Passwort wird die Datei wie bisher unverschlüsselt gespeichert. Verschlüsselt wird mit AES-GCM; beim Import oder Start fragt SAFI nach dem Passwort.
+- **Fehlerbehebung:** Bereits verschlüsselte Sicherungen werden wieder korrekt entschlüsselt.
+- **Kontakt:** Die E-Mail-Adresse clemenspayer@gmail.com steht jetzt bei Lizenz und Urheberrecht überall dabei. Unter Einstellungen und Hilfe gibt es ein eigenes Feld „Kontakt“.
+- **Einstellungen:** Öffnest du eine Gruppe, schließt sich die zuvor offene.
+- **Darstellung und Barrierefreiheit:** Die Auswahl „Schrift“ wurde entfernt.
+- **Lizenz:** LICENSE.md nennt jetzt alle eingebetteten Schriften und ihre Lizenzen.
+
 ## v41.9 – 5. Dezember 2026
 - Einstellungen → Darstellung → Designstil: neue Auswahl **Header** mit 50 animierten Begrüßungsbereichen (plus Standard), Buttons im Header passen sich den Farben an; bei „Bewegung reduzieren“ ohne Animation
 - SAFI-Logo in der Seitenleiste führt immer zurück zur Übersicht
