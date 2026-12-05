@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.14
+
+- Paket 1 der Verbesserungsvorschläge: Nach-oben-Knopf, einklappbare Kacheln, passende Handy-Tastatur, Schnell-Datum, Feiertage, Offline-Anzeige, Bildschirm anlassen, Taschenlampe, Speicheranzeige, Feedback
+
 ### Neu in v41.13
 
 - Gefährdungsliste und Designstil-Auswahl werden wieder angezeigt (auch bei sehr langen Listen)

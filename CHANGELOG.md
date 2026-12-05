@@ -2,6 +2,20 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.14 – 5. Dezember 2026 (Paket 1 der 300 Vorschläge)
+
+- **Nach oben:** Bei langen Seiten erscheint unten rechts ein Knopf, der an den Seitenanfang springt.
+- **Kacheln einklappen:** Jede Kachel der Übersicht lässt sich über den Pfeil im Kopf einklappen; SAFI merkt sich das.
+- **Passende Tastatur am Handy:** Telefon-, E-Mail-, PLZ- und Zahlenfelder öffnen die passende Tastatur. Die Eingabetaste springt ins nächste Feld.
+- **Felder über der Tastatur:** Das aktive Feld scrollt am Handy automatisch in den sichtbaren Bereich. Eingabefelder haben mindestens 16 Pixel Schrift, damit iPhones nicht hineinzoomen.
+- **Schnell-Datum:** Bei Datumsfeldern erscheinen „Heute“, „+1 Woche“, „+1 Monat“ und „+1 Jahr“.
+- **Feiertage:** Fristen an österreichischen Feiertagen oder am Wochenende werden markiert.
+- **Offline-Anzeige:** Ohne Netz zeigt SAFI oben einen Hinweis und meldet, sobald die Verbindung wieder da ist.
+- **Unterwegs (Einstellungen → App und Geräte):** „Bildschirm anlassen“, „Taschenlampe“ und eine Anzeige des belegten Speichers. Bildschirm und Taschenlampe funktionieren nur, wenn Gerät und Browser es erlauben.
+- **Größere Tippflächen am Handy:** Buttons und Chips sind mindestens 44 Pixel hoch.
+- **Bilder** laden erst, wenn sie sichtbar werden.
+- **Feedback senden:** Im Kontakt-Feld öffnet ein Button eine vorbereitete E-Mail mit Geräteangaben.
+
 ## v41.13 – 5. Dezember 2026
 
 - **Lange Listen wieder sichtbar:** Sehr lange Bereiche blieben unsichtbar, weil die Einblend-Animation nie startete. Betroffen waren vor allem die Gefährdungsliste beim Kunden und die Designstil-Auswahl am Handy. Beide werden jetzt angezeigt.

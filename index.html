@@ -2209,6 +2209,19 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
  .lk-g>.lk-t{scroll-snap-align:start}.lk-gw{grid-auto-columns:78%}.lk-gl{grid-auto-columns:36%}}
 .gr-hint{margin:6px 0;font-size:.85rem}@media (pointer:fine){.gr-hint{display:none}}
 #grsvg{touch-action:pan-x pan-y}.grw.gr-edit #grsvg{touch-action:none}.grw{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+/* v41.14 Paket 1 */
+.totop{position:fixed;right:18px;bottom:calc(96px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--sf);color:var(--ink);box-shadow:0 6px 18px rgba(11,31,51,.18);display:grid;place-items:center;z-index:40;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.totop.on{opacity:1;pointer-events:auto;transform:none}@media (min-width:761px){.totop{bottom:110px;right:28px}}
+.dq{position:absolute;z-index:90;display:flex;gap:6px;flex-wrap:wrap;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--sf);box-shadow:0 10px 28px rgba(11,31,51,.18)}
+.dq button{border:1px solid var(--line);background:var(--sf2);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;min-height:36px;cursor:pointer}
+.netpill{position:fixed;left:50%;top:calc(8px + env(safe-area-inset-top,0px));transform:translate(-50%,-140%);z-index:95;background:#7a4a00;color:#fff;padding:7px 14px;border-radius:999px;font-size:.85rem;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .25s;max-width:92vw;text-align:center}
+.netpill.ok{background:#1D7A4E}.netpill.on{transform:translate(-50%,0)}
+.uw-row{display:flex;gap:8px;flex-wrap:wrap}.uw-st{font-size:.9rem;margin:10px 0 0}
+.ft-b{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;font-size:.7rem;font-weight:700;background:color-mix(in srgb,#7c3aed 12%,var(--sf));color:#6d28d9;vertical-align:middle}
+.dc-t{margin-left:6px;width:32px;height:32px;border:0;background:none;color:var(--mut);border-radius:8px;display:inline-grid;place-items:center;cursor:pointer;flex:none}.dc-t:hover{background:var(--sf2)}
+.dc-off>header .dc-t svg{transform:rotate(-90deg)}.dc-off>:not(header){display:none!important}
+@media (max-width:760px),(pointer:coarse){input.inp,select.inp,textarea.inp,input[type=text],input[type=search],input[type=date],input[type=number],input[type=email],input[type=tel],select,textarea{font-size:16px!important}
+ .btn,.chip,button.kli,.seg button{min-height:44px}.btn.sm{min-height:40px}.dc-t{width:44px;height:44px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -12717,6 +12730,91 @@ document.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;const w=
 const _renderE=render;render=function(){const x=_renderE.apply(this,arguments);try{v41eDom()}catch(e){}return x};
 if(typeof softRender==='function'){const _softE=softRender;softRender=function(){const x=_softE.apply(this,arguments);try{v41eDom()}catch(e){}return x}}
 try{v41eDom()}catch(e){}
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.14 – Paket 1: Handy-Bedienung und Alltagshelfer */
+const isMobF=()=>matchMedia('(max-width: 760px), (pointer: coarse)').matches;
+/* M6: Nach oben */
+(()=>{const b=document.createElement('button');b.type='button';b.className='totop';b.setAttribute('aria-label','Nach oben');b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+  b.onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});document.body.appendChild(b);
+  let t=0;addEventListener('scroll',()=>{if(t)return;t=requestAnimationFrame(()=>{t=0;b.classList.toggle('on',scrollY>1400)})},{passive:true})})();
+/* M23, M28, M33: passende Tastatur, Weiter-Taste */
+const KBF=[[/telefon|handy|mobil|tel\b|fax/i,'tel','tel'],[/e-?mail/i,'email','email'],[/plz|postleitzahl/i,'numeric','postal-code'],[/iban/i,'text','off'],[/\b(stunden|betrag|preis|stundensatz|anzahl|kilometer|km|beschäftigte|prozent)\b|€/i,'decimal','off']];
+function kbFix(root){root.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=file]):not([data-kb])').forEach(i=>{i.dataset.kb='1';
+  const lbl=(i.getAttribute('aria-label')||'')+' '+(i.placeholder||'')+' '+((t=>t.length<60?t:'')(i.closest('label')?.textContent||''))+' '+(i.id||'');
+  if(i.type==='text'||!i.getAttribute('type')){const m=KBF.find(([re])=>re.test(lbl));if(m&&!i.hasAttribute('inputmode')){i.setAttribute('inputmode',m[1]);if(m[2]!=='off'&&!i.autocomplete)i.setAttribute('autocomplete',m[2])}}
+  if(i.type==='email'&&!i.hasAttribute('inputmode'))i.setAttribute('inputmode','email');if(i.type==='number'&&!i.hasAttribute('inputmode'))i.setAttribute('inputmode','decimal');
+  if(i.type!=='search'&&!i.hasAttribute('enterkeyhint'))i.setAttribute('enterkeyhint','next')})}
+document.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.isComposing||!isMobF())return;const i=e.target;if(!(i instanceof HTMLInputElement)||i.type==='search'||i.getAttribute('enterkeyhint')!=='next')return;
+  const sc=i.closest('form,.form,section,#layer,.card')||document;const fs=[...sc.querySelectorAll('input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([disabled]),textarea:not([disabled]),select:not([disabled])')].filter(x=>x.offsetParent);
+  const n=fs[fs.indexOf(i)+1];if(n){e.preventDefault();n.focus()}},true);
+/* M27: Feld beim Fokus über die Tastatur scrollen */
+document.addEventListener('focusin',e=>{if(!isMobF())return;const i=e.target;if(!i.matches||!i.matches('input,textarea,select'))return;setTimeout(()=>{try{const r=i.getBoundingClientRect(),vh=(window.visualViewport?visualViewport.height:innerHeight);if(r.bottom>vh-90||r.top<70)i.scrollIntoView({block:'center',behavior:'smooth'})}catch(x){}},320)});
+/* M31: Schnell-Datum für Datumsfelder */
+const dqIso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+let DQF=null;
+function dqHide(){if(DQF){DQF.remove();DQF=null}}
+document.addEventListener('focusin',e=>{const i=e.target;if(!(i instanceof HTMLInputElement)||i.type!=='date'||i.readOnly||i.disabled){if(!(e.target.closest&&e.target.closest('.dq')))dqHide();return}
+  dqHide();const w=document.createElement('div');w.className='dq';w.setAttribute('role','group');w.setAttribute('aria-label','Schnell-Datum');
+  const base=()=>{const v=i.value?new Date(i.value+'T12:00'):new Date();return isNaN(v)?new Date():v};
+  [['Heute',()=>new Date()],['+1 Woche',()=>{const d=base();d.setDate(d.getDate()+7);return d}],['+1 Monat',()=>{const d=base();d.setMonth(d.getMonth()+1);return d}],['+1 Jahr',()=>{const d=base();d.setFullYear(d.getFullYear()+1);return d}]].forEach(([l,f])=>{
+    const b=document.createElement('button');b.type='button';b.textContent=l;b.addEventListener('mousedown',x=>x.preventDefault());
+    b.addEventListener('click',()=>{i.value=dqIso(f());i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}));dqHide()});w.appendChild(b)});
+  document.body.appendChild(w);const r=i.getBoundingClientRect();w.style.left=Math.max(8,Math.min(r.left+scrollX,scrollX+innerWidth-w.offsetWidth-8))+'px';w.style.top=(r.bottom+scrollY+4)+'px';DQF=w});
+document.addEventListener('focusout',e=>{setTimeout(()=>{const a=document.activeElement;if(DQF&&!(a&&(a.type==='date'||DQF.contains(a))))dqHide()},150)});
+/* M72: Online/Offline-Anzeige */
+(()=>{const p=document.createElement('div');p.className='netpill';p.setAttribute('role','status');p.setAttribute('aria-live','polite');document.body.appendChild(p);
+  const upd=(ev)=>{const off=!navigator.onLine;p.textContent=off?'Offline – alles wird auf diesem Gerät gespeichert':'Wieder online';p.classList.toggle('on',off||ev==='back');p.classList.toggle('ok',!off);if(ev==='back')setTimeout(()=>p.classList.remove('on'),2600)};
+  addEventListener('offline',()=>upd());addEventListener('online',()=>upd('back'));if(!navigator.onLine)upd()})();
+/* M120 + M50: Unterwegs-Helfer – Bildschirm anlassen, Taschenlampe */
+let WLF=null;async function wlOn(){try{if(!('wakeLock' in navigator))return false;WLF=await navigator.wakeLock.request('screen');WLF.addEventListener('release',()=>{WLF=null});return true}catch(e){return false}}
+function wlOff(){try{WLF&&WLF.release()}catch(e){}WLF=null}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&S.settings&&S.settings.wakeOn)wlOn()});
+let TORCHF=null;
+async function torchToggle(){if(TORCHF){try{TORCHF.getTracks().forEach(t=>t.stop())}catch(e){}TORCHF=null;return false}
+  if(!navigator.mediaDevices?.getUserMedia)throw new Error('nocam');const s=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}});const t=s.getVideoTracks()[0];
+  const c=t.getCapabilities?t.getCapabilities():{};if(!c.torch){s.getTracks().forEach(x=>x.stop());throw new Error('notorch')}await t.applyConstraints({advanced:[{torch:true}]});TORCHF=s;return true}
+A['wake-tg']=async()=>{S.settings.wakeOn=!S.settings.wakeOn;Store.putSettings(true);if(S.settings.wakeOn){const ok=await wlOn();toast(ok?'Bildschirm bleibt an, solange SAFI geöffnet ist.':'Dieses Gerät oder dieser Browser unterstützt das nicht.')}else{wlOff();toast('Bildschirm schaltet sich wieder normal ab.')}softRender()};
+A['torch-tg']=async()=>{try{const on=await torchToggle();toast(on?'Taschenlampe an.':'Taschenlampe aus.');softRender()}catch(e){toast(e.message==='notorch'?'Dieses Gerät erlaubt die Taschenlampe im Browser nicht.':'Kein Kamerazugriff – bitte im Browser erlauben.')}};
+function unterwegsCard(){const s=S.settings||{};return `<section class="card" id="uw-card"><h2>Unterwegs</h2><p class="mut" style="margin-top:0">Helfer für Begehungen vor Ort.</p>
+  <div class="uw-row"><button class="btn ${s.wakeOn?'pri':''}" data-act="wake-tg" aria-pressed="${!!s.wakeOn}">${s.wakeOn?'Bildschirm bleibt an':'Bildschirm anlassen'}</button>
+  <button class="btn ${TORCHF?'pri':''}" data-act="torch-tg" aria-pressed="${!!TORCHF}">${TORCHF?'Taschenlampe aus':'Taschenlampe'}</button></div>
+  <p class="mut" style="font-size:.85rem">Beides funktioniert nur, wenn Gerät und Browser es erlauben (meist Android mit Chrome).</p>${storeLine()}</section>`}
+/* M78 / G120: Speicherplatz */
+let STQF=null;function storeLine(){if(STQF===null){STQF='';try{navigator.storage?.estimate?.().then(e=>{const mb=x=>(x/1048576).toFixed(x>1e8?0:1).replace('.',',');STQF=`<p class="uw-st"><b>Speicher:</b> ${mb(e.usage||0)} MB von ${mb(e.quota||0)} MB belegt${e.quota&&e.usage/e.quota>.8?' – <span style="color:var(--bad)">knapp, bitte alte Fotos oder Daten exportieren</span>':''}.</p>`;const c=document.getElementById('uw-card');if(c)c.insertAdjacentHTML('beforeend',STQF)})}catch(e){}}return STQF}
+const _vEinstV41f=vEinst;vEinst=function(){const h=_vEinstV41f.apply(this,arguments);if(typeof h!=='string'||h.includes('id="uw-card"'))return h;const i=h.lastIndexOf('</main>');return h+unterwegsCard()};
+try{EGRP.find(g=>g[0]==='app')[2]=new RegExp(EGRP.find(g=>g[0]==='app')[2].source+'|^Unterwegs$')}catch(e){}
+/* M48: Feiertage in Österreich */
+function osternF(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return new Date(y,mo-1,da,12)}
+const FT_CACHE={};function feiertageAT(y){if(FT_CACHE[y])return FT_CACHE[y];const o=osternF(y);const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+  const L=[[new Date(y,0,1,12),'Neujahr'],[new Date(y,0,6,12),'Heilige Drei Könige'],[add(o,1),'Ostermontag'],[new Date(y,4,1,12),'Staatsfeiertag'],[add(o,39),'Christi Himmelfahrt'],[add(o,50),'Pfingstmontag'],[add(o,60),'Fronleichnam'],[new Date(y,7,15,12),'Mariä Himmelfahrt'],[new Date(y,9,26,12),'Nationalfeiertag'],[new Date(y,10,1,12),'Allerheiligen'],[new Date(y,11,8,12),'Mariä Empfängnis'],[new Date(y,11,25,12),'Christtag'],[new Date(y,11,26,12),'Stefanitag']];
+  const m={};L.forEach(([d,n])=>m[dqIso(d)]=n);return FT_CACHE[y]=m}
+const ftOf=iso=>{const y=+String(iso).slice(0,4);return y?feiertageAT(y)[String(iso).slice(0,10)]:null};
+window.ftOf=ftOf;
+function ftMark(root){root.querySelectorAll('.ev:not([data-ft])').forEach(ev=>{ev.dataset.ft='1';const d=ev.querySelector('.d');if(!d)return;const sm=d.querySelector('small');if(!sm)return;
+  const day=parseInt(d.firstChild&&d.firstChild.nodeValue,10);const [mon,yy]=sm.textContent.trim().split(/\s+/);const mi=MON.findIndex(x=>x.slice(0,3)===mon);if(!(day>0)||mi<0||!yy)return;
+  const dt=new Date(2000+ +yy,mi,day,12);const iso=dqIso(dt);const f=ftOf(iso);const we=dt.getDay()===0||dt.getDay()===6;
+  if(f||we){const s=document.createElement('span');s.className='ft-b';s.textContent=f?f:(dt.getDay()===0?'Sonntag':'Samstag');s.title=f?'Gesetzlicher Feiertag in Österreich':'Wochenende';const b=ev.querySelector('b');if(b)b.after(s)}})}
+/* M126 + M138: Bilder verzögert laden */
+function lazyImg(root){root.querySelectorAll('img:not([loading])').forEach(i=>{i.loading='lazy';i.decoding='async'})}
+/* M15: Kacheln der Übersicht einklappen */
+function dashCollapse(){const m=document.getElementById('main');if(!m||S.view!=='dash')return;const col=S.settings.dashCol||{};
+  m.querySelectorAll(':scope section.card>header, :scope .d5-mg section.card>header, :scope .d3top section.card>header').forEach(hd=>{const c=hd.parentElement;if(hd.querySelector('.dc-t'))return;
+    const key=(hd.querySelector('h2,b,h3')?.textContent||'').trim().slice(0,40);if(!key)return;const b=document.createElement('button');b.type='button';b.className='dc-t';b.setAttribute('aria-label',key+' ein- oder ausklappen');
+    b.setAttribute('aria-expanded',String(!col[key]));b.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>';
+    b.onclick=e=>{e.stopPropagation();const c2=S.settings.dashCol=S.settings.dashCol||{};c2[key]=!c2[key];if(!c2[key])delete c2[key];Store.putSettings(true);c.classList.toggle('dc-off',!!c2[key]);b.setAttribute('aria-expanded',String(!c2[key]))};
+    hd.appendChild(b);c.classList.toggle('dc-off',!!col[key])})}
+/* G147: Feedback senden (nutzt die Kontaktadresse aus dem Kontakt-Feld) */
+function fbLink(){document.querySelectorAll('#main a[href^="mailto:"]').forEach(a=>{const card=a.closest('section');if(!card||card.querySelector('.fb-l')||!/Kontakt/.test(card.querySelector('h2,h3')?.textContent||''))return;
+  const adr=a.getAttribute('href').replace(/^mailto:/,'').split('?')[0];const v=(document.querySelector('meta[name=safi-version]')?.content)||'';
+  const body=`Mein Feedback zu SAFI:\n\n\n---\nGerät: ${navigator.userAgent}\nBildschirm: ${screen.width}×${screen.height}\nSeite: ${S.view||''}`;
+  const l=document.createElement('a');l.className='btn fb-l';l.style.marginTop='10px';l.href=`mailto:${adr}?subject=${encodeURIComponent('Feedback zu SAFI')}&body=${encodeURIComponent(body)}`;l.textContent='Feedback senden';a.parentElement.after(l)})}
+function v41fDom(){const m=document.getElementById('main');if(m){kbFix(m);ftMark(m);lazyImg(m);dashCollapse();fbLink()}const l=document.getElementById('layer');if(l){kbFix(l);lazyImg(l)}}
+const _renderV41f=render;render=function(){const x=_renderV41f.apply(this,arguments);try{v41fDom()}catch(e){}return x};
+const _softV41f=softRender;softRender=function(){const x=_softV41f.apply(this,arguments);try{v41fDom()}catch(e){}return x};
+try{new MutationObserver(()=>{const l=document.getElementById('layer');if(l&&l.childElementCount){kbFix(l);lazyImg(l)}}).observe(document.body,{childList:true,subtree:false})}catch(e){}
+try{v41fDom()}catch(e){}
+window.__v41f={ostern:osternF,feiertageAT,ftOf};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
