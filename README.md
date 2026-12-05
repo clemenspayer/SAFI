@@ -35,6 +35,13 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.13
+
+- Gefährdungsliste und Designstil-Auswahl werden wieder angezeigt (auch bei sehr langen Listen)
+- Am Handy: Logo führt zur Übersicht, keine Tastenkürzel, wischbare Stil-Auswahl
+- Mikrofon-Button liegt nicht mehr über Text
+- Grundriss: Wischen, Zwei-Finger-Zoom, Einpassen, Bearbeiten-Modus am Handy
+
 ### Neu in v41.12
 
 - Designstil überschreibt Schrift, Buttons und die anderen Stil-Listen nicht mehr

@@ -2,6 +2,15 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.13 – 5. Dezember 2026
+
+- **Lange Listen wieder sichtbar:** Sehr lange Bereiche blieben unsichtbar, weil die Einblend-Animation nie startete. Betroffen waren vor allem die Gefährdungsliste beim Kunden und die Designstil-Auswahl am Handy. Beide werden jetzt angezeigt.
+- **Designstile am Handy:** Header, Designstile, Buttons, Symbole, Schriften, Logo-Animation und Kachel-Stile erscheinen als wischbare Reihen statt als sehr lange Liste.
+- **SAFI-Logo am Handy:** Ein Tipp auf das Logo oben führt zurück zur Übersicht.
+- **Suche am Handy:** Die Tastenkombination (Strg + K, Taste /) wird nicht mehr angezeigt.
+- **Mikrofon:** Der Diktier-Button sitzt jetzt immer im Eingabefeld und liegt nicht mehr über anderem Text, z. B. in der Maßnahmenliste.
+- **Grundriss mit Touch:** Mit einem Finger lässt sich der Plan verschieben, mit zwei Fingern zoomen. Am Handy passt sich der Plan beim Öffnen an die Bildschirmbreite an. Neu sind die Buttons „Einpassen“ (Zoom 25–300 %) und am Handy „Räume verschieben“, damit beim Wischen nicht versehentlich Räume verschoben werden. Am Desktop zoomt Strg + Mausrad.
+
 ## v41.12 – 5. Dezember 2026
 
 - **Designstil ändert nur noch das Erscheinungsbild:** Ein Designstil abseits von SAFI setzt Farben, Flächen und Kartenecken. Header, Buttons und Symbole, Schrift, Logo-Animation und Kachel-Stile bleiben so, wie du sie in ihren eigenen Listen gewählt hast.

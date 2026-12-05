@@ -2198,6 +2198,17 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .lkp-lg .puls{width:auto;height:auto;display:grid;place-items:center;position:relative}
 .lkp-lg .pl-sh{position:relative;right:auto;top:auto;margin:0;width:56px;height:56px}
 .lkp-lg .pl-sh svg{width:56px!important;height:56px!important;border-radius:14px}.lkp-lg .pl-ring{border-radius:16px}
+/* v41.13 Mobil */
+.micw{position:relative;display:block;width:100%}
+.micw>textarea,.micw>input{width:100%;box-sizing:border-box;padding-right:48px!important}
+.micw>.micb{right:7px;bottom:7px}
+.micw-i>.micb{top:50%;bottom:auto;transform:translateY(-50%);width:32px;height:32px}
+.gs-brand{cursor:pointer}
+@media (max-width:760px),(pointer:coarse){.gs .cp-btn,kbd{display:none!important}p:has(>kbd){display:none}
+ .lk-g{display:grid!important;grid-auto-flow:column;grid-template-columns:none!important;grid-auto-columns:44%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+ .lk-g>.lk-t{scroll-snap-align:start}.lk-gw{grid-auto-columns:78%}.lk-gl{grid-auto-columns:36%}}
+.gr-hint{margin:6px 0;font-size:.85rem}@media (pointer:fine){.gr-hint{display:none}}
+#grsvg{touch-action:pan-x pan-y}.grw.gr-edit #grsvg{touch-action:none}.grw{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -6552,7 +6563,7 @@ function pnStart(){const cv=$('.pnet');if(!cv||!cv.getContext||!motionOK())retur
 /* Scroll 1+6: Einblenden und Hochzählen beim Sichtbarwerden */
 let fxIO=null;
 function fxReveal(){const m=$('#main');try{if(typeof dashClean==='function'&&m)dashClean(m)}catch(e){}if(!m||!motionOK()||!('IntersectionObserver' in window))return;if(fxIO)fxIO.disconnect();
-  fxIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;fxIO.unobserve(el);el.classList.add('rv-in');if(el.matches('.kpi,[data-cuw]')||el.querySelector('[data-cu],.kpi b'))countUp(el)}),{rootMargin:'0px 0px -6% 0px',threshold:.08});
+  fxIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;fxIO.unobserve(el);el.classList.add('rv-in');if(el.matches('.kpi,[data-cuw]')||el.querySelector('[data-cu],.kpi b'))countUp(el)}),{rootMargin:'0px 0px -6% 0px',threshold:0});
   const vh=window.innerHeight;const els=[...m.querySelectorAll(':scope section.card, :scope .kpi, :scope .ampt, :scope .thr, :scope .item, :scope .krow, :scope .ktile, :scope .wki, :scope .egrp')];const tops=els.map(el=>el.closest('.hero')?null:el.getBoundingClientRect().top);els.forEach((el,i)=>{const t=tops[i];if(t==null)return;if(t<vh*.94){if(el.matches('.kpi,.wki')||el.querySelector('[data-cu]'))countUp(el);return}el.classList.add('rv');el.style.setProperty('--rvd',(i%4)*45+'ms');fxIO.observe(el)})}
 /* Scroll 3: kompakte Leiste beim Weiterscrollen */
 let hmIO=null;function fxMini(){const h=$('.hero3'),w=$('.hmini-w');if(hmIO)hmIO.disconnect();if(!h||!w)return;try{hmIO=new IntersectionObserver(es=>w.classList.toggle('show',!es[0].isIntersecting&&es[0].boundingClientRect.top<0),{threshold:0});hmIO.observe(h)}catch(e){}}
@@ -7289,7 +7300,7 @@ const _pUnterwQ=pUnterw;pUnterw=function(p){let html=_pUnterwQ(p);
     return html.slice(0,a)+body+html.slice(b)}catch(e){console.warn(e);return html}};
 /* Einblend-Animation der Themenkarten */
 let uthIO=null;const uthObs=()=>{if(!('IntersectionObserver' in window)){document.querySelectorAll('[data-uth],.uint,.uout').forEach(e=>e.classList.add('in'));return}
-  uthIO=uthIO||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');uthIO.unobserve(e.target)}}),{threshold:.12});
+  uthIO=uthIO||new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');uthIO.unobserve(e.target)}}),{threshold:0});
   document.querySelectorAll('[data-uth]:not(.in),.uint:not(.in),.uout:not(.in)').forEach(e=>uthIO.observe(e))};
 const _renderUQ=render;render=function(){_renderUQ();try{if(S.view==='platz')uthObs()}catch(e){}};
 document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('ug2'))uthObs()},true);
@@ -12664,6 +12675,48 @@ document.addEventListener('toggle',e=>{const d=e.target;if(!(d instanceof HTMLDe
     if(d.open&&!n.__o&&/anzeigen/i.test(n.nodeValue)){n.__o=n.nodeValue;n.nodeValue=n.nodeValue.replace(/^(\s*).*?anzeigen/i,'$1Weniger anzeigen');break}
     if(!d.open&&n.__o){n.nodeValue=n.__o;n.__o=null;break}}},true);
 window.__v41d={FRK,HEU,AMP,LOGA};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer · Kontakt: clemenspayer@gmail.com */
+/* v41.13: mobile Verbesserungen – Logo, Suche, Mikrofon, Grundriss mit Touch */
+const isTouchUI=()=>matchMedia('(max-width: 760px), (pointer: coarse)').matches;
+/* Logo in der Suchleiste führt zur Übersicht */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.gs-brand');if(!b)return;e.preventDefault();S.kid=null;go('dash');window.scrollTo(0,0)});
+function v41eDom(){
+  document.querySelectorAll('.gs-brand').forEach(b=>{if(b.dataset.lnk)return;b.dataset.lnk='1';b.removeAttribute('aria-hidden');b.setAttribute('role','link');b.setAttribute('tabindex','0');b.setAttribute('aria-label','Zur Übersicht');b.title='Zur Übersicht'});
+  const gi=document.getElementById('gs-in');if(gi){const ph=isTouchUI()?'Suchen in der ganzen App …':'Suchen in der ganzen App … (Taste /)';if(gi.placeholder!==ph)gi.placeholder=ph}
+  grFitInit()}
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gs-brand')){e.preventDefault();e.target.click()}});
+/* Mikrofon: Feld und Button gemeinsam einpacken, damit der Button nie über anderem Text liegt */
+addMics=function(){if(!canDict())return;document.querySelectorAll('#main textarea:not([data-nomic]),#layer textarea:not([data-nomic]),#main input[data-mic],#layer input[data-mic],#main .kme-n input').forEach(ta=>{
+  if(ta.nextElementSibling?.classList.contains('micb'))return;if(ta.type==='hidden'||ta.type==='checkbox')return;
+  const w=document.createElement('span');w.className='micw'+(ta.tagName==='INPUT'?' micw-i':'');ta.parentNode.insertBefore(w,ta);w.appendChild(ta);
+  const b=document.createElement('button');b.type='button';b.className='micb';b.setAttribute('aria-label','Diktieren');b.setAttribute('aria-pressed','false');b.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';w.appendChild(b)})};
+/* Grundriss: Zoom 25–300 %, Einpassen, Zwei-Finger-Zoom, Verschieben der Räume am Handy nur im Bearbeiten-Modus */
+const grSvgW=()=>{const s=document.getElementById('grsvg');return s?(+s.viewBox.baseVal.width||1200):1200};
+function grSetZ(z,keep){const s=document.getElementById('grsvg');if(!s)return;z=Math.min(3,Math.max(.25,Math.round(z*100)/100));const w=s.closest('.grw');
+  const cx=w?(w.scrollLeft+w.clientWidth/2)/s.clientWidth:0,cy=w?(w.scrollTop+w.clientHeight/2)/s.clientHeight:0;
+  S.grZ=z;s.style.width=Math.round(grSvgW()*z)+'px';const lb=document.querySelector('.gr-z b');if(lb)lb.textContent=Math.round(z*100)+' %';
+  if(w&&keep!==false){w.scrollLeft=cx*s.clientWidth-w.clientWidth/2;w.scrollTop=cy*s.clientHeight-w.clientHeight/2}}
+const grFitZ=()=>{const s=document.getElementById('grsvg'),w=s&&s.closest('.grw');if(!w)return 1;let mx=0;s.querySelectorAll('.gr-r .gr-b').forEach(r=>{mx=Math.max(mx,+r.getAttribute('x')+(+r.getAttribute('width')))});const cw=mx?mx+30:grSvgW();return Math.min(1.5,(w.clientWidth-4)/cw)};
+function grFitInit(){const s=document.getElementById('grsvg');if(!s||s.dataset.fit)return;s.dataset.fit='1';if(S.grZ==null&&isTouchUI())grSetZ(grFitZ(),false);
+  const w=s.closest('.grw');if(w)w.classList.toggle('gr-edit',!!S.grEdit)}
+A['gr-zoom']=d=>grSetZ((S.grZ||1)+(+d.v)*0.25);
+A['gr-fit']=()=>grSetZ(grFitZ(),false);
+A['gr-edit']=()=>{S.grEdit=!S.grEdit;softRender();toast(S.grEdit?'Räume lassen sich jetzt mit dem Finger verschieben.':'Verschieben beendet. Wischen bewegt jetzt den Plan.')};
+const _kGrundE=kGrund;kGrund=function(k){let h=_kGrundE.apply(this,arguments);
+  h=h.replace('</span>\n    ',`<button class="btn sm ghost" data-act="gr-fit" aria-label="Plan einpassen">Einpassen</button></span>\n    `);
+  if(isTouchUI())h=h.replace(/(<span class="gr-z")/,`<button class="btn sm ${S.grEdit?'pri':'ghost'}" data-act="gr-edit" aria-pressed="${!!S.grEdit}">${S.grEdit?'Fertig':'Räume verschieben'}</button>$1`);
+  return h.replace(/(<div class="grw)/,'<p class="mut gr-hint">Mit zwei Fingern zoomen, mit einem Finger den Plan bewegen.</p>$1')};
+document.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch'||S.grEdit)return;if(e.target.closest&&e.target.closest('#grsvg .gr-r')&&!e.target.closest('a'))e.stopImmediatePropagation()},true);
+let GRPZ=null;
+document.addEventListener('touchstart',e=>{const w=e.target.closest&&e.target.closest('.grw');if(!w||e.touches.length!==2)return;const [a,b]=e.touches;GRPZ={d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),z:S.grZ||1};e.preventDefault()},{passive:false});
+document.addEventListener('touchmove',e=>{if(!GRPZ||e.touches.length!==2)return;const [a,b]=e.touches;const d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);grSetZ(GRPZ.z*d/GRPZ.d);e.preventDefault()},{passive:false});
+document.addEventListener('touchend',e=>{if(GRPZ&&e.touches.length<2)GRPZ=null});
+/* Grundriss am Desktop: Strg + Mausrad zoomt */
+document.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;const w=e.target.closest&&e.target.closest('.grw');if(!w)return;e.preventDefault();grSetZ((S.grZ||1)*(e.deltaY<0?1.1:1/1.1))},{passive:false});
+const _renderE=render;render=function(){const x=_renderE.apply(this,arguments);try{v41eDom()}catch(e){}return x};
+if(typeof softRender==='function'){const _softE=softRender;softRender=function(){const x=_softE.apply(this,arguments);try{v41eDom()}catch(e){}return x}}
+try{v41eDom()}catch(e){}
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */
