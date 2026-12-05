@@ -2222,6 +2222,16 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .dc-off>header .dc-t svg{transform:rotate(-90deg)}.dc-off>:not(header){display:none!important}
 @media (max-width:760px),(pointer:coarse){input.inp,select.inp,textarea.inp,input[type=text],input[type=search],input[type=date],input[type=number],input[type=email],input[type=tel],select,textarea{font-size:16px!important}
  .btn,.chip,button.kli,.seg button{min-height:44px}.btn.sm{min-height:40px}.dc-t{width:44px;height:44px}}
+/* v41.15 Paket 2 */
+.mc-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.mc-i{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:2px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--sf)}
+.mc-i b{font-size:1.5rem;line-height:1.1}.mc-i span{font-size:.85rem;color:var(--mut)}.mc-i:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.mc-i.warn{border-color:color-mix(in srgb,var(--warn) 45%,var(--line));background:color-mix(in srgb,var(--warn) 8%,var(--sf))}.mc-i.warn b{color:#9a5b00}
+.mc-i.bad{border-color:color-mix(in srgb,var(--bad) 40%,var(--line));background:color-mix(in srgb,var(--bad) 7%,var(--sf))}.mc-i.bad b{color:var(--bad)}
+.mc-i.info b{color:var(--pri)}.mc-i.ok b{color:#1D7A4E}
+.mc-l{display:grid;gap:8px;max-height:60vh;overflow:auto;margin:8px 0}.mc-r{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;border:1px solid var(--line);border-radius:12px;flex-wrap:wrap}
+.mc-r>div:first-child{display:grid;gap:2px;min-width:0;flex:1 1 220px}.mc-r small{color:var(--mut)}
+.mc-wk{display:flex;gap:6px;flex-wrap:wrap;align-items:center;flex:1 1 100%}.mc-wk .inp{flex:1 1 140px;min-width:0}.mc-ph{cursor:pointer}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -12815,6 +12825,63 @@ const _softV41f=softRender;softRender=function(){const x=_softV41f.apply(this,ar
 try{new MutationObserver(()=>{const l=document.getElementById('layer');if(l&&l.childElementCount){kbFix(l);lazyImg(l)}}).observe(document.body,{childList:true,subtree:false})}catch(e){}
 try{v41fDom()}catch(e){}
 window.__v41f={ostern:osternF,feiertageAT,ftOf};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.15 – Paket 2: Maßnahmen-Check, STOP-Prüfung, Wirksamkeitskontrolle mit Nachweis-Foto, Export, Fristen-Bericht */
+const MCK={frist:'Offene Maßnahmen ohne Frist',wer:'Offene Maßnahmen ohne Verantwortliche',wk:'Umgesetzte Maßnahmen ohne Wirksamkeitskontrolle',stop:'Gefährdungen ab Risiko 8 nur mit PSA-Maßnahmen'};
+function mcData(kid){const rows=measures(kid||null,true);const open=rows.filter(r=>openM(r.m));
+  const stop=[];for(const p of kid?plaetzeOf(kid):allP())for(const h of p.hz||[]){const on=(h.m||[]).filter(m=>m.on);if(h.w*h.s>=8&&on.length&&on.every(m=>m.l==='P'))stop.push({kid:p.kundeId,where:p.name,gef:h.n,r:h.w*h.s,go:{a:'platz',id:p.id,h:h.id}})}
+  return {rows,open,frist:open.filter(r=>!r.m.bis),wer:open.filter(r=>!String(r.m.wer||'').trim()),wk:rows.filter(r=>r.m.st==='umgesetzt'&&!r.m.wk),stop}}
+function mcCard(){let d;try{d=mcData(null)}catch(e){return ''}
+  const it=(k,n,c)=>`<button class="mc-i ${n?c:'ok'}" data-act="mc-list" data-k="${k}"><b>${n}</b><span>${MCK[k]}</span></button>`;
+  return `<section class="card mc-card"><header><h2>Maßnahmen-Check</h2><small>${d.open.length} offen</small></header>
+  <div class="mc-g">${it('frist',d.frist.length,'warn')}${it('wer',d.wer.length,'warn')}${it('wk',d.wk.length,'info')}${it('stop',d.stop.length,'bad')}</div>
+  <div class="acts" style="margin-top:10px"><button class="btn sm" data-act="mc-csv">Offene Maßnahmen als CSV</button><button class="btn sm" data-act="mc-print">Aufgabenliste drucken</button></div></section>`}
+const _vMassG=vMass;vMass=function(){const h=_vMassG.apply(this,arguments);try{const c=mcCard();const i=h.indexOf('<section');return i>0?h.slice(0,i)+c+h.slice(i):h+c}catch(e){return h}};
+const mcKName=id=>(kBy(id)||{}).name||'';
+const goBtn=(go,kid)=>`<button class="btn sm" data-act="mc-go" data-g='${esc(JSON.stringify(go||{}))}' data-k="${esc(kid||'')}">Öffnen</button>`;
+A['mc-go']=d=>{closeModal();try{A['go-ev'](d)}catch(e){}};
+A['mc-list']=d=>{const D_=mcData(null);const L=D_[d.k]||[];S._mcRows=L;
+  let body;if(!L.length)body=`<p>Alles erledigt – hier gibt es nichts zu tun.</p>`;
+  else if(d.k==='wk')body=`<p class="mut">Halte fest, ob die Maßnahme wirkt. Ein Foto dient als Nachweis.</p><div class="mc-l">${L.map((r,i)=>`<div class="mc-r"><div><b>${esc(r.m.t||'Maßnahme')}</b><small>${esc(mcKName(r.kid))} · ${esc(r.where||r.src)} · ${esc(r.gef||'')}</small></div>
+    <div class="mc-wk"><select class="inp" id="wk-e-${i}" aria-label="Ergebnis"><option value="wirksam">wirksam</option><option value="teilweise">teilweise wirksam</option><option value="nicht">nicht wirksam</option></select>
+    <input class="inp" id="wk-t-${i}" placeholder="Bemerkung (optional)" data-nomic><label class="btn sm mc-ph">Foto<input type="file" accept="image/*" capture="environment" id="wk-f-${i}" hidden></label><button class="btn sm pri" data-act="mc-wk" data-i="${i}">Speichern</button></div></div>`).join('')}</div>`;
+  else body=`<div class="mc-l">${L.map(r=>`<div class="mc-r"><div><b>${esc(d.k==='stop'?r.gef:(r.m.t||'Maßnahme'))}</b><small>${esc(mcKName(r.kid))} · ${esc(r.where||r.src||'')}${d.k!=='stop'&&r.gef?' · '+esc(r.gef):''}${r.r?' · Risiko '+r.r:''}</small></div>${goBtn(r.go,r.kid)}</div>`).join('')}</div>`;
+  modal(`<h2>${MCK[d.k]}</h2>${d.k==='stop'?'<p class="mut">Nach dem STOP-Prinzip kommen zuerst Substitution, technische und organisatorische Maßnahmen; PSA ist das letzte Mittel.</p>':''}${body}<div class="acts"><button class="btn" data-act="m-no">Schließen</button></div>`,{label:MCK[d.k]})};
+function shrinkImg(file,max=1280,q=.78){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const sc=Math.min(1,max/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',q))};im.onerror=rej;im.src=r.result};r.onerror=rej;r.readAsDataURL(file)})}
+A['mc-wk']=async d=>{const i=+d.i;const r=(S._mcRows||[])[i];if(!r)return;const e=$('#wk-e-'+i).value,t=$('#wk-t-'+i).value.trim(),f=$('#wk-f-'+i).files[0];
+  let foto='';if(f){try{foto='d:'+await shrinkImg(f)}catch(x){toast('Foto konnte nicht gelesen werden.')}}
+  r.m.wk={d:today(),e,t,foto};if(e==='nicht'){r.m.st='offen';r.m.wk.reopen=true}r.save();
+  const row=$('#wk-e-'+i).closest('.mc-r');if(row)row.innerHTML=`<div><b>${esc(r.m.t||'Maßnahme')}</b><small>Gespeichert: ${e==='nicht'?'nicht wirksam – Maßnahme wieder offen':e==='teilweise'?'teilweise wirksam':'wirksam'}</small></div>`;
+  toast('Wirksamkeitskontrolle gespeichert.')};
+const mcCsvCell=v=>{const s=String(v??'');return /[;"\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
+const STOPN={S:'Substitution',T:'Technisch',O:'Organisatorisch',P:'Persönlich (PSA)'};
+const mcOpenRows=()=>mcData(S.view==='kunde'?S.kid:null).open;
+A['mc-csv']=()=>{const L=mcOpenRows();const head=['Kunde','Quelle','Ort','Gefährdung','Maßnahme','STOP','Verantwortlich','Frist','Status'];
+  const csv='﻿'+[head,...L.map(r=>[mcKName(r.kid),r.src,r.where,r.gef,r.m.t,STOPN[r.m.l]||'',r.m.wer||'',r.m.bis?fmtD(r.m.bis):'',r.m.st])].map(x=>x.map(mcCsvCell).join(';')).join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download=`Offene_Massnahmen_${today()}.csv`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast(`${L.length} Maßnahmen exportiert.`)};
+function printHtml(title,inner){const f=document.createElement('iframe');f.style.cssText='position:fixed;right:0;bottom:0;width:0;height:0;border:0';document.body.appendChild(f);
+  const doc=`<!doctype html><html lang="de"><head><meta charset="utf-8"><title>${esc(title)}</title><style>body{font:11pt/1.4 "Fira Sans",Arial,sans-serif;color:#111;margin:18mm}h1{font-size:16pt;margin:0 0 4px}p.s{color:#555;margin:0 0 14px}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #ccc;padding:6px 4px;text-align:left;vertical-align:top;font-size:9.5pt}th{background:#f2f4f7}.late{color:#b00020;font-weight:700}.cb{width:16px}footer{margin-top:16px;font-size:8pt;color:#777}</style></head><body><h1>${esc(title)}</h1><p class="s">Stand ${fmtD(today())}${S.settings.name?' · '+esc(S.settings.name):''}</p>${inner}<footer>Erstellt mit SAFI – Sicher arbeiten · © 2026 Clemens Payer</footer></body></html>`;
+  f.srcdoc=doc;f.onload=()=>{try{f.contentWindow.focus();f.contentWindow.print()}catch(e){toast('Drucken ist hier nicht möglich.')}setTimeout(()=>f.remove(),60000)}}
+A['mc-print']=()=>{const L=mcOpenRows();const t=today();
+  printHtml('Aufgabenliste: offene Maßnahmen',`<table><thead><tr><th class="cb">✓</th><th>Maßnahme</th><th>Kunde / Ort</th><th>Verantwortlich</th><th>Frist</th></tr></thead><tbody>${L.map(r=>`<tr><td>☐</td><td><b>${esc(r.m.t||'')}</b><br><small>${esc(r.gef||'')}</small></td><td>${esc(mcKName(r.kid))}<br><small>${esc(r.where||r.src||'')}</small></td><td>${esc(r.m.wer||'')}</td><td class="${r.m.bis&&r.m.bis<t?'late':''}">${r.m.bis?fmtD(r.m.bis):'–'}</td></tr>`).join('')}</tbody></table>`)};
+/* A47: Fristen-Bericht pro Kunde */
+function frRepCard(){const ks=S.kunden.filter(k=>!k.del&&!k.archiv);if(!ks.length)return '';
+  return `<section class="card"><h2>Fristen-Bericht</h2><p class="mut" style="margin-top:0">Alle Fristen eines Kunden als druckbare Liste, z. B. für die Geschäftsführung.</p>
+  <div class="acts"><select class="inp" id="fr-rep-k" aria-label="Kunde">${ks.map(k=>`<option value="${k.id}"${S.kid===k.id?' selected':''}>${esc(k.name||'Kunde')}</option>`).join('')}</select><button class="btn" data-act="fr-rep">Bericht drucken</button></div></section>`}
+A['fr-rep']=()=>{const kid=$('#fr-rep-k')?.value;const k=kBy(kid);if(!k)return;const t=today();const L=events(kid).slice().sort((a,b)=>a.date.localeCompare(b.date));
+  printHtml('Fristen: '+(k.name||''),L.length?`<table><thead><tr><th>Fällig am</th><th>Art</th><th>Frist</th><th>Status</th></tr></thead><tbody>${L.map(e=>{const d=days(t,e.date);const ft=(window.ftOf&&ftOf(e.date))||'';return `<tr><td class="${d<0?'late':''}">${fmtD(e.date)}${ft?'<br><small>'+esc(ft)+'</small>':''}</td><td>${esc(e.kind||'')}</td><td>${esc(e.title||'')}</td><td class="${d<0?'late':''}">${d<0?-d+' Tage überfällig':d===0?'heute':'in '+d+' Tagen'}</td></tr>`}).join('')}</tbody></table>`:'<p>Keine Fristen erfasst.</p>')};
+const _vFristenG=vFristen;vFristen=function(){const h=_vFristenG.apply(this,arguments);try{return h+frRepCard()}catch(e){return h}};
+window.__v41g={mcData};
+/* A46 (ohne Server): Erinnerung beim Öffnen der App für Fristen heute und morgen */
+function frNotify(){try{if(!S.settings||!S.settings.frNote||!('Notification' in window)||Notification.permission!=='granted')return;const t=today();if(S.settings.frNoteDay===t)return;
+  const tm=addD(t,1);const L=events().filter(e=>e.date===t||e.date===tm);S.settings.frNoteDay=t;Store.putSettings(true);if(!L.length)return;
+  const n=new Notification('SAFI: '+L.length+(L.length===1?' Frist heute oder morgen':' Fristen heute oder morgen'),{body:L.slice(0,4).map(e=>(e.date===t?'Heute: ':'Morgen: ')+e.title).join('\n'),tag:'safi-fristen'});n.onclick=()=>{window.focus();go('fristen')}}catch(e){}}
+A['fr-note']=async()=>{if(!('Notification' in window)){toast('Dieser Browser unterstützt keine Benachrichtigungen.');return}
+  if(S.settings.frNote){S.settings.frNote=false;Store.putSettings(true);softRender();toast('Erinnerungen aus.');return}
+  const p=await Notification.requestPermission();if(p!=='granted'){toast('Benachrichtigungen wurden nicht erlaubt.');return}S.settings.frNote=true;S.settings.frNoteDay='';Store.putSettings(true);softRender();toast('Erinnerung an: beim Öffnen von SAFI für Fristen heute und morgen.');frNotify()};
+const _frRepCardG=frRepCard;frRepCard=function(){const h=_frRepCardG();return h.replace('</section>',`<div class="acts" style="margin-top:8px"><button class="btn sm ${S.settings.frNote?'pri':''}" data-act="fr-note" aria-pressed="${!!S.settings.frNote}">${S.settings.frNote?'Erinnerung beim Öffnen: an':'Erinnerung beim Öffnen einschalten'}</button></div><p class="mut" style="font-size:.85rem">SAFI erinnert einmal täglich beim Öffnen. Bei geschlossener App ist das ohne eigenen Server nicht möglich.</p></section>`)};
+setTimeout(frNotify,4000);
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

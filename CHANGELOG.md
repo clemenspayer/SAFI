@@ -2,6 +2,14 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.15 – 5. Dezember 2026 (Paket 2 der 300 Vorschläge)
+
+- **Maßnahmen-Check** oben in der Maßnahmen-Übersicht: offene Maßnahmen ohne Frist, ohne Verantwortliche, umgesetzte Maßnahmen ohne Wirksamkeitskontrolle und Gefährdungen ab Risiko 8, die nur PSA-Maßnahmen haben (STOP-Prinzip). Ein Tipp öffnet die Liste mit Sprung zur jeweiligen Stelle.
+- **Wirksamkeitskontrolle:** Ergebnis (wirksam, teilweise, nicht wirksam), Bemerkung und Nachweis-Foto direkt erfassen. „Nicht wirksam“ öffnet die Maßnahme wieder.
+- **Export:** Offene Maßnahmen als CSV (für Excel) oder als druckbare Aufgabenliste zum Abhaken.
+- **Fristen-Bericht:** Unter Fristen alle Fristen eines Kunden als druckbare Liste, mit Feiertagshinweis.
+- **Erinnerung beim Öffnen:** Auf Wunsch zeigt SAFI einmal täglich beim Öffnen eine Benachrichtigung für Fristen heute und morgen.
+
 ## v41.14 – 5. Dezember 2026 (Paket 1 der 300 Vorschläge)
 
 - **Nach oben:** Bei langen Seiten erscheint unten rechts ein Knopf, der an den Seitenanfang springt.

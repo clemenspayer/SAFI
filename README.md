@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.15
+
+- Paket 2: Maßnahmen-Check, STOP-Prüfung, Wirksamkeitskontrolle mit Foto, CSV- und Druck-Export, Fristen-Bericht, Erinnerung beim Öffnen
+
 ### Neu in v41.14
 
 - Paket 1 der Verbesserungsvorschläge: Nach-oben-Knopf, einklappbare Kacheln, passende Handy-Tastatur, Schnell-Datum, Feiertage, Offline-Anzeige, Bildschirm anlassen, Taschenlampe, Speicheranzeige, Feedback
