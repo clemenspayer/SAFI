@@ -2,6 +2,16 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.25 – 5. Dezember 2026 (Paket 12 der 300 Vorschläge)
+
+- **Grundriss: Bearbeiten oder gesperrt.** Oben steht ein Knopf „Bearbeiten“.
+  - Im Bearbeiten-Modus verschiebst du Räume mit Finger oder Maus und änderst ihre Größe an der Ecke. Dabei öffnet sich nichts.
+  - Mit „Fertig“ ist die Ansicht wieder gesperrt. Dann zeigt ein Tipp oder Klick auf einen Raum dessen Gefährdungen und Maßnahmen.
+- **Mini-Karte** steht jetzt oben rechts im Plan und kann nicht mehr über den Buttons darunter liegen.
+- **Fristen-Kachel „Wischkarten“:** Fristen als Karten zum seitlichen Durchwischen (unter Designstil).
+- **Kunden-Ampel „Waagrechte Leiste“:** Kunden nebeneinander zum Durchwischen (unter Designstil).
+- **Alle Hinweise ausblenden:** Bei mehreren Hinweis-Karten auf der Übersicht blendet ein Knopf alle auf einmal aus.
+
 ## v41.24 – 5. Dezember 2026 (Fehlerbehebungen und Paket 11 der 300 Vorschläge)
 
 - **Fehlerbehebung Übersicht:** War „Weitere Auswertungen“ aufgeklappt, konnte die Übersicht sich ständig neu aufbauen und ließ sich nicht mehr scrollen. Behoben.

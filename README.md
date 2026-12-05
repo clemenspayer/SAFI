@@ -35,6 +35,11 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.25
+
+- Grundriss mit Bearbeiten-Modus oben, gesperrte Ansicht öffnet Räume, Mini-Karte oben rechts
+- Paket 12: Fristen als Wischkarten, Ampel als Leiste, alle Hinweise ausblenden
+
 ### Neu in v41.24
 
 - Fehlerbehebungen: Weitere Auswertungen, Grundriss-Öffnen, Mini-Karte
