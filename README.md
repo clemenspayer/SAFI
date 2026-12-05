@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.3
+20 Button- und Symbolstile sowie 20 Schriftstile unter Darstellung, frei kombinierbar.
+
 ### Neu in v41.2
 Designstile in heller und dunkler Variante, bleiben beim Umschalten erhalten.
 

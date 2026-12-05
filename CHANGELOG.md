@@ -2,6 +2,11 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.3 – 5. Dezember 2026
+- Einstellungen → Darstellung → Designstil: neue Auswahl **Buttons und Symbole** mit 20 Varianten (Form, Rahmen, Großbuchstaben, 3D-Tasten, Symbolflächen) – frei kombinierbar mit dem Designstil
+- Neue Auswahl **Schrift** mit 20 Schriftstilen passend zu den Designstilen (nicht installierte Schriften werden durch die ähnlichste vorhandene ersetzt)
+- Designstil, Buttons und Schrift sind unabhängig voneinander; „Standard“ (SAFI) wird jeweils nur manuell gewählt
+
 ## v41.2 – 5. Dezember 2026
 - Designstile bleiben beim Umschalten auf hell, dunkel oder automatisch erhalten – jeder der 20 Stile hat jetzt eine helle und eine dunkle Variante
 - Zurück zum SAFI-Design nur über Einstellungen → Darstellung → Designstil → „Standard“
