@@ -2032,6 +2032,17 @@ html #main>.top{display:flex!important;flex-wrap:wrap;align-items:center;column-
 .lk-fp{display:flex;flex-direction:column;justify-content:center;gap:3px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);height:76px;margin-bottom:4px;overflow:hidden}.lk-fp b{font-size:1.2rem;line-height:1.1}.lk-fp span{font-size:.72rem;color:var(--mut);line-height:1.25}
 .lk-ip{display:grid;grid-template-columns:repeat(3,1fr);place-items:center;gap:4px;padding:8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);height:76px;margin-bottom:4px;color:var(--ink)}.lk-ip .nav{display:inline-grid;place-items:center;min-height:0;padding:0;background:none;border:0;width:auto}.lk-ip .nav svg{width:20px;height:20px}
 .lk-seg{margin:8px 0 2px}
+/* v41.8 Einheitliche Abstände zwischen Kacheln (16 px) */
+:root{--tile-gap:16px}
+#main,#main.d5on{--d5g:var(--tile-gap)!important}
+:is(#main,.vin,.kmain,.kwrap) > :is(section.card,.card,.list-card,.cx-card){margin-top:0!important;margin-bottom:var(--tile-gap)!important}
+:is(#main,.vin,.kmain,.kwrap) > :is(section.card,.card,.list-card):last-child{margin-bottom:0!important}
+#main :is(.grid,.d5-l,.d5-r,.egb,.g-dash,.cx-grid){gap:var(--tile-gap)!important}
+#main :is(.grid,.d5-l,.d5-r,.egb) > :is(section.card,.card){margin:0!important}
+#main.d5on .d5-l .d3top{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:var(--tile-gap)!important;margin:0!important}#main.d5on .d5-l .d3top>*{margin:0!important}
+#main .d5-mg{column-gap:var(--tile-gap)!important}#main .d5-mg > *{margin:0 0 var(--tile-gap)!important;break-inside:avoid}
+:is(#main,.vin,.kmain,.kwrap) > :is(.grid,.actbar){margin-bottom:var(--tile-gap)!important}
+:is(#main,.vin,.kmain,.kwrap) > .grid:last-child{margin-bottom:0!important}
 /* Fester Hauptbutton mobil */
 @media(min-width:861px){.bnav,.bnav.lfm,#bnav{display:none!important}}
 .pbtop{display:none}

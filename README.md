@@ -35,6 +35,9 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.8
+Einheitlicher Abstand von 16 px zwischen allen Kacheln.
+
 ### Neu in v41.7
 Alle 20 Schriftstile eingebettet – auf jedem Gerät gleich, auch offline.
 

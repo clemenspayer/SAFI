@@ -2,6 +2,9 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.8 – 5. Dezember 2026
+- Einheitliche Abstände: zwischen allen Kacheln und Karten bleiben jetzt überall 16 px frei – Übersicht, Kunden, Zeit & Finanzen, Fristen, Maßnahmen, Einstellungen und alle Kundenbereiche, am Desktop wie am Handy (vorher teils 0, 10, 12, 14 oder 20 px)
+
 ## v41.7 – 5. Dezember 2026
 - Alle 20 Schriftstile sind jetzt in SAFI eingebettet und sehen auf jedem Gerät gleich aus, auch offline – mit freien Schriften, die den Originalen ähneln: Inter, Open Sans, Roboto, Roboto Condensed, Liberation Sans, Gelasio, Montserrat, TeX Gyre Adventor, DM Sans, Poppins, Anton, Carlito, Anonymous Pro, Crimson Text und Source Sans 3 (SIL Open Font License bzw. GUST Font License, Hinweise in der App-Datei)
 - Auch die Designstile nutzen jetzt diese eingebetteten Schriften
