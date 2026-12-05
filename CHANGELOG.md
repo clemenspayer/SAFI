@@ -2,6 +2,12 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.31 – 5. Dezember 2026 (Paket 18 der 300 Vorschläge)
+
+- **Kunden importieren** (Kundenliste): Excel- (.xlsx) oder CSV-Datei wählen. SAFI erkennt Spalten wie Firma, Straße, PLZ, Ort, Ansprechperson, Telefon, E-Mail und Beschäftigte automatisch. Die Zuordnung lässt sich anpassen, mit Vorschau. Bereits vorhandene Kunden werden auf Wunsch übersprungen.
+- **Kundenvergleich:** eine Tabelle aller Kunden mit Evaluierungsstand, offenen und überfälligen Maßnahmen, Unfällen im Jahr, Präventionszeit und Arbeitsplätzen. Sortierbar per Tipp auf die Spalte.
+- **Kundengruppen:** Die Etiketten der Kunden (z. B. Konzern, Bau) erscheinen als Filter über der Kundenliste.
+
 ## v41.30 – 5. Dezember 2026 (Paket 17 der 300 Vorschläge)
 
 - **Tablet-Ansicht:** Beim Kunden steht links eine Kundenliste mit Suche und Ampelpunkt (rot = überfällig, gelb = offen, grün = alles erledigt), rechts die Details. Das erleichtert den Wechsel zwischen Kunden. Unter Darstellung → Tablet-Ansicht lässt sich einstellen, ob die Liste automatisch (Tablets und große Bildschirme), immer bei genug Platz oder gar nicht erscheint.
