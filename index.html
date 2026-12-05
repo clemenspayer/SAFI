@@ -2284,6 +2284,11 @@ fieldset.f{border:0;padding:0;margin:0}fieldset.f legend{font-weight:600;margin-
  table.tcard tr{border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px;background:var(--sf)}
  table.tcard td{border:0!important;padding:3px 0!important;text-align:left!important;display:flex;justify-content:space-between;gap:10px}
  table.tcard td[data-l]::before{content:attr(data-l);color:var(--mut);font-size:.8rem;font-weight:600;flex:none}}
+/* v41.23 Paket 10 */
+#grsvg .gr-n{font-size:calc(15px / var(--grz,1))}#grsvg .gr-s{font-size:calc(12px / var(--grz,1))}
+.gr-mkb{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}.gr-mki{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:4px;color:#fff;font-style:normal;font-weight:800;font-size:.7rem;margin-right:4px}
+.gr-mk{cursor:pointer}.grw.gr-mk-on{cursor:crosshair;outline:3px dashed var(--pri);outline-offset:-3px}
+.gr-mini{position:absolute;right:10px;bottom:10px;border-radius:8px;background:color-mix(in srgb,var(--sf) 88%,transparent);border:1px solid var(--line);box-shadow:0 4px 12px rgba(0,0,0,.15);pointer-events:none;z-index:3;overflow:hidden}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -13221,7 +13226,7 @@ A['dw-open']=()=>modal(`<h2>Auf ein neues Gerät umziehen</h2><ol class="dw">
 const _vEinstM=vEinst;vEinst=function(){const h=_vEinstM.apply(this,arguments);if(typeof h!=='string'||h.includes('class="card ds"'))return h;return h+dsCard()+aufbCard()+usageCard()};
 try{const g=EGRP.find(x=>x[0]==='daten');if(g)g[2]=new RegExp(g[2].source+'|^Datenschutz-Auskunft$|^Aufbewahrung$|^Nutzung auf diesem Gerät$')}catch(e){}
 /* A144: Was ist neu – einmal nach jedem Update */
-const WHATSNEW=[['v41.22','Am Handy: Zeilen in Überfällig und Fristen wischen (links = eine Woche verschieben, rechts = öffnen), Tabellen als Karten, Teilen-Menü für Dateien und Vorschläge aus zuletzt eingegebenen Werten.'],['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
+const WHATSNEW=[['v41.23','Grundriss: Raum antippen zeigt Gefährdungen und Maßnahmen, Doppeltipp zoomt, Sicherheits-Symbole (Feuerlöscher, Erste Hilfe, Notausgang …), Mini-Karte und Plan als Bild teilen.'],['v41.22','Am Handy: Zeilen in Überfällig und Fristen wischen (links = eine Woche verschieben, rechts = öffnen), Tabellen als Karten, Teilen-Menü für Dateien und Vorschläge aus zuletzt eingegebenen Werten.'],['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
  ['v41.19','Einsatzzeit Soll-Ist, Stundensatz-Szenarien und eigene Wissensnotizen.'],['v41.18','Überfällig-Kachel mit 20 Designs, Monochrom überall, neue Symbolformen; Kundenstatus, Kündigungsfrist, Kontaktpersonen und Dubletten-Hinweis.'],
  ['v41.17','Unterweisungsplan, Fremdfirmen-Unterweisungen und Jahresbericht pro Kunde.'],['v41.16','Vor-Ort-Modus für Begehungen, Vergleich mit der letzten Begehung, Vorher-Nachher und Fotogalerie.']];
 function wnShow(force){const cur=WHATSNEW[0][0];if(!force&&(!S.settings||S.settings.seenVer===cur))return;if(!force&&!S.settings.seenVer){S.settings.seenVer=cur;Store.putSettings(true);return}
@@ -13310,6 +13315,57 @@ document.addEventListener('focusin',e=>{const i=e.target;if(!(i instanceof HTMLI
   const id='rv-'+k.replace(/[^a-z0-9]/gi,'_');let dl=document.getElementById(id);if(!dl){dl=document.createElement('datalist');dl.id=id;document.body.appendChild(dl)}dl.innerHTML=L.map(v=>`<option value="${esc(v)}">`).join('');i.setAttribute('list',id)});
 const _renderO=render;render=function(){const x=_renderO.apply(this,arguments);try{lastSave();const m=$('#main');if(m)tblCards(m)}catch(e){}return x};
 const _softO=softRender;softRender=function(){const x=_softO.apply(this,arguments);try{lastSave();const m=$('#main');if(m)tblCards(m)}catch(e){}return x};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.23 – Paket 10: Grundriss – Raum-Blatt, Doppeltipp-Zoom, Sicherheits-Symbole, Mini-Karte, als Bild teilen, lesbare Namen */
+const GRMK={fl:['Feuerlöscher','#C8102E','F'],eh:['Erste Hilfe','#00843D','+'],aed:['Defibrillator (AED)','#00843D','♥'],na:['Notausgang','#00843D','➜'],sp:['Sammelplatz','#00843D','S'],gs:['Gefahrstofflager','#E59A00','!'],ab:['Absperrung Strom/Gas','#E59A00','⏻']};
+const grK=()=>{const s=document.getElementById('grsvg');return s?kBy(s.dataset.kid):null};
+const grPt=(svg,cx,cy)=>{const p=svg.createSVGPoint();p.x=cx;p.y=cy;return p.matrixTransform(svg.getScreenCTM().inverse())};
+/* M88: Symbole setzen */
+function grMkDraw(){const s=document.getElementById('grsvg');const k=grK();if(!s||!k)return;s.querySelector('.gr-mkl')?.remove();const L=k.grMk||[];if(!L.length)return;
+  const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','gr-mkl');
+  g.innerHTML=L.map(m=>{const T=GRMK[m.t]||GRMK.fl;return `<g class="gr-mk" data-mk="${m.id}" transform="translate(${m.x},${m.y})"><title>${esc(T[0])}</title><rect x="-15" y="-15" width="30" height="30" rx="6" fill="${T[1]}" stroke="#fff" stroke-width="2.5"/><text x="0" y="6" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">${T[2]}</text></g>`}).join('');s.appendChild(g)}
+A['grmk-mode']=d=>{S.grMk=S.grMk===d.v?'':d.v;softRender();if(S.grMk)toast(`Tippe in den Plan, um „${GRMK[S.grMk][0]}“ zu setzen.`)};
+document.addEventListener('click',e=>{const s=e.target.closest&&e.target.closest('#grsvg');if(!s)return;const k=grK();if(!k)return;
+  const mk=e.target.closest('.gr-mk');if(mk&&!S.grMk){const i=(k.grMk||[]).findIndex(m=>m.id===mk.dataset.mk);if(i<0)return;const [x]=k.grMk.splice(i,1);Store.put('kunden',k,true);grMkDraw();toast(`${GRMK[x.t][0]} entfernt.`,{act:'Rückgängig',fn:()=>{k.grMk.splice(i,0,x);Store.put('kunden',k,true);grMkDraw()}});return}
+  if(!S.grMk)return;e.preventDefault();e.stopPropagation();const p=grPt(s,e.clientX,e.clientY);(k.grMk=k.grMk||[]).push({id:uid(),t:S.grMk,x:Math.round(p.x),y:Math.round(p.y)});Store.put('kunden',k,true);grMkDraw()},true);
+/* M87: Raum antippen zeigt Gefährdungen und Maßnahmen */
+function grSheet(pid){const p=getP(pid);if(!p)return;const hz=(p.hz||[]).slice().sort((a,b)=>(b.w*b.s)-(a.w*a.s));const op=measures(p.kundeId).filter(r=>openM(r.m)&&r.go&&r.go.a==='platz'&&r.go.id===p.id);
+  modal(`<h2>${esc(p.name||'Arbeitsplatz')}</h2><p class="mut">${hz.length} Gefährdungen · ${op.length} offene Maßnahmen</p>
+   ${hz.length?`<h3>Gefährdungen</h3><div class="mc-l">${hz.slice(0,12).map(h=>`<div class="mc-r"><div><b>${esc(h.n||'')}</b><small>${h.w&&h.s?'Risiko '+h.w*h.s:'nicht bewertet'}</small></div>${h.w&&h.s?rbs(h.w*h.s):''}</div>`).join('')}</div>`:''}
+   ${op.length?`<h3>Offene Maßnahmen</h3><div class="mc-l">${op.slice(0,10).map(r=>`<div class="mc-r"><div><b>${esc(r.m.t||'')}</b><small>${esc(r.m.wer||'ohne Verantwortliche')}${r.m.bis?' · bis '+fmtD(r.m.bis):''}</small></div></div>`).join('')}</div>`:''}
+   <div class="acts"><button class="btn" data-act="m-no">Schließen</button><button class="btn pri" data-act="mc-go" data-g='${esc(JSON.stringify({a:'platz',id:p.id}))}' data-k="${esc(p.kundeId)}">Arbeitsplatz öffnen</button></div>`,{label:p.name||'Arbeitsplatz'})}
+let GRT=null;
+document.addEventListener('pointerup',e=>{if(e.pointerType!=='touch'||S.grEdit||S.grMk)return;const r=e.target.closest&&e.target.closest('#grsvg .gr-r');if(!r||e.target.closest('a'))return;
+  const now=Date.now();if(GRT&&GRT.id===r.dataset.pid&&now-GRT.t<320){clearTimeout(GRT.h);GRT=null;grZoomTo(r);return}
+  const pid=r.dataset.pid;GRT={id:pid,t:now,h:setTimeout(()=>{GRT=null;grSheet(pid)},330)}});
+document.addEventListener('dblclick',e=>{const r=e.target.closest&&e.target.closest('#grsvg .gr-r');if(!r||S.grMk)return;e.preventDefault();grSheet(r.dataset.pid)});
+/* M86: Doppeltipp zoomt auf den Raum */
+function grZoomTo(r){const s=document.getElementById('grsvg'),w=s&&s.closest('.grw');if(!w)return;const b=r.querySelector('.gr-b');const x=+b.getAttribute('x'),y=+b.getAttribute('y'),bw=+b.getAttribute('width'),bh=+b.getAttribute('height');
+  const z=Math.min(3,Math.max(.6,(w.clientWidth-20)/(bw+40)));grSetZ(z,false);requestAnimationFrame(()=>{w.scrollLeft=(x+bw/2)*z-w.clientWidth/2;w.scrollTop=(y+bh/2)*z-w.clientHeight/2;grMini()})}
+/* M93: Namen bleiben bei jeder Zoomstufe lesbar */
+const _grSetZP=grSetZ;grSetZ=function(z,keep){_grSetZP.apply(this,arguments);const s=document.getElementById('grsvg');if(s)s.style.setProperty('--grz',Math.max(.55,Math.min(1,S.grZ||1)));grMini()};
+/* M90: Mini-Karte */
+function grMini(){const s=document.getElementById('grsvg'),w=s&&s.closest('.grw');if(!w)return;let m=w.parentElement.querySelector('.gr-mini');const big=s.clientWidth>w.clientWidth+20||s.clientHeight>w.clientHeight+20;
+  if(!big){m&&m.remove();return}const vb=s.viewBox.baseVal;const W=120,H=Math.round(W*vb.height/vb.width);
+  if(!m){m=document.createElement('div');m.className='gr-mini';m.setAttribute('aria-hidden','true');w.parentElement.style.position='relative';w.after(m)}
+  const rooms=[...s.querySelectorAll('.gr-r .gr-b')].map(b=>`<rect x="${b.getAttribute('x')}" y="${b.getAttribute('y')}" width="${b.getAttribute('width')}" height="${b.getAttribute('height')}" rx="8" fill="${b.getAttribute('stroke')}" fill-opacity=".45"/>`).join('');
+  const sx=vb.width/s.clientWidth,sy=vb.height/s.clientHeight;m.style.width=W+'px';m.style.height=H+'px';
+  m.innerHTML=`<svg viewBox="0 0 ${vb.width} ${vb.height}" width="${W}" height="${H}">${rooms}<rect x="${w.scrollLeft*sx}" y="${w.scrollTop*sy}" width="${Math.min(vb.width,w.clientWidth*sx)}" height="${Math.min(vb.height,w.clientHeight*sy)}" fill="none" stroke="#E4002B" stroke-width="${vb.width/60}"/></svg>`}
+document.addEventListener('scroll',e=>{if(e.target.classList&&e.target.classList.contains('grw'))grMini()},true);
+/* M92: Plan als Bild teilen */
+A['gr-png']=async()=>{const s=document.getElementById('grsvg');const k=grK();if(!s)return;try{const c=s.cloneNode(true);const vb=s.viewBox.baseVal;c.setAttribute('width',vb.width);c.setAttribute('height',vb.height);c.style.width='';c.setAttribute('xmlns','http://www.w3.org/2000/svg');
+  const st=document.createElementNS('http://www.w3.org/2000/svg','style');st.textContent='text{font-family:Arial,sans-serif}.gr-n{font-size:15px;font-weight:700;fill:#0C1A2B}.gr-s,.gr-l{font-size:12px;fill:#4F5E70}.gr-h{display:none}';c.prepend(st);
+  const bg=document.createElementNS('http://www.w3.org/2000/svg','rect');bg.setAttribute('width',vb.width);bg.setAttribute('height',vb.height);bg.setAttribute('fill','#fff');c.insertBefore(bg,st.nextSibling);
+  const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(c));const img=new Image();await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=url});
+  const cv=document.createElement('canvas');const sc=2;cv.width=vb.width*sc;cv.height=vb.height*sc;const x=cv.getContext('2d');x.scale(sc,sc);x.drawImage(img,0,0);
+  const blob=await new Promise(r=>cv.toBlob(r,'image/png'));await save(`Grundriss_${(k&&k.name||'Kunde').replace(/[^\wäöüÄÖÜß-]+/g,'_')}.png`,blob)}catch(e){toast('Das Bild konnte nicht erstellt werden.')}};
+/* Werkzeugleiste ergänzen */
+const _kGrundP=kGrund;kGrund=function(k){let h=_kGrundP.apply(this,arguments);
+  const bar=`<div class="gr-mkb" role="group" aria-label="Sicherheits-Symbole setzen"><span class="mut">Symbol setzen:</span>${Object.entries(GRMK).map(([id,[n,c,t]])=>`<button class="btn sm ${S.grMk===id?'pri':'ghost'}" data-act="grmk-mode" data-v="${id}" aria-pressed="${S.grMk===id}" title="${esc(n)}"><i class="gr-mki" style="background:${c}">${t}</i>${esc(n)}</button>`).join('')}<button class="btn sm" data-act="gr-png">Als Bild teilen</button></div>`;
+  return h.replace(/(<div class="grw)/,bar+'$1')};
+const _renderP=render;render=function(){const x=_renderP.apply(this,arguments);try{grMkDraw();const s=document.getElementById('grsvg');if(s){s.style.setProperty('--grz',Math.max(.55,Math.min(1,S.grZ||1)));s.closest('.grw')?.classList.toggle('gr-mk-on',!!S.grMk);setTimeout(grMini,50)}}catch(e){}return x};
+const _softP=softRender;softRender=function(){const x=_softP.apply(this,arguments);try{grMkDraw();const s=document.getElementById('grsvg');if(s){s.style.setProperty('--grz',Math.max(.55,Math.min(1,S.grZ||1)));s.closest('.grw')?.classList.toggle('gr-mk-on',!!S.grMk);setTimeout(grMini,50)}}catch(e){}return x};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

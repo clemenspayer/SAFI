@@ -2,6 +2,15 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.23 – 5. Dezember 2026 (Paket 10 der 300 Vorschläge)
+
+- **Raum antippen:** Im Grundriss zeigt ein Tipp auf einen Raum (am Desktop ein Doppelklick) die Gefährdungen nach Risiko und die offenen Maßnahmen, mit Sprung zum Arbeitsplatz.
+- **Doppeltipp zoomt** am Handy direkt auf den Raum.
+- **Sicherheits-Symbole:** Feuerlöscher, Erste Hilfe, Defibrillator, Notausgang, Sammelplatz, Gefahrstofflager und Absperrung für Strom und Gas lassen sich in den Plan setzen. Ein Tipp auf ein Symbol entfernt es wieder, mit Rückgängig.
+- **Mini-Karte:** Ist der Plan größer als der Bildschirm, zeigt eine kleine Übersicht den sichtbaren Ausschnitt.
+- **Lesbare Raumnamen:** Beim Herauszoomen bleiben die Namen gut lesbar.
+- **Als Bild teilen:** Der Grundriss lässt sich als PNG speichern oder am Handy teilen.
+
 ## v41.22 – 5. Dezember 2026 (Paket 9 der 300 Vorschläge)
 
 - **Wischen in Listen (Handy):** In der Überfällig-Kachel und bei den Fristen verschiebt Wischen nach links den Punkt um eine Woche. Wischen nach rechts öffnet ihn oder hakt ihn ab. Ein farbiger Rand zeigt beim Wischen, was passiert.

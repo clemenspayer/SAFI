@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.23
+
+- Paket 10: Grundriss mit Raum-Blatt, Doppeltipp-Zoom, Sicherheits-Symbolen, Mini-Karte, lesbaren Namen und Bild-Export
+
 ### Neu in v41.22
 
 - Paket 9: Wischen in Listen, Tabellen als Karten, Teilen-Menü, zuletzt verwendete Werte, letzter Ort
