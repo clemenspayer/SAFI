@@ -2277,6 +2277,13 @@ html #main.d5on>.hero3 .pl-ring{border-radius:19px}
 .evt-b{height:10px;border-radius:99px;background:var(--sf2);position:relative}.evt-b i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:var(--pri)}.evt-c{font-size:.8rem;color:var(--mut);white-space:nowrap}
 @media (max-width:640px){.evt-r{grid-template-columns:1fr auto}.evt-b{grid-column:1/-1;order:3}}
 fieldset.f{border:0;padding:0;margin:0}fieldset.f legend{font-weight:600;margin-bottom:6px}
+/* v41.22 Paket 9 */
+.u2-row,.evw{transition:transform .18s ease}.rsw{transition:none!important;position:relative;z-index:2}
+.u2-row[data-rsw="l"],.evw[data-rsw="l"]{box-shadow:inset -6px 0 0 #E59A00}.u2-row[data-rsw="r"],.evw[data-rsw="r"]{box-shadow:inset 6px 0 0 #1D9E75}
+@media (max-width:640px){table.tcard,table.tcard tbody,table.tcard tr,table.tcard td{display:block;width:100%}table.tcard thead{display:none}
+ table.tcard tr{border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px;background:var(--sf)}
+ table.tcard td{border:0!important;padding:3px 0!important;text-align:left!important;display:flex;justify-content:space-between;gap:10px}
+ table.tcard td[data-l]::before{content:attr(data-l);color:var(--mut);font-size:.8rem;font-weight:600;flex:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <style id="d26">/* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
@@ -13214,7 +13221,7 @@ A['dw-open']=()=>modal(`<h2>Auf ein neues Gerät umziehen</h2><ol class="dw">
 const _vEinstM=vEinst;vEinst=function(){const h=_vEinstM.apply(this,arguments);if(typeof h!=='string'||h.includes('class="card ds"'))return h;return h+dsCard()+aufbCard()+usageCard()};
 try{const g=EGRP.find(x=>x[0]==='daten');if(g)g[2]=new RegExp(g[2].source+'|^Datenschutz-Auskunft$|^Aufbewahrung$|^Nutzung auf diesem Gerät$')}catch(e){}
 /* A144: Was ist neu – einmal nach jedem Update */
-const WHATSNEW=[['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
+const WHATSNEW=[['v41.22','Am Handy: Zeilen in Überfällig und Fristen wischen (links = eine Woche verschieben, rechts = öffnen), Tabellen als Karten, Teilen-Menü für Dateien und Vorschläge aus zuletzt eingegebenen Werten.'],['v41.21','Evaluierungs-Check beim Kunden, S und W für mehrere Gefährdungen auf einmal, häufigste Gefährdungen aller Kunden und anlassbezogene Re-Evaluierung mit Frist.'],['v41.20','Datenschutz-Auskunft pro Person, Aufbewahrungs-Check, Nutzungsstatistik, Fehlerprotokoll und Gerätewechsel-Assistent (Einstellungen → Daten).'],
  ['v41.19','Einsatzzeit Soll-Ist, Stundensatz-Szenarien und eigene Wissensnotizen.'],['v41.18','Überfällig-Kachel mit 20 Designs, Monochrom überall, neue Symbolformen; Kundenstatus, Kündigungsfrist, Kontaktpersonen und Dubletten-Hinweis.'],
  ['v41.17','Unterweisungsplan, Fremdfirmen-Unterweisungen und Jahresbericht pro Kunde.'],['v41.16','Vor-Ort-Modus für Begehungen, Vergleich mit der letzten Begehung, Vorher-Nachher und Fotogalerie.']];
 function wnShow(force){const cur=WHATSNEW[0][0];if(!force&&(!S.settings||S.settings.seenVer===cur))return;if(!force&&!S.settings.seenVer){S.settings.seenVer=cur;Store.putSettings(true);return}
@@ -13265,6 +13272,44 @@ A['re-save']=()=>{const ids=[...document.querySelectorAll('#layer [data-rep]:che
 A['re-done']=d=>{const p=getP(d.id);if(!p||!p.reeval)return;p.reeval.offen=false;p.reeval.erl=today();const h=(p.reHist||[]).slice(-1)[0];if(h){h.offen=false;h.erl=today()}p.evDat=today();savP(p);closeModal();softRender();toast('Re-Evaluierung erledigt, Evaluierungsdatum aktualisiert.')};
 const _eventsN=events;events=function(kid){const E=_eventsN.apply(this,arguments);try{for(const p of kid?plaetzeOf(kid):allP())if(p.reeval&&p.reeval.offen){const k=kBy(p.kundeId);if(!k||k.del||k.archiv)continue;E.push({date:p.reeval.bis,kind:'Re-Evaluierung',title:(p.name||'Arbeitsplatz')+': '+p.reeval.anlass,kid:p.kundeId,go:{a:'platz',id:p.id}})}}catch(e){}return E};
 const _kGefTabN=kGefTab;kGefTab=function(k){const h=_kGefTabN.apply(this,arguments);try{const c=evChkCard(k||kunde());const i=h.indexOf('<section');return i>=0?h.slice(0,i)+c+h.slice(i):c+h}catch(e){return h}};
+
+/* © 2026 Clemens Payer · Entwickler: Clemens Payer · Lizenzinhaber: Clemens Payer */
+/* v41.22 – Paket 9: Wischen in Listen, Tabellen als Karten, Teilen-Menü, letzter Ort, zuletzt verwendete Werte */
+const touchUI=()=>matchMedia('(max-width: 760px), (pointer: coarse)').matches;
+/* M95: Zeilen wischen – links = um eine Woche verschieben, rechts = öffnen bzw. erledigen */
+let RSW=null;const RSW_SEL='.u2-row,.evw';
+addEventListener('touchstart',e=>{RSW=null;if(e.touches.length!==1)return;const row=e.target.closest&&e.target.closest(RSW_SEL);if(!row||row.closest('.lkp')||e.target.closest('input,select,textarea'))return;
+  RSW={row,x:e.touches[0].clientX,y:e.touches[0].clientY,dx:0,on:false}},{capture:true,passive:true});
+addEventListener('touchmove',e=>{if(!RSW)return;const t=e.touches[0];const dx=t.clientX-RSW.x,dy=t.clientY-RSW.y;
+  if(!RSW.on){if(Math.abs(dy)>12&&Math.abs(dy)>Math.abs(dx)){RSW=null;return}if(Math.abs(dx)>14){RSW.on=true;RSW.row.classList.add('rsw')}}
+  if(RSW.on){RSW.dx=dx;RSW.row.style.transform=`translateX(${Math.max(-120,Math.min(120,dx))}px)`;RSW.row.dataset.rsw=dx<-70?'l':dx>70?'r':'';e.stopPropagation()}},{capture:true,passive:true});
+addEventListener('touchend',e=>{if(!RSW)return;const {row,dx,on}=RSW;RSW=null;if(!on)return;e.stopPropagation();row.style.transform='';row.classList.remove('rsw');delete row.dataset.rsw;
+  const q=s=>row.querySelector(s);if(dx<-70){const b=q('[data-act="u2-snz"]')||q('.ev-sh .u2-b');if(b){b.click();try{navigator.vibrate&&navigator.vibrate(15)}catch(x){}}}
+  else if(dx>70){const b=q('[data-act$="-done"],[data-act="u2-ok"],[data-act="u2-done"]')||q('.u2-main')||q('.ev');if(b)b.click()}},{capture:true});
+/* M94: breite Tabellen am Handy als Karten */
+function tblCards(root){root.querySelectorAll('table:not([data-tc])').forEach(t=>{t.dataset.tc='1';const ths=[...t.querySelectorAll('thead th')].map(th=>th.textContent.trim());if(ths.length<3||t.closest('.lkp,.mx,.rkm')||t.classList.contains('gef-t'))return;
+  t.classList.add('tcard');t.querySelectorAll('tbody tr').forEach(tr=>[...tr.children].forEach((td,i)=>{if(ths[i]&&!td.hasAttribute('data-l'))td.setAttribute('data-l',ths[i])}))})}
+/* M115: Teilen-Menü des Systems für Dateien */
+const _saveO=save;save=async function(name,data){try{if(touchUI()&&navigator.canShare){const type=/\.pdf$/i.test(name)?'application/pdf':/\.csv$/i.test(name)?'text/csv':/\.json$/i.test(name)?'application/json':/\.zip$/i.test(name)?'application/zip':'application/octet-stream';
+    const blob=data instanceof Blob?data:new Blob([data],{type});const f=new File([blob],name,{type:blob.type||type});
+    if(navigator.canShare({files:[f]})){S._shf={f,name,data};$('#layer').innerHTML='';modal(`<h2>${esc(name)}</h2><p class="mut">Datei teilen (z. B. per Mail, WhatsApp oder in Dateien sichern) oder herunterladen.</p><div class="acts"><button class="btn" data-act="shf-dl">Herunterladen</button><button class="btn pri" data-act="shf-share">Teilen …</button></div>`,{label:'Datei teilen'});return}}}catch(e){}
+  return _saveO.apply(this,arguments)};
+A['shf-share']=async()=>{const s=S._shf;if(!s)return;try{await navigator.share({files:[s.f],title:s.name});closeModal()}catch(e){if(e&&e.name==='AbortError')return;closeModal();_saveO(s.name,s.data)}};
+A['shf-dl']=()=>{const s=S._shf;if(!s)return;closeModal();_saveO(s.name,s.data)};
+/* M7: beim Öffnen am letzten Ort weitermachen */
+const LAST_K='safi-last';
+function lastSave(){try{if(!S.view||S.view==='onb')return;localStorage.setItem(LAST_K,JSON.stringify({v:S.view,kid:S.kid||null,t:S.tab&&S.kid?S.tab.kunde:null,at:Date.now()}))}catch(e){}}
+setTimeout(()=>{try{if(!S.settings||S.settings.lastOff)return;const x=JSON.parse(localStorage.getItem(LAST_K)||'null');if(!x||Date.now()-x.at>12*36e5||S.view!=='dash'||location.hash||document.querySelector('.onb')||$('#layer')?.childElementCount)return;
+  if(x.kid&&kBy(x.kid)&&!kBy(x.kid).del){openKunde(x.kid,x.t||undefined);toast('Weiter, wo du aufgehört hast.')}else if(x.v&&x.v!=='dash'&&x.v!=='doc'&&x.v!=='platz'){go(x.v)}}catch(e){}},900);
+/* M30: zuletzt verwendete Werte als Vorschläge */
+const RV_K='safi-rv';let RV=null;const rvGet=()=>{if(RV)return RV;try{RV=JSON.parse(localStorage.getItem(RV_K)||'{}')}catch(e){RV={}}return RV};
+const rvKey=i=>i.dataset.dx?'dx:'+i.dataset.dx.split('|').pop():i.dataset.v8k?'k:'+i.dataset.v8k:i.id&&!/^(gs-in|cp-q|ds-q|wn-q|v3-lq|v7-tq|pw\d|k5-m|k5-t)$/.test(i.id)?'id:'+i.id:'';
+document.addEventListener('change',e=>{const i=e.target;if(!(i instanceof HTMLInputElement)||(i.type!=='text'&&i.type!=='')||i.type==='password')return;const k=rvKey(i);const v=i.value.trim();if(!k||!v||v.length>80)return;
+  const r=rvGet();const L=(r[k]||[]).filter(x=>x!==v);L.unshift(v);r[k]=L.slice(0,8);try{localStorage.setItem(RV_K,JSON.stringify(r))}catch(x){}});
+document.addEventListener('focusin',e=>{const i=e.target;if(!(i instanceof HTMLInputElement)||(i.type!=='text'&&i.getAttribute('type'))||i.hasAttribute('list'))return;const k=rvKey(i);const L=k&&rvGet()[k];if(!L||!L.length)return;
+  const id='rv-'+k.replace(/[^a-z0-9]/gi,'_');let dl=document.getElementById(id);if(!dl){dl=document.createElement('datalist');dl.id=id;document.body.appendChild(dl)}dl.innerHTML=L.map(v=>`<option value="${esc(v)}">`).join('');i.setAttribute('list',id)});
+const _renderO=render;render=function(){const x=_renderO.apply(this,arguments);try{lastSave();const m=$('#main');if(m)tblCards(m)}catch(e){}return x};
+const _softO=softRender;softRender=function(){const x=_softO.apply(this,arguments);try{lastSave();const m=$('#main');if(m)tblCards(m)}catch(e){}return x};
 
 /* SAFI – Sicher arbeiten · © 2026 Clemens Payer – Lizenzinhaber, rechtmäßiger Eigentümer und Entwickler. Alle Rechte vorbehalten. Nicht genehmigte kommerzielle Nutzung und Verbreitung werden zivil- und strafrechtlich verfolgt. Kontakt: clemenspayer@gmail.com */
 /* ================= Header „Sicherheitspuls“ (ersetzt das Radar) ================= */

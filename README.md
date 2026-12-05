@@ -35,6 +35,10 @@
 
 **Alle Änderungen je Version: [Patchnotes (CHANGELOG.md)](CHANGELOG.md)**
 
+### Neu in v41.22
+
+- Paket 9: Wischen in Listen, Tabellen als Karten, Teilen-Menü, zuletzt verwendete Werte, letzter Ort
+
 ### Neu in v41.21
 
 - Paket 8: Evaluierungs-Check, Sammelbearbeitung S/W, häufigste Gefährdungen, anlassbezogene Re-Evaluierung

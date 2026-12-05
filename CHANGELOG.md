@@ -2,6 +2,14 @@
 
 Alle Änderungen je Version. Die neueste Version steht oben.
 
+## v41.22 – 5. Dezember 2026 (Paket 9 der 300 Vorschläge)
+
+- **Wischen in Listen (Handy):** In der Überfällig-Kachel und bei den Fristen verschiebt Wischen nach links den Punkt um eine Woche. Wischen nach rechts öffnet ihn oder hakt ihn ab. Ein farbiger Rand zeigt beim Wischen, was passiert.
+- **Tabellen als Karten:** Breite Tabellen werden am Handy als Karten mit Beschriftung je Wert dargestellt.
+- **Teilen-Menü:** Beim Speichern von PDFs, CSV- und ZIP-Dateien bietet SAFI am Handy das Teilen-Menü des Systems an (z. B. Mail, Messenger, Dateien).
+- **Zuletzt verwendete Werte:** Textfelder schlagen die zuletzt eingegebenen Werte vor (nur auf diesem Gerät gespeichert).
+- **Letzter Ort:** Beim Öffnen innerhalb von 12 Stunden geht es dort weiter, wo du zuletzt warst.
+
 ## v41.21 – 5. Dezember 2026 (Paket 8 der 300 Vorschläge)
 
 - **Evaluierungs-Check** (beim Kunden unter Gefährdungen) mit fünf Prüfpunkten, die direkt zur Stelle springen:
